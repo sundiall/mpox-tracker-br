@@ -1,21 +1,10 @@
 {
-  "timestamp": "2026-11-28T18:12:49.645442",
+  "timestamp": "2026-11-28T19:27:32.561901",
   "totalItensVarredura": 29,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [],
     "alertasNoticias": [
-      {
-        "id": "alert-rj-2026-11-25-rio-recebe-nesta-semana-novas-doses-de-v",
-        "dataPublicacao": "2026-11-25",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio recebe nesta semana novas doses de vacina contra a mpox - Poder360",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Rio recebe nesta semana novas doses de vacina contra a mpox  Poder360",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalBaM1VNVnBEU3hyYTFUV2JfNXhhN05MdDNSNXEySHRWT0ZxQkVUYlp3X2lGRWJDQzFaS1EtMVBnci05NUNPLUdxOEVmX1BSWjBwQlR0OUstcEtMNnlXbDJzMWFxZjNxbUt3ZUg0SG1oWHJQQXM2ZWhXU0VXLUhwam1xdk5LSzB3bnp1aGJxSVFPUHdQVFZUTnNSRjBRTWMtZHc?oc=5",
-        "categoria": "Imunização"
-      },
       {
         "id": "alert-sp-2026-11-25-mpox-n-mero-de-casos-passa-de-1-500-no-b",
         "dataPublicacao": "2026-11-25",
@@ -106,17 +95,6 @@
       }
     ],
     "alertasUrgentes": [
-      {
-        "id": "alert-rj-2026-11-25-rio-recebe-nesta-semana-novas-doses-de-v",
-        "dataPublicacao": "2026-11-25",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio recebe nesta semana novas doses de vacina contra a mpox - Poder360",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Rio recebe nesta semana novas doses de vacina contra a mpox  Poder360",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQalBaM1VNVnBEU3hyYTFUV2JfNXhhN05MdDNSNXEySHRWT0ZxQkVUYlp3X2lGRWJDQzFaS1EtMVBnci05NUNPLUdxOEVmX1BSWjBwQlR0OUstcEtMNnlXbDJzMWFxZjNxbUt3ZUg0SG1oWHJQQXM2ZWhXU0VXLUhwam1xdk5LSzB3bnp1aGJxSVFPUHdQVFZUTnNSRjBRTWMtZHc?oc=5",
-        "categoria": "Imunização"
-      },
       {
         "id": "alert-sp-2026-11-25-mpox-n-mero-de-casos-passa-de-1-500-no-b",
         "dataPublicacao": "2026-11-25",
