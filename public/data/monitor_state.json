@@ -7,6 +7,6 @@
   "horarioAberturaFimSemanaBRT": 8,
   "horarioFechamentoFimSemanaBRT": 22,
   "frequenciaSugeridaMinutos": 60,
-  "diasSemNovidades": 0,
-  "ultimaChecagem": "2026-11-29T00:11:26.092118"
+  "diasSemNovidades": 0.1,
+  "ultimaChecagem": "2026-11-29T01:49:40.518258"
 }
