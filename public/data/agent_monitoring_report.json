@@ -1,22 +1,11 @@
 {
-  "timestamp": "2026-11-29T20:22:15.211438",
-  "totalItensVarredura": 26,
+  "timestamp": "2026-11-29T21:18:21.065065",
+  "totalItensVarredura": 21,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [],
     "alertasNoticias": [
       {
-        "id": "alert-sp-2026-11-25-mpox-n-mero-de-casos-passa-de-1-500-no-b",
-        "dataPublicacao": "2026-11-25",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "Mpox: número de casos passa de 1 500 no Brasil e São Paulo inicia vacinação com novas doses - VEJA",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Mpox: número de casos passa de 1 500 no Brasil e São Paulo inicia vacinação com novas doses  VEJA",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3RNR2xIakQ1YkFwazNKMXBrbldRN09heVZheTR0NmVXQXJXUzRyMG5qZmMyeWNITG05U2NVNmhia1VJRmQ3WFh3QjJvQWhveWQzbnBBSzkxQlY0Q1NCOFFpc1QzeTdEendDUVhkYS1PNkNOQV93OEFsbkg2OENJODRHNElaZkR0dlJidDR2M1l0NkZYbnI1S2FVZGtlaHVvbDNIcGg3SzdacjBfV3VHZ1VEOS1lRTNEODJSVkdpWGs?oc=5",
-        "categoria": "Imunização"
-      },
-      {
         "id": "alert-rj-2026-11-25-rio-recebe-nesta-semana-novas-doses-de-v",
         "dataPublicacao": "2026-11-25",
         "orgaoEmissor": "SES-RJ",
@@ -39,39 +28,6 @@
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-2026-11-19-s-o-paulo-recebe-mil-doses-de-vacina-con",
-        "dataPublicacao": "2026-11-19",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "São Paulo recebe mil doses de vacina contra mpox; veja quem pode tomar - ncnews.com.br",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "São Paulo recebe mil doses de vacina contra mpox; veja quem pode tomar  ncnews.com.br",
-        "linkOficial": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FcnNSQXZRSFZ3WGN0cFY4SS1mbGtWT0JaNm82VzM2YlRaM3FJNjl5bzF4alpIaHEwVUNwR09hdzFZemkyOHo0X0dsX2FPM0hNWnc4LUQ4Q0UzbVh5RWIyNHo2SUVDRDVyTGJETXR5ZGk2aXVDblBnM3gyXy0?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rj-2026-11-18-rio-recebe-mil-frascos-de-vacina-de-mpox",
-        "dataPublicacao": "2026-11-18",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio recebe mil frascos de vacina de mpox para 5 mil doses - Povo na Rua",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Rio recebe mil frascos de vacina de mpox para 5 mil doses  Povo na Rua",
-        "linkOficial": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01UDc5N29URFlWQTdrR192a21pSnpOZnRNV2pOT1ZzNUNCb3VpZDVuaEpDRkt2Vmc3cVFTOGpaSzVfZUtRN0tPbnJfa3J5NmJSdlkwT296QUR5ZGE1M0J2al96MVU3cTVmdVJNNUZzYUFMVHoyRHpnbDczeTBtZw?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-sp-2026-11-18-s-o-paulo-recebe-mil-novas-doses-da-vaci",
-        "dataPublicacao": "2026-11-18",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "São Paulo recebe mil novas doses da vacina contra a Mpox - agenciasp.sp.gov.br",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "São Paulo recebe mil novas doses da vacina contra a Mpox  agenciasp.sp.gov.br",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkYzc1Jsbm1KZFk2TXJxYVhJVGd6YmpGZEktc05fWU9weXYtcDFzTGJScFI1SGh6bC1OSWt6VFhqNlJsWlZ0SzhTZFJDVzZTMWJyV0NNcDFJcmpYblpBZVJKV0NJcnJrX3lybjVsVERZdDllWl9sNHFlanpwSXhySFo0MVo5bXhRMGt6OHJzVGFBaEp0T29sS2lsRQ?oc=5",
-        "categoria": "Imunização"
-      },
-      {
         "id": "alert-sp-2026-11-18-sp-ganha-novas-doses-da-vacina-contra-a",
         "dataPublicacao": "2026-11-18",
         "orgaoEmissor": "SES-SP",
@@ -91,33 +47,11 @@
         "tipo": "alerta_urgente",
         "resumo": "Ministério envia vacina contra mpox ao Rio, que está com aplicação suspensa por falta de doses  G1",
         "linkOficial": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOamNLUm5QcFFwb2dSdnlwUXQxWlhTdVNESlRqbGZQeDllMzNxM2k5alA2dWZodFlHTlEtbXJ1X1VIU29iNUdzZGtTazFVRjlueUJaX3ZZVmQxSHgxZjJuUDV3aFJOX3JVcF9kQmJwNWlIWjR0azY0R2NpWk11cGFtR2FSRTdtWXM5eDBlQU1DSXpYMnRYai03WmdESGdyQ3U3eU96ZS04V2dYTi14OWhpZm1hMmFkRWxpTmVBOVZyM0xsT2V2XzBqaHNVMlY2V2Vsc1NvWldqWUlKTW43SWgtclBfcGN4MlZwUnlhSEZJYkEyZ2ZK0gGDAkFVX3lxTE9fWDhKRi1lU3pZWVdhWkV5Y0hGeEdlUVd0b2hnWkg2NVdZTzJ3Tk9VNEM0R0swS050TlpxNVdlTVdPZ3lPb2lfUGVpWW9JX1NhU3hkc2J2aWlBUUpfR3ljaDhIUjFNSUpNZnAtVGpzd0k4M1M5Y0g1MnNqejNISTk5cE9nOWVzRDVTOWNnWUxERUt1SGJJTlZSZWNobnB1bkVqQ0FnbW02c3FRUl8wbXhnZUpkTTBQYjhVTXAtS2lEQllkUmtTSmNWVDFVYzN5QTJObnAxNmVHUVJrWEhOUlpxeW1scEJKVEVScUlIWHNjeDhrSGMtblhOcEtCV3FEUlIwb1E?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rj-2026-11-18-rio-de-janeiro-recebe-mais-mil-frascos-d",
-        "dataPublicacao": "2026-11-18",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro recebe mais mil frascos de vacina contra Mpox - CNN Brasil",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Rio de Janeiro recebe mais mil frascos de vacina contra Mpox  CNN Brasil",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2U2T3V4YkdIRFpsSi1RMmRlX1M4NnpUOVNuVUo3Y1lybGlhWHRBVkdvcjFnVVhsdW9OV2pHMWxrQUZUN2xodUtUMGFOcWIzYnRXSjJtMVViT3FNQmlWZEY2T09nQ3lVUmVMN05qVEpCWUVDNFpWdDF2bUotd1dDRGlTemxoRk85SkFaeTk4ZEJGaTFpSW82cXhVamNXandBQkd4Ry1NMjhLb0lFVnNJ?oc=5",
         "categoria": "Imunização"
       }
     ],
     "alertasUrgentes": [
       {
-        "id": "alert-sp-2026-11-25-mpox-n-mero-de-casos-passa-de-1-500-no-b",
-        "dataPublicacao": "2026-11-25",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "Mpox: número de casos passa de 1 500 no Brasil e São Paulo inicia vacinação com novas doses - VEJA",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Mpox: número de casos passa de 1 500 no Brasil e São Paulo inicia vacinação com novas doses  VEJA",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3RNR2xIakQ1YkFwazNKMXBrbldRN09heVZheTR0NmVXQXJXUzRyMG5qZmMyeWNITG05U2NVNmhia1VJRmQ3WFh3QjJvQWhveWQzbnBBSzkxQlY0Q1NCOFFpc1QzeTdEendDUVhkYS1PNkNOQV93OEFsbkg2OENJODRHNElaZkR0dlJidDR2M1l0NkZYbnI1S2FVZGtlaHVvbDNIcGg3SzdacjBfV3VHZ1VEOS1lRTNEODJSVkdpWGs?oc=5",
-        "categoria": "Imunização"
-      },
-      {
         "id": "alert-rj-2026-11-25-rio-recebe-nesta-semana-novas-doses-de-v",
         "dataPublicacao": "2026-11-25",
         "orgaoEmissor": "SES-RJ",
@@ -140,39 +74,6 @@
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-2026-11-19-s-o-paulo-recebe-mil-doses-de-vacina-con",
-        "dataPublicacao": "2026-11-19",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "São Paulo recebe mil doses de vacina contra mpox; veja quem pode tomar - ncnews.com.br",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "São Paulo recebe mil doses de vacina contra mpox; veja quem pode tomar  ncnews.com.br",
-        "linkOficial": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9FcnNSQXZRSFZ3WGN0cFY4SS1mbGtWT0JaNm82VzM2YlRaM3FJNjl5bzF4alpIaHEwVUNwR09hdzFZemkyOHo0X0dsX2FPM0hNWnc4LUQ4Q0UzbVh5RWIyNHo2SUVDRDVyTGJETXR5ZGk2aXVDblBnM3gyXy0?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rj-2026-11-18-rio-recebe-mil-frascos-de-vacina-de-mpox",
-        "dataPublicacao": "2026-11-18",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio recebe mil frascos de vacina de mpox para 5 mil doses - Povo na Rua",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Rio recebe mil frascos de vacina de mpox para 5 mil doses  Povo na Rua",
-        "linkOficial": "https://news.google.com/rss/articles/CBMifkFVX3lxTE01UDc5N29URFlWQTdrR192a21pSnpOZnRNV2pOT1ZzNUNCb3VpZDVuaEpDRkt2Vmc3cVFTOGpaSzVfZUtRN0tPbnJfa3J5NmJSdlkwT296QUR5ZGE1M0J2al96MVU3cTVmdVJNNUZzYUFMVHoyRHpnbDczeTBtZw?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-sp-2026-11-18-s-o-paulo-recebe-mil-novas-doses-da-vaci",
-        "dataPublicacao": "2026-11-18",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "São Paulo recebe mil novas doses da vacina contra a Mpox - agenciasp.sp.gov.br",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "São Paulo recebe mil novas doses da vacina contra a Mpox  agenciasp.sp.gov.br",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkYzc1Jsbm1KZFk2TXJxYVhJVGd6YmpGZEktc05fWU9weXYtcDFzTGJScFI1SGh6bC1OSWt6VFhqNlJsWlZ0SzhTZFJDVzZTMWJyV0NNcDFJcmpYblpBZVJKV0NJcnJrX3lybjVsVERZdDllWl9sNHFlanpwSXhySFo0MVo5bXhRMGt6OHJzVGFBaEp0T29sS2lsRQ?oc=5",
-        "categoria": "Imunização"
-      },
-      {
         "id": "alert-sp-2026-11-18-sp-ganha-novas-doses-da-vacina-contra-a",
         "dataPublicacao": "2026-11-18",
         "orgaoEmissor": "SES-SP",
@@ -192,17 +93,6 @@
         "tipo": "alerta_urgente",
         "resumo": "Ministério envia vacina contra mpox ao Rio, que está com aplicação suspensa por falta de doses  G1",
         "linkOficial": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOamNLUm5QcFFwb2dSdnlwUXQxWlhTdVNESlRqbGZQeDllMzNxM2k5alA2dWZodFlHTlEtbXJ1X1VIU29iNUdzZGtTazFVRjlueUJaX3ZZVmQxSHgxZjJuUDV3aFJOX3JVcF9kQmJwNWlIWjR0azY0R2NpWk11cGFtR2FSRTdtWXM5eDBlQU1DSXpYMnRYai03WmdESGdyQ3U3eU96ZS04V2dYTi14OWhpZm1hMmFkRWxpTmVBOVZyM0xsT2V2XzBqaHNVMlY2V2Vsc1NvWldqWUlKTW43SWgtclBfcGN4MlZwUnlhSEZJYkEyZ2ZK0gGDAkFVX3lxTE9fWDhKRi1lU3pZWVdhWkV5Y0hGeEdlUVd0b2hnWkg2NVdZTzJ3Tk9VNEM0R0swS050TlpxNVdlTVdPZ3lPb2lfUGVpWW9JX1NhU3hkc2J2aWlBUUpfR3ljaDhIUjFNSUpNZnAtVGpzd0k4M1M5Y0g1MnNqejNISTk5cE9nOWVzRDVTOWNnWUxERUt1SGJJTlZSZWNobnB1bkVqQ0FnbW02c3FRUl8wbXhnZUpkTTBQYjhVTXAtS2lEQllkUmtTSmNWVDFVYzN5QTJObnAxNmVHUVJrWEhOUlpxeW1scEJKVEVScUlIWHNjeDhrSGMtblhOcEtCV3FEUlIwb1E?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rj-2026-11-18-rio-de-janeiro-recebe-mais-mil-frascos-d",
-        "dataPublicacao": "2026-11-18",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro recebe mais mil frascos de vacina contra Mpox - CNN Brasil",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Rio de Janeiro recebe mais mil frascos de vacina contra Mpox  CNN Brasil",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPa2U2T3V4YkdIRFpsSi1RMmRlX1M4NnpUOVNuVUo3Y1lybGlhWHRBVkdvcjFnVVhsdW9OV2pHMWxrQUZUN2xodUtUMGFOcWIzYnRXSjJtMVViT3FNQmlWZEY2T09nQ3lVUmVMN05qVEpCWUVDNFpWdDF2bUotd1dDRGlTemxoRk85SkFaeTk4ZEJGaTFpSW82cXhVamNXandBQkd4Ry1NMjhLb0lFVnNJ?oc=5",
         "categoria": "Imunização"
       }
     ]
