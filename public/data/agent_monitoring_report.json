@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-30T19:40:42.560426",
+  "timestamp": "2026-11-30T21:19:23.681395",
   "totalItensVarredura": 44,
   "analiseAgente": {
     "alteracoesEstoque": [
@@ -52,6 +52,39 @@
     "novosMarcos": [],
     "alertasNoticias": [
       {
+        "id": "alert-pi-2026-11-30-mpox-chega-a-nova-cidade-e-piau-acumula",
+        "dataPublicacao": "2026-11-30",
+        "orgaoEmissor": "SES-PI",
+        "ufRelacionada": "PI",
+        "titulo": "Mpox chega a nova cidade e Piauí acumula cinco casos confirmados em 2026 - Portal O Dia",
+        "tipo": "nota_tecnica",
+        "resumo": "Mpox chega a nova cidade e Piauí acumula cinco casos confirmados em 2026  Portal O Dia",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUpJMVoyUE1MMDQ1cHlyM0g0eU02ZkoyRTRra0dPZFJNTTRqVG5EUmxrNU0taTlsUzF0UERxNXFtNmktRkprZkJqN1V1SS1wSUUtZWJmOVhlT2o0clhMSFB1bnB1bF9LcGw3WkVUU3BLZWR3Y0k3QWJyYzBPZENGempFUHRHeVlrRXgtS3B2bXVBX2xxWVFsVXNMUmpYODFqQmtxWVNReEJKekFzeENsMnJ1ZmdDY1FSY0pVY0lpY0RZcDQ?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-pi-2026-11-30-sobe-para-cinco-o-n-mero-de-casos-de-mpo",
+        "dataPublicacao": "2026-11-30",
+        "orgaoEmissor": "SES-PI",
+        "ufRelacionada": "PI",
+        "titulo": "Sobe para cinco o número de casos de mpox no Piauí em 2026 - G1",
+        "tipo": "nota_tecnica",
+        "resumo": "Sobe para cinco o número de casos de mpox no Piauí em 2026  G1",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNndNNldPUG1OZzMwclhjX0tXZ2Y1WkdXclBzMkwxSWVnQ0pTSFRFWmFvUEU1ZlVCWENxMDJZb0ZuMGtpeDBxSU5VYlBpbGJIak5SU1YzQ2R0eGp0VXVOMjV5Y3AyU1JlRWtyaXE5TkVnVTFiUjEtQXhWWjR5ZzBfWjZR0gGQAUFVX3lxTFBVOVJsUXdHOTNSR1c1RnVyNC1WSTBVcFp4dnNKZUgzSXh4UUQ3U0dYYzdCaVFVUzRLTVJnR0piYks3dkVlV3FaVWdyRUlFSUk3bWdLN2c2alZvZ21sbUFmUE5PM202Wk1qdDJHXzFfbDkyQXQySE56MXNCVFd2MU8zTy04b2d4eEl1RjFGRzJFZg?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-nacional-2026-11-30-nova-variante-da-mpox-chega-ao-brasil-e",
+        "dataPublicacao": "2026-11-30",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da Mpox chega ao Brasil e acende alerta - iG Saúde",
+        "tipo": "alerta_urgente",
+        "resumo": "Nova variante da Mpox chega ao Brasil e acende alerta  iG Saúde",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHUxckpLOHlQMXA2dXVOWm9RbDFrek5walVDUVVCVnRhZXZxcFM2Qmsyd0FiaERUSHZNemhBejViTXRoQTNDVDFEdE9vMXBvb0VCVVhqQ003VGo0NlNweTNYREhPWVZhRmJIM0lMSDJNQ0R6NTg4ODVyNHZvTTVGbzVhVHJJRGVrcTN6NVFXenNiem52bVBYStIBngFBVV95cUxOUUhQZjNDNnRsMl85eUtQYW9RaEh4cGpVNEhGQ0hualdTNkdNRUdpNkR0SEtYZVFzRWhlUnF0OW02b2tRZU5MUkZPUGY5WkVFZFFUdEJPUUFXWXUyZ2w2QTRxOVJEOURLbkkySk84QXU0eW5xdTFRSlYwMmlIRDFtSHRodFJrdlRhak1kMmd2RUg3c19feFM2M19BWVZfZw?oc=5",
+        "categoria": "Pesquisa e Ensaios"
+      },
+      {
         "id": "alert-nacional-2026-11-30-sul-de-minas-confirma-os-dois-primeiros",
         "dataPublicacao": "2026-11-30",
         "orgaoEmissor": "Ministério da Saúde",
@@ -60,17 +93,6 @@
         "tipo": "nota_tecnica",
         "resumo": "Sul de Minas confirma os dois primeiros casos de Mpox em 2026  n3news.com.br",
         "linkOficial": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZzJnSU1GS1lxTGZkNXBCcklIN19tNGRlcFh0b28wSEktd2NzMDd1d2xsczBRODJIS0dKQXc0aVZZM0g4M3lySHh0YWwwb2hVcHcyRXlCQTRsb2daa2FBcG5RRVJHbXpyS1p1bDlJUURUOHQ2amV4SUhOOGxCendMcnU2YlRPOGM?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-mg-2026-11-30-sul-de-mg-registra-os-primeiros-casos-de",
-        "dataPublicacao": "2026-11-30",
-        "orgaoEmissor": "SES-MG",
-        "ufRelacionada": "MG",
-        "titulo": "Sul de MG registra os primeiros casos de Mpox em 2026 - G1",
-        "tipo": "nota_tecnica",
-        "resumo": "Sul de MG registra os primeiros casos de Mpox em 2026  G1",
-        "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2FXS1dNQXlnMDkwY2o5NzBkeXAwbUwyek9HX0lmQ1B2bW5LaWkzUWNFWHJqRmdsSnNnYUhiOUIzdUpzbHE2ZW5EbFBKYjBUdzFjd2ZSNXVRWl85S1FtaVRZRGNiakZ3WEkteDJ6X3NOcVlvSTVwbUFhSXFpZFF0eEFhNXNlc0ItVkV1WXZYckpqWlowS3RtaWthX1FRS29pMFc5V09WYml0UmFmcFBHem5BRGctQdIBxAFBVV95cUxNa1Uwa2VTcXNGS0l0a2RHeWFKQUc0eDlqOVRJWUVLbW5GNkFKUmNoRUgzUWpuZm83c0thM1h5X1lBNnlabkRSLVJNSU1lS2lLcXRaRUJ3N0R1a1Q3WjhVYTdleTJic0lCV2ZiaERpeHl1NEdqZWx1M2JXQ1htekhKb1YzZXNRbEJNVTZiZ2J5dkZhNndhY2M5UHJoeWx0M3VYR3lwYVpyb2xUdlY0MnhDbWhFTkdQck1KTjB4R0dfeTIzdkMy?oc=5",
         "categoria": "Vigilância"
       },
       {
@@ -107,14 +129,14 @@
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-sp-2026-11-28-mpox-piau-tem-8-casos-suspeitos-e-4-conf",
+        "id": "alert-nacional-2026-11-28-mpox-pi-investiga-8-casos-e-confirma-4-8",
         "dataPublicacao": "2026-11-28",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas - G1",
+        "orgaoEmissor": "G1 Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Mpox: PI investiga 8 casos e confirma 4; 832 doses de vacina aplicadas - G1",
         "tipo": "nota_tecnica",
-        "resumo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas  G1",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+        "resumo": "Mpox: PI investiga 8 casos e confirma 4; 832 doses de vacina aplicadas  G1",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMg?oc=5",
         "categoria": "Imunização"
       },
       {
@@ -338,17 +360,6 @@
         "categoria": "Imunização"
       },
       {
-        "id": "alert-rj-2026-11-18-minist-rio-da-sa-de-envia-ao-munic-pio-d",
-        "dataPublicacao": "2026-11-18",
-        "orgaoEmissor": "SMS-Rio",
-        "ufRelacionada": "RJ",
-        "titulo": "Ministério da Saúde envia ao município do Rio mais mil frascos de vacina contra mpox - Governo Federal",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Ministério da Saúde envia ao município do Rio mais mil frascos de vacina contra mpox  Governo Federal",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbl9qdXR0TUdTNkZIT2JIU0dOeEd5Y1VDSE5YZ0pZaGhHWTVWNFFtMEdYS2pDQXFTWURiRkh4TEdHaHd5Z19tWDRtSmYtRnBhR0VFZkJLNWdua1U0WUUta2RER0Vma25vV0lkb3RDNU1pdG5UU0ZUNER2WHM1dFRNdFhjUE1uQTJNeFNkTl9WSHR2YzVVTl9naVJJSDRIZFFvNnZxY3JuOFAwRklNdGVLZlFjXzZJbFU2cWxnMUVEcEhaNUkxQ2w0cVoxZE1OSDFiOFpuNGtobHphVllkNVhsTw?oc=5",
-        "categoria": "Imunização"
-      },
-      {
         "id": "alert-rj-2026-11-16-casos-e-bitos-por-mpox-no-brasil-est-o-c",
         "dataPublicacao": "2026-11-16",
         "orgaoEmissor": "SES-RJ",
@@ -393,17 +404,6 @@
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-nacional-2026-11-12-brasil-ultrapassa-mil-casos-de-mpox-em-2",
-        "dataPublicacao": "2026-11-12",
-        "orgaoEmissor": "G1 Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil ultrapassa mil casos de mpox em 2026 após alta de 23% em seis dias; país registra uma morte - G1",
-        "tipo": "nota_tecnica",
-        "resumo": "Brasil ultrapassa mil casos de mpox em 2026 após alta de 23% em seis dias; país registra uma morte  G1",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaWxBV0R4LTAydmY0cHJCdGVPT1kzcWdWQVI3RTNxVEswMGZvUEVLWHJYVTREVFJqZlkxQVdQVHdCWmlCUkVhdGJmYUdKaXpTNG9mS1k0c3hDTEZ4WV9lc1BrWFR1WWRjVFlCR0tWU0pUWDdSNWxPblZMZnE3b2NaMG1DWXZKdEdROFZGSmswZExUd2VyczVaRGtBVkxMb1RXRlMzYlU0T0MtQVRWMmJLaVdneFY2NTJlLUZnZlNocXZyUkEzckMwWWZFZHRLaXV0YlJBMFd3RzE4Y3hUX1VVTVZvOVZHREhvNnJv0gH6AUFVX3lxTE1mYWNXa3RibUxncERfbDNieEF0UUZSNjNvQ0ZzRm5xTFVHSE1pd2FaMERaOWI3WUlqc0FLakZma2g4Qmg5NkM2aVFkNmpYNExFNkJIa3FEQlJqYS1ON1JUcUxHazByVnFjMm5ULXd2cUY0VGxGS3NQMmF1d0FEa2FNSkdYOHFmVkxkTFIyWUN2cmZvcUVzZWJEQzhicm9INV85ZEZvRlpwRHczSmdBZW5jWHkxcWVyeW1xNDdUYWFTY3A4b19US1dLQnhmSU0tRnRlVGVvZktYSm5scGtRLXFXRFByak02c0VrbHR4ZVIzWXlSZ3NkRmM5b1E?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
         "id": "alert-nacional-2026-11-11-mpox-entenda-situa-o-atual-das-vacinas-e",
         "dataPublicacao": "2026-11-11",
         "orgaoEmissor": "Ministério da Saúde",
@@ -438,6 +438,17 @@
       }
     ],
     "alertasUrgentes": [
+      {
+        "id": "alert-nacional-2026-11-30-nova-variante-da-mpox-chega-ao-brasil-e",
+        "dataPublicacao": "2026-11-30",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da Mpox chega ao Brasil e acende alerta - iG Saúde",
+        "tipo": "alerta_urgente",
+        "resumo": "Nova variante da Mpox chega ao Brasil e acende alerta  iG Saúde",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHUxckpLOHlQMXA2dXVOWm9RbDFrek5walVDUVVCVnRhZXZxcFM2Qmsyd0FiaERUSHZNemhBejViTXRoQTNDVDFEdE9vMXBvb0VCVVhqQ003VGo0NlNweTNYREhPWVZhRmJIM0lMSDJNQ0R6NTg4ODVyNHZvTTVGbzVhVHJJRGVrcTN6NVFXenNiem52bVBYStIBngFBVV95cUxOUUhQZjNDNnRsMl85eUtQYW9RaEh4cGpVNEhGQ0hualdTNkdNRUdpNkR0SEtYZVFzRWhlUnF0OW02b2tRZU5MUkZPUGY5WkVFZFFUdEJPUUFXWXUyZ2w2QTRxOVJEOURLbkkySk84QXU0eW5xdTFRSlYwMmlIRDFtSHRodFJrdlRhak1kMmd2RUg3c19feFM2M19BWVZfZw?oc=5",
+        "categoria": "Pesquisa e Ensaios"
+      },
       {
         "id": "alert-sp-2026-11-30-nova-variante-da-mpox-avan-a-pelo-mundo",
         "dataPublicacao": "2026-11-30",

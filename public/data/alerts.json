@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-pi-2026-11-30-mpox-chega-a-nova-cidade-e-piau-acumula",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "SES-PI",
+    "ufRelacionada": "PI",
+    "titulo": "Mpox chega a nova cidade e Piauí acumula cinco casos confirmados em 2026 - Portal O Dia",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox chega a nova cidade e Piauí acumula cinco casos confirmados em 2026  Portal O Dia",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMUpJMVoyUE1MMDQ1cHlyM0g0eU02ZkoyRTRra0dPZFJNTTRqVG5EUmxrNU0taTlsUzF0UERxNXFtNmktRkprZkJqN1V1SS1wSUUtZWJmOVhlT2o0clhMSFB1bnB1bF9LcGw3WkVUU3BLZWR3Y0k3QWJyYzBPZENGempFUHRHeVlrRXgtS3B2bXVBX2xxWVFsVXNMUmpYODFqQmtxWVNReEJKekFzeENsMnJ1ZmdDY1FSY0pVY0lpY0RZcDQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-pi-2026-11-30-sobe-para-cinco-o-n-mero-de-casos-de-mpo",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "SES-PI",
+    "ufRelacionada": "PI",
+    "titulo": "Sobe para cinco o número de casos de mpox no Piauí em 2026 - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Sobe para cinco o número de casos de mpox no Piauí em 2026  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNndNNldPUG1OZzMwclhjX0tXZ2Y1WkdXclBzMkwxSWVnQ0pTSFRFWmFvUEU1ZlVCWENxMDJZb0ZuMGtpeDBxSU5VYlBpbGJIak5SU1YzQ2R0eGp0VXVOMjV5Y3AyU1JlRWtyaXE5TkVnVTFiUjEtQXhWWjR5ZzBfWjZR0gGQAUFVX3lxTFBVOVJsUXdHOTNSR1c1RnVyNC1WSTBVcFp4dnNKZUgzSXh4UUQ3U0dYYzdCaVFVUzRLTVJnR0piYks3dkVlV3FaVWdyRUlFSUk3bWdLN2c2alZvZ21sbUFmUE5PM202Wk1qdDJHXzFfbDkyQXQySE56MXNCVFd2MU8zTy04b2d4eEl1RjFGRzJFZg?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-nacional-2026-11-30-nova-variante-da-mpox-chega-ao-brasil-e",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Nova variante da Mpox chega ao Brasil e acende alerta - iG Saúde",
+    "tipo": "alerta_urgente",
+    "resumo": "Nova variante da Mpox chega ao Brasil e acende alerta  iG Saúde",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdHUxckpLOHlQMXA2dXVOWm9RbDFrek5walVDUVVCVnRhZXZxcFM2Qmsyd0FiaERUSHZNemhBejViTXRoQTNDVDFEdE9vMXBvb0VCVVhqQ003VGo0NlNweTNYREhPWVZhRmJIM0lMSDJNQ0R6NTg4ODVyNHZvTTVGbzVhVHJJRGVrcTN6NVFXenNiem52bVBYStIBngFBVV95cUxOUUhQZjNDNnRsMl85eUtQYW9RaEh4cGpVNEhGQ0hualdTNkdNRUdpNkR0SEtYZVFzRWhlUnF0OW02b2tRZU5MUkZPUGY5WkVFZFFUdEJPUUFXWXUyZ2w2QTRxOVJEOURLbkkySk84QXU0eW5xdTFRSlYwMmlIRDFtSHRodFJrdlRhak1kMmd2RUg3c19feFM2M19BWVZfZw?oc=5",
+    "categoria": "Pesquisa e Ensaios"
+  },
+  {
     "id": "alert-nacional-2026-11-30-sul-de-minas-confirma-os-dois-prime",
     "dataPublicacao": "2026-11-30",
     "orgaoEmissor": "Ministério da Saúde",
@@ -119,6 +152,17 @@
     "resumo": "Casos de mpox crescem quase 40% no Brasil, mas cenário segue distante do surto de 2022  Canal MyNews",
     "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlNDZFRaMlQwTVV3ZUdrTDdxRm80LTJCSEIydXhmQUh1QVdVT2xLeW5paEdtYjdVV191SmtBNFJqT0w0STNjdUU5RnN2VGNLSUJ2LTc5dkcxeWlqNDc0WlpVZ1duXzJxNktIaEd0VEZ3MFBKdUd6Z0VoS1BzVTRXR2JQNlRkdWxrVm9XTVpjeUNobmJoWUNDbVkyYXpjNzhZaEdPUXpHLXVhaFZXNDVUUXE1YkZnalhkN2c?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-nacional-2026-11-28-mpox-pi-investiga-8-casos-e-confirma-4-8",
+    "dataPublicacao": "2026-11-28",
+    "orgaoEmissor": "G1 Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: PI investiga 8 casos e confirma 4; 832 doses de vacina aplicadas - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: PI investiga 8 casos e confirma 4; 832 doses de vacina aplicadas  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMg?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-sp-2026-11-28-mpox-piau-tem-8-casos-suspeitos-e-4-conf",
