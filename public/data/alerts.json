@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-sc-2026-11-30-santa-catarina-tem-mais-de-20-casos-conf",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "SC",
+    "titulo": "Santa Catarina tem mais de 20 casos confirmados de Mpox em 2026 - Portal Engeplus",
+    "tipo": "nota_tecnica",
+    "resumo": "Santa Catarina tem mais de 20 casos confirmados de Mpox em 2026  Portal Engeplus",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSlc2dHlfNmpteUdZSG90UjBISnp2YklGYVdkOUpZOXdGZDBHUzQwazBzZHZJdkF6VlUtMU1EX21WQjRiODFhZ1J6SG1KN1VWaDczM1VWdHMzeUVDSzI0Vm1Mem5OZEdmOGhncWxvLXhNV0FsZTRTd2kwNGRBaC14Tk5INHBJWDZobF94ZDNCTXlEbmxsMFBiZkFTUQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-pi-2026-11-30-mpox-chega-a-nova-cidade-e-piau-acumula",
     "dataPublicacao": "2026-11-30",
     "orgaoEmissor": "SES-PI",
@@ -877,6 +888,17 @@
     "tipo": "nota_tecnica",
     "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-11-08-minist-rio-informa-ter-adquirido-25-mil",
+    "dataPublicacao": "2026-11-08",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Ministério informa ter adquirido 25 mil doses de vacina contra mpox - Agência Brasil",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério informa ter adquirido 25 mil doses de vacina contra mpox  Agência Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOemFwVXNfcThFb1lKZnI3eEpzamNaOEw4Skx1M0ZDZGdRVDB3czc1Tm9USzBYRE80ZmpyWkIxRUFSY1VKOTBDekNueTZ0dm9qakRSZzhkZElGQTV1R0hKTTVLQXM1ZDVNZ3l1TzZoTWc4dHFtSUFrSG9jM05GajhIc3RlSVhQWGF3cVZFN1hMNzZlT3JjZTJjWEw1a0xJUXVtR3pndUFaSTk4T09hak40eTF2eFBBM3Vob1FFT3RyRQ?oc=5",
     "categoria": "Imunização"
   },
   {
