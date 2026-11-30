@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-nacional-2026-11-30-sul-de-minas-confirma-os-dois-prime",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Sul de Minas confirma os dois primeiros casos de Mpox em 2026 - n3news.com.br",
+    "tipo": "nota_tecnica",
+    "resumo": "Sul de Minas confirma os dois primeiros casos de Mpox em 2026  n3news.com.br",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZzJnSU1GS1lxTGZkNXBCcklIN19tNGRlcFh0b28wSEktd2NzMDd1d2xsczBRODJIS0dKQXc0aVZZM0g4M3lySHh0YWwwb2hVcHcyRXlCQTRsb2daa2FBcG5RRVJHbXpyS1p1bDlJUURUOHQ2amV4SUhOOGxCendMcnU2YlRPOGM?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-nacional-2026-11-30-sul-de-minas-confirma-os-dois-primeiros",
     "dataPublicacao": "2026-11-30",
     "orgaoEmissor": "Ministério da Saúde",
@@ -768,6 +779,17 @@
     "resumo": "A Rede Nacional de Sequenciamento Genômico da SVSA analisou mais de 800 amostras recentes de lesões, confirmando que todos os genomas identificados pertencem à linhagem Clado IIb (circulante desde 2022). Não há detecção até o momento do Clado Ib no Brasil.",
     "linkOficial": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-nacional-2026-11-11-mpox-lote-de-25-mil-doses-da-vacina-deve",
+    "dataPublicacao": "2026-11-11",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: lote de 25 mil doses da vacina deve chegar ao Brasil nas próximas semanas - Folha de Alphaville",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: lote de 25 mil doses da vacina deve chegar ao Brasil nas próximas semanas  Folha de Alphaville",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPa3dQU19wUTM2N2ZsU3IwLVNKNk56bm1XQ2lyc0xidW1ndjFsOHN0RmlOYjdwZ0MtV25RczB2QWFVUGdScVdCLVlJV01UZXBlc0F5bHNzVzd4VjRDeWRxeFNrb242Y19nUlFKczhUbFlDOHNFdUpDc1FzaUM2UWVRZkE2bUNrWmRiR1JwM3p1YXpVQ0dPLVdieEFfS2dMTGJGUGtoY1lLYTFFNk5wNkhzV1pjSU9FaTdsVDVhc3d0UlRDSzRTVGNfeTNJV3c0R1YwcXc?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-rj-2026-11-11-minist-rio-da-sa-de-compra-25-mil-doses",
