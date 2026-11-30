@@ -12,6 +12,50 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-mg-primeiros-casos-2026-11-30",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "MG",
+    "titulo": "Sul de MG registra os primeiros casos de Mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "A região Sul de Minas Gerais confirmou os primeiros diagnósticos de mpox no ano de 2026, acendendo o alerta para a vigilância epidemiológica local.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2FXS1dNQXlnMDkwY2o5NzBkeXAwbUwyek9HX0lmQ1B2bW5LaWkzUWNFWHJqRmdsSnNnYUhiOUIzdUpzbHE2ZW5EbFBKYjBUdzFjd2ZSNXVRWl85S1FtaVRZRGNiakZ3WEkteDJ6X3NOcVlvSTVwbUFhSXFpZFF0eEFhNXNlc0ItVkV1WXZYckpqWlowS3RtaWthX1FRS29pMFc5V09WYml0UmFmcFBHem5BRGctQdIBxAFBVV95cUxNa1Uwa2VTcXNGS0l0a2RHeWFKQUc0eDlqOVRJWUVLbW5GNkFKUmNoRUgzUWpuZm83c0thM1h5X1lBNnlabkRSLVJNSU1lS2lLcXRaRUJ3N0R1a1Q3WjhVYTdleTJic0lCV2ZiaERpeHl1NEdqZWx1M2JXQ1htekhKb1YzZXNRbEJNVTZiZ2J5dkZhNndhY2M5UHJoeWx0M3VYR3lwYVpyb2xUdlY0MnhDbWhFTkdQck1KTjB4R0dfeTIzdkMy?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-novembro-pico-2026-11-30",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox no Brasil soma 901 casos em novembro e bate recorde de 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O Brasil registrou 901 novos casos de mpox apenas no mês de novembro de 2026, representando o dobro de todas as ocorrências acumuladas nos meses anteriores do ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU01fbW5aZmZmTU9jUXVNZjJmM1h3OWszeGk4QnA1bEtsNFhrcGE0dmo3dTNCdExRVV9kSmd6aEpIZkE4Mlo5RXNvZTVDZU5kNTdUQWRBaUs0dWdENndNTEo3cW50U2RwWFFyVlBrdURQVHdlRm1OaXBBbFlzQUZUcUhfc1YyVFNiMTRMQVVvTnQ5aTQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-usp-variante-avanco-2026-11-30",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "Jornal da USP",
+    "ufRelacionada": "Nacional",
+    "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
+    "tipo": "nota_tecnica",
+    "resumo": "Estudos e análises divulgados pelo Jornal da USP apontam que a circulação de uma nova variante da mpox no país reforça a necessidade de vigilância genômica e atenção para quadros clínicos de maior gravidade.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-df-recebe-doses-2026-11-27",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "Metrópoles",
+    "ufRelacionada": "DF",
+    "titulo": "DF recebe 250 doses de vacina contra mpox; número de casos chega a 78",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Distrito Federal recebeu um novo lote com 250 doses do imunizante contra a mpox para atendimento aos grupos prioritários, enquanto os casos confirmados na capital federal atingiram a marca de 78.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2026-11-26-rn-inicia-vacina-o-contra-mpox-com-doses",
     "dataPublicacao": "2026-11-26",
     "orgaoEmissor": "SES-RJ",
@@ -20,6 +64,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "disponibilidade_vacina",
     "resumo": "RN inicia vacinação contra mpox com doses destinadas a grupos específicos  Portal Diário do RN",
     "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3Z6elpjdXBvX1R0eWxNbmZEbDYxMnpNeTlXaUExUmVXbDZxX2hzLXZhY2k2N05QVVZ4T0o1U21WWmswRXFULVM5QmVONUxrUTRZWHF0RUJWZWJROUJVZDNTeE9tV1JRV0JSQUc2V1lNZzJIUkxMdGNjemNrdnpQVXJkaHRTRnZIU1dOSGh1SFNRZE0taHJhelltci0yRl9nVVE?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-inicia-vacinacao-2026-11-25",
+    "dataPublicacao": "2026-11-25",
+    "orgaoEmissor": "VEJA",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: número de casos passa de 1 500 no Brasil e São Paulo inicia vacinação com novas doses",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com o total de casos ultrapassando 1.500 no país, o estado de São Paulo deu início à distribuição e aplicação de novas doses da vacina contra a mpox na rede de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPS3RNR2xIakQ1YkFwazNKMXBrbldRN09heVZheTR0NmVXQXJXUzRyMG5qZmMyeWNITG05U2NVNmhia1VJRmQ3WFh3QjJvQWhveWQzbnBBSzkxQlY0Q1NCOFFpc1QzeTdEendDUVhkYS1PNkNOQV93OEFsbkg2OENJODRHNElaZkR0dlJidDR2M1l0NkZYbnI1S2FVZGtlaHVvbDNIcGg3SzdacjBfV3VHZ1VEOS1lRTNEODJSVkdpWGs?oc=5",
     "categoria": "Imunização"
   },
   {

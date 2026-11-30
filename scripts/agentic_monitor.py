@@ -42,6 +42,11 @@ FEEDS = [
         "tipo": "google_news"
     },
     {
+        "nome": "Google News Real-Time (Mpox Vigilância, Casos & Saúde Pública Brasil)",
+        "url": "https://news.google.com/rss/search?q=" + urllib.parse.quote("mpox (brasil OR 'ministério da saúde' OR fiocruz OR casos OR variante OR surto OR vigilância)") + "&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+        "tipo": "google_news"
+    },
+    {
         "nome": "Prefeitura da Cidade do Rio de Janeiro (SMS-Rio Notícias)",
         "url": "https://prefeitura.rio/feed/",
         "tipo": "institucional"
@@ -96,11 +101,15 @@ def fetch_feed_items():
                     clean_desc = html.unescape(clean_desc).replace('\xa0', ' ').replace('&nbsp;', ' ').strip()
                     full_text = f"{title} {clean_desc}".lower()
 
-                    # Requisito temático estrito: o item DEVE tratar de mpox/varíola E de vacinação/doses
+                    # Requisito temático: tratar de mpox e temas de saúde pública / vacinação / vigilância
                     is_mpox = any(w in full_text for w in ["mpox", "varíola", "variola", "mva-bn", "jynneos", "monkeypox"])
-                    is_vaccine = any(w in full_text for w in ["vacina", "vacinação", "vacinacao", "imunização", "imunizacao", "doses", "prep", "crie", "super centro"])
+                    is_relevant_topic = any(w in full_text for w in [
+                        "vacina", "vacinação", "vacinacao", "imunização", "imunizacao", "doses", "prep", "crie", "super centro",
+                        "casos", "surto", "variante", "cepa", "clado", "clade", "boletim", "epidemiol", "vigilância", "vigilancia",
+                        "notifica", "óbitos", "obitos", "transmissão", "transmissao", "alerta", "infecção", "infeccao", "oms", "ses", "sms", "saúde", "saude", "cuidados"
+                    ])
 
-                    if is_mpox and is_vaccine:
+                    if is_mpox and is_relevant_topic:
                         if link not in seen_links:
                             seen_links.add(link)
                             items.append({
@@ -135,10 +144,10 @@ def analyze_with_gemini(items, api_key):
         except Exception:
             pass
 
-    # Priorizar e reter todas as notícias operacionais de vacinação sem corte arbitrário (até 60 itens)
+    # Priorizar e reter todas as notícias operacionais de vacinação e vigilância (até 60 itens)
     prioritized_items = []
     other_items = []
-    vaccine_terms = ["vacina", "doses", "super centro", "lote", "crie", "esgotou", "suspensa", "polo", "hub", "partenon", "santa marta", "cevaa", "sms", "ses"]
+    vaccine_terms = ["vacina", "doses", "super centro", "lote", "crie", "esgotou", "suspensa", "polo", "hub", "partenon", "santa marta", "cevaa", "sms", "ses", "casos", "variante", "surto", "alerta", "boletim", "epidemiol"]
     for it in items:
         t = f"{it.get('titulo', '')} {it.get('resumo', '')}".lower()
         if any(w in t for w in vaccine_terms):
@@ -188,13 +197,14 @@ DIRETRIZES AGÉNTICAS DE AVALIAÇÃO:
    - Indique a URL oficial da matéria que sustenta diretamente a interpretação. Evite links de agregadores genéricos quando houver link institucional.
 
 5. SEÇÃO DE ALERTAS & NOTÍCIAS OFICIAIS ('alertasNoticias'):
-   - Identifique e sintetize todas as notícias relevantes e recentes sobre Mpox para a seção oficial de Alertas & Notícias da plataforma.
+   - Identifique e sintetize todas as notícias relevantes e recentes sobre Mpox para a seção oficial de Alertas & Notícias da plataforma (tanto de vacinação quanto de vigilância epidemiológica, casos, cepas/variantes e surtos).
    - Para esgotamento ou suspensão de doses em postos, classifique como tipo 'alerta_urgente' e categoria 'Imunização'.
    - Para chegada de novos lotes, início de vacinação ou distribuição, classifique como tipo 'disponibilidade_vacina' e categoria 'Imunização'.
-   - Para estudos, vigilância genômica ou notas técnicas, classifique como 'nota_tecnica' ou 'avanco_cientifico'.
-   - O 'orgaoEmissor' deve ser o órgão oficial ou fonte jornalística (ex: 'SMS-Rio', 'SES-SP', 'Ministério da Saúde', 'Fiocruz', 'EBC / Agência Brasil').
-   - A 'dataPublicacao' deve ser 'YYYY-MM-DD'.
-   - O 'id' deve ser um slug único sem espaços (ex: 'alert-rj-suspensao-2026-11-24', 'alert-sp-inicio-vacinacao-2026-11-24').
+   - Para estudos, vigilância genômica, novas variantes/cepas ou notas técnicas, classifique como 'nota_tecnica' ou 'avanco_cientifico'.
+   - Para aumento expressivo de casos, surtos em estados/municípios ou alertas sanitários, classifique como tipo 'alerta_urgente' ou 'nota_tecnica' e categoria 'Vigilância' ou 'Epidemiologia'.
+   - O 'orgaoEmissor' deve ser o órgão oficial ou veículo jornalístico (ex: 'SMS-Rio', 'SES-SP', 'SES-DF', 'Ministério da Saúde', 'Fiocruz', 'EBC / Agência Brasil', 'CNN Brasil', 'G1', 'Jornal da USP').
+   - A 'dataPublicacao' deve ser a data real da notícia em 'YYYY-MM-DD'.
+   - O 'id' deve ser um slug único sem espaços (ex: 'alert-rj-suspensao-2026-11-24', 'alert-sp-inicio-vacinacao-2026-11-24', 'alert-br-alta-casos-2026-11-29').
 
 Estrutura JSON esperada:
 {{
@@ -308,92 +318,129 @@ def fallback_heuristic_analysis(items):
         if not has_mpox:
             continue
 
-        # Requisito 3: Deve mencionar explicitamente situação de estoque (disponível ou esgotado)
+        # Verificação A: Situação de estoque para alteração nos postos (Requisito 3)
         is_reabastecimento = any(p in texto for p in [
             "reabastece", "reabastecimento", "novas doses", "novo lote", "mais mil",
             "retoma", "retomou", "amplia vacinação", "recebe mil", "chegada de doses", "reforço de doses",
-            "começa a vacinar", "inicia vacinação", "segue disponível"
+            "começa a vacinar", "inicia vacinação", "segue disponível", "recebe doses", "recebe 250", "recebeu"
         ])
         is_esgotamento = any(p in texto for p in [
             "esgotou", "esgotado", "acabou", "terminou", "sem doses", "falta de doses", "paralisa", "postos param", "aplicação suspensa", "suspende vacinação"
         ])
 
-        if not (is_reabastecimento or is_esgotamento):
-            continue
+        # Se houver menção explícita a estoque, avalia centros monitorados (Requisito 2)
+        if is_reabastecimento or is_esgotamento:
+            is_esgotamento_cidade_rio = is_esgotamento and ("rio" in texto or "carioca" in texto or "sms-rio" in texto) and any(w in texto for w in ["acaba", "esgotou", "postos param", "paralisa", "sem doses", "após 8 mil"])
 
-        # Requisito 2: Deve identificar explicitamente o centro ou a rede municipal correspondente
-        is_esgotamento_cidade_rio = is_esgotamento and ("rio" in texto or "carioca" in texto or "sms-rio" in texto) and any(w in texto for w in ["acaba", "esgotou", "postos param", "paralisa", "sem doses", "após 8 mil"])
+            for site in known_sites:
+                s_name = site.get("nomeUnidade", "").lower()
+                s_id = site.get("id")
+                s_uf = site.get("uf", "")
 
-        for site in known_sites:
-            s_name = site.get("nomeUnidade", "").lower()
-            s_id = site.get("id")
-            s_uf = site.get("uf", "")
+                generic_words = {
+                    "centro", "saúde", "saude", "hospital", "unidade", "especial", "especiais", "referência", "referencia",
+                    "serviço", "servico", "vacinação", "vacinacao", "sala", "posto", "atendimento", "ambulatorio",
+                    "policlinica", "instituto", "super", "zona", "norte", "oeste", "leste", "sul",
+                    "região", "regiao", "shopping", "geral", "municipal", "estadual", "federal", "público", "publico",
+                    "para", "com", "sem", "por", "dos", "das", "pelas", "pelos", "sobre", "entre", "imunobiológicos", "imunobiologicos",
+                    "nova", "novas", "novo", "novos", "campo", "grande", "paulo"
+                }
+                name_tokens = [w for w in re.split(r'[\s\(\)/—\-,]+', s_name) if len(w) > 3 and w not in generic_words]
 
-            generic_words = {
-                "centro", "saúde", "saude", "hospital", "unidade", "especial", "especiais", "referência", "referencia",
-                "serviço", "servico", "vacinação", "vacinacao", "sala", "posto", "atendimento", "ambulatorio",
-                "policlinica", "instituto", "super", "zona", "norte", "oeste", "leste", "sul",
-                "região", "regiao", "shopping", "geral", "municipal", "estadual", "federal", "público", "publico",
-                "para", "com", "sem", "por", "dos", "das", "pelas", "pelos", "sobre", "entre", "imunobiológicos", "imunobiologicos",
-                "nova", "novas", "novo", "novos", "campo", "grande", "paulo"
-            }
-            name_tokens = [w for w in re.split(r'[\s\(\)/—\-,]+', s_name) if len(w) > 3 and w not in generic_words]
+                matched = len(name_tokens) > 0 and any(tok in texto for tok in name_tokens)
+                if is_esgotamento_cidade_rio and s_uf == "RJ":
+                    matched = True
 
-            matched = len(name_tokens) > 0 and any(tok in texto for tok in name_tokens)
-            if is_esgotamento_cidade_rio and s_uf == "RJ":
-                matched = True
+                # Se atende a todos os 3 requisitos, gera a alteração estruturada
+                if matched:
+                    if is_esgotamento:
+                        alteracoes.append({
+                            "siteId": s_id,
+                            "unidade": site.get("nomeUnidade"),
+                            "uf": s_uf,
+                            "statusEstoque": "esgotado",
+                            "motivo": f"Esgotamento ou suspensão explícita de doses noticiada em comunicado oficial.",
+                            "previsaoFutura": "Aguardando envio e redistribuição de novos lotes pelo Ministério da Saúde.",
+                            "fonte": it.get("link")
+                        })
+                    elif is_reabastecimento:
+                        alteracoes.append({
+                            "siteId": s_id,
+                            "unidade": site.get("nomeUnidade"),
+                            "uf": s_uf,
+                            "statusEstoque": "disponivel",
+                            "motivo": f"Vacinação ativa/reabastecida segundo comunicado oficial.",
+                            "previsaoFutura": "Doses ativas para os grupos prioritários elegíveis.",
+                            "fonte": it.get("link")
+                        })
 
-            # Se atende a todos os 3 requisitos, gera a alteração estruturada
-            if matched:
-                if is_esgotamento:
-                    alteracoes.append({
-                        "siteId": s_id,
-                        "unidade": site.get("nomeUnidade"),
-                        "uf": s_uf,
-                        "statusEstoque": "esgotado",
-                        "motivo": f"Esgotamento ou suspensão explícita de doses noticiada em comunicado oficial.",
-                        "previsaoFutura": "Aguardando envio e redistribuição de novos lotes pelo Ministério da Saúde.",
-                        "fonte": it.get("link")
-                    })
-                elif is_reabastecimento:
-                    alteracoes.append({
-                        "siteId": s_id,
-                        "unidade": site.get("nomeUnidade"),
-                        "uf": s_uf,
-                        "statusEstoque": "disponivel",
-                        "motivo": f"Vacinação ativa/reabastecida segundo comunicado oficial.",
-                        "previsaoFutura": "Doses ativas para os grupos prioritários elegíveis.",
-                        "fonte": it.get("link")
-                    })
-
-        if has_mpox and any(w in texto for w in ["vacina", "doses", "esgotou", "suspensa", "distribui", "lote", "saúde", "imunização"]):
-            # Extrair data YYYY-MM-DD
+        # Verificação B: Alertas Oficiais & Notícias Relevantes de Mpox (Vigilância, Imunização, Casos)
+        if has_mpox:
             item_date = get_item_datetime(it)
             date_str = item_date.strftime("%Y-%m-%d") if item_date != datetime.min else datetime.now().strftime("%Y-%m-%d")
             
-            # Identificar órgão emissor provável
-            orgao = "Ministério da Saúde"
-            if any(w in texto for w in ["rio", "carioca", "sms-rio", "ses-rj"]):
-                orgao = "SMS-Rio" if "município" in texto or "capital" in texto or "postos" in texto else "SES-RJ"
+            # Detectar UF relacionada
+            uf = "Nacional"
+            if any(w in texto for w in ["rio de janeiro", "rio", "carioca", "sms-rio", "ses-rj"]):
+                uf = "RJ"
             elif any(w in texto for w in ["são paulo", "sp", "ses-sp", "capital paulista"]):
+                uf = "SP"
+            elif any(w in texto for w in ["belo horizonte", "minas gerais", "mg", "sul de mg"]):
+                uf = "MG"
+            elif any(w in texto for w in ["distrito federal", "brasília", "brasilia", "df"]):
+                uf = "DF"
+            elif any(w in texto for w in ["ceará", "ceara", "fortaleza"]):
+                uf = "CE"
+            elif any(w in texto for w in ["rio grande do norte", "rn", "natal"]):
+                uf = "RN"
+            elif any(w in texto for w in ["piauí", "piaui", "teresina"]):
+                uf = "PI"
+            elif any(w in texto for w in ["maranhão", "maranhao", "são luís"]):
+                uf = "MA"
+            elif any(w in texto for w in ["santa catarina", "sc", "florianópolis"]):
+                uf = "SC"
+
+            # Identificar órgão emissor ou veículo
+            orgao = "Ministério da Saúde"
+            if uf == "RJ":
+                orgao = "SMS-Rio" if any(w in texto for w in ["município", "capital", "super centro"]) else "SES-RJ"
+            elif uf == "SP":
                 orgao = "SES-SP"
-            elif any(w in texto for w in ["belo horizonte", "bh", "pbh", "ses-mg"]):
-                orgao = "Prefeitura de BH"
+            elif uf == "MG":
+                orgao = "SES-MG"
+            elif uf == "DF":
+                orgao = "SES-DF"
+            elif uf == "RN":
+                orgao = "SES-RN"
+            elif uf == "PI":
+                orgao = "SES-PI"
+            elif uf == "CE":
+                orgao = "Prefeitura de Fortaleza" if "fortaleza" in texto else "SES-CE"
+            elif uf == "MA":
+                orgao = "SES-MA"
             elif "fiocruz" in texto:
                 orgao = "Fiocruz"
+            elif "anvisa" in texto:
+                orgao = "Anvisa"
             elif "ebc" in texto or "agência brasil" in texto or "agencia brasil" in texto:
                 orgao = "Agência Brasil"
+            elif "usp" in texto:
+                orgao = "Jornal da USP"
+            elif "cnn" in texto:
+                orgao = "CNN Brasil"
+            elif "g1" in texto:
+                orgao = "G1 Saúde"
+            elif "metrópoles" in texto or "metropoles" in texto:
+                orgao = "Metrópoles"
+            elif "bbc" in texto:
+                orgao = "BBC News Brasil"
 
-            uf = "Nacional"
-            if any(w in texto for w in ["rio de janeiro", "rio", "carioca"]):
-                uf = "RJ"
-            elif any(w in texto for w in ["são paulo", "sp"]):
-                uf = "SP"
-            elif any(w in texto for w in ["belo horizonte", "minas gerais", "mg"]):
-                uf = "MG"
+            is_vaccine_topic = any(w in texto for w in ["vacina", "vacinação", "vacinacao", "imunização", "imunizacao", "doses", "prep", "lote", "crie"])
+            is_urgent = is_esgotamento or any(w in texto for w in ["dispara", "surto", "dobro", "grave", "alerta", "suspende"])
+            is_scientific = any(w in texto for w in ["variante", "cepa", "clado", "clade", "estudo", "ensaio", "genômica"])
 
-            tipo = "alerta_urgente" if is_esgotamento else ("disponibilidade_vacina" if is_reabastecimento else "nota_tecnica")
-            cat = "Imunização" if (is_esgotamento or is_reabastecimento or "vacina" in texto) else "Vigilância"
+            tipo = "alerta_urgente" if is_urgent else ("disponibilidade_vacina" if is_vaccine_topic and is_reabastecimento else ("avanco_cientifico" if is_scientific else "nota_tecnica"))
+            cat = "Imunização" if is_vaccine_topic else ("Pesquisa e Ensaios" if is_scientific else "Vigilância")
             
             # Gerar slug id único
             clean_slug = re.sub(r'[^a-z0-9]+', '-', it.get("titulo", "").lower().strip())[:40].strip('-')
@@ -411,11 +458,12 @@ def fallback_heuristic_analysis(items):
                 "categoria": cat
             })
 
+    urgentes = [a for a in alertas if a.get("tipo") == "alerta_urgente"]
     return {
         "alteracoesEstoque": alteracoes,
         "novosMarcos": [],
-        "alertasNoticias": alertas[:10],
-        "alertasUrgentes": alertas[:10]
+        "alertasNoticias": alertas[:35],
+        "alertasUrgentes": urgentes[:10]
     }
 
 def update_sites_and_alerts_from_report(analise, output_dir):
