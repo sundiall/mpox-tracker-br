@@ -1,5 +1,49 @@
 [
   {
+    "id": "alert-mg-2026-11-30-sul-de-mg-registra-os-primeiros-casos-de",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "SES-MG",
+    "ufRelacionada": "MG",
+    "titulo": "Sul de MG registra os primeiros casos de Mpox em 2026 - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Sul de MG registra os primeiros casos de Mpox em 2026  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNU2FXS1dNQXlnMDkwY2o5NzBkeXAwbUwyek9HX0lmQ1B2bW5LaWkzUWNFWHJqRmdsSnNnYUhiOUIzdUpzbHE2ZW5EbFBKYjBUdzFjd2ZSNXVRWl85S1FtaVRZRGNiakZ3WEkteDJ6X3NOcVlvSTVwbUFhSXFpZFF0eEFhNXNlc0ItVkV1WXZYckpqWlowS3RtaWthX1FRS29pMFc5V09WYml0UmFmcFBHem5BRGctQdIBxAFBVV95cUxNa1Uwa2VTcXNGS0l0a2RHeWFKQUc0eDlqOVRJWUVLbW5GNkFKUmNoRUgzUWpuZm83c0thM1h5X1lBNnlabkRSLVJNSU1lS2lLcXRaRUJ3N0R1a1Q3WjhVYTdleTJic0lCV2ZiaERpeHl1NEdqZWx1M2JXQ1htekhKb1YzZXNRbEJNVTZiZ2J5dkZhNndhY2M5UHJoeWx0M3VYR3lwYVpyb2xUdlY0MnhDbWhFTkdQck1KTjB4R0dfeTIzdkMy?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rn-2026-11-30-mpox-no-brasil-soma-901-casos-em-novembr",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Mpox no Brasil soma 901 casos em novembro e bate 2026 - Jornal Extra SC",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox no Brasil soma 901 casos em novembro e bate 2026  Jornal Extra SC",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQU01fbW5aZmZmTU9jUXVNZjJmM1h3OWszeGk4QnA1bEtsNFhrcGE0dmo3dTNCdExRVV9kSmd6aEpIZkE4Mlo5RXNvZTVDZU5kNTdUQWRBaUs0dWdENndNTEo3cW50U2RwWFFyVlBrdURQVHdlRm1OaXBBbFlzQUZUcUhfc1YyVFNiMTRMQVVvTnQ5aTQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-11-30-nova-variante-da-mpox-avan-a-pelo-mundo",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves - Jornal da USP",
+    "tipo": "alerta_urgente",
+    "resumo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves  Jornal da USP",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
+    "categoria": "Pesquisa e Ensaios"
+  },
+  {
+    "id": "alert-rj-2026-11-30-munic-pio-segue-minist-rio-da-sa-de-e-in",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "Município segue Ministério da Saúde e incentiva cuidados com Mpox - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Município segue Ministério da Saúde e incentiva cuidados com Mpox  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi1gJBVV95cUxOakRGR1NhOEhqNmQ4SGE4aV9wZkx3SFloWE50NzF4TUFyZEdVOHBqTlpNRGxFelhxbkgwSWJQdmpxWWxrcll1NV9ZLUJqUW1vTVJ6SDNINElqUm01SXNMNFNSNzg1Mm9wTmtTemcwQTREcl9GUG1zblJ1SnUzWlNpc1RFc2Y2V3RHSFk3Sk9uYjRZOEV3NzdkT2c4SEd3MExxaXJKQ2JfRDNyanZHcmR2RG5aWWRoc21BXzNUMmJxNDRBU2VOaEVFTzBqTGdmeTVEVGhFRGY4ak9jMGdSMmNzeWxLNmpGbVpfSVpEdDlxTlJMa1FBNTlDRlZGSHk5cW42VnVZNkFjdC1IYmJyWUZQVjNjSlRQSXNwNFhLVmVYTWdQMkg2aGdBQ2Npc1JVQi1JckdEd0NHZGg2TXkyU2V6VnlaVGNTVElEdnNzQnpvUlpwX2ZNdXfSAeQCQVVfeXFMT2pfZmtxcVdRTFU3RVNrMXY4Yks5eHlKUWNseEpCSER2QUk0R1M1UFRaSFkyVlZtdldkaUJYbEZ4REw5anlaU3V3OW9QTnkwU1BxN2dTUzZPX3dtMkRoNWpZNF9jX3JlSEZSbXl0WFFmWnFmd0FWZkxVUXNEQ0lxSm50WVR0WW1QWm1VTVB3dF82dVdVSlgzdUJNWEN2RmdwRFRTVlI1Y1VTeF94UnBDZTU3NmRXa1BWTEhmUGxVWnU0OGUwZ3A2UmVRN21ORzQyNXJ1bDduOW9xWWI3QkVhRnNYWFJqYWpGc0c0cGhSQ2E2MC03R0NuT2d0b0ZkMmZUUTZQMjZSWWx0d2RjYzBHZEQ5akY4QllPM280Qnc0REZCOE95Tjc4ZDJGc1BWS1RwZUFXTkNITGVSUndDLXJvT0hrUjBndEZWVzBGaW9rZTNTQnpTd2JKeWZFaXRqSHM5U1hDUnc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-mg-primeiros-casos-2026-11-30",
     "dataPublicacao": "2026-11-30",
     "orgaoEmissor": "G1",
@@ -33,6 +77,94 @@
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-nacional-2026-11-29-casos-de-mpox-em-novembro-chegam-a-901-o",
+    "dataPublicacao": "2026-11-29",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano - CNN Brasil",
+    "tipo": "alerta_urgente",
+    "resumo": "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano  CNN Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlJjb2FJSzdCNXJCZzZTanlsaGdTS0JCdTZWSWZYOXotSVNWZnhFWFhMRVlqclp1THl2NWhOdlVIek02SW93MVJKbXp6VDNYSmtEeWNUOW5qZFRacXhudEN5dGpnSUhMcDdpVXVLVTZhUFZHa3d3RmtMaWQ4SFA3cDJzWjlRbTFxcllad3B6djgzM3BMQXBwZTk3djQwekVQYi11LUN1ckpQbzg?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-11-29-casos-de-mpox-crescem-quase-40-no-brasil",
+    "dataPublicacao": "2026-11-29",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Casos de mpox crescem quase 40% no Brasil, mas cenário segue distante do surto de 2022 - Canal MyNews",
+    "tipo": "alerta_urgente",
+    "resumo": "Casos de mpox crescem quase 40% no Brasil, mas cenário segue distante do surto de 2022  Canal MyNews",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlNDZFRaMlQwTVV3ZUdrTDdxRm80LTJCSEIydXhmQUh1QVdVT2xLeW5paEdtYjdVV191SmtBNFJqT0w0STNjdUU5RnN2VGNLSUJ2LTc5dkcxeWlqNDc0WlpVZ1duXzJxNktIaEd0VEZ3MFBKdUd6Z0VoS1BzVTRXR2JQNlRkdWxrVm9XTVpjeUNobmJoWUNDbVkyYXpjNzhZaEdPUXpHLXVhaFZXNDVUUXE1YkZnalhkN2c?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-11-28-mpox-piau-tem-8-casos-suspeitos-e-4-conf",
+    "dataPublicacao": "2026-11-28",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-2026-11-27-mpox-dispara-e-novembro-tem-mais-casos-d",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos - CNN Brasil",
+    "tipo": "alerta_urgente",
+    "resumo": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos  CNN Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnd2VDVqenFmWU04TWVhbHVrSGk0MXIwNGZjXzdkdXVkaEUyMDdvR01UOUNKb2pzaElpcTlwZUFDNjhaUVNBUlVvRnhxcmx3cmNMM09jQ0ZJeVZrZGRqNmE1cGJfbGNRam95eE9TZm1leDJKVXkyajE2UVBqN0pEREp3bjgtM0ltR1ZRS01QQ2w5bnJmbXJ6YUxrU092eEtPd1NhYnVFUUtVejJwcGZv?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-11-27-mpox-prefeitura-de-fortaleza-orienta-sob",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Mpox: Prefeitura de Fortaleza orienta sobre sintomas, atendimento e critérios para vacinação - Prefeitura de Fortaleza",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: Prefeitura de Fortaleza orienta sobre sintomas, atendimento e critérios para vacinação  Prefeitura de Fortaleza",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZk51NEw2S09DOEc3ZGxHQTJBalpzVEhxQ1ctREhONWhYMUhYYjQ4OEhFRkVEODlRelM4eXFnNy1hbVEyMktlQkZMWThONnY3RWp5NDhlbnpOWDVncVBGcHl4cEQzM1hCQ1FGeGxlMTUyVnAyUDlBYzZIUGo5T3pPRjI0RlFjc0R2RW1wVnVjQVAwLVB4b0lVOFd5OF9IRGtJNlIxdUtBUG82TGFNNjduNHBQa1ItVnZEOFVKNExpSWJQT1luOWNBLXZ1RQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-11-27-giro-sa-de-destaca-novo-medicamento-para",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "Fiocruz",
+    "ufRelacionada": "Nacional",
+    "titulo": "Giro Saúde destaca novo medicamento para câncer de mama, vacinação contra mpox e Novembro Negro - Agência Fiocruz de Notícias",
+    "tipo": "nota_tecnica",
+    "resumo": "Giro Saúde destaca novo medicamento para câncer de mama, vacinação contra mpox e Novembro Negro  Agência Fiocruz de Notícias",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOSFM2VEV4V0Q2RERSWlE1YW53YndIRWNXandEY1JNMUNMWTE0aHJGU0RWMXVNY1ZFYWVuQlhQWHpidlU5M1lOaHF0QzJST1FqSVk4dG1vUHdUbmh6N21yNG5nYWt5Um15N2JnWnEyeGtYdXdlQk13bzZsZEF5TW8wMjZKUmtNd2NWczd0QjVJMEx3Y1BNREYtUHd1dEFySmwxdm5ELXBKOTZmQlRiTVVXR3k4R3VlR3RmNW1tTE1B?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-11-27-giro-sa-de-destaca-novo-medicamento",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "Anvisa",
+    "ufRelacionada": "Nacional",
+    "titulo": "Giro Saúde destaca novo medicamento para câncer de mama, vacinação contra mpox e Novembro Negro",
+    "tipo": "nota_tecnica",
+    "resumo": "Giro Saúde destaca novo medicamento para câncer de mama, vacinação contra mpox e Novembro Negro\n\n            O episódio desta semana do Giro Saúde aborda a aprovação pela Agência Nacional de Vigilância Sanitária (Anvisa) de um novo medicamento para o tratamento do câncer de mama e sobre o começo da",
+    "linkOficial": "https://agencia.fiocruz.br/giro-saude-destaca-novo-medicamento-para-cancer-de-mama-vacinacao-contra-mpox-e-novembro-negro",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-df-2026-11-27-df-recebe-250-doses-de-vacina-contra-mpo",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "DF recebe 250 doses de vacina contra mpox; número de casos chega a 78 - Metrópoles",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "DF recebe 250 doses de vacina contra mpox; número de casos chega a 78  Metrópoles",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-df-recebe-doses-2026-11-27",
     "dataPublicacao": "2026-11-27",
     "orgaoEmissor": "Metrópoles",
@@ -44,6 +176,28 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-nacional-2026-11-26-por-que-n-o-h-vacina-de-mpox-para-todos",
+    "dataPublicacao": "2026-11-26",
+    "orgaoEmissor": "BBC News Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Por que não há vacina de mpox para todos? - BBC",
+    "tipo": "nota_tecnica",
+    "resumo": "Por que não há vacina de mpox para todos?  BBC",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9CXzdBQ1ExdDdxcVc3eWxya2N1Ni0xQTRIWVFteHF2cjBTS0gxQ1dwb1A2RWR3X3Z2U3QtRmVBbEV6dkNxQlV5d3NsbUM4RmpwUHpHTDlYTE0xYkc3czMw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-2026-11-26-vacina-o-contra-mpox-come-a-nesta-quinta",
+    "dataPublicacao": "2026-11-26",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Vacinação contra mpox começa nesta quinta-feira (26) no RN; veja quem pode receber as doses - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Vacinação contra mpox começa nesta quinta-feira (26) no RN; veja quem pode receber as doses  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxONGEwZ2VWeXVTc0wtMEpWaTlrbXdWckRVaW5GUTdGeTdyS2RvY3g3cTRsZXVHZHNnRVhnTS1DTXBZX1VoOXBSaFRrZVlsYTlXV3FNRDR4NDJ0cjFIaG9uUW51OFVSZEJzcm5ydUpqMi1RdnFHSTBYQnpPcXByTFByU1NFRTZlRVZRY2JmQlpBWEc4bkxNTExLaTN5aDJFblJvOGNuNDlfRnBmUkJscUlPZkZ2YnlDZ2J0OUFtMGtZUkJNR2YtdzZuNnhKWnFNczd2YXQ3MjlTNXEzUEtRZ3RuR0tFbk45NzNEYlo0dkdR0gH8AUFVX3lxTE5BWE5wMTV5eFpEZG15dk81OHdiX1JaZk9qRFF5eVQ5THFndVpaXzdoZWowZ1k2TlF4Zk1HZGdDeGhqTmNIZjR3cFllekhOY1RYbXVZN3BtRS03cGxNekhOUmlFT0tueEpsVkQzT3ZocjFxbFJwdk9qSnc4MVYwbTdkWTIwaGJpNGwtZkw1M21zMThjbmdONE5reDlZUjd5bE1fcF95dkhjTkNqN1g5UlpQVU9ydVZlRkY0dWl4RUhYMW05WjYwejJOTnNkRUxYWWtCR0dlT25JQ0FSRTNxM2xkbEw1UER2ZXBfSnRrVGdnOGxMYWlRUXRfUVhwRg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2026-11-26-rn-inicia-vacina-o-contra-mpox-com-doses",
     "dataPublicacao": "2026-11-26",
     "orgaoEmissor": "SES-RJ",
@@ -52,6 +206,28 @@
     "tipo": "disponibilidade_vacina",
     "resumo": "RN inicia vacinação contra mpox com doses destinadas a grupos específicos  Portal Diário do RN",
     "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3Z6elpjdXBvX1R0eWxNbmZEbDYxMnpNeTlXaUExUmVXbDZxX2hzLXZhY2k2N05QVVZ4T0o1U21WWmswRXFULVM5QmVONUxrUTRZWHF0RUJWZWJROUJVZDNTeE9tV1JRV0JSQUc2V1lNZzJIUkxMdGNjemNrdnpQVXJkaHRTRnZIU1dOSGh1SFNRZE0taHJhelltci0yRl9nVVE?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-11-25-por-que-o-brasil-vive-surto-de-mpox-o-qu",
+    "dataPublicacao": "2026-11-25",
+    "orgaoEmissor": "BBC News Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença - BBC",
+    "tipo": "alerta_urgente",
+    "resumo": "Por que o Brasil vive surto de mpox? O que se sabe — e o que não se sabe — sobre os novos casos da doença  BBC",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9jWmFHWWhvdWJoYndnenE5NUlrZ0EyTlMxN1pLbUc4RnFyMXg5azZLaTNKdDduM2tCc2s5OUhVb0Z0Tm5LSmdCaUlDX1l4WVlncWpmZE5LQU1rUlJuZ0FOLThWRdIBaEFVX3lxTE80NW1ubm1aTWc2NFNDU0xMOG94SGNISGczYkhrTGRSc0UyanozdkFpRzdlQ1NERG12MWdkT3NQd3Nma2E0MUZ3WHpBZm1mSGZfTVJ4eDdGX3NjT1RtbkVMekNUNjRZUkZp?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-11-25-vacina-o-contra-mpox-em-s-o-paulo-come-a",
+    "dataPublicacao": "2026-11-25",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Vacinação contra mpox em São Paulo começa nesta quarta (25) - Noticia Preta",
+    "tipo": "nota_tecnica",
+    "resumo": "Vacinação contra mpox em São Paulo começa nesta quarta (25)  Noticia Preta",
+    "linkOficial": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV3ZOZXNCbXpvaEpWLTctTmhtcGNWMGl3X0FSTUdNNWxZNjFUUGIxQy1EazNkeU12cE5VWnhjOWUwZGU1X0JhdERYMmJ6SUJYamRCdGQ1ZG51eG5YZkpiUmdtXzFwRHNzbjJsNV80amZqT2RaSkcwY1A4OGRBeXluZVdiV1VpOURkSGpHcFFqZw?oc=5",
     "categoria": "Imunização"
   },
   {
@@ -154,6 +330,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-sp-2026-11-24-s-o-paulo-deve-come-ar-vacina-o-contra-m",
+    "dataPublicacao": "2026-11-24",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo deve começar vacinação contra Mpox nesta quarta-feira (25) - CNN Brasil",
+    "tipo": "nota_tecnica",
+    "resumo": "São Paulo deve começar vacinação contra Mpox nesta quarta-feira (25)  CNN Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZGlHRGtmTGdsY2t6cTF2YkFuenRTbHZwVXdJd2RNZWEyMExjUS1QX0hZY3ptTWlyWE5ld0pxVFJQQ1ZfVThuQU5HczlSMDdOSm9kUGpfZFV2NUtZRUlCYk9RNjlpdWJpcUw3ZnNMN1kyam5PTVRLRjA4M3lSbDRlTF9CMGhGN2ZzNVpucG9qejc2Z0kzODRUQ25qX1lGOGxxSjJhTw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2026-11-24-vacina-contra-mpox-acaba-no-rio-ap-s-8-m",
     "dataPublicacao": "2026-11-24",
     "orgaoEmissor": "SMS-Rio",
@@ -220,6 +407,28 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-sp-2026-11-23-brasil-teve-mais-de-600-casos-de-mpox-em",
+    "dataPublicacao": "2026-11-23",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Brasil teve mais de 600 casos de Mpox em novembro; SP lidera disparada - CNN Brasil",
+    "tipo": "alerta_urgente",
+    "resumo": "Brasil teve mais de 600 casos de Mpox em novembro; SP lidera disparada  CNN Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQkFMS0NvSXpWa2NUdE1FVVRDLTZVMlk5aUhjZzFhUU1RMmIwTy1NeW1nci1pYUNKNGk5NG1KLWtjNUg1ZkcwTHpoYWt6QldTREwyUlkyRDYtTUEwVmNfa3g2TlFZSzJvR2h5dmlUVUwtNEhqQW5yQXlxREU5cFE1cjFWX21rYlpscThRdDFSZG9nZTc4SjZ6d3AxM2R4ZHY0aGoyWVlZcng1RmtmZzdLTllSMnY0UQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-11-23-mpox-vacina-contra-a-doen-a-come-a-a-ser",
+    "dataPublicacao": "2026-11-23",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: vacina contra a doença começa a ser distribuída em SP nesta segunda; veja quem pode tomar - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: vacina contra a doença começa a ser distribuída em SP nesta segunda; veja quem pode tomar  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVHJTeUtFNlE1anVZZGd0Ym00bGstSDJqRDFHdUJEcHFOZmJsTDl1WVBHWlIxYnRualVuN2RJYUNMdEZKMm1VR3FSWDM4RXRva2RLdXNqSS0tYXhrOS1BU1FKVW1NMFlzZlRpNjRvdDg0R1JwREhtM0tMOFBud1VjTkxQWm9kdUtsNmJiU3pHX24zVl9mb1BreXhuaDVkSjU3UkRsXzg4bVRxMWJSLWpiVjRBS1MySUZ5aGFPTFlYWDNYR1gzNkZlRWs4V250MUliRlRwTTI4NnhVTmRzekRFalZVMHZXbnfSAfYBQVVfeXFMTXJCZmJ3c3IxLXk3NnltTVc4S1drbXZHNEFHdUlVOW1SYW5VNGs5T3ZvaVhFXzNSU1QwVDNURklxYk5nS29ELWRLNGdNTnBXd3JSeXp5c200SGV1ZnlOS3ZKa0IyZ05Jb0ZGcDZoYW1oQ1FYNVF4SU5lUkI0WGxJc0lyNXU5YnVNOFFsa2xZYjR2eDA3S25VdlRma3drSTN0Y1NLSWRHYmRhcC1MU2FnQjdoT09IUTlGdV9QQjJ1RUlqX3ZMMl9iNG4tYnp6anRZRnZrMjVQY2M4a3NoeTdnVER0QWU0Qjh0Z0tIcnkzYm1LUC1RZDZ3?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2026-11-23-mpox-prefeitura-do-rio-suspende-vacina-o",
     "dataPublicacao": "2026-11-23",
     "orgaoEmissor": "SES-RJ",
@@ -240,6 +449,17 @@
     "resumo": "Vacina contra mpox acaba no Rio após 8 mil doses e postos param Povo na Rua",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ODNoYXJXWTlxbHYyQTZ1Z0JBSzVZTFBPV2RmVE50NTZhajVOODNndG42Ul9wRXNxSGsyTTFVQk1WeVRlc19FSnB5eXU1OW1yeHgyczlWQlJTdkVNUU1nc1Z4R2pCMEtwSWtUY0VDTlJuaU5aZ3lMeExkNl9rSnM?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-11-20-cearense-diagnosticado-com-mpox-e-grava",
+    "dataPublicacao": "2026-11-20",
+    "orgaoEmissor": "G1 Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Cearense é diagnosticado com mpox e grava vídeo para alertar sobre doença em meio a aumento dos casos no estado - G1",
+    "tipo": "alerta_urgente",
+    "resumo": "Cearense é diagnosticado com mpox e grava vídeo para alertar sobre doença em meio a aumento dos casos no estado  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-sp-2026-11-19-s-o-paulo-recebe-mil-doses-de-vacina-con",
@@ -440,6 +660,50 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-2026-11-16-casos-e-bitos-por-mpox-no-brasil-est-o-c",
+    "dataPublicacao": "2026-11-16",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Casos e óbitos por mpox no Brasil estão cerca de 90% abaixo dos registrados em 2022 — Ministério da Saúde - Governo Federal",
+    "tipo": "nota_tecnica",
+    "resumo": "Casos e óbitos por mpox no Brasil estão cerca de 90% abaixo dos registrados em 2022 — Ministério da Saúde  Governo Federal",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaEEtODZaSHZvbXo5b1RGazNHV2RSOFNMaGpSMWJfcWJhTHUxeXBSbXBwVnNmMVRMbWpmRlhUVnlxaVJMd1FJRUZSWkFsSDNuUkNib0xjbkJLYlIydGdXN2FSZXA0RkZwV0cyVzdLeHEtZTZGMlVrb3JTcFlsa3VjUy1CTDFXZTZxNGNqdFlPNndwbW9LUnBVSHppN0Rfc3ZyZXRDZjVWeEdyRF9kX1dYYmlwbUhSdk1KNC1PVjZIZFVaYWhHeG5vMGJxdzJtWlpYLWRzVGkwS292MVYxMEE?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-11-16-mpox-com-quase-400-casos-rio-passa-a-atu",
+    "dataPublicacao": "2026-11-16",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Mpox: com quase 400 casos, Rio passa a atualizar diariamente os dados - Agência Brasil",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: com quase 400 casos, Rio passa a atualizar diariamente os dados  Agência Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWxGeTFTcmZ1dVg4OW9uSGowX2tJM1dBejFjc3NVX2ludUpjMFNCZGc1dm5MeTM3UjBUdDU3WDAya1luQ1k2UFJ3NjJ3RlZQVHdsMkJzMUNkX2c2N00zaC1mZXFJZFhBZ28tRFFUYnRaYUd3WGgyQjdhNGdUWDhTUmZiY0Mwd2E0VVBBQVdOMWJRa1NxTkNWRXpTNmZKemNrWU5JcER4b1pOU1hrQ2Vna3QzMGhkcFptem4tMg?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-df-2026-11-13-casos-de-mpox-quase-dobram-em-oito-dias",
+    "dataPublicacao": "2026-11-13",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Casos de mpox quase dobram em oito dias no Distrito Federal - GPS Brasília",
+    "tipo": "nota_tecnica",
+    "resumo": "Casos de mpox quase dobram em oito dias no Distrito Federal  GPS Brasília",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaHVXaElTa3ZXTzlKajJORUU2cGhjNXpmaHlyQWpMRC1sWkpmLTFNdFJaSTJ5WDBtWFFWRkxKVVUyYm51NzdGWkNVOUJLX2ZSVlJxNkhuaDBpdHdPRTd2N05KUV94MkVyQzZtMEZMMXlmNnZBWUJIUHRURUNldmh4MFB5T2ZhdlpDd0RjQ0YyXzc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-df-2026-11-13-mpox-chega-a-44-casos-no-distrito-federa",
+    "dataPublicacao": "2026-11-13",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox chega a 44 casos no Distrito Federal e registra alta de 91% em uma semana - Portal do Zacarias",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox chega a 44 casos no Distrito Federal e registra alta de 91% em uma semana  Portal do Zacarias",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3U1VTNZZ1hkdDBEb3pTNHQwV1hhRVpkakFaMXFqdUlLajlldllOQjRHX0htaENFVmFHZGpkcnc3YmVYMXZRV1NTWDdiam1HNXNTMFJ3N3hkdjFWRWxHSXJMYURZb1ZTeUc5cHROeUJEN0Z1VlZpTGFqV3pLOWZQT1lWOC16emluSmphLXkyZFBtZEF6T0ZWdk1Bam1CY3o4Q1ZKcVhLQWJLbU9mUU5PY1czZEJ5TkRtOHJiMmllMTRGUQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-1",
     "dataPublicacao": "2026-11-12",
     "orgaoEmissor": "Ministério da Saúde",
@@ -449,6 +713,39 @@
     "resumo": "A Rede Nacional de Sequenciamento Genômico da SVSA analisou mais de 800 amostras recentes de lesões, confirmando que todos os genomas identificados pertencem à linhagem Clado IIb (circulante desde 2022). Não há detecção até o momento do Clado Ib no Brasil.",
     "linkOficial": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-nacional-2026-11-11-mpox-entenda-situa-o-atual-das-vacinas-e",
+    "dataPublicacao": "2026-11-11",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: entenda situação atual das vacinas e se há aumento de casos no Brasil - Assine Abril",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: entenda situação atual das vacinas e se há aumento de casos no Brasil  Assine Abril",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbHA5ekdOMXp4U0pnQXB6SDh0eDJZUkJ6V3FoNlYyMXg4dE16LXZqSmV5Nm0wU0d3ZDlFaTQ0djhHeHhWNDlxZDJ1dEpOT29uWGs1Rm5rbzZ0Z1VRWG11VGY4OEE2ekRnQ1hpYlhRWFJyY0puWTExWV9nTkF3VE5GRmNkTnNRZkNDMlVlandxUGN1NW92dEJQd0ZMblVfLUJxcmtpTXN6ZHBrVVBHbGd0ZQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-2026-11-11-mpox-lote-de-25-mil-doses-da-vacina-deve",
+    "dataPublicacao": "2026-11-11",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Mpox: lote de 25 mil doses da vacina deve chegar ao Brasil nas próximas semanas - JORNAL DA REGIÃO",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: lote de 25 mil doses da vacina deve chegar ao Brasil nas próximas semanas  JORNAL DA REGIÃO",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRlNacGdUWUZmd1NGNjA4YU9YOG5XWFJkYndiUUhTRmU3bmUtdXk3NkY4M0c1b3dEVWM1Qm83UV91Ty1ERDg0MEhmNG1ONm56VVRIaXpaSVNoQVY0b3puT04xNEpYRDA3NnFGQThXMVNoMWUtWlVDMDVYM3hma0tBSDJ2MG9pR0liNnVGeVZMSkYtLVBZOHZ0Wk1yMnBOVzhqbzdoTHkyWW5XVjhi?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-11-09-brasil-garante-25-mil-doses-de-vacina-co",
+    "dataPublicacao": "2026-11-09",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil garante 25 mil doses de vacina contra a mpox - Belém.com.br",
+    "tipo": "nota_tecnica",
+    "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
+    "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-ms-aquisicao-lotes-2026-11-08",
