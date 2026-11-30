@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-nacional-2026-11-30-sul-de-minas-confirma-os-dois-primeiros",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Sul de Minas confirma os dois primeiros casos de Mpox em 2026 - www.n3news.com.br",
+    "tipo": "nota_tecnica",
+    "resumo": "Sul de Minas confirma os dois primeiros casos de Mpox em 2026  www.n3news.com.br",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZzJnSU1GS1lxTGZkNXBCcklIN19tNGRlcFh0b28wSEktd2NzMDd1d2xsczBRODJIS0dKQXc0aVZZM0g4M3lySHh0YWwwb2hVcHcyRXlCQTRsb2daa2FBcG5RRVJHbXpyS1p1bDlJUURUOHQ2amV4SUhOOGxCendMcnU2YlRPOGM?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-mg-2026-11-30-sul-de-mg-registra-os-primeiros-casos-de",
     "dataPublicacao": "2026-11-30",
     "orgaoEmissor": "SES-MG",
@@ -209,6 +220,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-2026-11-25-vacinas-contra-mpox-no-rio-nova-remessa",
+    "dataPublicacao": "2026-11-25",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Vacinas contra mpox no Rio: nova remessa terá 10 mil aplicações - Folha do Leste",
+    "tipo": "nota_tecnica",
+    "resumo": "Vacinas contra mpox no Rio: nova remessa terá 10 mil aplicações  Folha do Leste",
+    "linkOficial": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUnZsdUY3X0JMSGpETXRhdmxxbERMZnN6WFFiNWFFSkdXenNTOWpfcG1fYnlONkozaXRxN1MwdDNIb2FiN21ZQlhsMG9NLWNfUlZTZnl5T0JlaVU1RHEwNlZZSmpkbXNJX19zdk1xTXFsT2V3dDY0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-nacional-2026-11-25-por-que-o-brasil-vive-surto-de-mpox-o-qu",
     "dataPublicacao": "2026-11-25",
     "orgaoEmissor": "BBC News Brasil",
@@ -405,6 +427,17 @@
     "resumo": "Após esgotar o lote inicial de 8 mil doses, a aplicação da vacina contra mpox foi temporariamente suspensa nos postos e centros de referência do Rio de Janeiro até nova distribuição.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTmg3d3B6YWVOb0NiWGNoZTI0YnRhOE1FWDFoMHppWWgyLXpfTjF1T2RqSlVtWG45bjYxTDVpeTlZakdldHhfX1FlWWZURXdDdER4TjBQZFlNajBkZ1U0UFZTdC1LOEZxdWxDWEpyNFZYNDVGbS0welJST1NIQjF6dGthd2tQQmRFU2JHRGVfbllzcW1kazNGM25nZVVFTC1rak5KTXQwMkVmelV2a0RSOEVIUExvTUNwZVNweFBpQWl4U05WelhJRE1udGZVYTkwRUtvRmd3?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-mg-2026-11-23-mpox-em-minas-gerais-42-casos-em-2026-me",
+    "dataPublicacao": "2026-11-23",
+    "orgaoEmissor": "SES-MG",
+    "ufRelacionada": "MG",
+    "titulo": "Mpox em Minas Gerais: 42 casos em 2026, menos de um terço de 2025, e teste grátis na UBS - folhadepatrocinio.com",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox em Minas Gerais: 42 casos em 2026, menos de um terço de 2025, e teste grátis na UBS  folhadepatrocinio.com",
+    "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-sp-2026-11-23-s-o-paulo-come-a-a-distribuir-vacina-con",
@@ -715,6 +748,17 @@
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-nacional-2026-11-12-brasil-ultrapassa-mil-casos-de-mpox-em-2",
+    "dataPublicacao": "2026-11-12",
+    "orgaoEmissor": "G1 Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa mil casos de mpox em 2026 após alta de 23% em seis dias; país registra uma morte - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Brasil ultrapassa mil casos de mpox em 2026 após alta de 23% em seis dias; país registra uma morte  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNaWxBV0R4LTAydmY0cHJCdGVPT1kzcWdWQVI3RTNxVEswMGZvUEVLWHJYVTREVFJqZlkxQVdQVHdCWmlCUkVhdGJmYUdKaXpTNG9mS1k0c3hDTEZ4WV9lc1BrWFR1WWRjVFlCR0tWU0pUWDdSNWxPblZMZnE3b2NaMG1DWXZKdEdROFZGSmswZExUd2VyczVaRGtBVkxMb1RXRlMzYlU0T0MtQVRWMmJLaVdneFY2NTJlLUZnZlNocXZyUkEzckMwWWZFZHRLaXV0YlJBMFd3RzE4Y3hUX1VVTVZvOVZHREhvNnJv0gH6AUFVX3lxTE1mYWNXa3RibUxncERfbDNieEF0UUZSNjNvQ0ZzRm5xTFVHSE1pd2FaMERaOWI3WUlqc0FLakZma2g4Qmg5NkM2aVFkNmpYNExFNkJIa3FEQlJqYS1ON1JUcUxHazByVnFjMm5ULXd2cUY0VGxGS3NQMmF1d0FEa2FNSkdYOHFmVkxkTFIyWUN2cmZvcUVzZWJEQzhicm9INV85ZEZvRlpwRHczSmdBZW5jWHkxcWVyeW1xNDdUYWFTY3A4b19US1dLQnhmSU0tRnRlVGVvZktYSm5scGtRLXFXRFByak02c0VrbHR4ZVIzWXlSZ3NkRmM5b1E?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-1",
     "dataPublicacao": "2026-11-12",
     "orgaoEmissor": "Ministério da Saúde",
@@ -724,6 +768,17 @@
     "resumo": "A Rede Nacional de Sequenciamento Genômico da SVSA analisou mais de 800 amostras recentes de lesões, confirmando que todos os genomas identificados pertencem à linhagem Clado IIb (circulante desde 2022). Não há detecção até o momento do Clado Ib no Brasil.",
     "linkOficial": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-11-11-minist-rio-da-sa-de-compra-25-mil-doses",
+    "dataPublicacao": "2026-11-11",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Ministério da Saúde compra 25 mil doses de vacina contra mpox para reforçar estoque - Plox",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde compra 25 mil doses de vacina contra mpox para reforçar estoque  Plox",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnExUzU2emhHWlB5MEJBTnNabG00amVuQjRzbk1HcFZHa3VTQVpEOGQtYzJfNXZfSzNjbnM1cS1mV0dNd2w2eFBWT2gtdjNsVlhZaVNzZTZpUXVuWTgtZ0ttYU1zT0pmUjJIbGRseHlUakZ4LVM2QTduMXZoUzBEaVJHYk0?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-nacional-2026-11-11-mpox-entenda-situa-o-atual-das-vacinas-e",
