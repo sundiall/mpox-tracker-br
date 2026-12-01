@@ -11,6 +11,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-nacional-2026-11-30-montes-claros-e-jana-ba-recebem-doses-da",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "G1 Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Montes Claros e Janaúba recebem doses da vacina contra Mpox; veja quais são os sintomas da doença - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Montes Claros e Janaúba recebem doses da vacina contra Mpox; veja quais são os sintomas da doença  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNEdNbHViVHc2WUJwUm90RDV0TzhjbEdKejhoLVJYa01ianRmSU1sbXQ1ZXdGZEV1WEpnR2ktdUlKalkzQ09PM1JPSGxpRXNZak0temNWcm8wakxEQTZhRlVTSlNvcTdEWGVjcmo5d19WZ0pZUWktV0FwUzVFaExHbjR3MDB2dlVkT3pGNFBtR0FqR1lxRjVlQS1qNGRob0RxVkNaSEFtUlZla0o1YXN3Z0RmSkt1S0lhRkVsQlMyTC1RTW5XUUNuYmxSaEZLXzI5ZmhDd3ZacWJrSjNZMktNTTd4VTJTS1RsZWdZaVAxNNIB_gFBVV95cUxOVEJ0ZnY1T0t1di1vN3NLN1VHZ0JYWGZpR294OVIta09KRFJQbm12NW81NGp1M0FiNXNPNW02VGIyeHM5Tk5RVk5MLXN2S2Y2MG9RNDJ6Mkp1VWViZS16SWVKcTZzYzhZVW9nV3RNWDBGWXZNOVNmTU9ycDZDZnlhSjlZSGNxSHJkZUlwVWIyYURUUWYteXRrRzBoWDQ2UnVOUklNak5ScGYxSjd1TjhvUWQza3U3YkIyTDVPb0xDWHpsVmhaeFA0UWxKNm5DUTFsRXJqV1oxVzN3TW4tVzUyNHc5X2Npd2FyejVfdE5DYkJQcTdVazgyRjdLYWxHZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-sp-2026-11-30-mpox-no-piau-cinco-casos-confirmados-e-o",
     "dataPublicacao": "2026-11-30",
     "orgaoEmissor": "SES-SP",
@@ -184,6 +195,17 @@
     "tipo": "alerta_urgente",
     "resumo": "Casos de mpox crescem quase 40% no Brasil, mas cenário segue distante do surto de 2022  Canal MyNews",
     "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlNDZFRaMlQwTVV3ZUdrTDdxRm80LTJCSEIydXhmQUh1QVdVT2xLeW5paEdtYjdVV191SmtBNFJqT0w0STNjdUU5RnN2VGNLSUJ2LTc5dkcxeWlqNDc0WlpVZ1duXzJxNktIaEd0VEZ3MFBKdUd6Z0VoS1BzVTRXR2JQNlRkdWxrVm9XTVpjeUNobmJoWUNDbVkyYXpjNzhZaEdPUXpHLXVhaFZXNDVUUXE1YkZnalhkN2c?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ce-2026-11-28-mpox-saiba-como-ocorre-a-transmiss-o-e-q",
+    "dataPublicacao": "2026-11-28",
+    "orgaoEmissor": "SES-CE",
+    "ufRelacionada": "CE",
+    "titulo": "Mpox: saiba como ocorre a transmissão e quando procurar atendimento - Governo do Estado do Ceará",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: saiba como ocorre a transmissão e quando procurar atendimento  Governo do Estado do Ceará",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVnFScUpsUTkxZ1NhcmNGMVVmWFRreW9PSEI4Tmx4Zk5JVk4yRUNrWjl6SGc4aEdBRWMxSFdfLUxwS3dGTGlKMVh0XzdJbFVEYmVLR1hNMDdBWlFyblg3MF8wb2VEYkVyNTZIQzVxTEllVVRwbk5MRWFSZFQ5ejZRYkdoUWJvVThjNjJWczcyejBRU3NIcG0zMTZnM0lsemZOUFE?oc=5",
     "categoria": "Vigilância"
   },
   {
@@ -856,6 +878,17 @@
     "resumo": "A Rede Nacional de Sequenciamento Genômico da SVSA analisou mais de 800 amostras recentes de lesões, confirmando que todos os genomas identificados pertencem à linhagem Clado IIb (circulante desde 2022). Não há detecção até o momento do Clado Ib no Brasil.",
     "linkOficial": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rn-2026-11-11-governo-federal-anuncia-aquisi-o-de-25-m",
+    "dataPublicacao": "2026-11-11",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Governo federal anuncia aquisição de 25 mil doses de vacina contra a mpox - NF Notícias",
+    "tipo": "nota_tecnica",
+    "resumo": "Governo federal anuncia aquisição de 25 mil doses de vacina contra a mpox  NF Notícias",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPV3pWT0JBWi1wTkg3WFhjLUNBdW9ZcFdxUUd4alBscWs0YU1HaVM5ak1HUzAzbnQ5WDc4dEt3NDJ2Ujlpdzk1YmtkaEFNd0l0NDRwUVdlYnFMTVNaN0FsWlpGUlg2dWtZRmNOaXZrcnlBbXlVdC1MdTVPUk1kOXFXVVdsVjl6YWlEZkVFUWpVMGJoaUJWaTJYWFhsa2x2ZUxpNWs5N2NVZ1FHVUJzMTJYRnp3ckpubTFy?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-nacional-2026-11-11-mpox-lote-de-25-mil-doses-da-vacina-deve",
