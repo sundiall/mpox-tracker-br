@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-01T11:42:33.031781",
-  "totalItensVarredura": 43,
+  "timestamp": "2026-12-01T14:39:06.226114",
+  "totalItensVarredura": 42,
   "analiseAgente": {
     "alteracoesEstoque": [
       {
@@ -96,14 +96,25 @@
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-nacional-2026-11-28-mpox-pi-investiga-8-casos-e-confirma-4-8",
-        "dataPublicacao": "2026-11-28",
-        "orgaoEmissor": "G1 Saúde",
+        "id": "alert-nacional-2026-11-29-casos-de-mpox-em-novembro-chegam-a-901-o",
+        "dataPublicacao": "2026-11-29",
+        "orgaoEmissor": "CNN Brasil",
         "ufRelacionada": "Nacional",
-        "titulo": "Mpox: PI investiga 8 casos e confirma 4; 832 doses de vacina aplicadas - G1",
+        "titulo": "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano - CNN Brasil",
+        "tipo": "alerta_urgente",
+        "resumo": "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano  CNN Brasil",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlJjb2FJSzdCNXJCZzZTanlsaGdTS0JCdTZWSWZYOXotSVNWZnhFWFhMRVlqclp1THl2NWhOdlVIek02SW93MVJKbXp6VDNYSmtEeWNUOW5qZFRacXhudEN5dGpnSUhMcDdpVXVLVTZhUFZHa3d3RmtMaWQ4SFA3cDJzWjlRbTFxcllad3B6djgzM3BMQXBwZTk3djQwekVQYi11LUN1ckpQbzg?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-sp-2026-11-28-mpox-piau-tem-8-casos-suspeitos-e-4-conf",
+        "dataPublicacao": "2026-11-28",
+        "orgaoEmissor": "SES-SP",
+        "ufRelacionada": "SP",
+        "titulo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas - G1",
         "tipo": "nota_tecnica",
-        "resumo": "Mpox: PI investiga 8 casos e confirma 4; 832 doses de vacina aplicadas  G1",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMg?oc=5",
+        "resumo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas  G1",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
         "categoria": "Imunização"
       },
       {
@@ -159,17 +170,6 @@
         "tipo": "nota_tecnica",
         "resumo": "Giro Saúde destaca novo medicamento para câncer de mama, vacinação contra mpox e Novembro Negro\n\n            O episódio desta semana do Giro Saúde aborda a aprovação pela Agência Nacional de Vigilância Sanitária (Anvisa) de um novo medicamento para o tratamento do câncer de mama e sobre o começo da ",
         "linkOficial": "https://agencia.fiocruz.br/giro-saude-destaca-novo-medicamento-para-cancer-de-mama-vacinacao-contra-mpox-e-novembro-negro",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-df-2026-11-27-df-recebe-250-doses-de-vacina-contra-mpo",
-        "dataPublicacao": "2026-11-27",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "DF recebe 250 doses de vacina contra mpox; número de casos chega a 78 - Metrópoles",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "DF recebe 250 doses de vacina contra mpox; número de casos chega a 78  Metrópoles",
-        "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
         "categoria": "Imunização"
       },
       {
@@ -360,6 +360,17 @@
         "categoria": "Imunização"
       },
       {
+        "id": "alert-rj-2026-11-18-minist-rio-da-sa-de-envia-ao-munic-pio-d",
+        "dataPublicacao": "2026-11-18",
+        "orgaoEmissor": "SMS-Rio",
+        "ufRelacionada": "RJ",
+        "titulo": "Ministério da Saúde envia ao município do Rio mais mil frascos de vacina contra mpox - Governo Federal",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Ministério da Saúde envia ao município do Rio mais mil frascos de vacina contra mpox  Governo Federal",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbl9qdXR0TUdTNkZIT2JIU0dOeEd5Y1VDSE5YZ0pZaGhHWTVWNFFtMEdYS2pDQXFTWURiRkh4TEdHaHd5Z19tWDRtSmYtRnBhR0VFZkJLNWdua1U0WUUta2RER0Vma25vV0lkb3RDNU1pdG5UU0ZUNER2WHM1dFRNdFhjUE1uQTJNeFNkTl9WSHR2YzVVTl9naVJJSDRIZFFvNnZxY3JuOFAwRklNdGVLZlFjXzZJbFU2cWxnMUVEcEhaNUkxQ2w0cVoxZE1OSDFiOFpuNGtobHphVllkNVhsTw?oc=5",
+        "categoria": "Imunização"
+      },
+      {
         "id": "alert-rj-2026-11-16-casos-e-bitos-por-mpox-no-brasil-est-o-c",
         "dataPublicacao": "2026-11-16",
         "orgaoEmissor": "SES-RJ",
@@ -379,17 +390,6 @@
         "tipo": "nota_tecnica",
         "resumo": "Mpox: com quase 400 casos, Rio passa a atualizar diariamente os dados  Agência Brasil",
         "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWxGeTFTcmZ1dVg4OW9uSGowX2tJM1dBejFjc3NVX2ludUpjMFNCZGc1dm5MeTM3UjBUdDU3WDAya1luQ1k2UFJ3NjJ3RlZQVHdsMkJzMUNkX2c2N00zaC1mZXFJZFhBZ28tRFFUYnRaYUd3WGgyQjdhNGdUWDhTUmZiY0Mwd2E0VVBBQVdOMWJRa1NxTkNWRXpTNmZKemNrWU5JcER4b1pOU1hrQ2Vna3QzMGhkcFptem4tMg?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-df-2026-11-13-casos-de-mpox-quase-dobram-em-oito-dias",
-        "dataPublicacao": "2026-11-13",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Casos de mpox quase dobram em oito dias no Distrito Federal - GPS Brasília",
-        "tipo": "nota_tecnica",
-        "resumo": "Casos de mpox quase dobram em oito dias no Distrito Federal  GPS Brasília",
-        "linkOficial": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQaHVXaElTa3ZXTzlKajJORUU2cGhjNXpmaHlyQWpMRC1sWkpmLTFNdFJaSTJ5WDBtWFFWRkxKVVUyYm51NzdGWkNVOUJLX2ZSVlJxNkhuaDBpdHdPRTd2N05KUV94MkVyQzZtMEZMMXlmNnZBWUJIUHRURUNldmh4MFB5T2ZhdlpDd0RjQ0YyXzc?oc=5",
         "categoria": "Vigilância"
       },
       {
@@ -448,6 +448,17 @@
         "resumo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves  Jornal da USP",
         "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
         "categoria": "Pesquisa e Ensaios"
+      },
+      {
+        "id": "alert-nacional-2026-11-29-casos-de-mpox-em-novembro-chegam-a-901-o",
+        "dataPublicacao": "2026-11-29",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano - CNN Brasil",
+        "tipo": "alerta_urgente",
+        "resumo": "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano  CNN Brasil",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlJjb2FJSzdCNXJCZzZTanlsaGdTS0JCdTZWSWZYOXotSVNWZnhFWFhMRVlqclp1THl2NWhOdlVIek02SW93MVJKbXp6VDNYSmtEeWNUOW5qZFRacXhudEN5dGpnSUhMcDdpVXVLVTZhUFZHa3d3RmtMaWQ4SFA3cDJzWjlRbTFxcllad3B6djgzM3BMQXBwZTk3djQwekVQYi11LUN1ckpQbzg?oc=5",
+        "categoria": "Vigilância"
       },
       {
         "id": "alert-sp-2026-11-27-mpox-dispara-e-novembro-tem-mais-casos-d",
