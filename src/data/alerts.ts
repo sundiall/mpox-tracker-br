@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-2026-12-01-quase-60-mil-pessoas-usaram-prep-em-sp-g",
+    "dataPublicacao": "2026-12-01",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox - CNN Brasil",
+    "tipo": "nota_tecnica",
+    "resumo": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox  CNN Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-sp-2026-11-30-mpox-no-piau-cinco-casos-confirmados-e-o",
     "dataPublicacao": "2026-11-30",
     "orgaoEmissor": "SES-SP",
