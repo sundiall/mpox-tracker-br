@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rn-2026-12-01-mpox-brasil-tem-901-casos-em-novembro-al",
+    "dataPublicacao": "2026-12-01",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Mpox: Brasil tem 901 casos em novembro, alta de 188% - Agora RN",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: Brasil tem 901 casos em novembro, alta de 188%  Agora RN",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91Ui12aUE0eUFSYVA3UkF4RUMzZC10RWQwYkhtZl9aQUxQanhza1VKSHJyTS1mUWhYNUJNMmJrNzFjcjJTdlVPZmtUT3k5SFJocnM4T1VWdmZQekllcm9VYkZTNk9ta0U?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-nacional-2026-12-01-ms-confirma-5-novos-casos-de-mpox-em-cam",
     "dataPublicacao": "2026-12-01",
     "orgaoEmissor": "Ministério da Saúde",
@@ -912,6 +923,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A Rede Nacional de Sequenciamento Genômico da SVSA analisou mais de 800 amostras recentes de lesões, confirmando que todos os genomas identificados pertencem à linhagem Clado IIb (circulante desde 2022). Não há detecção até o momento do Clado Ib no Brasil.",
     "linkOficial": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-11-11-mpox-lote-de-25-mil-doses-da-vacina-deve",
+    "dataPublicacao": "2026-11-11",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Mpox: lote de 25 mil doses da vacina deve chegar ao Brasil nas próximas semanas - Repórter Diário",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: lote de 25 mil doses da vacina deve chegar ao Brasil nas próximas semanas  Repórter Diário",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPekFhSFJWYTNnd0ZfNnpQb0ZFWVp4MkdPVWxhdUd3R1BLaS11c2lZblhvZ20yTHBPZ1dZN1F1bjJESkJuZ3EzTE1ZcE5EbklTdS1GX05LQ19vVWdkeE9zZlpyQ1dBaUJ1bDBpVU9yb3BoVDlDTDQyWUgxZHdEbnZKT05heUNnblFsS2plS3VuQUxtTVBEVGNHNlhQZTlFcmdpMlJDNW1uSWVRNllCRjN5Y0RmdVNPNVg1OTl3UjUwYnFaM2tfOWxFeA?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-rn-2026-11-11-governo-federal-anuncia-aquisi-o-de-25-m",
