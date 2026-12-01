@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-nacional-2026-12-01-mpox-sesapi-alerta-para-prazo-de-vacina",
+    "dataPublicacao": "2026-12-01",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Sesapi alerta para prazo de vacinação após exposição ao vírus - CidadeVerde.com",
+    "tipo": "alerta_urgente",
+    "resumo": "Mpox: Sesapi alerta para prazo de vacinação após exposição ao vírus  CidadeVerde.com",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQeE1jSkZVM0w2b0RzZHJFNEJSSHJqdFg5RXM3Tnp6MERackNySVAwV2pXZUFXUlRGdW5CSUJSblYzVUlXdDBIb055TFpOc3RxSDVzZEZ1ejJxVTM5YkdJZDRDaG0yVXA0a3NOeDNoZzN1MHFpVjhkU0Q2aTZDNEpUTE9QakZBbEhGdXg2VXlWWjRLZVAwUWVxSlZaMFVWdF8wQmxjY0VHb1Y?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2026-12-01-quase-60-mil-pessoas-usaram-prep-em-sp-g",
     "dataPublicacao": "2026-12-01",
     "orgaoEmissor": "SES-RJ",
@@ -955,6 +966,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-11-08-minist-rio-da-sa-de-garante-nova-remessa",
+    "dataPublicacao": "2026-11-08",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Ministério da Saúde garante nova remessa com 25 mil doses de vacina contra mpox - Fato Paulista",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde garante nova remessa com 25 mil doses de vacina contra mpox  Fato Paulista",
+    "linkOficial": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9fa2lLYmg2UXdKWENlSEQzbkJxNEhLb2pyaTNDTXBRWjZpdXRwQmxiS1hPenlKY2ZHVVR0clIwMXJEZmJHOU5rNllBcElNbThnMjRhNGZqR3FJMHdPMG5FNmVicXYxS2RCZFFBaXJ6ZmRhUUZWSUVB?oc=5",
     "categoria": "Imunização"
   },
   {
