@@ -726,6 +726,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-2026-11-18-prefeitura-do-rio-amplia-vacina-o-contra",
+    "dataPublicacao": "2026-11-18",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Prefeitura do Rio amplia vacinação contra Mpox após aumento de casos. Conheça formação do Campus Virtual sobre combate à doença - Campus Virtual Fiocruz",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura do Rio amplia vacinação contra Mpox após aumento de casos. Conheça formação do Campus Virtual sobre combate à doença  Campus Virtual Fiocruz",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE03WmVOOWptRV9uOUROQlVOQ25OdXpteTQtVUhET2N2MmNSNmNMVXYyMGF4emRkYkpxWDJET2JkQkF1X3I1bHlNNVU4NTlrWmlfZXlvc2ZMRlJqWTQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2026-11-18-rio-recebe-mil-frascos-de-vacina-de-mpox",
     "dataPublicacao": "2026-11-18",
     "orgaoEmissor": "SES-RJ",
@@ -979,6 +990,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-nacional-2026-11-10-mpf-investiga-poss-veis-falhas-na-distri",
+    "dataPublicacao": "2026-11-10",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "MPF investiga possíveis falhas na distribuição de vacinas contra mpox no Brasil - Rádio Costa Sul",
+    "tipo": "nota_tecnica",
+    "resumo": "MPF investiga possíveis falhas na distribuição de vacinas contra mpox no Brasil  Rádio Costa Sul",
+    "linkOficial": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQeTd0ZmN3MzNfMllIdWFqWVgtZ0plZXZQSEhJcHZzN3REbDZkS1dud29qZGN3aXFRQUJWUDFKRXBVWUluV2hlTnlBR0pNT0ZxZEpweThHdHc5bUZ1VlNfdE5BV0NoV0JYbnlqUHB1amdtQUQ0X0g3NmhNQzVwaG9OQUt4MkY4emx3MHI1MnRIRGJwZVFnWExHRUdUYmhKTU92N08yWUZVYWpLVE5Fd3JOakFqOGExajFUZXcyOVpfMkJIZ1hVVFdDUWx6dmJvVjg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-nacional-2026-11-09-brasil-garante-25-mil-doses-de-vacina-co",
     "dataPublicacao": "2026-11-09",
     "orgaoEmissor": "Ministério da Saúde",
@@ -987,6 +1009,17 @@
     "tipo": "nota_tecnica",
     "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-df-2026-11-08-secretaria-de-sa-de-recebe-lote-de-vacin",
+    "dataPublicacao": "2026-11-08",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Secretaria de Saúde recebe lote de vacinas contra a mpox no DF - - Misto Brasil",
+    "tipo": "nota_tecnica",
+    "resumo": "Secretaria de Saúde recebe lote de vacinas contra a mpox no DF  - Misto Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaE0xZ0dfWTREWFhDMTFpcy1zWlZTTF9NaFY1dFgydlNfSEljMGE4a1VVYVVqT3pMLUhsTzRqX3NVbVVzU1ZaYjhQSHBtN0twTGNuSTlPNEYzYnY5bHVNQnlEXzl3ODQ4bXRPTVFyMkVoa3FFUmF4VFJiMWZ6U3JDRExBcFJTbklUenI0bjA5Wi1MVXBqR0prRzdHSzR6T1HSAacBQVVfeXFMT0lYZ2gxOEVDYm53NHJuR3A3enBFWVFDOWZaOWpLWWpueWM3T0paM3ZFODRDTUllSUJKUlNXSzNLRks0bmViLTJjbTNzai1WcmNvU21vUUkyOHNLdExUdHUyMjEwRFdxRGFJeGYwdk9zbThLV3BxYVpYRGdhZ3NEdXk2dzRxLU5NQUZIcjdVR1p4VmVNQWdqZVpTSkdUMWNIUVNOSWF0T1E?oc=5",
     "categoria": "Imunização"
   },
   {
@@ -1034,6 +1067,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-2026-11-05-minist-rio-da-sa-de-autoriza-aquisi-o-de",
+    "dataPublicacao": "2026-11-05",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Ministério da Saúde autoriza aquisição de 20 mil doses da vacina contra mpox por meio da Opas - Governo Federal",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde autoriza aquisição de 20 mil doses da vacina contra mpox por meio da Opas  Governo Federal",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQS0N5dzhRRW9fcmpQckJ4NUlOa29vYkladnRjeURPNkVvM1JkcmtRY3E1bUc5YmIzaTc5NXFENnBGMHJxSWdtcThKaEFRMVVYTlgyUHQtYllieGVUNmFmYURiVFV3Z2FRZE1OcW5vSUtMRnZ4dldPTkVZV2dSb0pVMEhZQ184UkxBdkdfWmZmTHVNUkxWZksxQWFQS1NwMmt5Vk5qOEd0Q2pBWS1MRXpXdFB6VGxGYm9uMU9tN29mOXJ1S3BQWUNWWmVYOUc3a2NQT1VJRjJKRTNQdjBIWG01czNYUnpOMVVfLUdDUQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-2",
     "dataPublicacao": "2026-10-28",
     "orgaoEmissor": "SES-RJ",
@@ -1076,5 +1120,27 @@
     "resumo": "A Organização Pan-Americana da Saúde enfatiza a importância de campanhas de informação sem estigmatização, articuladas diretamente com movimentos sociais e serviços de saúde sexual, garantindo privacidade e acolhimento.",
     "linkOficial": "https://www.paho.org/pt/brasil",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-nacional-2023-04-11-come-a-vacina-o-contra-a-mpox-em-porto-a",
+    "dataPublicacao": "2023-04-11",
+    "orgaoEmissor": "G1 Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Começa vacinação contra a Mpox em Porto Alegre; saiba quem pode tomar a dose - G1",
+    "tipo": "nota_tecnica",
+    "resumo": "Começa vacinação contra a Mpox em Porto Alegre; saiba quem pode tomar a dose  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcWtvMUpvLXlHeGN6ZG9IVEM2Q3VPcDBwRDJFT194Z3U3MzktbWprQUw1c3ZNMjdvdVpfckpBN0l3aU42WFlZRGZXUC12MlFjR2ZrZ3V6UmtxZ0gtRGwxeHdpM1FndnZ2WGNBRFFGMTFrZVVlSXJJaVNOdlF1WnFZNWVMVTlId0hrUnBPMG5oNjRtbUV4dEdUbi1yRGJOdXFmdFhTZEU4NmM0M0IxaUJVNVBTOW1OMFhHNVFmeDJRNkNoXzFCMGswaE1NclhCV1NtalVUS3luRVJyZ9IB6AFBVV95cUxPU2VHR01Ebzl3WTc2NWZhSWtob0JPVHE2TkVhNFRhR29oSkN1S0dEVURxNGVQUElwN3ZwYmpZUy1Jb3Y2dGtxbUdiYWlfSFRHOFppSjhHeTcxV3cxd2lBNzNIbTB1YkJfdXFqdklzMVJFS09femRZSmN6ZjNIRUs2VTRpXzNvZ2RuNmFRbENhb0lwV2RQRGhqQWJhQUFCMHU3N2x3eGZydWJheFlpeGU4ZGJhY3FtczdVenhXdEV0M0lwVXhMU3FNUEVXc3BHbDdkbkpYZFJhOHJaYUk2akw0dC1yYi12UWlM?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-2023-03-14-primeiro-lote-da-vacina-contra-a-mpox-ch",
+    "dataPublicacao": "2023-03-14",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Primeiro lote da vacina contra a mpox chega ao Estado nesta terça-feira - Jornal Dois Irmãos",
+    "tipo": "nota_tecnica",
+    "resumo": "Primeiro lote da vacina contra a mpox chega ao Estado nesta terça-feira  Jornal Dois Irmãos",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPdmtuM3V4N1lqZTNEY3h1Q1dWVWpTQlNkNUFhb1lFdU53c3NzWGwxSFhCV1l1UEpWSGdsZ2N5ejEyb0RLV1o1d0RhbkhuVjN6UHVielc0X09DdTJwcDJuWXczQ2xCaUhfWUJka1FPc1F1dVQ0Z054TjEyMkI5U1h3dDQ1eVdjWGZBUEl5ZHE2NEJ1WUFJa0NkZnZ1LU82SUg3TXVybWVhTl9Cb0hkbDY5bzA1NTRjVmp0RlFYZg?oc=5",
+    "categoria": "Imunização"
   }
 ]
