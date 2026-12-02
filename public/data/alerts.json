@@ -649,6 +649,17 @@
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-rj-2026-11-19-mpox-avan-a-em-s-o-paulo-e-estado-recebe",
+    "dataPublicacao": "2026-11-19",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Mpox Avança em São Paulo e Estado Recebe Novas Doses de Vacina; Veja os Grupos Prioritários - Forbes Brasil",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Mpox Avança em São Paulo e Estado Recebe Novas Doses de Vacina; Veja os Grupos Prioritários  Forbes Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRmRUemF4aUp6SlRDMFVaT2U2S215dDNJbXhZcWgyek5hZk8wdkplTXdlaHBJYzJySERMZEJXVEFVdUxOZUc0aWFaMXI2TGtxVGxrNzloWnNYc0tISXh2WmxKZlVlMk01OTUtenNNVEdWNTZUbEotVGNfQnR1LVJZR09KUDJKT2ZMTDVuenl1cTBtb0NkcVFkMlBETkVKbklRazNNQWFFSWdPVDVJcjVpeE5yTk8xUkNCZ3N4Uk9MT1AtUk41N3A1a1UwcWNwV1E?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-sp-2026-11-19-s-o-paulo-recebe-mil-doses-de-vacina-con",
     "dataPublicacao": "2026-11-19",
     "orgaoEmissor": "SES-SP",
@@ -877,6 +888,17 @@
     "tipo": "nota_tecnica",
     "resumo": "Mpox: com quase 400 casos, Rio passa a atualizar diariamente os dados  Agência Brasil",
     "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRWxGeTFTcmZ1dVg4OW9uSGowX2tJM1dBejFjc3NVX2ludUpjMFNCZGc1dm5MeTM3UjBUdDU3WDAya1luQ1k2UFJ3NjJ3RlZQVHdsMkJzMUNkX2c2N00zaC1mZXFJZFhBZ28tRFFUYnRaYUd3WGgyQjdhNGdUWDhTUmZiY0Mwd2E0VVBBQVdOMWJRa1NxTkNWRXpTNmZKemNrWU5JcER4b1pOU1hrQ2Vna3QzMGhkcFptem4tMg?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-nacional-2026-11-13-casos-de-mpox-ultrapassam-mil-em-2026-e",
+    "dataPublicacao": "2026-11-13",
+    "orgaoEmissor": "Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de mpox ultrapassam mil em 2026 e se concentram em seis estados - Agência Brasil",
+    "tipo": "nota_tecnica",
+    "resumo": "Casos de mpox ultrapassam mil em 2026 e se concentram em seis estados  Agência Brasil",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWkd4b0FHS09NTG5mMVNueU10V0ZHZDBkM1ZyWUhsWUFETVJRbzB5el9zd3BKN0lybXdwZnlfTTAxUHNOVG0tN2p0b1RoQ2Y3aTFiUUpLQ2kzSGU4R2l3S29GbDNBVXh1SDd6QXlCWkFtUDV2SUFmbm11cWJDNk95WXNKQXpwZHo5RG5zVV9OY21xV2JKT1lQOGRjeEhuS1VKMFNZVVhTVXp1R1IzMHo3V05ZZzMtYjRRZ3ZGNzV3YzM0QQ?oc=5",
     "categoria": "Vigilância"
   },
   {
