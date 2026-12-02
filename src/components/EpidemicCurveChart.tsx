@@ -40,6 +40,7 @@ import {
 interface EpidemicCurveChartProps {
   timeSeries?: EpidemiologicalWeekData[];
   ufWeeklyCases?: Record<string, Record<string, number>>;
+  ufWeeklyProvaveis?: Record<string, Record<string, number>>;
   selectedUF: string | null;
   onSelectUF: (uf: string | null) => void;
   startWeek?: string;
@@ -130,6 +131,7 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
   onSelectCustomStartWeek,
   timeSeries,
   ufWeeklyCases,
+  ufWeeklyProvaveis,
   customEndWeek,
   onSelectCustomEndWeek
 }) => {
@@ -162,8 +164,8 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
 
   // Recalcula dinamicamente a curva contínua com base no estado e período selecionados
   const chartData = useMemo(() => {
-    return getEpidemicCurve(selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases);
-  }, [selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases]);
+    return getEpidemicCurve(selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases, ufWeeklyProvaveis);
+  }, [selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases, ufWeeklyProvaveis]);
 
   // Filtro temporal para o gráfico Oficial (semanas 1 a 52 por ano)
   const parsedStart = useMemo(() => parseWeekNumber(startWeek), [startWeek]);
@@ -313,8 +315,16 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
           {metricView === 'novos' ? (
             <>
               <p className="text-cyan-400 font-semibold">
-                <span className="text-slate-400 font-normal">Casos na Semana: </span>
-                {dataPoint?.casosNovos?.toLocaleString('pt-BR')}
+                <span className="text-slate-400 font-normal">Confirmados na Semana: </span>
+                {(dataPoint?.casosConfirmados ?? dataPoint?.casosNovos ?? 0).toLocaleString('pt-BR')}
+              </p>
+              <p className="text-purple-400 font-semibold">
+                <span className="text-slate-400 font-normal">Prováveis na Semana: </span>
+                {(dataPoint?.casosProvaveis ?? 0).toLocaleString('pt-BR')}
+              </p>
+              <p className="text-slate-200 text-[11px]">
+                <span className="text-slate-400">Total (Conf. + Prov.): </span>
+                {(dataPoint?.casosNovos ?? 0).toLocaleString('pt-BR')}
               </p>
               <p className="text-amber-400">
                 <span className="text-slate-400">Média Móvel (3 Semanas / 21 Dias): </span>
@@ -868,21 +878,22 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                   />
                 )}
 
-                {/* Casos Notificados Semanais ou Acumulados */}
+                {/* Casos Notificados Semanais (Barras Empilhadas: Confirmados + Prováveis) ou Acumulados */}
                 {metricView === 'novos' ? (
                   <>
                     <Bar 
                       yAxisId="casos"
-                      dataKey="casosNovos" 
-                      name="Casos Notificados (Semana)" 
+                      stackId="casos"
+                      dataKey="casosConfirmados" 
+                      name="Confirmados (Semana)" 
                       fill="#0891b2" 
-                      radius={[3, 3, 0, 0]} 
+                      radius={[0, 0, 0, 0]} 
                     >
                       {chartData.map((entry, index) => {
                         const isPreliminar = entry.statusConsolidacao === 'preliminar_em_curso';
                         return (
                           <Cell 
-                            key={`cell-${index}`} 
+                            key={`cell-conf-${index}`} 
                             fill={isPreliminar ? "url(#stripe-preliminar)" : "#0891b2"}
                             stroke={isPreliminar ? "#38bdf8" : undefined}
                             strokeWidth={isPreliminar ? 1.5 : 0}
@@ -890,6 +901,14 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                         );
                       })}
                     </Bar>
+                    <Bar 
+                      yAxisId="casos"
+                      stackId="casos"
+                      dataKey="casosProvaveis" 
+                      name="Prováveis (Semana)" 
+                      fill="#a855f7" 
+                      radius={[3, 3, 0, 0]} 
+                    />
                     <Line 
                       yAxisId="casos"
                       type="monotone" 

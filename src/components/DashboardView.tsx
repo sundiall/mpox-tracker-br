@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import { nationalSummary } from '../data/epidemiology';
 import type { StateEpidemiology } from '../data/epidemiology';
-import { epidemicTimeSeries, ufWeeklyCases as defaultUfWeeklyCases } from '../data/time_series';
+import { epidemicTimeSeries, ufWeeklyCases as defaultUfWeeklyCases, ufWeeklyProvaveis as defaultUfWeeklyProvaveis } from '../data/time_series';
 import type { EpidemiologicalWeekData } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 import { KPICard } from './KPICard';
@@ -42,6 +42,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
 }) => {
   const [liveTimeSeries, setLiveTimeSeries] = useState<EpidemiologicalWeekData[]>(epidemicTimeSeries);
   const [liveUfWeeklyCases, setLiveUfWeeklyCases] = useState<Record<string, Record<string, number>>>(defaultUfWeeklyCases);
+  const [liveUfWeeklyProvaveis, setLiveUfWeeklyProvaveis] = useState<Record<string, Record<string, number>>>(defaultUfWeeklyProvaveis);
   const [liveStates, setLiveStates] = useState<StateEpidemiology[]>(states);
 
   useEffect(() => {
@@ -53,6 +54,9 @@ export const DashboardView: FC<DashboardViewProps> = ({
         }
         if (data?.ufWeeklyCases && typeof data.ufWeeklyCases === 'object') {
           setLiveUfWeeklyCases(data.ufWeeklyCases);
+        }
+        if (data?.ufWeeklyProvaveis && typeof data.ufWeeklyProvaveis === 'object') {
+          setLiveUfWeeklyProvaveis(data.ufWeeklyProvaveis);
         }
       })
       .catch(() => {});
@@ -162,23 +166,32 @@ export const DashboardView: FC<DashboardViewProps> = ({
   }, [selectedPeriod, customStartWeek, customEndWeek, latestWeek, allWeeks, liveTimeSeries]);
 
   // Métricas dinamicamente calculadas para o período e território ativos
-  const ufPeriodCases = useMemo(() => {
+  const ufPeriodBreakdown = useMemo(() => {
     if (!selectedUF) return null;
     const ufMap = liveUfWeeklyCases[selectedUF];
     if (!ufMap) return null;
-    return liveTimeSeries
-      .filter((d) => d.semana >= periodConfig.start && d.semana <= periodConfig.end)
-      .reduce((acc, d) => acc + (ufMap[d.semana] ?? 0), 0);
-  }, [selectedUF, liveUfWeeklyCases, liveTimeSeries, periodConfig.start, periodConfig.end]);
+    const ufProvMap = liveUfWeeklyProvaveis[selectedUF] || {};
+    let total = 0;
+    let provaveis = 0;
+    for (const d of liveTimeSeries) {
+      if (d.semana >= periodConfig.start && d.semana <= periodConfig.end) {
+        total += ufMap[d.semana] ?? 0;
+        provaveis += ufProvMap[d.semana] ?? 0;
+      }
+    }
+    return { confirmados: Math.max(0, total - provaveis), provaveis };
+  }, [selectedUF, liveUfWeeklyCases, liveUfWeeklyProvaveis, liveTimeSeries, periodConfig.start, periodConfig.end]);
 
   const totalConfirmados = selectedUF 
     ? (selectedPeriod === 'historico'
         ? (currentState?.casosConfirmados || 0)
-        : (ufPeriodCases !== null ? ufPeriodCases : Math.round(periodConfig.casosNacionais * stateWeight)))
+        : (ufPeriodBreakdown ? ufPeriodBreakdown.confirmados : Math.round(periodConfig.casosNacionais * stateWeight)))
     : periodConfig.casosNacionais;
 
   const totalProvaveis = selectedUF 
-    ? (selectedPeriod === 'historico' ? (currentState?.casosProvaveis || 0) : Math.round(periodConfig.provaveisNacionais * stateWeight))
+    ? (selectedPeriod === 'historico'
+        ? (currentState?.casosProvaveis || 0)
+        : (ufPeriodBreakdown ? ufPeriodBreakdown.provaveis : Math.round(periodConfig.provaveisNacionais * stateWeight)))
     : periodConfig.provaveisNacionais;
 
   const totalSuspeitos = selectedUF
@@ -428,6 +441,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
       <EpidemicCurveChart 
         timeSeries={liveTimeSeries}
         ufWeeklyCases={liveUfWeeklyCases}
+        ufWeeklyProvaveis={liveUfWeeklyProvaveis}
         selectedUF={selectedUF} 
         onSelectUF={onSelectUF} 
         startWeek={periodConfig.start}

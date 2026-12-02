@@ -4,7 +4,7 @@ import { fileURLToPath } from 'node:url';
 import { officialAlerts } from '../src/data/alerts.ts';
 import { vaccinationSites } from '../src/data/vaccination_sites.ts';
 import { vaccineMilestones } from '../src/data/vaccines.ts';
-import { epidemicTimeSeries, weeklyByYearData, ufWeeklyCases, epidemicMilestones, vaccineProgressTimeData } from '../src/data/time_series.ts';
+import { epidemicTimeSeries, weeklyByYearData, ufWeeklyCases, ufWeeklyProvaveis, epidemicMilestones, vaccineProgressTimeData } from '../src/data/time_series.ts';
 import { statesData, nationalSummary } from '../src/data/epidemiology.ts';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -86,6 +86,7 @@ fs.writeFileSync(
     epidemicTimeSeries,
     weeklyByYearData,
     ufWeeklyCases,
+    ufWeeklyProvaveis,
     epidemicMilestones,
     vaccineProgressTimeData,
     ultimaAtualizacao: new Date().toISOString()

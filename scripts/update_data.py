@@ -334,51 +334,79 @@ def fetch_powerbi_data():
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha ao coletar UFs ano 2026: {e}")
 
-    # Série semanal por UF (2022 a 2026 em lote por UF)
+    # Série semanal por UF (2022 a 2026 em lote por UF: Confirmado+Provável e Provável isolado)
     uf_weekly = {}
+    uf_weekly_provaveis = {}
+    yearly_provaveis = {}
     target_ufs = sorted(uf_totals.keys()) if uf_totals else [
         "AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT",
         "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"
     ]
 
+    def _build_weekly_query(classi_values, year, uf=None):
+        where_clauses = [
+            {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "c"}}, "Property": "Nome_CLASSI_FIN"}}], "Values": classi_values}}},
+            {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "n"}}, "Property": "NU_ANO"}}], "Values": [[{"Literal": {"Value": f"{year}L"}}]]}}},
+        ]
+        from_tables = [
+            {"Name": "m", "Entity": "MPX_TRATADO", "Type": 0},
+            {"Name": "n", "Entity": "NU_ANO", "Type": 0},
+            {"Name": "m1", "Entity": "medidas", "Type": 0},
+            {"Name": "c", "Entity": "CLASSI_FIN_AJ", "Type": 0}
+        ]
+        if uf:
+            from_tables.insert(0, {"Name": "i", "Entity": "IBGE", "Type": 0})
+            where_clauses.append({"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "i"}}, "Property": "UF_SIGLA"}}], "Values": [[{"Literal": {"Value": f"'{uf}'"}}]]}}})
+        return {
+            "Query": {
+                "Commands": [{
+                    "SemanticQueryDataShapeCommand": {
+                        "Query": {
+                            "Version": 2,
+                            "From": from_tables,
+                            "Select": [
+                                {"Column": {"Expression": {"SourceRef": {"Source": "n"}}, "Property": "NU_ANO"}, "Name": "NU_ANO.NU_ANO"},
+                                {"Column": {"Expression": {"SourceRef": {"Source": "m"}}, "Property": "SEMANA"}, "Name": "MPX_TRATADO.SEMANA"},
+                                {"Measure": {"Expression": {"SourceRef": {"Source": "m1"}}, "Property": "contagem_casos"}, "Name": "medidas.contagem_casos"}
+                            ],
+                            "Where": where_clauses
+                        },
+                        "Binding": {"Primary": {"Groupings": [{"Projections": [0, 1, 2]}]}},
+                        "DataReduction": {"DataVolume": 3, "Primary": {"Window": {"Count": 1000}}},
+                        "Version": 1
+                    }
+                }]
+            },
+            "QueryId": f"{uf or 'BR'}_{year}",
+            "ApplicationContext": {"DatasetId": "1d744527-9e78-40da-8f36-00b834b82ab1", "Sources": [{"ReportId": "88811e30-9253-4cf3-8948-5cd953af4325"}]}
+        }
+
+    # Coleta nacional de Prováveis por ano/semana
+    try:
+        prov_queries = [_build_weekly_query([[{"Literal": {"Value": "'Provável'"}}]], y) for y in years]
+        prov_res = pbi_query({"version": "1.0.0", "queries": prov_queries, "cancelQueries": [], "modelId": 6220395})
+        for idx_y, y in enumerate(years):
+            ph = prov_res["results"][idx_y]["result"]["data"]["dsr"]["DS"][0]["PH"]
+            rows, _ = decode_dsr_matrix(ph, 3)
+            w_dict = {w: 0 for w in range(1, 54)}
+            for r in rows:
+                w, cnt = r[1], r[2]
+                if isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)):
+                    w_dict[w] = int(cnt)
+            yearly_provaveis[y] = w_dict
+        print("  ✅ [PowerBI] Série semanal nacional de casos Prováveis decodificada.")
+    except Exception as e:
+        print(f"  ⚠️ [PowerBI] Falha ao coletar Prováveis nacionais: {e}")
+
     def _fetch_one_uf(uf):
-        queries = []
-        for y in years:
-            queries.append({
-                "Query": {
-                    "Commands": [{
-                        "SemanticQueryDataShapeCommand": {
-                            "Query": {
-                                "Version": 2,
-                                "From": [
-                                    {"Name": "i", "Entity": "IBGE", "Type": 0},
-                                    {"Name": "m", "Entity": "MPX_TRATADO", "Type": 0},
-                                    {"Name": "n", "Entity": "NU_ANO", "Type": 0},
-                                    {"Name": "m1", "Entity": "medidas", "Type": 0},
-                                    {"Name": "c", "Entity": "CLASSI_FIN_AJ", "Type": 0}
-                                ],
-                                "Select": [
-                                    {"Column": {"Expression": {"SourceRef": {"Source": "n"}}, "Property": "NU_ANO"}, "Name": "NU_ANO.NU_ANO"},
-                                    {"Column": {"Expression": {"SourceRef": {"Source": "m"}}, "Property": "SEMANA"}, "Name": "MPX_TRATADO.SEMANA"},
-                                    {"Measure": {"Expression": {"SourceRef": {"Source": "m1"}}, "Property": "contagem_casos"}, "Name": "medidas.contagem_casos"}
-                                ],
-                                "Where": [
-                                    {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "c"}}, "Property": "Nome_CLASSI_FIN"}}], "Values": [[{"Literal": {"Value": "'Confirmado'"}}], [{"Literal": {"Value": "'Provável'"}}]]}}},
-                                    {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "n"}}, "Property": "NU_ANO"}}], "Values": [[{"Literal": {"Value": f"{y}L"}}]]}}},
-                                    {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "i"}}, "Property": "UF_SIGLA"}}], "Values": [[{"Literal": {"Value": f"'{uf}'"}}]]}}}
-                                ]
-                            },
-                            "Binding": {"Primary": {"Groupings": [{"Projections": [0, 1, 2]}]}},
-                            "DataReduction": {"DataVolume": 3, "Primary": {"Window": {"Count": 1000}}},
-                            "Version": 1
-                        }
-                    }]
-                },
-                "QueryId": f"{uf}_{y}",
-                "ApplicationContext": {"DatasetId": "1d744527-9e78-40da-8f36-00b834b82ab1", "Sources": [{"ReportId": "88811e30-9253-4cf3-8948-5cd953af4325"}]}
-            })
+        queries = (
+            [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}], [{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
+            + [_build_weekly_query([[{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
+        )
         res = pbi_query({"version": "1.0.0", "queries": queries, "cancelQueries": [], "modelId": 6220395})
         uf_map = {}
+        uf_prov_map = {}
+        n_years = len(years)
         for idx_y, y in enumerate(years):
             ph = res["results"][idx_y]["result"]["data"]["dsr"]["DS"][0]["PH"]
             rows, _ = decode_dsr_matrix(ph, 3)
@@ -386,24 +414,35 @@ def fetch_powerbi_data():
                 w, cnt = r[1], r[2]
                 if isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
                     uf_map[f"{y}-SE{w:02d}"] = int(cnt)
-        return uf, uf_map
+
+            ph_p = res["results"][n_years + idx_y]["result"]["data"]["dsr"]["DS"][0]["PH"]
+            rows_p, _ = decode_dsr_matrix(ph_p, 3)
+            for r in rows_p:
+                w, cnt = r[1], r[2]
+                if isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
+                    uf_prov_map[f"{y}-SE{w:02d}"] = int(cnt)
+        return uf, uf_map, uf_prov_map
 
     try:
         from concurrent.futures import ThreadPoolExecutor, as_completed
         with ThreadPoolExecutor(max_workers=6) as pool:
             futures = {pool.submit(_fetch_one_uf, uf): uf for uf in target_ufs}
             for fut in as_completed(futures):
-                uf_code, uf_map = fut.result()
+                uf_code, uf_map, uf_prov_map = fut.result()
                 uf_weekly[uf_code] = uf_map
-        print(f"  ✅ [PowerBI] Série semanal real coletada para {len(uf_weekly)} UFs.")
+                if uf_prov_map:
+                    uf_weekly_provaveis[uf_code] = uf_prov_map
+        print(f"  ✅ [PowerBI] Série semanal real coletada para {len(uf_weekly)} UFs (com desagregação Confirmado/Provável).")
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha parcial ao coletar série semanal por UF: {e}")
 
     return {
         "yearly_cases": yearly_cases,
+        "yearly_provaveis": yearly_provaveis,
         "uf_totals": uf_totals,
         "uf_2026": uf_2026,
         "uf_weekly": uf_weekly,
+        "uf_weekly_provaveis": uf_weekly_provaveis,
         "raw": raw_responses
     }
 
@@ -431,6 +470,7 @@ def update_time_series_files(pbi_data):
         footer = fn_part
 
     yearly_cases = pbi_data.get("yearly_cases", {})
+    yearly_provaveis = pbi_data.get("yearly_provaveis", {})
     if not yearly_cases:
         print("⚠️ [Time Series] Sem dados anuais para atualizar time_series.ts.")
         return
@@ -486,6 +526,8 @@ def update_time_series_files(pbi_data):
     for idx, (year, w) in enumerate(ordered_weeks):
         semana_str = f"{year}-SE{w:02d}"
         casos_novos = yearly_cases.get(year, {}).get(w, 0)
+        casos_provaveis = yearly_provaveis.get(year, {}).get(w, 0)
+        casos_confirmados = max(0, casos_novos - casos_provaveis)
         cumulative_cases += casos_novos
 
         # Preservar dados de óbitos e vacinas
@@ -512,6 +554,8 @@ def update_time_series_files(pbi_data):
             "ano": year,
             "semanaNum": w,
             "casosNovos": casos_novos,
+            "casosConfirmados": casos_confirmados,
+            "casosProvaveis": casos_provaveis,
             "casosAcumulados": cumulative_cases,
             "obitosNovos": obitos_novos,
             "obitosAcumulados": cumulative_deaths,
@@ -539,14 +583,17 @@ def update_time_series_files(pbi_data):
 
     # 4. Gravar src/data/time_series.ts
     uf_weekly = pbi_data.get("uf_weekly", {})
+    uf_weekly_provaveis = pbi_data.get("uf_weekly_provaveis", {})
     weekly_json = json.dumps(weekly_by_year, indent=2)
     series_json = json.dumps(new_series, indent=2)
     uf_weekly_json = json.dumps(uf_weekly, ensure_ascii=False, indent=2)
+    uf_prov_json = json.dumps(uf_weekly_provaveis, ensure_ascii=False, indent=2)
 
     new_ts_content = (
         f"{header}export const weeklyByYearData: WeeklyByYearPoint[] = {weekly_json};\n\n"
         f"export const epidemicTimeSeries: EpidemiologicalWeekData[] = {series_json};\n\n"
-        f"export const ufWeeklyCases: Record<string, Record<string, number>> = {uf_weekly_json};\n\n{footer}"
+        f"export const ufWeeklyCases: Record<string, Record<string, number>> = {uf_weekly_json};\n\n"
+        f"export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {uf_prov_json};\n\n{footer}"
     )
     with open(ts_path, "w", encoding="utf-8") as f:
         f.write(new_ts_content)
@@ -561,6 +608,7 @@ def update_time_series_files(pbi_data):
             "epidemicTimeSeries": new_series,
             "weeklyByYearData": weekly_by_year,
             "ufWeeklyCases": uf_weekly,
+            "ufWeeklyProvaveis": uf_weekly_provaveis,
             "ultimaAtualizacao": datetime.now().isoformat(),
             "totalCasosConsolidados": cumulative_cases,
             "ultimaSemanaDisponivel": ordered_weeks[-1][0],
