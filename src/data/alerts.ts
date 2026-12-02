@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-casos-mpox-2026-12-02",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Campo Grande News",
+    "ufRelacionada": "MS",
+    "titulo": "Casos de mpox sobem para 15 em Mato Grosso do Sul com foco em Campo Grande",
+    "tipo": "alerta_urgente",
+    "resumo": "Mato Grosso do Sul confirma novos casos da doença, elevando o total estadual para 15 ocorrências, com forte concentração no município de Campo Grande.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEdlaklTV0pxWW16cTc0N19GOGRIcDY1bnRqUjBmUnpMVXA1Xzh0ckUtNm55T2JYNk1ZdWFNc3ZyQjBVWkpVZnp1VlNCTTFiUnhNc2V6dUhRWHpaV3MtSmlMV3dpZ0p5UjI1aXBPaGZwa0VEQ2owZE85WGpXbzA3ZnNHcGNFQU9mU2ktSUJJcUdmNFQtVzM1WE1BWFlXRXlYb2hlNW9KMXF6aG9Xc0NvazRtenNVVnlCTVE?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-novembro-recorde-2026-12-02",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Vitória News / CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra 901 casos de mpox em novembro e supera total dos dez primeiros meses",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados epidemiológicos apontam uma disparada nos contágios por mpox em novembro em todo o território nacional, superando a soma de janeiro a outubro de 2026, impulsionada principalmente por SP e RJ.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0s5c1hJaXNmMnpqWUJjNlc3ck40WEhxdlBvM0RoX29wSm8yWTNtVlBmNmZRUFBzV2xZN3JwNmFtaXZJcHhZcDhBclhxR0VjR04yUnI1a3lXbG5oMEpIMGVLMWpPcGxwSkVqTnpPeVozUVFzWXBKNmtIbkNBeEk3SkZzXzRzUHBzSE9tYmFuR0N2WUk0Tm80cDc3akRjVWd1RHJYNHZtcVZfSEF1?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ms-mpox-casos-2026-12-02",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "Campo Grande News",
@@ -208,6 +230,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox  CNN Brasil",
     "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-usp-nova-variante-2026-11-30",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "Jornal da USP",
+    "ufRelacionada": "Nacional",
+    "titulo": "Nova variante da Mpox avança pelo mundo e chega ao Brasil",
+    "tipo": "avanco_cientifico",
+    "resumo": "Pesquisadores da USP alertam para a circulação de uma nova variante de mpox no país, o que acende o alerta para quadros clínicos mais graves e monitoramento genômico reforçado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-mg-montes-claros-vacina-2026-11-30",
@@ -408,6 +441,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-piaui-casos-vacinacao-2026-11-28",
+    "dataPublicacao": "2026-11-28",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí registra 4 casos confirmados de mpox e aplica 832 doses de vacina",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Secretaria de Saúde do Piauí monitora 8 casos suspeitos, confirma 4 diagnósticos e relata a aplicação de 832 doses do imunizante nos grupos elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-piaui-casos-vacinacao-2026",
     "dataPublicacao": "2026-11-28",
     "orgaoEmissor": "G1",
@@ -449,6 +493,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas  G1",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-df-2026-11-27-distrito-federal-recebe-250-novas-d",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "Metrópoles",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal recebe 250 novas doses de vacina contra mpox com alta nos casos",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com 78 casos confirmados no DF, a Secretaria de Saúde recebeu um lote adicional de 250 doses para continuidade da vacinação dos grupos de risco.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
     "categoria": "Imunização"
   },
   {
@@ -559,6 +614,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "disponibilidade_vacina",
     "resumo": "RN inicia vacinação contra mpox com doses destinadas a grupos específicos  Portal Diário do RN",
     "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3Z6elpjdXBvX1R0eWxNbmZEbDYxMnpNeTlXaUExUmVXbDZxX2hzLXZhY2k2N05QVVZ4T0o1U21WWmswRXFULVM5QmVONUxrUTRZWHF0RUJWZWJROUJVZDNTeE9tV1JRV0JSQUc2V1lNZzJIUkxMdGNjemNrdnpQVXJkaHRTRnZIU1dOSGh1SFNRZE0taHJhelltci0yRl9nVVE?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rio-ampliacao-vacinacao-2026-11-25",
+    "dataPublicacao": "2026-11-25",
+    "orgaoEmissor": "Folha do Leste",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro recebe nova remessa de vacinas com 10 mil aplicações previstas",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após períodos de suspensão por falta de insumos, a capital fluminense recebeu novos lotes federais de vacinas contra mpox para retomada e ampliação da imunização nos postos de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JUnZsdUY3X0JMSGpETXRhdmxxbERMZnN6WFFiNWFFSkdXenNTOWpfcG1fYnlONkozaXRxN1MwdDNIb2FiN21ZQlhsMG9NLWNfUlZTZnl5T0JlaVU1RHEwNlZZSmpkbXNJX19zdk1xTXFsT2V3dDY0?oc=5",
     "categoria": "Imunização"
   },
   {
