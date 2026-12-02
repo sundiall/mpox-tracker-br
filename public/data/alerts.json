@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-nacional-2026-12-02-sa-de-refor-a-import-ncia-de-cuidados-pr",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Saúde reforça importância de cuidados preventivos após confirmação de 2° caso de mpox em Rondonópolis - Prefeitura de Rondonópolis",
+    "tipo": "nota_tecnica",
+    "resumo": "Saúde reforça importância de cuidados preventivos após confirmação de 2° caso de mpox em Rondonópolis  Prefeitura de Rondonópolis",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONlpCM1N4RGw3V2U0a0pIU0ZPY0IzeEZWQXNKeDBUSnd5d1k1dERZOWlGOEpiMWlFVm1pOHhLbGJHSF9mOG9aLXQ3a3kxOUNJMHh5ZXlpdWM3cTZBeWhkLWtFZ0NjaWJEckhwYlRYYmRaanB4MmZ6aXV6ZExFQk03NW9VeDB4bGRueHVGVzJLeWVwOFdwOWpEX25WQUlnN05MdFQwRmZaUEc0aDl4anJGX085N3BiNEREUE1YajAzMzR2b0U4VmtiYWVsdlRXVzQ4Rjh4bTZNWE8xTFlSWmxYdm5B?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-nacional-2026-12-02-campo-grande-confirma-mais-2-casos-de-mp",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Campo Grande confirma mais 2 casos de mpox e chega a 10 neste ano - Campo Grande News",
+    "tipo": "nota_tecnica",
+    "resumo": "Campo Grande confirma mais 2 casos de mpox e chega a 10 neste ano  Campo Grande News",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZXlzWXBDZU9VM2t6VjF3MV8wTk1vcVFHSzViRnltZU1WVW9mZmc1NlltNXJNYkk2Nlc5LUt5UGQ0bGJHOEFvX3ZNMmowLTVOMXpPOW1EZWFaTENLZDlWNnNtUVhnSXBjeHJuejBvWEVsV3ZteUc2bkt3eVEyc1h6RXJTNVlLOFdCdWEzaV94azJEOE96QTFpNFN5eWVKRmtDTWVwajZWRXJ4bTdoX0lCcTlrZTN5eTFIMWc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-nacional-2026-12-02-ses-confirma-terceiro-caso-de-mpox-no-es",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "SES confirma terceiro caso de Mpox no Estado este ano - Gazeta Digital",
+    "tipo": "nota_tecnica",
+    "resumo": "SES confirma terceiro caso de Mpox no Estado este ano  Gazeta Digital",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOamlTNHZmemkwUXhJb3hoLUhWY0dDUGwteGRyUzlEcDU4dWJNTlFsb3FfcF9sVDM5SjZPSVRqRllzM2NITm9KeUttUnVqZ1VocXRueWp0Z3JXTlk1bDNxLVlsYmQ1WkVlVnRuRnZrTUNuYXBHMWlhdnhnLWczZ3VrQzktMllyNV9GVmdOS1YxLUdJc3ZxZ2ljVkpZdUVtWkQzZmJWaGtZQlFnaklDUW1IUQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rn-2026-12-02-sms-de-feira-de-santana-confirma-caso-de",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "SES-RN",
@@ -921,6 +954,17 @@
     "tipo": "alerta_urgente",
     "resumo": "A Secretaria Municipal de Saúde do Rio de Janeiro comunicou o esgotamento temporário das doses da vacina MVA-BN na rede municipal devido à alta procura no início da semana, prontamente sanado com a chegada do novo lote em 19/11.",
     "linkOficial": "https://prefeitura.rio/saude",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-2026-11-17-mpox-sp-recebe-doses-de-vacina-saiba-par",
+    "dataPublicacao": "2026-11-17",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: SP recebe doses de vacina; Saiba para quais cidades elas vão e quem pode tomá-las - O GLOBO",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Mpox: SP recebe doses de vacina; Saiba para quais cidades elas vão e quem pode tomá-las  O GLOBO",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVzNtZnJ5aERuVEc3S184SWxIMGxaYVJaY1QtMGFmV3JPbEU2TFpBM2UwZ1h5dDNDS3RuU19yZFZQLUE1SFhfVU9yRU45YTJhYlJ1WTdtdDM3dkpkajRHdnRoenprR3pvOGk2WnhzNnJLSHBJR21ibTJaRUF1Z1F5aFptTnBMYTg2NGxhNXBycTFBdTZDU1JicXhqOWxSdEVibFFCZlYtRlRGSmJad29TZDkwRDV6ZDNlalp2dVlrelJKdENUOVFTaE92WFk1MmR1UjBIR25GU0HSAecBQVVfeXFMT04tQW1qbEFtSXV0OU9WRG5ibEJsUEl5Zkw5SkJ2cmxheGROZTZNclV1R1NsOEVoeHF4MGo4dzV1bk5JdnNEOHNsTW9IR0NHbHZCLTVBZGhPS2RYX0NmMkNDU3lqakFJSVo0Qjg5NHduYXVQeHp2QWROdUlZQlFhdGY2Ym9ud1VaZjdUdnRjM3pUNDhpNExEVERHaHhLV1M4eWFNZWVrSkxSdEtrZXVvZDZCM3lackNTSVJkRkI4QUtHRTE1RGVYRnk1V0tzTFNxcGptVHJjOXVzeXg5eU1rVGNHQnF4Sy13?oc=5",
     "categoria": "Imunização"
   },
   {
