@@ -6168,8 +6168,8 @@ export function getEpidemicCurve(
         mediaMovel7d,
         tendencia3s: d.tendencia3s !== null && d.tendencia3s !== undefined ? Math.round(mediaMovel7d * 0.95) : null,
         tendencia5s: d.tendencia5s !== null && d.tendencia5s !== undefined ? Math.round(mediaMovel7d * 0.92) : null,
-        dosesNovas: Math.round(d.dosesNovas * doseRatio),
-        dosesAcumuladas: Math.round(d.dosesAcumuladas * doseRatio)
+        dosesNovas: 0,
+        dosesAcumuladas: 0
       };
     });
     return filterByRange(mapped);

@@ -151,6 +151,7 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
   const [metricView, setMetricView] = useState<'novos' | 'acumulados'>('novos');
   const [showMilestones, setShowMilestones] = useState(true);
   const [showVaccines, setShowVaccines] = useState(true);
+  const canShowVaccines = !selectedUF && showVaccines;
   const [isMilestonesExpanded, setIsMilestonesExpanded] = useState(false);
   const [compareAllYears, setCompareAllYears] = useState(false);
 
@@ -546,18 +547,20 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
 
               {/* Toggles de Hitos, Doses e Tendências */}
               <div className="flex items-center gap-1 text-[11px]">
-                <button
-                  onClick={() => setShowVaccines(!showVaccines)}
-                  title="Superpor curva de doses de vacina aplicadas no SUS"
-                  className={`px-2 py-1 rounded border transition-colors flex items-center gap-1 ${
-                    showVaccines 
-                      ? 'bg-emerald-950/80 border-emerald-700 text-emerald-300' 
-                      : 'bg-slate-950 border-slate-800 text-slate-500'
-                  }`}
-                >
-                  <Syringe className="w-3 h-3" />
-                  Doses Vacina
-                </button>
+                {!selectedUF && (
+                  <button
+                    onClick={() => setShowVaccines(!showVaccines)}
+                    title="Superpor curva de doses de vacina aplicadas no SUS"
+                    className={`px-2 py-1 rounded border transition-colors flex items-center gap-1 ${
+                      showVaccines 
+                        ? 'bg-emerald-950/80 border-emerald-700 text-emerald-300' 
+                        : 'bg-slate-950 border-slate-800 text-slate-500'
+                    }`}
+                  >
+                    <Syringe className="w-3 h-3" />
+                    Doses Vacina
+                  </button>
+                )}
                 <button
                   onClick={() => setShowMilestones(!showMilestones)}
                   className={`px-2 py-1 rounded border transition-colors ${
@@ -807,7 +810,7 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                 {displayedYears.includes(2026) && <Bar dataKey="2026" name="2026" fill="#06b6d4" radius={[2, 2, 0, 0]} />}
               </ComposedChart>
             ) : (
-              <ComposedChart data={chartData} margin={{ top: 32, right: showVaccines ? (isMobile ? 0 : 20) : (isMobile ? 0 : 10), left: isMobile ? 0 : 5, bottom: 25 }}>
+              <ComposedChart data={chartData} margin={{ top: 32, right: canShowVaccines ? (isMobile ? 0 : 20) : (isMobile ? 0 : 10), left: isMobile ? 0 : 5, bottom: 25 }}>
                 <defs>
                   <pattern id="stripe-preliminar" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
                     <line x1="0" y1="0" x2="0" y2="6" stroke="#38bdf8" strokeWidth="2" />
@@ -833,8 +836,8 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                   tickLine={false} 
                   axisLine={false}
                 />
-                {/* Eixo Direito: Doses de Vacina Aplicadas */}
-                {showVaccines && (
+                {/* Eixo Direito: Doses de Vacina Aplicadas (apenas nível nacional) */}
+                {canShowVaccines && (
                   <YAxis 
                     yAxisId="doses"
                     orientation="right"
@@ -851,8 +854,8 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                   formatter={(value) => <span style={{ color: '#cbd5e1', fontWeight: 500 }}>{value}</span>}
                 />
 
-                {/* Doses de Vacina Aplicadas Superpostas no Mesmo Gráfico em Degraus (Stepwise) */}
-                {showVaccines && (
+                {/* Doses de Vacina Aplicadas Superpostas no Mesmo Gráfico em Degraus (apenas nível nacional) */}
+                {canShowVaccines && (
                   <Area 
                     yAxisId="doses"
                     type="stepAfter" 
