@@ -1,5 +1,16 @@
 [
   {
+    "id": "mpox-brasil-2026-segundo-ano-casos",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox no Brasil: 2026 é o segundo ano com mais casos desde 2022",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados recentes indicam que 2026 já é o segundo ano com maior número de registros de mpox no país desde o início da vigilância em 2022, impulsionado pelo salto de casos em novembro.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUkyYzZMM3pYQkVCX3VPMDZSTkpZcFN3UjFodzZQaUFWRU5Hb05CWGpfRnoyQ1ZIMFhSZk96bjJZM19pWDlrOU5tcVlTS0JjM2dIblZfZV94Q1JIUjZEanJOdXUxMUhyQTFMNW1KNHBKV0pRS0FWTkk5NmpIVURfUW9uOEoxZmJNUTNmOFVoZmJmaHhwbjlmLU5aeG94UQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "brasil-surto-novembro-2026",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "CNN Brasil",
@@ -1307,6 +1318,17 @@
     "resumo": "A Rede Nacional de Sequenciamento Genômico da SVSA analisou mais de 800 amostras recentes de lesões, confirmando que todos os genomas identificados pertencem à linhagem Clado IIb (circulante desde 2022). Não há detecção até o momento do Clado Ib no Brasil.",
     "linkOficial": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "mpox-ms-aquisicao-25-mil-doses",
+    "dataPublicacao": "2026-11-11",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde compra 25 mil doses de vacina contra mpox para reforçar estoque",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Governo federal anunciou a aquisição e negociação internacional de 25 mil doses adicionais de vacinas para suprir a demanda dos estados diante do aumento de casos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnExUzU2emhHWlB5MEJBTnNabG00amVuQjRzbk1HcFZHa3VTQVpEOGQtYzJfNXZfSzNjbnM1cS1mV0dNd2w2eFBWT2gtdjNsVlhZaVNzZTZpUXVuWTgtZ0ttYU1zT0pmUjJIbGRseHlUakZ4LVM2QTduMXZoUzBEaVJHYk0?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-rj-2026-11-11-mpox-lote-de-25-mil-doses-da-vacina-deve",
