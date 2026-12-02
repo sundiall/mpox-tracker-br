@@ -1,28 +1,5 @@
 {
-  "ultimaAtualizacao": "2026-12-02T06:38:34.366612",
-  "totalItens": 2,
-  "itens": [
-    {
-      "id": "rss-1",
-      "dataPublicacao": "2026-12-02",
-      "orgaoEmissor": "Fiocruz",
-      "ufRelacionada": "Nacional",
-      "titulo": "Nav. ed. pt Giro Saude 27 de novembro",
-      "tipo": "disponibilidade_vacina",
-      "resumo": "Nav. ed. pt Giro Saude 27 de novembro\nrenata.moehlecke\nSex, 27/11/2026 - 11:49\n\n\n  \n    Tipo de caixa\n              Duplo horizontal\n          \n\n  \n    Título\n              Giro Saúde: 27 de novembro\n          \n\n  \n    Imagem\n                \n\n\n          \n\n  \n    Chamada\n        ...",
-      "linkOficial": "https://agencia.fiocruz.br/nav-ed-pt-giro-saude-27-de-novembro",
-      "categoria": "Imunização"
-    },
-    {
-      "id": "rss-2",
-      "dataPublicacao": "2026-12-02",
-      "orgaoEmissor": "Fiocruz",
-      "ufRelacionada": "Nacional",
-      "titulo": "Giro Saúde destaca novo medicamento para câncer de mama, vacinação contra mpox e Novembro Negro",
-      "tipo": "disponibilidade_vacina",
-      "resumo": "Giro Saúde destaca novo medicamento para câncer de mama, vacinação contra mpox e Novembro Negro\n\n            O episódio desta semana do Giro Saúde aborda a aprovação pela Agência Nacional de Vigilância Sanitária (Anvisa) de um novo medicamento para o tratamento do câncer de mama ...",
-      "linkOficial": "https://agencia.fiocruz.br/giro-saude-destaca-novo-medicamento-para-cancer-de-mama-vacinacao-contra-mpox-e-novembro-negro",
-      "categoria": "Imunização"
-    }
-  ]
+  "ultimaAtualizacao": "2026-12-02T12:40:24.860080",
+  "totalItens": 0,
+  "itens": []
 }

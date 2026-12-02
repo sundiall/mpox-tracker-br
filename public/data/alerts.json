@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-nacional-2026-12-02-brasil-registra-901-casos-de-mpox-em-nov",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra 901 casos de mpox em novembro e supera total de janeiro a outubro - Vitória News",
+    "tipo": "nota_tecnica",
+    "resumo": "Brasil registra 901 casos de mpox em novembro e supera total de janeiro a outubro  Vitória News",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0s5c1hJaXNmMnpqWUJjNlc3ck40WEhxdlBvM0RoX29wSm8yWTNtVlBmNmZRUFBzV2xZN3JwNmFtaXZJcHhZcDhBclhxR0VjR04yUnI1a3lXbG5oMEpIMGVLMWpPcGxwSkVqTnpPeVozUVFzWXBKNmtIbkNBeEk3SkZzXzRzUHBzSE9tYmFuR0N2WUk0Tm80cDc3akRjVWd1RHJYNHZtcVZfSEF1?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-12-02-sp-e-rj-lideram-registros-de-mpox-em-nov",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "SP e RJ lideram registros de mpox em novembro, que superam casos dos meses anteriores - Brasil 61",
+    "tipo": "nota_tecnica",
+    "resumo": "SP e RJ lideram registros de mpox em novembro, que superam casos dos meses anteriores  Brasil 61",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGFoeW9yRmV2dGVnbktFMmZPcXB6QUJkVG11dVBHblpnOEZmUFZzbllERTRzZElEUVR4a0RSaHE0eXlrbEFpaVRZT1RSUm5HbDc5VEh3bFZ5WnRnWEYzZ253QnkwZ1hFaUthZXl5MGZ0T3drUlRvTWVKemZRRzZIVmhublJXSkVqMmdlcWQ2SFB3N0Q1djlOTUJySDNBaVoxWkRrRkVtQV9tbDdpbzdJbi1aZVEteDNBTk0w0gHAAUFVX3lxTE02Smo3Tmx5TGZxNkEzNzJRQkhQOFFtVWozcGx6WWRTSExYM0RDSnlCaFRTYnVhZDZiNmlMN3ZhbzF6UGNoWmw5LWFiZVJEY1I2MDhDTGpFZTJ6U29NYUh6bGlVclZVTm8yUEpJSlNQWUN4cVcxTEhwNjh6dmNoS28wX2UtRldVVVNjOEpBN0wwNWk0TnMzQ1V4T1lLWEtxcG9kaEkwQzFhb2tXQjV2cl9xdTdVM3pWY0tzMml1MjVWTA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rn-2026-12-01-mpox-brasil-tem-901-casos-em-novembro-al",
     "dataPublicacao": "2026-12-01",
     "orgaoEmissor": "SES-RN",
@@ -734,6 +756,17 @@
     "tipo": "disponibilidade_vacina",
     "resumo": "O estado e município de São Paulo receberam novo lote federal com 1.000 doses da vacina MVA-BN. A distribuição contempla a rede de Serviços de Atenção Especializada (SAEs Campos Elíseos, Lapa, Santana, Butantã, Santo Amaro, Ipiranga, Cidade Líder II) e CRIEs para usuários de PrEP em acompanhamento e PVHA elegíveis.",
     "linkOficial": "https://www.saude.sp.gov.br",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-11-18-vacina-contra-mpox-rio-recebe-novas-dose",
+    "dataPublicacao": "2026-11-18",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Vacina contra mpox: Rio recebe novas doses após estoque zerar - G1",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Vacina contra mpox: Rio recebe novas doses após estoque zerar  G1",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOamNLUm5QcFFwb2dSdnlwUXQxWlhTdVNESlRqbGZQeDllMzNxM2k5alA2dWZodFlHTlEtbXJ1X1VIU29iNUdzZGtTazFVRjlueUJaX3ZZVmQxSHgxZjJuUDV3aFJOX3JVcF9kQmJwNWlIWjR0azY0R2NpWk11cGFtR2FSRTdtWXM5eDBlQU1DSXpYMnRYai03WmdESGdyQ3U3eU96ZS04V2dYTi14OWhpZm1hMmFkRWxpTmVBOVZyM0xsT2V2XzBqaHNVMlY2V2Vsc1NvWldqWUlKTW43SWgtclBfcGN4MlZwUnlhSEZJYkEyZ2ZK?oc=5",
     "categoria": "Imunização"
   },
   {
