@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-mpox-dez-2026",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Campo Grande News",
+    "ufRelacionada": "MS",
+    "titulo": "Casos de mpox sobem para 15 em Mato Grosso do Sul com concentração em Campo Grande",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde atualiza números e confirma 15 casos de mpox no estado, com maior concentração na capital Campo Grande.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEdlaklTV0pxWW16cTc0N19GOGRIcDY1bnRqUjBmUnpMVXA1Xzh0ckUtNm55T2JYNk1ZdWFNc3ZyQjBVWkpVZnp1VlNCTTFiUnhNc2V6dUhRWHpaV3MtSmlMV3dpZ0p5UjI1aXBPaGZwa0VEQ2owZE85WGpXbzA3ZnNHcGNFQU9mU2ktSUJJcUdmNFQtVzM1WE1BWFlXRXlYb2hlNW9KMXF6aG9Xc0NvazRtenNVVnlCTVE?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-brasil-novembro-2026",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Vitória News",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra 901 casos de mpox em novembro e supera total de janeiro a outubro",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados epidemiológicos apontam uma forte disparada nos registros de mpox em novembro em todo o território nacional, superando o somatório dos dez meses anteriores do ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0s5c1hJaXNmMnpqWUJjNlc3ck40WEhxdlBvM0RoX29wSm8yWTNtVlBmNmZRUFBzV2xZN3JwNmFtaXZJcHhZcDhBclhxR0VjR04yUnI1a3lXbG5oMEpIMGVLMWpPcGxwSkVqTnpPeVozUVFzWXBKNmtIbkNBeEk3SkZzXzRzUHBzSE9tYmFuR0N2WUk0Tm80cDc3akRjVWd1RHJYNHZtcVZfSEF1?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-nacional-2026-12-02-sa-de-refor-a-import-ncia-de-cuidados-pr",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "Ministério da Saúde",
@@ -87,6 +109,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "SP e RJ lideram registros de mpox em novembro, que superam casos dos meses anteriores  Brasil 61",
     "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGFoeW9yRmV2dGVnbktFMmZPcXB6QUJkVG11dVBHblpnOEZmUFZzbllERTRzZElEUVR4a0RSaHE0eXlrbEFpaVRZT1RSUm5HbDc5VEh3bFZ5WnRnWEYzZ253QnkwZ1hFaUthZXl5MGZ0T3drUlRvTWVKemZRRzZIVmhublJXSkVqMmdlcWQ2SFB3N0Q1djlOTUJySDNBaVoxWkRrRkVtQV9tbDdpbzdJbi1aZVEteDNBTk0w0gHAAUFVX3lxTE02Smo3Tmx5TGZxNkEzNzJRQkhQOFFtVWozcGx6WWRTSExYM0RDSnlCaFRTYnVhZDZiNmlMN3ZhbzF6UGNoWmw5LWFiZVJEY1I2MDhDTGpFZTJ6U29NYUh6bGlVclZVTm8yUEpJSlNQWUN4cVcxTEhwNjh6dmNoS28wX2UtRldVVVNjOEpBN0wwNWk0TnMzQ1V4T1lLWEtxcG9kaEkwQzFhb2tXQjV2cl9xdTdVM3pWY0tzMml1MjVWTA?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-prep-vacinacao-2026",
+    "dataPublicacao": "2026-12-01",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "SP",
+    "titulo": "Quase 60 mil pessoas usam PrEP em SP; grupo é prioritário para vacinação contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Estado de São Paulo destaca que usuários de PrEP configuram o público prioritário para a imunização contra a mpox diante da chegada de novas remessas de vacinas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-rn-2026-12-01-mpox-brasil-tem-901-casos-em-novembro-al",
@@ -320,6 +353,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-piaui-casos-vacinacao-2026",
+    "dataPublicacao": "2026-11-28",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí registra 8 casos suspeitos e 4 confirmados de mpox com 832 doses aplicadas",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Boletim do Piauí confirma 4 casos da doença e relata aplicação de 832 doses de vacinas nos grupos elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ce-2026-11-28-mpox-saiba-como-ocorre-a-transmiss-o-e-q",
     "dataPublicacao": "2026-11-28",
     "orgaoEmissor": "SES-CE",
@@ -350,6 +394,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas  G1",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-df-recebe-doses-2026",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "Metrópoles",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal recebe 250 doses de vacina contra mpox e atinge 78 casos",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Secretaria de Saúde do DF recebe novo lote com 250 doses para imunização enquanto o total de casos confirmados chega a 78.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
     "categoria": "Imunização"
   },
   {

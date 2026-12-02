@@ -19,8 +19,8 @@ export interface SyncMetadata {
 }
 
 export const syncMetadata: SyncMetadata = {
-  ultimaAtualizacaoDados: "2026-12-02T17:22:45.241884-03:00",
-  ultimaAtualizacaoFormatada: "02/12/2026 às 17:22 BRT (SE 48/2026)",
+  ultimaAtualizacaoDados: "2026-12-02T17:33:15.870188-03:00",
+  ultimaAtualizacaoFormatada: "02/12/2026 às 17:33 BRT (SE 48/2026)",
   semanaEpidemiologica: "SE 48/2026",
   proximaAtualizacaoPrevista: "02/12 às 18:30 BRT (Ciclo :30) • 08/12 às 03:30 BRT (SE 49/2026)",
   proximaSemanaPrevista: "SE 49/2026",
