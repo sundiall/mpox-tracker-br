@@ -43,7 +43,7 @@ export const vaccinationSites: VaccinationSite[] = [
     statusEstoque: 'esgotado',
     dataAtualizacaoStatus: '2026-11-23',
     notaStatus: 'Estoque de vacinas contra mpox esgotado na unidade. Atendimento de vacinação suspenso até novo repasse federal.',
-    fonteStatus: 'https://www.ini.fiocruz.br/ini-fiocruz-e-a-unidade-de-referencia-para-atendimento-de-casos-de-mpox-com-atendimento-24h-todos-os-dias/',
+    fonteStatus: 'https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/',
     previsaoFutura: 'Aguardando liberação e envio de novo lote de imunizantes pelo Ministério da Saúde.'
   },
   {

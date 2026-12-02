@@ -32,17 +32,13 @@ def main():
 
     state_path = os.path.join(os.path.dirname(__file__), "..", "public", "data", "monitor_state.json")
     if not os.path.exists(state_path):
-        print("⚠️ monitor_state.json não encontrado. Permitindo execução por padrão.")
-        set_github_output(True, "Estado inicial não configurado")
-        return
+        raise FileNotFoundError(f"❌ [Gatekeeper] Arquivo obrigatório não encontrado: {state_path}")
 
     try:
         with open(state_path, "r", encoding="utf-8") as f:
             state = json.load(f)
     except Exception as e:
-        print(f"⚠️ Erro ao ler monitor_state.json: {e}")
-        set_github_output(True, "Fallback em caso de erro")
-        return
+        raise RuntimeError(f"❌ [Gatekeeper] Erro ao ler monitor_state.json: {e}") from e
 
     modo = state.get("modo", "CAMPANHA_ATIVA")
     print(f"🔍 [Gatekeeper] Modo de vigilância ativo: {modo}")
@@ -82,7 +78,7 @@ def main():
             set_github_output(False, "Ciclo intermediário em modo calma")
 
     else:
-        set_github_output(True, "Modo desconhecido")
+        raise ValueError(f"❌ [Gatekeeper] Modo de vigilância desconhecido em monitor_state.json: {modo}")
 
 def set_github_output(should_run: bool, reason: str):
     gh_output = os.environ.get("GITHUB_OUTPUT")

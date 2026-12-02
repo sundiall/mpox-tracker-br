@@ -184,6 +184,7 @@ DIRETRIZES AGÉNTICAS DE AVALIAÇÃO:
    b) O centro / polo de vacinação específico (ou a rede municipal claramente nomeada, ex: "todos os postos do Rio", "Super Centro de Botafogo", "CRIE Fiocruz").
    c) A situação explícita do estoque: se as doses estão DISPONÍVEIS / reabastecidas OU se as doses estão ESGOTADAS / acabaram / foram suspensas por falta de vacina.
    -> REGRA DE DESCARTE ESTRITO: Se a notícia NÃO contiver todas essas três informações explícitas para permitir uma interpretação segura, DESCARTE A NOTÍCIA COMPLETAMENTE para fins de alteração de estoque (não gere alteração inventada ou presumida).
+   -> ATENÇÃO CRÍTICA: Notícias sobre atendimento clínico/hospitalar de pacientes ou casos de mpox (ex: "unidade de referência para atendimento de casos de mpox", "atendimento 24h", boletins epidemiológicos de casos, estudos científicos) que NÃO mencionem explicitamente recebimento, reabastecimento ou esgotamento de VACINAS NUNCA devem alterar 'alteracoesEstoque'.
 
 2. ORDEM CRONOLÓGICA E PREVALÊNCIA TEMPORAL:
    - As notícias estão ordenadas da MAIS RECENTE para a mais antiga.
@@ -266,205 +267,22 @@ Responda APENAS com o JSON puro, sem blocos markdown ou texto explicativo.
         )
         with urllib.request.urlopen(req, timeout=30) as resp:
             res_json = json.loads(resp.read().decode("utf-8"))
-            candidate = res_json.get("candidates", [{}])[0]
-            text = candidate.get("content", {}).get("parts", [{}])[0].get("text", "{}")
+            candidates = res_json.get("candidates")
+            if not candidates:
+                raise RuntimeError(f"Resposta da Gemini API sem candidatos válidos: {res_json}")
+            text = candidates[0].get("content", {}).get("parts", [{}])[0].get("text", "")
+            if not text.strip():
+                raise RuntimeError("Resposta da Gemini API retornou texto vazio.")
             structured_data = json.loads(text)
             print("✅ [Agente] Análise de impacto gerada com sucesso pela Gemini API.")
             return structured_data
     except Exception as e:
-        print(f"⚠️ Erro ao chamar Gemini API: {e}. Prosseguindo com fallback heurístico.")
-        return fallback_heuristic_analysis(items)
+        raise RuntimeError(f"❌ [Agente] Falha crítica ao chamar analyze_with_gemini: {e}") from e
 
-def fallback_heuristic_analysis(items):
-    """
-    Análise de contingência agéntica quando a Gemini API não responder.
-    Exige obrigatoriamente as 3 informações para qualquer alteração:
-    1) Menção explícita a mpox/varíola dos macacos;
-    2) Menção explícita ao centro ou rede municipal;
-    3) Menção explícita à disponibilidade ou esgotamento.
-    Caso falte qualquer uma das 3, a notícia é descartada.
-    """
-    print("⚙️ [Agente] Executando correspondência dinâmica entre catálogo oficial e notícias...")
-    alteracoes = []
-    alertas = []
 
-    # Ordenar rigorosamente da notícia mais recente para a mais antiga
-    def get_item_datetime(it):
-        raw = it.get("data", "")
-        if not raw:
-            return datetime.min
-        try:
-            from email.utils import parsedate_to_datetime
-            return parsedate_to_datetime(raw)
-        except Exception:
-            return datetime.min
 
-    sorted_items = sorted(items, key=get_item_datetime, reverse=True)
 
-    sites_json_path = os.path.join(os.path.dirname(__file__), "..", "public", "data", "vaccination_sites.json")
-    known_sites = []
-    if os.path.exists(sites_json_path):
-        try:
-            with open(sites_json_path, "r", encoding="utf-8") as f:
-                known_sites = json.load(f)
-        except Exception:
-            pass
 
-    for it in sorted_items:
-        texto = f"{it.get('titulo', '')} {it.get('resumo', '')}".lower()
-
-        # Requisito 1: Deve mencionar explicitamente MPOX
-        has_mpox = any(w in texto for w in ["mpox", "varíola", "variola", "mva-bn", "jynneos", "monkeypox"])
-        if not has_mpox:
-            continue
-
-        # Verificação A: Situação de estoque para alteração nos postos (Requisito 3)
-        is_reabastecimento = any(p in texto for p in [
-            "reabastece", "reabastecimento", "novas doses", "novo lote", "mais mil",
-            "retoma", "retomou", "amplia vacinação", "recebe mil", "chegada de doses", "reforço de doses",
-            "começa a vacinar", "inicia vacinação", "segue disponível", "recebe doses", "recebe 250", "recebeu"
-        ])
-        is_esgotamento = any(p in texto for p in [
-            "esgotou", "esgotado", "acabou", "terminou", "sem doses", "falta de doses", "paralisa", "postos param", "aplicação suspensa", "suspende vacinação"
-        ])
-
-        # Se houver menção explícita a estoque, avalia centros monitorados (Requisito 2)
-        if is_reabastecimento or is_esgotamento:
-            is_esgotamento_cidade_rio = is_esgotamento and ("rio" in texto or "carioca" in texto or "sms-rio" in texto) and any(w in texto for w in ["acaba", "esgotou", "postos param", "paralisa", "sem doses", "após 8 mil"])
-
-            for site in known_sites:
-                s_name = site.get("nomeUnidade", "").lower()
-                s_id = site.get("id")
-                s_uf = site.get("uf", "")
-
-                generic_words = {
-                    "centro", "saúde", "saude", "hospital", "unidade", "especial", "especiais", "referência", "referencia",
-                    "serviço", "servico", "vacinação", "vacinacao", "sala", "posto", "atendimento", "ambulatorio",
-                    "policlinica", "instituto", "super", "zona", "norte", "oeste", "leste", "sul",
-                    "região", "regiao", "shopping", "geral", "municipal", "estadual", "federal", "público", "publico",
-                    "para", "com", "sem", "por", "dos", "das", "pelas", "pelos", "sobre", "entre", "imunobiológicos", "imunobiologicos",
-                    "nova", "novas", "novo", "novos", "campo", "grande", "paulo"
-                }
-                name_tokens = [w for w in re.split(r'[\s\(\)/—\-,]+', s_name) if len(w) > 3 and w not in generic_words]
-
-                matched = len(name_tokens) > 0 and any(tok in texto for tok in name_tokens)
-                if is_esgotamento_cidade_rio and s_uf == "RJ":
-                    matched = True
-
-                # Se atende a todos os 3 requisitos, gera a alteração estruturada
-                if matched:
-                    if is_esgotamento:
-                        alteracoes.append({
-                            "siteId": s_id,
-                            "unidade": site.get("nomeUnidade"),
-                            "uf": s_uf,
-                            "statusEstoque": "esgotado",
-                            "motivo": f"Esgotamento ou suspensão explícita de doses noticiada em comunicado oficial.",
-                            "previsaoFutura": "Aguardando envio e redistribuição de novos lotes pelo Ministério da Saúde.",
-                            "fonte": it.get("link")
-                        })
-                    elif is_reabastecimento:
-                        alteracoes.append({
-                            "siteId": s_id,
-                            "unidade": site.get("nomeUnidade"),
-                            "uf": s_uf,
-                            "statusEstoque": "disponivel",
-                            "motivo": f"Vacinação ativa/reabastecida segundo comunicado oficial.",
-                            "previsaoFutura": "Doses ativas para os grupos prioritários elegíveis.",
-                            "fonte": it.get("link")
-                        })
-
-        # Verificação B: Alertas Oficiais & Notícias Relevantes de Mpox (Vigilância, Imunização, Casos)
-        if has_mpox:
-            item_date = get_item_datetime(it)
-            date_str = item_date.strftime("%Y-%m-%d") if item_date != datetime.min else datetime.now().strftime("%Y-%m-%d")
-            
-            # Detectar UF relacionada
-            uf = "Nacional"
-            if any(w in texto for w in ["rio de janeiro", "rio", "carioca", "sms-rio", "ses-rj"]):
-                uf = "RJ"
-            elif any(w in texto for w in ["são paulo", "sp", "ses-sp", "capital paulista"]):
-                uf = "SP"
-            elif any(w in texto for w in ["belo horizonte", "minas gerais", "mg", "sul de mg"]):
-                uf = "MG"
-            elif any(w in texto for w in ["distrito federal", "brasília", "brasilia", "df"]):
-                uf = "DF"
-            elif any(w in texto for w in ["ceará", "ceara", "fortaleza"]):
-                uf = "CE"
-            elif any(w in texto for w in ["rio grande do norte", "rn", "natal"]):
-                uf = "RN"
-            elif any(w in texto for w in ["piauí", "piaui", "teresina"]):
-                uf = "PI"
-            elif any(w in texto for w in ["maranhão", "maranhao", "são luís"]):
-                uf = "MA"
-            elif any(w in texto for w in ["santa catarina", "sc", "florianópolis"]):
-                uf = "SC"
-
-            # Identificar órgão emissor ou veículo
-            orgao = "Ministério da Saúde"
-            if uf == "RJ":
-                orgao = "SMS-Rio" if any(w in texto for w in ["município", "capital", "super centro"]) else "SES-RJ"
-            elif uf == "SP":
-                orgao = "SES-SP"
-            elif uf == "MG":
-                orgao = "SES-MG"
-            elif uf == "DF":
-                orgao = "SES-DF"
-            elif uf == "RN":
-                orgao = "SES-RN"
-            elif uf == "PI":
-                orgao = "SES-PI"
-            elif uf == "CE":
-                orgao = "Prefeitura de Fortaleza" if "fortaleza" in texto else "SES-CE"
-            elif uf == "MA":
-                orgao = "SES-MA"
-            elif "fiocruz" in texto:
-                orgao = "Fiocruz"
-            elif "anvisa" in texto:
-                orgao = "Anvisa"
-            elif "ebc" in texto or "agência brasil" in texto or "agencia brasil" in texto:
-                orgao = "Agência Brasil"
-            elif "usp" in texto:
-                orgao = "Jornal da USP"
-            elif "cnn" in texto:
-                orgao = "CNN Brasil"
-            elif "g1" in texto:
-                orgao = "G1 Saúde"
-            elif "metrópoles" in texto or "metropoles" in texto:
-                orgao = "Metrópoles"
-            elif "bbc" in texto:
-                orgao = "BBC News Brasil"
-
-            is_vaccine_topic = any(w in texto for w in ["vacina", "vacinação", "vacinacao", "imunização", "imunizacao", "doses", "prep", "lote", "crie"])
-            is_urgent = is_esgotamento or any(w in texto for w in ["dispara", "surto", "dobro", "grave", "alerta", "suspende"])
-            is_scientific = any(w in texto for w in ["variante", "cepa", "clado", "clade", "estudo", "ensaio", "genômica"])
-
-            tipo = "alerta_urgente" if is_urgent else ("disponibilidade_vacina" if is_vaccine_topic and is_reabastecimento else ("avanco_cientifico" if is_scientific else "nota_tecnica"))
-            cat = "Imunização" if is_vaccine_topic else ("Pesquisa e Ensaios" if is_scientific else "Vigilância")
-            
-            # Gerar slug id único
-            clean_slug = re.sub(r'[^a-z0-9]+', '-', it.get("titulo", "").lower().strip())[:40].strip('-')
-            slug_id = f"alert-{uf.lower()}-{date_str}-{clean_slug}"
-
-            alertas.append({
-                "id": slug_id,
-                "dataPublicacao": date_str,
-                "orgaoEmissor": orgao,
-                "ufRelacionada": uf,
-                "titulo": it.get("titulo"),
-                "tipo": tipo,
-                "resumo": it.get("resumo"),
-                "linkOficial": it.get("link"),
-                "categoria": cat
-            })
-
-    urgentes = [a for a in alertas if a.get("tipo") == "alerta_urgente"]
-    return {
-        "alteracoesEstoque": alteracoes,
-        "novosMarcos": [],
-        "alertasNoticias": alertas[:35],
-        "alertasUrgentes": urgentes[:10]
-    }
 
 def update_sites_and_alerts_from_report(analise, output_dir):
     """
@@ -487,14 +305,21 @@ def update_sites_and_alerts_from_report(analise, output_dir):
         today_str = datetime.now().strftime("%Y-%m-%d")
         processed_site_ids = set()
 
+        valid_statuses = {"disponivel", "esgotado", "em_abastecimento", "previsto"}
+        vaccine_evidence_terms = ("vacina", "dose", "lote", "imuniza", "estoque", "esgot", "reabastec", "mva-bn", "jynneos")
+
         for alt in alteracoes:
             alt_id = alt.get("siteId", "").strip().lower()
             alt_uf = alt.get("uf", "").upper()
             alt_unit = alt.get("unidade", "").lower()
             new_status = alt.get("statusEstoque")
-            motivo = alt.get("motivo")
+            motivo = (alt.get("motivo") or "").strip()
             previsao = alt.get("previsaoFutura")
             fonte = alt.get("fonte")
+
+            if new_status not in valid_statuses or not any(term in motivo.lower() for term in vaccine_evidence_terms):
+                print(f"ℹ️ [Agente] Alteração descartada para '{alt_id or alt_unit}' por falta de menção explícita a estoque/vacinas no motivo.")
+                continue
 
             for s in sites:
                 s_id = s.get("id", "").strip().lower()
@@ -546,7 +371,7 @@ def update_sites_and_alerts_from_report(analise, output_dir):
                 json.dump(sites, f, ensure_ascii=False, indent=2)
             print("✅ [Agente] vaccination_sites.json atualizado com novas previsões e status por ID.")
     except Exception as e:
-        print(f"⚠️ Erro ao conciliar alterações de postos: {e}")
+        raise RuntimeError(f"❌ [Agente] Erro ao conciliar alterações de postos: {e}") from e
 
 def update_alerts_from_report(analise, output_dir):
     """
@@ -654,11 +479,10 @@ def main():
     items = fetch_feed_items()
     gemini_key = os.environ.get("GEMINI_API_KEY", "").strip()
 
-    if gemini_key:
-        analise = analyze_with_gemini(items, gemini_key)
-    else:
-        print("ℹ️ [Agente] GEMINI_API_KEY não configurada no ambiente. Usando heurísticas de detecção de estoque.")
-        analise = fallback_heuristic_analysis(items)
+    if not gemini_key:
+        raise RuntimeError("❌ [Agente] GEMINI_API_KEY não configurada no ambiente. Abortando execução sem fallback.")
+
+    analise = analyze_with_gemini(items, gemini_key)
 
     output_dir = os.path.join(os.path.dirname(__file__), "..", "public", "data")
     os.makedirs(output_dir, exist_ok=True)

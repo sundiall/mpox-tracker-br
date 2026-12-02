@@ -513,75 +513,35 @@ def update_epidemiology_files(pbi_data):
     uf_totals = pbi_data.get("uf_totals", {})
     uf_2026 = pbi_data.get("uf_2026", {})
 
-    total_confirmados = sum(uf_totals.values()) if uf_totals else 16477
-    total_2026 = sum(uf_2026.values()) if uf_2026 else 1633
+    if not uf_totals or not uf_2026:
+        raise RuntimeError("❌ [Update Data] Dados de PowerBI por UF ausentes ou inválidos. Abortando sem fallback numérico.")
 
-    # Ler array de estados existente usando regex ou fallback base
-    BRAZIL_UFS_BASE = [
-        {"uf": "SP", "nome": "São Paulo", "regiao": "Sudeste", "obitos": 7, "dosesDistribuidas": 18500, "dosesAplicadas": 16200, "coberturaPopulacaoAlvo": 87.5},
-        {"uf": "RJ", "nome": "Rio de Janeiro", "regiao": "Sudeste", "obitos": 7, "dosesDistribuidas": 11200, "dosesAplicadas": 9800, "coberturaPopulacaoAlvo": 87.5},
-        {"uf": "MG", "nome": "Minas Gerais", "regiao": "Sudeste", "obitos": 2, "dosesDistribuidas": 4200, "dosesAplicadas": 3500, "coberturaPopulacaoAlvo": 83.3},
-        {"uf": "GO", "nome": "Goiás", "regiao": "Centro-Oeste", "obitos": 1, "dosesDistribuidas": 2400, "dosesAplicadas": 1980, "coberturaPopulacaoAlvo": 82.5},
-        {"uf": "CE", "nome": "Ceará", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 1600, "dosesAplicadas": 1320, "coberturaPopulacaoAlvo": 82.5},
-        {"uf": "SC", "nome": "Santa Catarina", "regiao": "Sul", "obitos": 0, "dosesDistribuidas": 1950, "dosesAplicadas": 1640, "coberturaPopulacaoAlvo": 84.1},
-        {"uf": "PR", "nome": "Paraná", "regiao": "Sul", "obitos": 0, "dosesDistribuidas": 2200, "dosesAplicadas": 1850, "coberturaPopulacaoAlvo": 84.1},
-        {"uf": "AM", "nome": "Amazonas", "regiao": "Norte", "obitos": 0, "dosesDistribuidas": 1100, "dosesAplicadas": 890, "coberturaPopulacaoAlvo": 80.9},
-        {"uf": "DF", "nome": "Distrito Federal", "regiao": "Centro-Oeste", "obitos": 1, "dosesDistribuidas": 2100, "dosesAplicadas": 1780, "coberturaPopulacaoAlvo": 84.8},
-        {"uf": "RS", "nome": "Rio Grande do Sul", "regiao": "Sul", "obitos": 1, "dosesDistribuidas": 1800, "dosesAplicadas": 1520, "coberturaPopulacaoAlvo": 84.4},
-        {"uf": "BA", "nome": "Bahia", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 1400, "dosesAplicadas": 1150, "coberturaPopulacaoAlvo": 82.1},
-        {"uf": "PA", "nome": "Pará", "regiao": "Norte", "obitos": 0, "dosesDistribuidas": 950, "dosesAplicadas": 780, "coberturaPopulacaoAlvo": 82.1},
-        {"uf": "PE", "nome": "Pernambuco", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 1300, "dosesAplicadas": 1050, "coberturaPopulacaoAlvo": 80.8},
-        {"uf": "ES", "nome": "Espírito Santo", "regiao": "Sudeste", "obitos": 0, "dosesDistribuidas": 850, "dosesAplicadas": 710, "coberturaPopulacaoAlvo": 83.5},
-        {"uf": "MT", "nome": "Mato Grosso", "regiao": "Centro-Oeste", "obitos": 0, "dosesDistribuidas": 650, "dosesAplicadas": 520, "coberturaPopulacaoAlvo": 80.0},
-        {"uf": "MS", "nome": "Mato Grosso do Sul", "regiao": "Centro-Oeste", "obitos": 0, "dosesDistribuidas": 600, "dosesAplicadas": 490, "coberturaPopulacaoAlvo": 81.7},
-        {"uf": "RN", "nome": "Rio Grande do Norte", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 550, "dosesAplicadas": 440, "coberturaPopulacaoAlvo": 80.0},
-        {"uf": "PB", "nome": "Paraíba", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 500, "dosesAplicadas": 390, "coberturaPopulacaoAlvo": 78.0},
-        {"uf": "PI", "nome": "Piauí", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 450, "dosesAplicadas": 360, "coberturaPopulacaoAlvo": 80.0},
-        {"uf": "MA", "nome": "Maranhão", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 480, "dosesAplicadas": 370, "coberturaPopulacaoAlvo": 77.1},
-        {"uf": "SE", "nome": "Sergipe", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 400, "dosesAplicadas": 310, "coberturaPopulacaoAlvo": 77.5},
-        {"uf": "AL", "nome": "Alagoas", "regiao": "Nordeste", "obitos": 0, "dosesDistribuidas": 380, "dosesAplicadas": 290, "coberturaPopulacaoAlvo": 76.3},
-        {"uf": "RO", "nome": "Rondônia", "regiao": "Norte", "obitos": 0, "dosesDistribuidas": 320, "dosesAplicadas": 250, "coberturaPopulacaoAlvo": 78.1},
-        {"uf": "TO", "nome": "Tocantins", "regiao": "Norte", "obitos": 0, "dosesDistribuidas": 280, "dosesAplicadas": 210, "coberturaPopulacaoAlvo": 75.0},
-        {"uf": "AC", "nome": "Acre", "regiao": "Norte", "obitos": 0, "dosesDistribuidas": 220, "dosesAplicadas": 170, "coberturaPopulacaoAlvo": 77.3},
-        {"uf": "AP", "nome": "Amapá", "regiao": "Norte", "obitos": 0, "dosesDistribuidas": 200, "dosesAplicadas": 150, "coberturaPopulacaoAlvo": 75.0},
-        {"uf": "RR", "nome": "Roraima", "regiao": "Norte", "obitos": 0, "dosesDistribuidas": 180, "dosesAplicadas": 130, "coberturaPopulacaoAlvo": 72.2}
-    ]
+    total_confirmados = sum(uf_totals.values())
+    total_2026 = sum(uf_2026.values())
 
     pattern = re.compile(
         r"\{\s*uf:\s*'([^']+)',\s*nome:\s*'([^']+)',\s*regiao:\s*'([^']+)',\s*casosConfirmados:\s*(\d+),\s*casosProvaveis:\s*(\d+),\s*casosSuspeitos:\s*(\d+),\s*casosAno2026:\s*(\d+),\s*obitos:\s*(\d+),\s*taxaLetalidade:\s*([\d\.]+),\s*tendencia:\s*'([^']+)',\s*dosesDistribuidas:\s*(\d+),\s*dosesAplicadas:\s*(\d+),\s*coberturaPopulacaoAlvo:\s*([\d\.]+)\s*\}",
         re.MULTILINE
     )
-    raw_matches = pattern.findall(existing_ts)
+    if not raw_matches:
+        raise RuntimeError("❌ [Update Data] Não foi possível extrair os estados existentes de src/data/epidemiology.ts.")
     existing_states = []
-    if raw_matches:
-        for m in raw_matches:
-            existing_states.append({
-                "uf": m[0],
-                "nome": m[1],
-                "regiao": m[2],
-                "casosConfirmados": int(m[3]),
-                "casosProvaveis": int(m[4]),
-                "casosSuspeitos": int(m[5]),
-                "casosAno2026": int(m[6]),
-                "obitos": int(m[7]),
-                "taxaLetalidade": float(m[8]),
-                "tendencia": m[9],
-                "dosesDistribuidas": int(m[10]),
-                "dosesAplicadas": int(m[11]),
-                "coberturaPopulacaoAlvo": float(m[12])
-            })
-    else:
-        # Fallback para o template oficial completo das 27 UFs
-        for b in BRAZIL_UFS_BASE:
-            existing_states.append({
-                **b,
-                "casosConfirmados": 0,
-                "casosProvaveis": 0,
-                "casosSuspeitos": 0,
-                "casosAno2026": 0,
-                "taxaLetalidade": 0.0,
-                "tendencia": "estavel"
-            })
+    for m in raw_matches:
+        existing_states.append({
+            "uf": m[0],
+            "nome": m[1],
+            "regiao": m[2],
+            "casosConfirmados": int(m[3]),
+            "casosProvaveis": int(m[4]),
+            "casosSuspeitos": int(m[5]),
+            "casosAno2026": int(m[6]),
+            "obitos": int(m[7]),
+            "taxaLetalidade": float(m[8]),
+            "tendencia": m[9],
+            "dosesDistribuidas": int(m[10]),
+            "dosesAplicadas": int(m[11]),
+            "coberturaPopulacaoAlvo": float(m[12])
+        })
 
     updated_states = []
     for st in existing_states:
