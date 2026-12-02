@@ -519,29 +519,13 @@ def update_epidemiology_files(pbi_data):
     total_confirmados = sum(uf_totals.values())
     total_2026 = sum(uf_2026.values())
 
-    pattern = re.compile(
-        r"\{\s*uf:\s*'([^']+)',\s*nome:\s*'([^']+)',\s*regiao:\s*'([^']+)',\s*casosConfirmados:\s*(\d+),\s*casosProvaveis:\s*(\d+),\s*casosSuspeitos:\s*(\d+),\s*casosAno2026:\s*(\d+),\s*obitos:\s*(\d+),\s*taxaLetalidade:\s*([\d\.]+),\s*tendencia:\s*'([^']+)',\s*dosesDistribuidas:\s*(\d+),\s*dosesAplicadas:\s*(\d+),\s*coberturaPopulacaoAlvo:\s*([\d\.]+)\s*\}",
-        re.MULTILINE
-    )
-    if not raw_matches:
-        raise RuntimeError("❌ [Update Data] Não foi possível extrair os estados existentes de src/data/epidemiology.ts.")
-    existing_states = []
-    for m in raw_matches:
-        existing_states.append({
-            "uf": m[0],
-            "nome": m[1],
-            "regiao": m[2],
-            "casosConfirmados": int(m[3]),
-            "casosProvaveis": int(m[4]),
-            "casosSuspeitos": int(m[5]),
-            "casosAno2026": int(m[6]),
-            "obitos": int(m[7]),
-            "taxaLetalidade": float(m[8]),
-            "tendencia": m[9],
-            "dosesDistribuidas": int(m[10]),
-            "dosesAplicadas": int(m[11]),
-            "coberturaPopulacaoAlvo": float(m[12])
-        })
+    marker = "export const statesData: StateEpidemiology[] = "
+    if marker not in existing_ts:
+        raise RuntimeError("❌ [Update Data] Marcador 'statesData' não encontrado em src/data/epidemiology.ts.")
+    raw_states_json = existing_ts.split(marker, 1)[1].strip().rstrip(";")
+    existing_states = json.loads(raw_states_json)
+    if not isinstance(existing_states, list) or not existing_states:
+        raise RuntimeError("❌ [Update Data] Lista 'statesData' vazia ou inválida em src/data/epidemiology.ts.")
 
     updated_states = []
     for st in existing_states:
