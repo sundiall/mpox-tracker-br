@@ -1,6 +1,6 @@
 {
   "nationalSummary": {
-    "ultimaAtualizacao": "2026-12-02T18:31:39.448368-03:00",
+    "ultimaAtualizacao": "2026-12-02T18:33:18.935707-03:00",
     "totalConfirmados": 16958,
     "totalProvaveis": 458,
     "totalSuspeitos": 619,
@@ -13,8 +13,8 @@
       "faixaEtariaPredominante": "30 a 39 anos (Média: 33a, Mediana: 32a)",
       "idadeMedia": 33,
       "idadeMediana": 32,
-      "porcentagemHSH": 65.0,
-      "porcentagemMasculino": 93.0,
+      "porcentagemHSH": 65,
+      "porcentagemMasculino": 93,
       "porcentagemPessoasVivendoComHIV": 35.5,
       "faixa18a49Anos": 94.5
     }
@@ -92,7 +92,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 288,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "crescimento"
     },
     {
@@ -107,7 +107,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 32,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -122,7 +122,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 24,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -137,7 +137,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 3,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -182,7 +182,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 22,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -197,7 +197,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 11,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -212,7 +212,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 20,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -227,7 +227,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 6,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -237,12 +237,12 @@
       "obitos": 0,
       "dosesDistribuidas": 650,
       "dosesAplicadas": 520,
-      "coberturaPopulacaoAlvo": 80.0,
+      "coberturaPopulacaoAlvo": 80,
       "casosConfirmados": 152,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 2,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -257,7 +257,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 9,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -267,12 +267,12 @@
       "obitos": 0,
       "dosesDistribuidas": 550,
       "dosesAplicadas": 440,
-      "coberturaPopulacaoAlvo": 80.0,
+      "coberturaPopulacaoAlvo": 80,
       "casosConfirmados": 161,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 11,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -282,12 +282,12 @@
       "obitos": 0,
       "dosesDistribuidas": 500,
       "dosesAplicadas": 390,
-      "coberturaPopulacaoAlvo": 78.0,
+      "coberturaPopulacaoAlvo": 78,
       "casosConfirmados": 160,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 37,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -297,12 +297,12 @@
       "obitos": 0,
       "dosesDistribuidas": 450,
       "dosesAplicadas": 360,
-      "coberturaPopulacaoAlvo": 80.0,
+      "coberturaPopulacaoAlvo": 80,
       "casosConfirmados": 42,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 5,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -317,7 +317,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 41,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -332,7 +332,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 1,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -347,7 +347,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 0,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -362,7 +362,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 20,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "estavel"
     },
     {
@@ -372,12 +372,12 @@
       "obitos": 0,
       "dosesDistribuidas": 280,
       "dosesAplicadas": 210,
-      "coberturaPopulacaoAlvo": 75.0,
+      "coberturaPopulacaoAlvo": 75,
       "casosConfirmados": 20,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 0,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -392,7 +392,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 0,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -402,12 +402,12 @@
       "obitos": 0,
       "dosesDistribuidas": 200,
       "dosesAplicadas": 150,
-      "coberturaPopulacaoAlvo": 75.0,
+      "coberturaPopulacaoAlvo": 75,
       "casosConfirmados": 4,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 0,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     },
     {
@@ -422,7 +422,7 @@
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
       "casosAno2026": 2,
-      "taxaLetalidade": 0.0,
+      "taxaLetalidade": 0,
       "tendencia": "queda"
     }
   ]

@@ -1,5 +1,16 @@
 [
   {
+    "id": "brasil-surto-novembro-2026",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos",
+    "tipo": "alerta_urgente",
+    "resumo": "O Brasil registrou 901 casos de mpox apenas no mês de novembro, superando a soma de todos os casos reportados entre janeiro e outubro de 2026. São Paulo e Rio de Janeiro lideram as ocorrências.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnd2VDVqenFmWU04TWVhbHVrSGk0MXIwNGZjXzdkdXVkaEUyMDdvR01UOUNKb2pzaElpcTlwZUFDNjhaUVNBUlVvRnhxcmx3cmNMM09jQ0ZJeVZrZGRqNmE1cGJfbGNRam95eE9TZm1leDJKVXkyajE2UVBqN0pEREp3bjgtM0ltR1ZRS01QQ2w5bnJmbXJ6YUxrU092eEtPd1NhYnVFUUtVejJwcGZv?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-alta-casos-novembro-2026-12-02",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "Vitória News",
@@ -460,6 +471,17 @@
     "resumo": "Casos de mpox crescem quase 40% no Brasil, mas cenário segue distante do surto de 2022  Canal MyNews",
     "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlNDZFRaMlQwTVV3ZUdrTDdxRm80LTJCSEIydXhmQUh1QVdVT2xLeW5paEdtYjdVV191SmtBNFJqT0w0STNjdUU5RnN2VGNLSUJ2LTc5dkcxeWlqNDc0WlpVZ1duXzJxNktIaEd0VEZ3MFBKdUd6Z0VoS1BzVTRXR2JQNlRkdWxrVm9XTVpjeUNobmJoWUNDbVkyYXpjNzhZaEdPUXpHLXVhaFZXNDVUUXE1YkZnalhkN2c?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "piaui-casos-vacinas-mpox",
+    "dataPublicacao": "2026-11-28",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Secretaria de Saúde do Piauí monitora 8 casos suspeitos e 4 confirmados de mpox, enquanto avança com a aplicação de doses da vacina, registrando 832 aplicações no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-pi-casos-vacinas-2026-11-28",
