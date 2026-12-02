@@ -39,6 +39,7 @@ import {
 
 interface EpidemicCurveChartProps {
   timeSeries?: EpidemiologicalWeekData[];
+  ufWeeklyCases?: Record<string, Record<string, number>>;
   selectedUF: string | null;
   onSelectUF: (uf: string | null) => void;
   startWeek?: string;
@@ -128,6 +129,7 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
   customStartWeek,
   onSelectCustomStartWeek,
   timeSeries,
+  ufWeeklyCases,
   customEndWeek,
   onSelectCustomEndWeek
 }) => {
@@ -159,8 +161,8 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
 
   // Recalcula dinamicamente a curva contínua com base no estado e período selecionados
   const chartData = useMemo(() => {
-    return getEpidemicCurve(selectedUF, startWeek, endWeek, timeSeries);
-  }, [selectedUF, startWeek, endWeek, timeSeries]);
+    return getEpidemicCurve(selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases);
+  }, [selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases]);
 
   // Filtro temporal para o gráfico Oficial (semanas 1 a 52 por ano)
   const parsedStart = useMemo(() => parseWeekNumber(startWeek), [startWeek]);
@@ -193,8 +195,8 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
 
   // Recalcula dados semanais por ano (1 a 52) filtrados pelo período
   const weeklyByYearChartData = useMemo(() => {
-    return getWeeklyByYear(selectedUF, minWeekFilter, maxWeekFilter);
-  }, [selectedUF, minWeekFilter, maxWeekFilter]);
+    return getWeeklyByYear(selectedUF, minWeekFilter, maxWeekFilter, ufWeeklyCases);
+  }, [selectedUF, minWeekFilter, maxWeekFilter, ufWeeklyCases]);
 
   // Verificação de fechamento da semana atual para o semáforo
   const lastPoint = chartData.length > 0 ? chartData[chartData.length - 1] : null;
