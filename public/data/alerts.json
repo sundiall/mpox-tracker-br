@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-rn-2026-12-02-sms-de-feira-de-santana-confirma-caso-de",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "SMS de Feira de Santana confirma caso de Mpox em homem de 36 anos, monitora contatos e reforça orientações de prevenção - Jornal Grande Bahia",
+    "tipo": "nota_tecnica",
+    "resumo": "SMS de Feira de Santana confirma caso de Mpox em homem de 36 anos, monitora contatos e reforça orientações de prevenção  Jornal Grande Bahia",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaE54VFFaTzdMVWxNOFpsYzBpdUt2SjBOeUxjR1FkUWtWWTJWY3E4T19BU3NrZ25YcDFlRTBCNmhBRWVyRWgxMjUydHZyUUlJcXlQUnpyczNROS13TXNlRnlYR3BIbEZ5LVMzRzAzM3BnREpNS0pLT0pSTTZsWXpJYm5ZOE85UTdXWnZOcGFwcVEzWVVVUjJKVzVOUVF4T3h5cnRXSHF5N1BtNGNwY2IwVWJIc051SWtrR3ZFU1VVOS12WkszaFUxNEFJR0xVcTJPZjFBMVVldkJ6XzVGQVlMcjlHRnRURDV5dTdhQTZqYW04Zw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-nacional-2026-12-02-mato-grosso-do-sul-confirma-cinco-novos",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mato Grosso do Sul confirma cinco novos casos de mpox e chega a nove em 2026 - Capital News",
+    "tipo": "nota_tecnica",
+    "resumo": "Mato Grosso do Sul confirma cinco novos casos de mpox e chega a nove em 2026  Capital News",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQd1lBTTE0bjVDYW1RRGlZdUZwY3J3V2NWbzdPdl9jTkMwYkwybTNUeGNDc0RLbElQQkhUenBNWnVMVzYwWmNsQUFvdmlPS0luUjdjY2ZqZ3o4ODUzWGl4RkRjRHhwZlRhTHdaeHBWX3NVT1RGR0JhODVkZVA1TkMwV1c0UG5wMFQwN0QycXR1Rmh5djdhOWhuVzl6OHNXSUlaZW9GZS01dlh6aGw1R0d5MXZ1WEtSY1JfWU1CMFR6eEFjRXZOMVMzSl8zc2paX1pIeElMVE1XN0RvQQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-nacional-2026-12-02-brasil-registra-901-casos-de-mpox-em-nov",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "Ministério da Saúde",
@@ -902,6 +924,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-2026-11-16-casos-e-bitos-por-mpox-no-brasil-es",
+    "dataPublicacao": "2026-11-16",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Casos e óbitos por mpox no Brasil estão cerca de 90% abaixo dos registrados em 2022 — Ministério da Saúde - GOV.BR",
+    "tipo": "nota_tecnica",
+    "resumo": "Casos e óbitos por mpox no Brasil estão cerca de 90% abaixo dos registrados em 2022 — Ministério da Saúde  GOV.BR",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaEEtODZaSHZvbXo5b1RGazNHV2RSOFNMaGpSMWJfcWJhTHUxeXBSbXBwVnNmMVRMbWpmRlhUVnlxaVJMd1FJRUZSWkFsSDNuUkNib0xjbkJLYlIydGdXN2FSZXA0RkZwV0cyVzdLeHEtZTZGMlVrb3JTcFlsa3VjUy1CTDFXZTZxNGNqdFlPNndwbW9LUnBVSHppN0Rfc3ZyZXRDZjVWeEdyRF9kX1dYYmlwbUhSdk1KNC1PVjZIZFVaYWhHeG5vMGJxdzJtWlpYLWRzVGkwS292MVYxMEE?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rj-2026-11-16-casos-e-bitos-por-mpox-no-brasil-est-o-c",
     "dataPublicacao": "2026-11-16",
     "orgaoEmissor": "SES-RJ",
@@ -1075,6 +1108,17 @@
     "tipo": "nota_tecnica",
     "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-11-08-mpox-minist-rio-da-sa-de-garante-25",
+    "dataPublicacao": "2026-11-08",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Mpox: Ministério da Saúde garante 25 mil doses de vacina após negociação internacional - GOV.BR",
+    "tipo": "nota_tecnica",
+    "resumo": "Mpox: Ministério da Saúde garante 25 mil doses de vacina após negociação internacional  GOV.BR",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
     "categoria": "Imunização"
   },
   {
