@@ -704,6 +704,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-sp-inicio-vacinacao-2026-11-25",
+    "dataPublicacao": "2026-11-25",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo inicia distribuição e aplicação da vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Estado de São Paulo inicia o plano de vacinação contra mpox direcionado aos grupos prioritários estabelecidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZGlHRGtmTGdsY2t6cTF2YkFuenRTbHZwVXdJd2RNZWEyMExjUS1QX0hZY3ptTWlyWE5ld0pxVFJQQ1ZfVThuQU5HczlSMDdOSm9kUGpfZFV2NUtZRUlCYk9RNjlpdWJpcUw3ZnNMN1kyam5PTVRLRjA4M3lSbDRlTF9CMGhGN2ZzNVpucG9qejc2Z0kzODRUQ25qX1lGOGxxSjJhTw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rio-ampliacao-vacinacao-2026-11-25",
     "dataPublicacao": "2026-11-25",
     "orgaoEmissor": "Folha do Leste",
