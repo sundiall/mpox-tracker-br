@@ -1,0 +1,23 @@
+{
+  "updated_at_utc": "2026-12-03T15:39:07Z",
+  "uf_weekly_periods_collected": 1,
+  "min_periods_for_pooled_nowcast": 4,
+  "recommended_periods_for_hierarchical_nowcast": 8,
+  "periods_remaining_for_min_operational": 3,
+  "periods_remaining_for_full_hierarchical": 7,
+  "maturity_tier": "Fase 1: Semilla Transicional (Prior Dirichlet + Revisiones Nacionales)",
+  "ready_for_primary_timesfm_input": false,
+  "dirichlet_alpha_posterior": [
+    0.8,
+    26.133,
+    10.067,
+    5.2
+  ],
+  "estimated_cumulative_completeness_by_lag_week": {
+    "d=0": 0.019,
+    "d=1": 0.638,
+    "d=2": 0.876,
+    "d=3": 1.0
+  },
+  "national_cohort_transitions_used": 3
+}
