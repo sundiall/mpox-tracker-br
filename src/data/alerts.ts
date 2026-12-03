@@ -56,6 +56,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-mt-rondonopolis-2026-12-02",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MT",
+    "titulo": "Saúde reforça importância de cuidados preventivos após confirmação de 2° caso de mpox em Rondonópolis",
+    "tipo": "nota_tecnica",
+    "resumo": "Prefeitura de Rondonópolis reforça orientações de prevenção e busca ativa após a confirmação do segundo caso de mpox no município mato-grossense.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONlpCM1N4RGw3V2U0a0pIU0ZPY0IzeEZWQXNKeDBUSnd5d1k1dERZOWlGOEpiMWlFVm1pOHhLbGJHSF9mOG9aLXQ3a3kxOUNJMHh5ZXlpdWM3cTZBeWhkLWtFZ0NjaWJEckhwYlRYYmRaanB4MmZ6aXV6ZExFQk03NW9VeDB4bGRueHVGVzJLeWVwOFdwOWpEX25WQUlnN05MdFQwRmZaUEc0aDl4anJGX085N3BiNEREUE1YajAzMzR2b0U4VmtiYWVsdlRXVzQ4Rjh4bTZNWE8xTFlSWmxYdm5B?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "brasil-registra-2050-casos-mpox-2026",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "Ministério da Saúde",
@@ -339,6 +350,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox  CNN Brasil",
     "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-mg-montes-claros-2026-11-30",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "MG",
+    "titulo": "Montes Claros and Janaúba recebem doses da vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Os municípios mineiros de Montes Claros e Janaúba começaram a receber lotes de vacinas contra a mpox para imunização dos públicos elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNNEdNbHViVHc2WUJwUm90RDV0TzhjbEdKejhoLVJYa01ianRmSU1sbXQ1ZXdGZEV1WEpnR2ktdUlKalkzQ09PM1JPSGxpRXNZak0temNWcm8wakxEQTZhRlVTSlNvcTdEWGVjcmo5d19WZ0pZUWktV0FwUzVFaExHbjR3MDB2dlVkT3pGNFBtR0FqR1lxRjVlQS1qNGRob0RxVkNaSEFtUlZla0o1YXN3Z0RmSkt1S0lhRkVsQlMyTC1RTW5XUUNuYmxSaEZLXzI5ZmhDd3ZacWJrSjNZMktNTTd4VTJTS1RsZWdZaVAxNNIB_gFBVV95cUxOVEJ0ZnY1T0t1di1vN3NLN1VHZ0JYWGZpR294OVIta09KRFJQbm12NW81NGp1M0FiNXNPNW02VGIyeHM5Tk5RVk5MLXN2S2Y2MG9RNDJ6Mkp1VWViZS16SWVKcTZzYzhZVW9nV3RNWDBGWXZNOVNmTU9ycDZDZnlhSjlZSGNxSHJkZUlwVWIyYURUUWYteXRrRzBoWDQ2UnVOUklNak5ScGYxSjd1TjhvUWQza3U3YkIyTDVPb0xDWHpsVmhaeFA0UWxKNm5DUTFsRXJqV1oxVzN3TW4tVzUyNHc5X2Npd2FyejVfdE5DYkJQcTdVazgyRjdLYWxHZw?oc=5",
     "categoria": "Imunização"
   },
   {
