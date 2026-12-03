@@ -1,5 +1,49 @@
 [
   {
+    "id": "alert-brasil-casos-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra 2.050 casos de mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamento aponta que o Brasil já ultrapassou a marca de 2.050 casos confirmados de mpox no ano de 2026, acendendo o alerta das autoridades sanitárias.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTDZib3VfTmlZeWRLcnZ4eUJ5OG9HV0pQWlZmSXBjalI0MktNelJMRWhUSmJMbzdDbl9SenFCYjdUemVoVWZTY2pFWXBDdzQyRmdxWDY2d040M282elFsY1N5WVlldVFPNGdvTWtMZVAzSVUwLUdROENENjN4VWloUE5SNDhES0Y3LUdSak5zU24yOHl4dHl2YW1DQzA?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-cuiaba-casos-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "MT",
+    "titulo": "Mato Grosso confirma 2 novos casos de mpox em Cuiabá",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria municipal confirma dois novos casos de mpox em Cuiabá, elevando o monitoramento na região. Três pacientes já estão curados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeWtvemJzME5OQ3M3ZWlCcldGTjhuVU96eTNHWDRpSEJHd19sS2ZJcXBjcGlhbVMzbUhBNVQ3NVBIVmV6bDItc0x2YmxuTC02dmNWR1RFZWIxU0hYYzhONXVILWNlWGhuZWVLSnBNaTR0Wl9TMGJvTlM1TEVaTnlJb1RCWDQzSGVSeGY0a1JEcHFQR05oLUZGRGJnUExUck5kZ2Rra190SlY3eDN3SzVpNTRFNXFNVHA1UFFFQWxQWUttdS1PSk9BdHVvTV9uYWs0NVBaeWlNLUZrd9IB6AFBVV95cUxNcWNLa1FZM1R4bzJyRVF5RWlLMThUdFVidVFYUkxNS2hxdU9JOXd2c1Z6LVN4SmFDek9CaEU4d1hQTV82aVFWa0d0OS01YWZVd2FqaGJfbDJzTEJQem5nVnVqZ3RXLUZVM1poZ0JHRWRWRTBHSERWNVl1QVJZRXdZR0JkcHBySzgtLUJna0VmS2tRR0hIUXg5WUJwcUUwZjBqVkJGY3BHRHROWFBQclg5c3RsN0I2UnNfVVBucTIwY3lxQ0NzcnNUbVh6d0pxakxlX2ljNXVSREVvZWpCRXVaazB2Q2phRl9z?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-campo-grande-casos-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "MS",
+    "titulo": "Campo Grande confirma 12 casos de mpox e monitora suspeitos",
+    "tipo": "alerta_urgente",
+    "resumo": "A capital de Mato Grosso do Sul confirma 12 casos da doença, com outros 8 pacientes aguardando resultados de exames laboratoriais.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMG1ZMDNweUJHXy1hTW9RWU9SQlJ6TFJrNzJfUk5ZcjlMWDJfM3ItWm9SQU96ajRGV0ZmeVlXeVl2LXlGVVJhVk9OR1BlR3BDTDlBLTkybWV0Qmd0Qzhpak1qcEVndF9sckFockw3N0xWS3VScUhvMThObFJCUkdMR1pJamZ1QjZBaDlvU2hIbWFZMkUyUWhTekRfeEtjZGNDdGVPTHRLRnBQaHA5VjNGWXBORnc1dVJUVmpBQVdaazUyUUc1aFVmd1B0bUNQd9IB3AFBVV95cUxNZzNVbEwxMDd4TmdzaktCTk1zQUpqcVRxYTlIRDJwZV9PTDB6QjZwSnlYZnZYMTgzNTZqT1hubVNYOC1ZU3M1aFVpYUZyMUphMnJVVUp1enZPWnl2Q2FoNERnVUJVaHdpMGFvaFFNTmxyWU9iMkRqMnRyaGNKUFFPOHVMaENtV0wydDJlTUJhZm1qLURDSjByYXB1R2s4bFFlQlJnRGhaUDZGYVl5aHJ5QjdKMzBPMVM4eVpBdWlRYUhyQVp6Z3AyaklNc3lGeVhRRUhtTUFTajh3cHRs?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-df-2026-12-03-distrito-federal-registra-96-casos",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 96 casos de mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O Distrito Federal alcançou 96 casos confirmados de mpox em 2026, registrando um aumento expressivo de 35,2% em relação ao boletim epidemiológico anterior.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-jundiai-vigilancia-2026-12-03",
     "dataPublicacao": "2026-12-03",
     "orgaoEmissor": "Prefeitura de Jundiaí",
