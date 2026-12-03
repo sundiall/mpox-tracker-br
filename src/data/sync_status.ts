@@ -19,10 +19,10 @@ export interface SyncMetadata {
 }
 
 export const syncMetadata: SyncMetadata = {
-  ultimaAtualizacaoDados: "2026-12-03T09:47:36.433553-03:00",
-  ultimaAtualizacaoFormatada: "03/12/2026 às 09:47 BRT (SE 48/2026)",
+  ultimaAtualizacaoDados: "2026-12-03T12:32:44.265295-03:00",
+  ultimaAtualizacaoFormatada: "03/12/2026 às 12:32 BRT (SE 48/2026)",
   semanaEpidemiologica: "SE 48/2026",
-  proximaAtualizacaoPrevista: "03/12 às 10:30 BRT (Ciclo :30) • 08/12 às 03:30 BRT (SE 49/2026)",
+  proximaAtualizacaoPrevista: "03/12 às 13:30 BRT (Ciclo :30) • 08/12 às 03:30 BRT (SE 49/2026)",
   proximaSemanaPrevista: "SE 49/2026",
   periodicidadeOficial: "Horária adaptativa (minuto :30 de cada hora das 07h às 22h BRT) + Terças-feiras 03:30 BRT (SVSA/MS)",
   fontePrimaria: "DATASUS / Sinan / PowerBI Ministério da Saúde & Feeds Oficiais",

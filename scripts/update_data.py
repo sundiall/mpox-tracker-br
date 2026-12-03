@@ -381,47 +381,45 @@ def fetch_powerbi_data():
             "ApplicationContext": {"DatasetId": "1d744527-9e78-40da-8f36-00b834b82ab1", "Sources": [{"ReportId": "88811e30-9253-4cf3-8948-5cd953af4325"}]}
         }
 
-    # Coleta nacional de Prováveis por ano/semana
+    # Coleta nacional de Prováveis por ano/semana (lendo o ano real r[0] de cada linha DSR)
     try:
         prov_queries = [_build_weekly_query([[{"Literal": {"Value": "'Provável'"}}]], y) for y in years]
         prov_res = pbi_query({"version": "1.0.0", "queries": prov_queries, "cancelQueries": [], "modelId": 6220395})
-        for idx_y, y in enumerate(years):
-            ph = prov_res["results"][idx_y]["result"]["data"]["dsr"]["DS"][0]["PH"]
+        yearly_provaveis = {y: {w: 0 for w in range(1, 54)} for y in years}
+        for res_item in prov_res.get("results", []):
+            ph = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
             rows, _ = decode_dsr_matrix(ph, 3)
-            w_dict = {w: 0 for w in range(1, 54)}
             for r in rows:
-                w, cnt = r[1], r[2]
-                if isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)):
-                    w_dict[w] = int(cnt)
-            yearly_provaveis[y] = w_dict
+                yr, w, cnt = r[0], r[1], r[2]
+                if isinstance(yr, int) and yr in yearly_provaveis and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)):
+                    yearly_provaveis[yr][w] = int(cnt)
         print("  ✅ [PowerBI] Série semanal nacional de casos Prováveis decodificada.")
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha ao coletar Prováveis nacionais: {e}")
 
     def _fetch_one_uf(uf):
-        queries = (
-            [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}], [{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
-            + [_build_weekly_query([[{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
-        )
-        res = pbi_query({"version": "1.0.0", "queries": queries, "cancelQueries": [], "modelId": 6220395})
+        q_all = [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}], [{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
+        q_prov = [_build_weekly_query([[{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
+        res_all = pbi_query({"version": "1.0.0", "queries": q_all, "cancelQueries": [], "modelId": 6220395})
+        res_prov = pbi_query({"version": "1.0.0", "queries": q_prov, "cancelQueries": [], "modelId": 6220395})
         uf_map = {}
         uf_prov_map = {}
-        n_years = len(years)
-        for idx_y, y in enumerate(years):
-            ph = res["results"][idx_y]["result"]["data"]["dsr"]["DS"][0]["PH"]
+        for res_item in res_all.get("results", []):
+            ph = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
             rows, _ = decode_dsr_matrix(ph, 3)
             for r in rows:
-                w, cnt = r[1], r[2]
-                if isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
-                    uf_map[f"{y}-SE{w:02d}"] = int(cnt)
+                yr, w, cnt = r[0], r[1], r[2]
+                if isinstance(yr, int) and yr in years and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
+                    uf_map[f"{yr}-SE{w:02d}"] = int(cnt)
 
-            ph_p = res["results"][n_years + idx_y]["result"]["data"]["dsr"]["DS"][0]["PH"]
+        for res_item in res_prov.get("results", []):
+            ph_p = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
             rows_p, _ = decode_dsr_matrix(ph_p, 3)
             for r in rows_p:
-                w, cnt = r[1], r[2]
-                if isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
-                    uf_prov_map[f"{y}-SE{w:02d}"] = int(cnt)
-        return uf, uf_map, uf_prov_map
+                yr, w, cnt = r[0], r[1], r[2]
+                if isinstance(yr, int) and yr in years and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
+                    uf_prov_map[f"{yr}-SE{w:02d}"] = int(cnt)
+        return uf, dict(sorted(uf_map.items())), dict(sorted(uf_prov_map.items()))
 
     try:
         from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -432,6 +430,8 @@ def fetch_powerbi_data():
                 uf_weekly[uf_code] = uf_map
                 if uf_prov_map:
                     uf_weekly_provaveis[uf_code] = uf_prov_map
+        uf_weekly = dict(sorted(uf_weekly.items()))
+        uf_weekly_provaveis = dict(sorted(uf_weekly_provaveis.items()))
         print(f"  ✅ [PowerBI] Série semanal real coletada para {len(uf_weekly)} UFs (com desagregação Confirmado/Provável).")
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha parcial ao coletar série semanal por UF: {e}")
