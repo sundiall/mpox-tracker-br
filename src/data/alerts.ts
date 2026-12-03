@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-df-casos-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "CIEVS & Secretarias RJ, SP, DF, MG, BA",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta é de 35,2% em relação ao boletim anterior",
+    "tipo": "alerta_urgente",
+    "resumo": "Distrito Federal contabiliza 96 casos confirmados de mpox em 2026, apontando um crescimento de 35,2% em relação ao boletim epidemiológico prévio.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-df-alta-casos-2026-12-03",
     "dataPublicacao": "2026-12-03",
     "orgaoEmissor": "Secretaria de Saúde do Distrito Federal",
@@ -625,6 +636,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas  G1",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-fortaleza-orientacoes-2026-11-27",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "Prefeitura de Fortaleza",
+    "ufRelacionada": "CE",
+    "titulo": "Mpox: Prefeitura de Fortaleza orienta sobre sintomas, atendimento e critérios para vacinação",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura de Fortaleza divulga diretrizes atualizadas de atendimento médico, identificação de sintomas e critérios para elegibilidade na vacinação contra mpox na rede municipal.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZk51NEw2S09DOEc3ZGxHQTJBalpzVEhxQ1ctREhONWhYMUhYYjQ4OEhFRkVEODlRelM4eXFnNy1hbVEyMktlQkZMWThONnY3RWp5NDhlbnpOWDVncVBGcHl4cEQzM1hCQ1FGeGxlMTUyVnAyUDlBYzZIUGo5T3pPRjI0RlFjc0R2RW1wVnVjQVAwLVB4b0lVOFd5OF9IRGtJNlIxdUtBUG82TGFNNjduNHBQa1ItVnZEOFVKNExpSWJQT1luOWNBLXZ1RQ?oc=5",
     "categoria": "Imunização"
   },
   {
