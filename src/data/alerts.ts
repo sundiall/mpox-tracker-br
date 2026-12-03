@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-df-alta-casos-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "Secretaria de Saúde do Distrito Federal",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta é de 35,2%",
+    "tipo": "alerta_urgente",
+    "resumo": "Distrito Federal contabiliza 96 casos confirmados de mpox em 2026, evidenciando uma alta de 35,2% em relação ao boletim anterior e reforçando o alerta epidemiológico local.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alerta-df-casos-96-2026-12-03",
     "dataPublicacao": "2026-12-03",
     "orgaoEmissor": "Secretaria de Saúde do Distrito Federal",
@@ -230,6 +241,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "SP e RJ lideram registros de mpox em novembro, que superam casos dos meses anteriores  Brasil 61",
     "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQcGFoeW9yRmV2dGVnbktFMmZPcXB6QUJkVG11dVBHblpnOEZmUFZzbllERTRzZElEUVR4a0RSaHE0eXlrbEFpaVRZT1RSUm5HbDc5VEh3bFZ5WnRnWEYzZ253QnkwZ1hFaUthZXl5MGZ0T3drUlRvTWVKemZRRzZIVmhublJXSkVqMmdlcWQ2SFB3N0Q1djlOTUJySDNBaVoxWkRrRkVtQV9tbDdpbzdJbi1aZVEteDNBTk0w0gHAAUFVX3lxTE02Smo3Tmx5TGZxNkEzNzJRQkhQOFFtVWozcGx6WWRTSExYM0RDSnlCaFRTYnVhZDZiNmlMN3ZhbzF6UGNoWmw5LWFiZVJEY1I2MDhDTGpFZTJ6U29NYUh6bGlVclZVTm8yUEpJSlNQWUN4cVcxTEhwNjh6dmNoS28wX2UtRldVVVNjOEpBN0wwNWk0TnMzQ1V4T1lLWEtxcG9kaEkwQzFhb2tXQjV2cl9xdTdVM3pWY0tzMml1MjVWTA?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-br-novembro-disparada-2026-12-01",
+    "dataPublicacao": "2026-12-01",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Brasil tem 901 casos em novembro, alta de 188%",
+    "tipo": "alerta_urgente",
+    "resumo": "O mês de novembro registrou 901 casos de mpox no Brasil, representando um aumento exponencial de 188% em comparação aos períodos anteriores do ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE91Ui12aUE0eUFSYVA3UkF4RUMzZC10RWQwYkhtZl9aQUxQanhza1VKSHJyTS1mUWhYNUJNMmJrNzFjcjJTdlVPZmtUT3k5SFJocnM4T1VWdmZQekllcm9VYkZTNk9ta0U?oc=5",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-sp-2026-12-01-quase-60-mil-pessoas-usaram-prep-em",
@@ -958,6 +980,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Imunização"
   },
   {
+    "id": "alert-sp-inicio-vacinacao-2026-11-23",
+    "dataPublicacao": "2026-11-23",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo começa a distribuir vacina contra Mpox nos postos",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Estado de São Paulo deu início à distribuição e aplicação de novas doses da vacina contra mpox voltadas aos grupos prioritários estabelecidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTNKSmUyaUFiWHZIRUZiQ1R6aGNaOW1GVm5uRWVwSWZoTjQ4NzU3STF5dDF5OXRkWHNxczBKZ1BvZE40QnhfY09FRmdjR3RzdWJlNlVReGhsYlNGQmdGZy1RWmVsbWE2QUlKVldkVTNSLUZ0UjlpWWZJaldqOHpLQXVodGlZVldjTE9VNDhPM2NFdENhak9lS3ZHNmxqWG9OLXdz?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-mg-2026-11-23-mpox-em-minas-gerais-42-casos-em-2026-me",
     "dataPublicacao": "2026-11-23",
     "orgaoEmissor": "SES-MG",
@@ -1472,6 +1505,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-25mil-doses-2026-11-08",
+    "dataPublicacao": "2026-11-08",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Ministério da Saúde garante 25 mil doses de vacina após negociação internacional",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde concluiu negociação internacional para a aquisição e entrega de um lote de 25 mil doses de vacinas contra mpox destinadas aos estados brasileiros.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
     "categoria": "Imunização"
   },
   {
