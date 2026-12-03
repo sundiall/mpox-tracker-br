@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "brasil-registra-2050-casos-mpox-2026",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra 2.050 casos de mpox em 2026, segundo Ministério da Saúde",
+    "tipo": "nota_tecnica",
+    "resumo": "O Brasil contabiliza 2.050 casos de mpox em 2026, sendo apontado como o segundo ano com mais registros da doença desde o surto global de 2022, impulsionado por uma alta expressiva de diagnósticos em novembro.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUdzVUZmLWI3MHV2UkpzcEZxUDZwQVZqVUZZTlU3UUZaWXZsS29RTXRza0ctM0RxQ2tfQmFqbjlzTEgxT0p3b3FqZmhRNkNHQmJ4RjlsWkI1SGE2TnZqeWM0TEt4X3lDa3lZRzYxSzVUZjJuRm1qZkc2blF1NV95aG51el9yNHpoTG5zQ1VsZUxFbFE0VGxONzZES29qdw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "mpox-brasil-2026-segundo-ano-casos",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "CNN Brasil",
