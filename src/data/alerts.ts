@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-jundiai-vigilancia-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "Prefeitura de Jundiaí",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: Jundiaí reforça vigilância e orienta população sobre sintomas e prevenção",
+    "tipo": "nota_tecnica",
+    "resumo": "Prefeitura de Jundiaí reforça as ações de vigilância epidemiológica e orienta a população sobre os principais sintomas e formas de prevenção contra a mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLXJYaDZqdmI0WTU3ZGstSEpGbk1lTFczMEtEMHo0YlNUN2F2cWR5V0ZWU29CNkdVZHZJQzVPLU41c3RCZXlPSmhwalJYejBHNlVDeXRCRlUzQi15MDk4Szk3ZVRlQ2xTSHZLR3l2OTVMR1NSZURON2pISmgyVFpmOUtvNVhZaHp0SGRFVVJMaE5oeml5WXlxb2JwbmVOT2pETFhIWlJKRWdaRVEzNEYwcjkwR0xTRWRBV0IyQjlCaDlCU1U?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-drauzio-varella-aumento-casos-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "Portal Drauzio Varella",
+    "ufRelacionada": "Nacional",
+    "titulo": "Aumento de casos de mpox no Brasil: veja sintomas, transmissão e quem deve se vacinar",
+    "tipo": "nota_tecnica",
+    "resumo": "Portal Drauzio Varella publica guia atualizado sobre o aumento de casos de mpox no Brasil, detalhando sintomas, formas de transmissão e critérios para a vacinação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPc3JXNjhkUFE2dkJMdHdrc2NDV2hZQ3BCUXNUdGE5clg4YkhMWXI1eE9sUktpYmdlOF9McXBHUlNSYkNoSGU3NW93RmxhT1BlZFZiWFJPOTc2T2ctdDVzM0M3OTZYN3pfemo1RlRnd0tWenVrRFVSN2NBd005TkdYOGRQWnBlMjMtbEJwUzV2UndLalY0cXJYcFlWbzNyTkZJTzJ0UTVOTTNGcjFuLUxmcU90WW15eGlWWE4wVFhfRG5lZFp3akdKWFJZZkQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-df-casos-2026-12-03",
     "dataPublicacao": "2026-12-03",
     "orgaoEmissor": "CIEVS & Secretarias RJ, SP, DF, MG, BA",
@@ -54,6 +76,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Secretaria de Saúde do Mato Grosso confirma a ocorrência do terceiro caso de mpox no estado, acendendo o alerta para a vigilância epidemiológica local.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmdvWDdqSktoekhtTExfQ0swRjRocWhXamZQMmxxUzNsQzNkdk1Ud29tZ1oxamV5a3Ewam4tYThlbm1HamhieHJ0ZDR1VFhqeW5PbkFjZzBCNEJNdWJ2UmFHQmo4dFBzbGtyeGc3V0RSUjNKZVRHSnZUTXY0Q2lOUWo1U3pVNjEtRzI1VmpyRmZLdzE4WWxFQXBnVjVqbzJzNEJr?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-rondonopolis-2026-12-02",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Prefeitura de Rondonópolis",
+    "ufRelacionada": "MT",
+    "titulo": "Saúde reforça cuidados preventivos após confirmação de 2° caso de mpox em Rondonópolis",
+    "tipo": "alerta_urgente",
+    "resumo": "Municipalidade de Rondonópolis intensifica alertas de prevenção após a confirmação do segundo caso de mpox no município mato-grossense.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxONlpCM1N4RGw3V2U0a0pIU0ZPY0IzeEZWQXNKeDBUSnd5d1k1dERZOWlGOEpiMWlFVm1pOHhLbGJHSF9mOG9aLXQ3a3kxOUNJMHh5ZXlpdWM3cTZBeWhkLWtFZ0NjaWJEckhwYlRYYmRaanB4MmZ6aXV6ZExFQk03NW9VeDB4bGRueHVGVzJLeWVwOFdwOWpEX25WQUlnN05MdFQwRmZaUEc0aDl4anJGX085N3BiNEREUE1YajAzMzR2b0U4VmtiYWVsdlRXVzQ4Fjh4bTZNWE8xTFlSWmxYdm5B?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-mt-rondonopolis-2026-12-02",
