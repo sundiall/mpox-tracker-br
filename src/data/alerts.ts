@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alerta-df-casos-96-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "Secretaria de Saúde do Distrito Federal",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta de 35,2%",
+    "tipo": "alerta_urgente",
+    "resumo": "Boletim epidemiológico aponta que o Distrito Federal chegou a 96 casos confirmados de mpox em 2026, representando uma alta expressiva de 35,2% em relação ao levantamento anterior.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-mt-terceiro-caso-2026-12-03",
     "dataPublicacao": "2026-12-03",
     "orgaoEmissor": "Secretaria de Saúde",
