@@ -1,0 +1,17 @@
+{
+  "updated_at_utc": "2026-12-03T15:39:23Z",
+  "latest_origin_week": "2026-SE47",
+  "latest_submission_file": "submissions/origin-2026-SE47_asof-2026-12-03_b888d3b7.csv",
+  "new_submission_created_in_run": true,
+  "evaluation_summary": {
+    "total_submissions_files": 1,
+    "total_forecast_rows": 189,
+    "evaluated_rows": 0,
+    "pending_future_rows": 189
+  },
+  "cryptographic_chain": {
+    "chain_valid": true,
+    "manifests_verified": 1,
+    "head_manifest_sha256": "192adc0f28d6d5a0bd3a1e980fb9a7919160de868b58c04ee71f3ef1b772d609"
+  }
+}
