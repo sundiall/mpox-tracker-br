@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-mt-terceiro-caso-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "Secretaria de Saúde",
+    "ufRelacionada": "MT",
+    "titulo": "Secretaria de Saúde confirma o terceiro caso de Mpox em Mato Grosso",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde do Mato Grosso confirma a ocorrência do terceiro caso de mpox no estado, acendendo o alerta para a vigilância epidemiológica local.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmdvWDdqSktoekhtTExfQ0swRjRocWhXamZQMmxxUzNsQzNkdk1Ud29tZ1oxamV5a3Ewam4tYThlbm1HamhieHJ0ZDR1VFhqeW5PbkFjZzBCNEJNdWJ2UmFHQmo4dFBzbGtyeGc3V0RSUjNKZVRHSnZUTXY0Q2lOUWo1U3pVNjEtRzI1VmpyRmZLdzE4WWxFQXBnVjVqbzJzNEJr?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "brasil-registra-2050-casos-mpox-2026",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "Ministério da Saúde",

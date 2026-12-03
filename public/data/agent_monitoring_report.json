@@ -1,103 +1,109 @@
 {
-  "timestamp": "2026-12-03T01:25:02.287491",
-  "totalItensVarredura": 44,
+  "timestamp": "2026-12-03T06:57:45.596351",
+  "totalItensVarredura": 37,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Aumento dos casos de Mpox no Brasil em 2026",
+        "titulo": "Aceleração de Casos e Surtos em 2026",
         "dataEstimada": "2026-11",
         "categoria": "vigilancia",
-        "descricao": "O Ministério da Saúde e veículos de imprensa registraram mais de 2.000 casos de mpox no Brasil em 2026, com forte aceleração em novembro, tornando o ano o segundo com mais casos desde 2022."
+        "descricao": "O Brasil registra alta expressiva de casos de mpox no segundo semestre de 2026, com novembro marcando pico expressivo e novos casos em estados como Mato Grosso, Mato Grosso do Sul, São Paulo, Rio de Janeiro e Distrito Federal."
+      },
+      {
+        "titulo": "Distribuição de Novas Doses de Vacina",
+        "dataEstimada": "2026-11",
+        "categoria": "vacina",
+        "descricao": "Ministério da Saúde negocia e distribui lotes emergenciais de vacinas (como a remessa de 25 mil doses e envios estaduais) para conter o avanço da mpox e proteger grupos prioritários, com destaque para usuários de PrEP."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "brasil-registra-2050-casos-mpox-2026",
-        "dataPublicacao": "2026-12-02",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil registra 2.050 casos de mpox em 2026, segundo Ministério da Saúde",
-        "tipo": "nota_tecnica",
-        "resumo": "O Brasil contabiliza 2.050 casos de mpox em 2026, sendo apontado como o segundo ano com mais registros da doença desde o surto global de 2022, impulsionado por uma alta expressiva de diagnósticos em novembro.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVUdzVUZmLWI3MHV2UkpzcEZxUDZwQVZqVUZZTlU3UUZaWXZsS29RTXRza0ctM0RxQ2tfQmFqbjlzTEgxT0p3b3FqZmhRNkNHQmJ4RjlsWkI1SGE2TnZqeWM0TEt4X3lDa3lZRzYxSzVUZjJuRm1qZkc2blF1NV95aG51el9yNHpoTG5zQ1VsZUxFbFE0VGxONzZES29qdw?oc=5",
+        "id": "alert-mt-terceiro-caso-2026-12-03",
+        "dataPublicacao": "2026-12-03",
+        "orgaoEmissor": "Secretaria de Saúde",
+        "ufRelacionada": "MT",
+        "titulo": "Secretaria de Saúde confirma o terceiro caso de Mpox em Mato Grosso",
+        "tipo": "alerta_urgente",
+        "resumo": "Secretaria de Saúde do Mato Grosso confirma a ocorrência do terceiro caso de mpox no estado, acendendo o alerta para a vigilância epidemiológica local.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNMmdvWDdqSktoekhtTExfQ0swRjRocWhXamZQMmxxUzNsQzNkdk1Ud29tZ1oxamV5a3Ewam4tYThlbm1HamhieHJ0ZDR1VFhqeW5PbkFjZzBCNEJNdWJ2UmFHQmo4dFBzbGtyeGc3V0RSUjNKZVRHSnZUTXY0Q2lOUWo1U3pVNjEtRzI1VmpyRmZLdzE4WWxFQXBnVjVqbzJzNEJr?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "ms-casos-mpox-campo-grande",
+        "id": "alert-br-cnn-2026-ano-casos-2026-12-02",
         "dataPublicacao": "2026-12-02",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "MS",
-        "titulo": "Em MS, casos de mpox sobem para 15 e se concentram em Campo Grande",
-        "tipo": "alerta_urgente",
-        "resumo": "O estado de Mato Grosso do Sul registrou alta nos casos de mpox, somando 15 confirmações, com a grande maioria concentrada no município de Campo Grande.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEdlaklTV0pxWW16cTc0N19GOGRIcDY1bnRqUjBmUnpMVXA1Xzh0ckUtNm55T2JYNk1ZdWFNc3ZyQjBVWkpVZnp1VlNCTTFiUnhNc2V6dUhRWHpaV3MtSmlMV3dpZ0p5UjI1aXBPaGZwa0VEQ2owZE85WGpXbzA3ZnNHcGNFQU9mU2ktSUJJcUdmNFQtVzM1WE1BWFlXRXlYb2hlNW9KMXF6aG9Xc0NvazRtenNVVnlCTVE?oc=5",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "Nacional",
+        "titulo": "Mpox no Brasil: 2026 é o segundo ano com mais casos desde 2022",
+        "tipo": "nota_tecnica",
+        "resumo": "Levantamento aponta que o ano de 2026 já se consolida como o segundo período com maior número de registros de mpox no Brasil desde o início da vigilância intensificada em 2022.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUkyYzZMM3pYQkVCX3VPMDZSTkpZcFN3UjFodzZQaUFWRU5Hb05CWGpfRnoyQ1ZIMFhSZk96bjJZM19pWDlrOU5tcVlTS0JjM2dIblZfZV94Q1JIUjZEanJOdXUxMUhyQTFMNW1KNHBKV0pRS0FWTkk5NmpIVURfUW9uOEoxZmJNUTNmOFVoZmJmaHhwbjlmLU5aeG94UQ?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "brasil-901-casos-novembro-2026",
+        "id": "alert-ms-casos-15-2026-12-02",
         "dataPublicacao": "2026-12-02",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil registra 901 casos de mpox em novembro e supera total de janeiro a outubro",
+        "orgaoEmissor": "Campo Grande News",
+        "ufRelacionada": "MS",
+        "titulo": "Em MS, casos de mpox sobem para 15 e se concentram em Campo Grande",
         "tipo": "alerta_urgente",
-        "resumo": "O mês de novembro de 2026 registrou 901 casos de mpox no país, superando o acumulado de todos os meses anteriores do ano juntos, com destaque para as lideranças de SP e RJ nos registros.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNa0s5c1hJaXNmMnpqWUJjNlc3ck40WEhxdlBvM0RoX29wSm8yWTNtVlBmNmZRUFBzV2xZN3JwNmFtaXZJcHhZcDhBclhxR0VjR04yUnI1a3lXbG5oMEpIMGVLMWpPcGxwSkVqTnpPeVozUVFzWXBKNmtIbkNBeEk3SkZzXzRzUHBzSE9tYmFuR0N2WUk0Tm80cDc3akRjVWd1RHJYNHZtcVZfSEF1?oc=5",
+        "resumo": "Secretaria municipal e estadual confirmam novos diagnósticos, elevando para 15 o total de casos no Mato Grosso do Sul, com forte concentração na capital.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxObEdlaklTV0pxWW16cTc0N19GOGRIcDY1bnRqUjBmUnpMVXA1Xzh0ckUtNm55T2JYNk1ZdWFNc3ZyQjBVWkpVZnp1VlNCTTFiUnhNc2V6dUhRWHpaV3MtSmlMV3dpZ0p5UjI1aXBPaGZwa0VEQ2owZE85WGpXbzA3ZnNHcGNFQU9mU2ktSUJJcUdmNFQtVzM1WE1BWFlXRXlYb2hlNW9KMXF6aG9Xc0NvazRtenNVVnlCTVE?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "sp-prep-vacinacao-mpox",
+        "id": "alert-sp-prep-vacinacao-2026-12-01",
         "dataPublicacao": "2026-12-01",
-        "orgaoEmissor": "SES-SP",
+        "orgaoEmissor": "CNN Brasil",
         "ufRelacionada": "SP",
         "titulo": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O estado de São Paulo reforça a prioridade de vacinação contra mpox para usuários de PrEP, público-alvo diante das novas remessas de imunizantes recebidas pela Secretaria de Estado da Saúde.",
+        "resumo": "Estado de São Paulo destaca que o público usuário de PrEP (quase 60 mil pessoas) integra o grupo prioritário para a imunização contra a mpox diante da chegada de novas doses.",
         "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "usp-nova-variante-mpox-brasil",
+        "id": "alert-usp-nova-variante-2026-11-30",
         "dataPublicacao": "2026-11-30",
-        "orgaoEmissor": "Fiocruz",
+        "orgaoEmissor": "Jornal da USP",
         "ufRelacionada": "Nacional",
         "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
         "tipo": "nota_tecnica",
-        "resumo": "Pesquisadores da USP e órgãos de vigilância alertam para a circulação de nova variante da mpox no Brasil, acendendo o sinal amarelo para formas mais graves da doença e necessidade de monitoramento genômico.",
+        "resumo": "Especialistas da USP analisam a circulação de nova variante da mpox, destacando a necessidade de vigilância genômica e atenção redobrada aos sintomas clínicos e casos graves.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
         "categoria": "Pesquisa e Ensaios"
       },
       {
-        "id": "piaui-casos-vacinacao-mpox",
+        "id": "alert-cnn-novembro-recorde-2026-11-29",
+        "dataPublicacao": "2026-11-29",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos de Mpox em novembro chegam a 901, o dobro de todos os meses do ano",
+        "tipo": "alerta_urgente",
+        "resumo": "Balanço epidemiológico revela que o mês de novembro de 2026 registrou sozinho 901 casos de mpox, superando o somatório de todos os meses anteriores do ano combinados.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUlJjb2FJSzdCNXJCZzZTanlsaGdTS0JCdTZWSWZYOXotSVNWZnhFWFhMRVlqclp1THl2NWhOdlVIek02SW93MVJKbXp6VDNYSmtEeWNUOW5qZFRacXhudEN5dGpnSUhMcDdpVXVLVTZhUFZHa3d3RmtMaWQ4SFA3cDJzWjlRbTFxcllad3B6djgzM3BMQXBwZTk3djQwekVQYi11LUN1ckpQbzg?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-pi-casos-vacinacao-2026-11-28",
         "dataPublicacao": "2026-11-28",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "G1",
         "ufRelacionada": "PI",
         "titulo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Secretaria de Saúde do Piauí atualiza dados com 4 casos confirmados de mpox e relata a aplicação de 832 doses de vacina em públicos prioritários no estado.",
+        "resumo": "Secretaria de Saúde do Piauí monitora 8 casos suspeitos e 4 confirmados, ao mesmo tempo em que relata a aplicação de 832 doses do imunizante nos grupos elegíveis.",
         "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "df-recebe-doses-mpox-78-casos",
+        "id": "alert-df-recebe-doses-2026-11-27",
         "dataPublicacao": "2026-11-27",
-        "orgaoEmissor": "SES-DF",
+        "orgaoEmissor": "Metrópoles",
         "ufRelacionada": "DF",
         "titulo": "DF recebe 250 doses de vacina contra mpox; número de casos chega a 78",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Distrito Federal recebeu um lote com 250 doses de vacina contra mpox para atendimento aos grupos de risco, em meio a um total acumulado de 78 casos confirmados na capital federal.",
+        "resumo": "Distrito Federal recebeu novo lote com 250 doses de vacina para reforçar a imunização, enquanto o total de casos confirmados na capital federal atingiu 78.",
         "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "ms-compra-25-mil-doses-internacional",
-        "dataPublicacao": "2026-11-11",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde compra 25 mil doses de vacina contra mpox para reforçar estoque",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Após negociação internacional, o Ministério da Saúde garantiu a aquisição de um lote com 25 mil doses de vacina contra mpox para suprir a demanda dos estados e reforçar o estoque nacional.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMnExUzU2emhHWlB5MEJBTnNabG00amVuQjRzbk1HcFZHa3VTQVpEOGQtYzJfNXZfSzNjbnM1cS1mV0dNd2w2eFBWT2gtdjNsVlhZaVNzZTZpUXVuWTgtZ0ttYU1zT0pmUjJIbGRseHlUakZ4LVM2QTduMXZoUzBEaVJHYk0?oc=5",
         "categoria": "Imunização"
       }
     ]
