@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-criancas-morte-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Folha de S.Paulo / iG",
+    "ufRelacionada": "RJ",
+    "titulo": "Estado do Rio de Janeiro confirma casos em crianças e segunda morte por mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro confirmou quatro casos de mpox em crianças, além de registrar a segunda morte pela doença no país em 2026, com impacto severo em pacientes imunossuprimidos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2g2MF85X0V3TGVLdnN5ZDVDeVhrLThoM2VSSVAyeG5SNVFyc0lBNUU4MndLdkUwM01lQUw1NmJPX2cyQVdFVlN2SnM4Nlh1bVJvdktqQTJnNHVoU3F4TXZQRXVoWFBfcEFZNHNrSUdVRVJERkQ5dFVmUkhFdXJwVG45bEpMZDRzdUNkNmlSMEJ0MlVvNG5sb2RxcXA0SENYVXJrOG84b0R5OGxrdk9nTlZUVWlfcy0zWnJOa3lRUGZ6WjIyclE?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ba-salvador-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Jornal Correio",
+    "ufRelacionada": "BA",
+    "titulo": "Bahia ocupa 11° lugar no Brasil em casos de mpox em 2026; Salvador concentra maioria",
+    "tipo": "nota_tecnica",
+    "resumo": "Dados epidemiológicos apontam que a Bahia ocupa a 11ª posição nacional em casos de mpox em 2026, com Salvador concentrando mais da metade das confirmações no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUmdCNHdHRm1Ub3JURTA2ZzlrSEVnSEN3ZjY1bU42bkNhMUFNVGwteTRtVUNYX2UwNk8tR05NVGx0a1pLQzJ4dDFqMVB3cWFYUkJQa21zWU5RaUh5Qm1nVEF2RXZQdDQ1MFNTZ0ZVemVRV1cyWTZva01FRlpFTjFUT3drMXRETUZmZGxiQ3NYTzk5OGUzbXlmTVFMQzVQR2E5MGtiT0dUeTdVT3lteFdjd3ZzampVdFBPcHUxTjFldUVpRlhVT3d2bjAtbG1jeldyYTRiRVBOVVk0VnczUVJXSTBpVTZJdw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rn-vacina-carnatal-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "Portal da Abelhinha",
