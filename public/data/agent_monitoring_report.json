@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-04T19:39:29.047570",
-  "totalItensVarredura": 46,
+  "timestamp": "2026-12-04T21:19:10.530203",
+  "totalItensVarredura": 45,
   "analiseAgente": {
     "alteracoesEstoque": [
       {
@@ -8,8 +8,8 @@
         "unidade": "Instituto Nacional de Infectologia Evandro Chagas (CRIE / INI / Fiocruz)",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "A Prefeitura do Rio e órgãos oficiais confirmaram o início da aplicação da segunda dose e o recebimento de novos lotes de vacinas em dezembro de 2026.",
-        "previsaoFutura": "Vacinação em andamento para grupos prioritários elegíveis.",
+        "motivo": "Prefeitura e unidades do Rio de Janeiro iniciam a aplicação da segunda dose da vacina contra mpox e recebem novas remessas de frascos.",
+        "previsaoFutura": "Vacinação ativa para segunda dose e grupos prioritários conforme chegada de lotes.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -17,8 +17,8 @@
         "unidade": "Super Centro Carioca de Vacinação — Botafogo",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Retomada da vacinação com o recebimento de novas doses e início da segunda dose em 04/12/2026.",
-        "previsaoFutura": "Disponível para aplicação da D1 e D2 conforme público prioritário.",
+        "motivo": "Prefeitura e unidades do Rio de Janeiro iniciam a aplicação da segunda dose da vacina contra mpox e recebem novas remessas de frascos.",
+        "previsaoFutura": "Vacinação ativa para segunda dose e grupos prioritários conforme chegada de lotes.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -26,8 +26,8 @@
         "unidade": "Super Centro Carioca de Vacinação — Zona Norte (Shopping Nova América)",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Integrado à rede municipal que iniciou a aplicação da segunda dose da vacina contra mpox em 04/12/2026.",
-        "previsaoFutura": "Atendimento normal para segunda dose e estoques repostos.",
+        "motivo": "Prefeitura e unidades do Rio de Janeiro iniciam a aplicação da segunda dose da vacina contra mpox e recebem novas remessas de frascos.",
+        "previsaoFutura": "Vacinação ativa para segunda dose e grupos prioritários conforme chegada de lotes.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -35,8 +35,8 @@
         "unidade": "Super Centro Carioca de Vacinação — Zona Oeste (ParkShopping Campo Grande)",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Posto integrado ao início da aplicação da segunda dose da vacina contra mpox no município do Rio.",
-        "previsaoFutura": "Estoques abastecidos para os grupos elegíveis.",
+        "motivo": "Prefeitura e unidades do Rio de Janeiro iniciam a aplicação da segunda dose da vacina contra mpox e recebem novas remessas de frascos.",
+        "previsaoFutura": "Vacinação ativa para segunda dose e grupos prioritários conforme chegada de lotes.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -44,23 +44,23 @@
         "unidade": "Centro Especial de Vacinação Dr. Álvaro Aguiar (CEVAA)",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Unidade municipal incluída na retomada e início da aplicação da segunda dose da vacina contra mpox.",
-        "previsaoFutura": "Vacinação ativa para o público-alvo.",
+        "motivo": "Prefeitura e unidades do Rio de Janeiro iniciam a aplicação da segunda dose da vacina contra mpox e recebem novas remessas de frascos.",
+        "previsaoFutura": "Vacinação ativa para segunda dose e grupos prioritários conforme chegada de lotes.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       }
     ],
     "novosMarcos": [
       {
-        "titulo": "Início da aplicação da segunda dose no Rio de Janeiro",
+        "titulo": "Início da Aplicação da Segunda Dose no Rio de Janeiro",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "A Secretaria Municipal de Saúde do Rio de Janeiro iniciou em 4 de dezembro de 2026 a aplicação da segunda dose da vacina contra mpox após a chegada de novas remessas de imunizantes."
+        "descricao": "A Secretaria Municipal de Saúde do Rio de Janeiro iniciou a aplicação da segunda dose da vacina contra a mpox em dezembro de 2026."
       },
       {
-        "titulo": "Campanha de vacinação em Mossoró (RN)",
-        "dataEstimada": "2026-12",
+        "titulo": "Garantia de Novo Lote de Vacinas pelo Ministério da Saúde",
+        "dataEstimada": "2026-11",
         "categoria": "vacina",
-        "descricao": "O município de Mossoró inicia a vacinação contra mpox voltada para os grupos prioritários definidos pelo Ministério da Saúde."
+        "descricao": "Ministério da Saúde garantiu remessa de 25 mil doses de vacinas contra mpox após negociação internacional para suprir a demanda dos estados."
       }
     ],
     "alertasNoticias": [
@@ -71,40 +71,40 @@
         "ufRelacionada": "RJ",
         "titulo": "Rio inicia aplicação da segunda dose da vacina contra Mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "A Secretaria Municipal de Saúde (SMS) do Rio de Janeiro iniciou nesta sexta-feira (4/12) a aplicação da segunda dose da vacina contra a Mpox na rede municipal, contemplando os grupos prioritários.",
+        "resumo": "A Secretaria Municipal de Saúde (SMS) do Rio iniciou nesta sexta-feira (4/12) a aplicação da segunda dose da vacina contra a Mpox na rede municipal de referência.",
         "linkOficial": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-mossoro-vacinacao-2026-12-04",
+        "id": "alert-rn-vacina-carnatal-2026-12-04",
         "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "Portal da Abelhinha",
         "ufRelacionada": "RN",
-        "titulo": "Mossoró inicia vacinação contra Mpox na próxima segunda-feira",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O município de Mossoró se prepara para iniciar a imunização contra a mpox direcionada aos grupos de risco recomendados pelas autoridades de saúde pública.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRXdxenJpdkJBQ05lcTlkNm1PaGUtX25iT0hLdmw2U0FCdXlka1J5Tll2amM3eFVPbXFYQ3AyVXZSdElTb0tMcldfYl9zOTlITWlJaWNvcFlNeF9XUEFMRGJMWUlXZXNxZTlUdUJ6S19WV0drSFlXSkJvTVhlQTdYUEhWTnBTakktVmN6cGw4V29tendiUFE?oc=5",
+        "titulo": "Homo e bissexuais enfrentam falta de vacina contra mpox no RN e preocupa no Carnatal",
+        "tipo": "alerta_urgente",
+        "resumo": "Relatos de falta de imunizantes contra mpox no Rio Grande do Norte geram preocupação em grupos vulneráveis durante grandes eventos festivos como o Carnatal.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmVwX1V6TnM4TzM3SEtDc2ZFN3dheG1wMmJrZk5YTVNuTXFIYk5iOWljdlRWUmYxWFUwUndYS1VMMGpZY05OZk8ycE9oM0YyaHhURTdUcG5FQmFVa2UyRmRId0l4Uy1mOUdpMXRxNEtIeUwtWnlhc1lpcURYUTFJM3RpdG0wa0hmcWlMRVhVZm9sYzdiV1hmOTJtdFNqMXZSb2JkdWkzMmIycGlCd2FmZnNkdmRtdko4emc?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-rj-obito-casos-2026-12-04",
+        "id": "alert-ba-casos-2026-12-04",
         "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio confirma segunda morte por mpox em 2026 e supera os 600 casos",
-        "tipo": "alerta_urgente",
-        "resumo": "O estado do Rio de Janeiro registrou a segunda morte por mpox no ano de 2026, com o total de casos superando a marca de 600 confirmações, reforçando o alerta para pacientes imunossuprimidos.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGZZdm0xRVBzTVNqcUg4SUxpR1BGTmxUWmlSdDh4eUJydDFHcEk0aWVPdXhZUlcxQXVJeGVZdllGQlUyVmFvZTZoWWhhTlJSUkRMQ1lOeUFOMmNrM29meWVNbEtPWWljWnUtb0VzVzVxbDVHOEN5emxpSUNVb3J0NEt1a1gxbHRuM0FyRWdUcHNXWFJtNk5IeTQ3QkJQbWVXZGNWSkpCbEFKcVZOMWhhNHhkS3RpOGJxTjNKQm5GdU7SAcYBQVVfeXFMUFN4aGZNREFkVE9pYnRkQjdGZlVIcDFCNlBsTjlteVdHQ2dxaGdRcEVCbHhIM0pmelkwQ3JGMEVTaUkwVEVkQnB4TkUzSHowcE1ZVkZlMVlNWUVVQ0JoSmNaYk94U1hPRzRJWEVUUDQyZjJGUkVkM1FXbUs1WkVJS2xfV3RDUHNMOE95amFBNjgyZFFJcmh1aEx2M3pEcDE5S2JscVJta3FDT0N3V0lWU2VhNlZwR2ZodkU5ZEg3MDQ5RExiNGFB?oc=5",
+        "orgaoEmissor": "Jornal Correio",
+        "ufRelacionada": "BA",
+        "titulo": "Bahia ocupa 11° lugar no Brasil em casos de mpox em 2026; Salvador concentra mais da metade",
+        "tipo": "nota_tecnica",
+        "resumo": "Levantamento epidemiológico aponta que a Bahia ocupa a 11ª posição nacional em casos de mpox em 2026, com Salvador concentrando a maioria das confirmações.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUmdCNHdHRm1Ub3JURTA2ZzlrSEVnSEN3ZjY1bU42bkNhMUFNVGwteTRtVUNYX2UwNk8tR05NVGx0a1pLQzJ4dDFqMVB3cWFYUkJQa21zWU5RaUh5Qm1nVEF2RXZQdDQ1MFNTZ0ZVemVRV1cyWTZva01FRlpFTjFUT3drMXRETUZmZGxiQ3NYTzk5OGUzbXlmTVFMQzVQR2E5MGtiT0dUeTdVT3lteFdjd3ZzampVdFBPcHUxTjFldUVpRlhVT3d2bjAtbG1jeldyYTRiRVBOVVk0VnczUVJXSTBpVTZJdw?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-brasil-2050-casos-2026-12-04",
+        "id": "alert-br-2050-casos-2026-12-04",
         "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Ministério da Saúde",
+        "orgaoEmissor": "CNN Brasil",
         "ufRelacionada": "Nacional",
         "titulo": "Brasil soma 2.050 casos de mpox em 2026, o segundo pior ano desde 2022",
-        "tipo": "nota_tecnica",
-        "resumo": "Balanço epidemiológico nacional aponta que o Brasil ultrapassou 2.050 casos confirmados de mpox em 2026, configurando o segundo ano com maior incidência da doença desde o início da emergência sanitária global em 2022.",
+        "tipo": "alerta_urgente",
+        "resumo": "Dados consolidados indicam que o Brasil ultrapassou a marca de 2.000 casos de mpox em 2026, configurando o segundo ano com maior incidência da doença desde o surto global de 2022.",
         "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
         "categoria": "Vigilância"
       },
@@ -115,20 +115,9 @@
         "ufRelacionada": "DF",
         "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta expressiva",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Saúde do Distrito Federal reportou 96 casos confirmados de mpox em 2026, representando um crescimento significativo em comparação aos boletins anteriores e motivando reforço na vigilância local.",
+        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados de mpox no ano de 2026, registrando aumento em relação aos períodos anteriores.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
         "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-bahia-ranking-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "BA",
-        "titulo": "Bahia ocupa 11° lugar no Brasil em casos de mpox em 2026 com concentração em Salvador",
-        "tipo": "nota_tecnica",
-        "resumo": "Levantamento epidemiológico indica que a Bahia ocupa a 11ª posição nacional em casos de mpox em 2026, com a capital Salvador concentrando mais da metade das confirmações no estado.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUmdCNHdHRm1Ub3JURTA2ZzlrSEVnSEN3ZjY1bU42bkNhMUFNVGwteTRtVUNYX2UwNk8tR05NVGx0a1pLQzJ4dDFqMVB3cWFYUkJQa21zWU5RaUh5Qm1nVEF2RXZQdDQ1MFNTZ0ZVemVRV1cyWTZva01FRlpFTjFUT3drMXRETUZmZGxiQ3NYTzk5OGUzbXlmTVFMQzVQR2E5MGtiT0dUeTdVT3lteFdjd3ZzampVdFBPcHUxTjFldUVpRlhVT3d2bjAtbG1jeldyYTRiRVBOVVk0VnczUVJXSTBpVTZJdw?oc=5",
-        "categoria": "Vigilância"
       }
     ]
   }

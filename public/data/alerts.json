@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-rn-vacina-carnatal-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Portal da Abelhinha",
+    "ufRelacionada": "RN",
+    "titulo": "Homo e bissexuais enfrentam falta de vacina contra mpox no RN e preocupa no Carnatal",
+    "tipo": "alerta_urgente",
+    "resumo": "Relatos de falta de imunizantes contra mpox no Rio Grande do Norte geram preocupação em grupos vulneráveis durante grandes eventos festivos como o Carnatal.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmVwX1V6TnM4TzM3SEtDc2ZFN3dheG1wMmJrZk5YTVNuTXFIYk5iOWljdlRWUmYxWFUwUndYS1VMMGpZY05OZk8ycE9oM0YyaHhURTdUcG5FQmFVa2UyRmRId0l4Uy1mOUdpMXRxNEtIeUwtWnlhc1lpcURYUTFJM3RpdG0wa0hmcWlMRVhVZm9sYzdiV1hmOTJtdFNqMXZSb2JkdWkzMmIycGlCd2FmZnNkdmRtdko4emc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ba-casos-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Jornal Correio",
+    "ufRelacionada": "BA",
+    "titulo": "Bahia ocupa 11° lugar no Brasil em casos de mpox em 2026; Salvador concentra mais da metade",
+    "tipo": "nota_tecnica",
+    "resumo": "Levantamento epidemiológico aponta que a Bahia ocupa a 11ª posição nacional em casos de mpox em 2026, com Salvador concentrando a maioria das confirmações.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUmdCNHdHRm1Ub3JURTA2ZzlrSEVnSEN3ZjY1bU42bkNhMUFNVGwteTRtVUNYX2UwNk8tR05NVGx0a1pLQzJ4dDFqMVB3cWFYUkJQa21zWU5RaUh5Qm1nVEF2RXZQdDQ1MFNTZ0ZVemVRV1cyWTZva01FRlpFTjFUT3drMXRETUZmZGxiQ3NYTzk5OGUzbXlmTVFMQzVQR2E5MGtiT0dUeTdVT3lteFdjd3ZzampVdFBPcHUxTjFldUVpRlhVT3d2bjAtbG1jeldyYTRiRVBOVVk0VnczUVJXSTBpVTZJdw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-2026-12-04-rio-confirma-segunda-morte-por-mpox",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "Fonte Oficial",
