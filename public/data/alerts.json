@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-brasil-casos-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "TV Sim Brasil / G1",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil soma 2.050 casos de mpox em 2026, configurando o 2º pior ano da doença",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamento nacional aponta que o Brasil registrou 2.050 casos de mpox em 2026, o segundo maior volume histórico desde o surto global de 2022. Especialistas reforçam a vigilância epidemiológica e orientações sobre sintomas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-criancas-sintomas-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca",
+    "tipo": "nota_tecnica",
+    "resumo": "Reportagem técnica traz orientações de especialistas sobre o diagnóstico diferencial de lesões cutâneas em pediatria, distinguindo a mpox de outras enfermidades comuns na infância como catapora e mão-pé-boca.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXQxZnJxUzd2T2ZjSDY4VmtHT2dEN1NJbnFWd1pfUTZSeUVLNDUzNUlkQlNDSWw2b1NaMG9KTHJhX0VuRUlqTUFYSXVWR0UxU0h2S2RSNkk4VTlxNHFESElPZGxJM2wxR3lkd3hJUndtbVF1bThydUVQTTNjb1NleUhsb2N3SVRmd0lWTS1XaE1BTGk0RTVJQmZTVEZZVS1vSGtuSUlLT1dHOTRBSjNGb3lXQzNkVzNUc25LX0tmZGxaYkRpOHFSbzAybERrc3J6TVZKMXp5OTR6b3BoVWRGUNIB7wFBVV95cUxPeVZoU05sMzdiS2FMcUhjV0JDNU04Y2lBWVRSbU56T0I0NnlVT1NQRWQ1dTJqNGZOd3NDQkJ6ZjNhRGFhUnBoRnd0UUZTa05vS2gyMG1UNmd0MUozMktMTmZsRWxEaF9EZU9CNUtZTVR6bk5nOGNIUWY5aEF5VVZTME5YbmpCcU1uMHlyajNLQnZrd1BscFVWNXotWGZBNTVRNjFDQkFpbDMyUEg4WGJGWWVrTW1uOFBVbklzb0gwdXVqNVkzTVdEZWxVOE9XWGFVQmxtT1BTX3gxSHd2Z3dyVDRqbmUyUVQwekxaMXduOA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alerta-df-casos-88-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "Fonte Oficial",
@@ -52,6 +74,17 @@
     "tipo": "alerta_urgente",
     "resumo": "Levantamento epidemiológico aponta que o Brasil registra 2.050 casos de mpox no acumulado de 2026, posicionando o ano como o segundo mais crítico desde 2022.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-alta-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta expressiva",
+    "tipo": "alerta_urgente",
+    "resumo": "Boletim epidemiológico do Distrito Federal contabilizou 96 casos de mpox em 2026, representando um aumento acentuado de 35,2% em relação ao levantamento anterior, acendendo o alerta local para a cadeia de transmissão.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
     "categoria": "Epidemiologia"
   },
   {
