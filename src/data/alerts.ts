@@ -12,6 +12,39 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-segunda-morte-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado e no país em 2026, atingindo homem na faixa etária de 20 a 39 anos.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-rj-casos-criancas-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Folha de S.Paulo",
+    "ufRelacionada": "RJ",
+    "titulo": "Estado do Rio de Janeiro confirma quatro casos de mpox em crianças",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamento epidemiológico no estado do Rio de Janeiro aponta a confirmação de quatro casos de mpox em pacientes pediátricos (crianças).",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2g2MF85X0V3TGVLdnN5ZDVDeVhrLThoM2VSSVAyeG5SNVFyc0lBNUU4MndLdkUwM01lQUw1NmJPX2cyQVdFVlN2SnM4Nlh1bVJvdktqQTJnNHVoU3F4TXZQRXVoWFBfcEFZNHNrSUdVRVJERkQ5dFVmUkhFdXJwVG45bEpMZDRzdUNkNmlSMEJ0MlVvNG5sb2RxcXA0SENYVXJrOG84b0R5OGxrdk9nTlZUVWlfcy0zWnJOa3lRUGZ6WjIyclE?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-12-04-rio-come-a-a-aplicar-segunda-dose-d",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Prefeitura do Rio de Janeiro",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio começa a aplicar segunda dose da vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura do Rio de Janeiro iniciou a aplicação da segunda dose do imunizante contra mpox para os grupos elegíveis contemplados na campanha municipal.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQUjBuZFNiQ0ZsNUp4WnJKdVFnZzlIbGVMbDRfZFBEUTJKMUw2UTNTcVNsVF9GXzQ3Ujc5YUdiR0NrbmhWWHhvX2c5NmJ2eTlyYlhrVEdzSEtjN2tKWmg3MExNUnFsWExtSGhXc0tGd04ybnNPRFN5bVVFVUR3aVE5TlQ3WnA4X1M0VnhteFRtd1pCQQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-criancas-morte-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "Folha de S.Paulo / iG",
