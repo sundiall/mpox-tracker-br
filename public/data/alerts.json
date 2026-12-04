@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-rj-2026-12-04-rio-de-janeiro-confirma-segunda-mor",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Tribuna do Norte / G1",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro confirma segunda morte por mpox em 2026 e soma 634 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro confirmou a segunda morte por mpox em 2026, totalizando 634 casos da doença. Casos graves têm atingido predominantemente pessoas imunossuprimidas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeHoyYWt5MlBDSld2bC1jcjZSSWdEcGt5NUtvZ2U5dlRhaFVNZFYyaEF5ZDFOb3RwTHVxZ2w2OUR5cDF1VlVNQ2pzU014eWRQbjdZbTA5dmd0am5XQ1VBZ0dTSHNPNTlHeE0zbHRiQ3M4bHBCQjFENHUtTlRqWko1cDI4TXZWRHpaZDJSR2M1UVRRaU9GS0xJdW82WGpCOWVKOXRQdy1GMUNSaEF6RkFzVDdUNXhxTlR0RUplYVdJVEZFdw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-nacional-2026-12-04-brasil-soma-2-050-casos-de-mpox-em",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "CNN Brasil / TV Sim",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil soma 2.050 casos de mpox em 2026, o segundo pior ano da série histórica",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados epidemiológicos consolidados em dezembro de 2026 indicam que o Brasil atingiu 2.050 casos de mpox no ano, configurando o segundo pior ano desde o surgimento da emergência em 2022.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rj-2026-12-04-rio-inicia-aplica-o-da-segunda-dose",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "SMS-Rio",
