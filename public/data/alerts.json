@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-rj-2026-12-04-rio-confirma-segunda-morte-por-mpox",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio confirma segunda morte por mpox em 2026 e supera os 600 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro registrou a segunda morte por mpox no ano de 2026, com o total de casos superando a marca de 600 confirmações, reforçando o alerta para pacientes imunossuprimidos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcGZZdm0xRVBzTVNqcUg4SUxpR1BGTmxUWmlSdDh4eUJydDFHcEk0aWVPdXhZUlcxQXVJeGVZdllGQlUyVmFvZTZoWWhhTlJSUkRMQ1lOeUFOMmNrM29meWVNbEtPWWljWnUtb0VzVzVxbDVHOEN5emxpSUNVb3J0NEt1a1gxbHRuM0FyRWdUcHNXWFJtNk5IeTQ3QkJQbWVXZGNWSkpCbEFKcVZOMWhhNHhkS3RpOGJxTjNKQm5GdU7SAcYBQVVfeXFMUFN4aGZNREFkVE9pYnRkQjdGZlVIcDFCNlBsTjlteVdHQ2dxaGdRcEVCbHhIM0pmelkwQ3JGMEVTaUkwVEVkQnB4TkUzSHowcE1ZVkZlMVlNWUVVQ0JoSmNaYk94U1hPRzRJWEVUUDQyZjJGUkVkM1FXbUs1WkVJS2xfV3RDUHNMOE95amFBNjgyZFFJcmh1aEx2M3pEcDE5S2JscVJta3FDT0N3V0lWU2VhNlZwR2ZodkU5ZEg3MDQ5RExiNGFB?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-nacional-2026-12-04-brasil-soma-2-050-casos-de-mpox-em",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil soma 2.050 casos de mpox em 2026, o segundo pior ano desde 2022",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço epidemiológico nacional aponta que o Brasil ultrapassou 2.050 casos confirmados de mpox em 2026, configurando o segundo ano com maior incidência da doença desde o início da emergência sanitária global em 2022.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-bahia-ranking-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "BA",
+    "titulo": "Bahia ocupa 11° lugar no Brasil em casos de mpox em 2026 com concentração em Salvador",
+    "tipo": "nota_tecnica",
+    "resumo": "Levantamento epidemiológico indica que a Bahia ocupa a 11ª posição nacional em casos de mpox em 2026, com a capital Salvador concentrando mais da metade das confirmações no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUmdCNHdHRm1Ub3JURTA2ZzlrSEVnSEN3ZjY1bU42bkNhMUFNVGwteTRtVUNYX2UwNk8tR05NVGx0a1pLQzJ4dDFqMVB3cWFYUkJQa21zWU5RaUh5Qm1nVEF2RXZQdDQ1MFNTZ0ZVemVRV1cyWTZva01FRlpFTjFUT3drMXRETUZmZGxiQ3NYTzk5OGUzbXlmTVFMQzVQR2E5MGtiT0dUeTdVT3lteFdjd3ZzampVdFBPcHUxTjFldUVpRlhVT3d2bjAtbG1jeldyYTRiRVBOVVk0VnczUVJXSTBpVTZJdw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rj-2026-12-04-rio-de-janeiro-confirma-segunda-mor",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "Tribuna do Norte / G1",
