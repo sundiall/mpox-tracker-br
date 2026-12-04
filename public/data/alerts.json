@@ -1,5 +1,49 @@
 [
   {
+    "id": "alert-mossoro-vacinacao-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Prefeitura de Mossoró",
+    "ufRelacionada": "RN",
+    "titulo": "Mossoró inicia vacinação contra Mpox na próxima segunda-feira",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura de Mossoró anuncia o início da vacinação contra a mpox para a próxima segunda-feira, integrando a estratégia de imunização para grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZE1HYVVBUHhfczNvblVzQ1BmUWk4SDRjVmRGMmdLUDJxcUtNdWJaMFFEVEdCV2xtbnJaV1dFZTRvQ0wtYzhXX3Nfc01yOWh2a1NybGNCR3JFNjVQaWFOTENCeHlMOGZicUZLQkZLM2lPYWJUdU5odlhCcTc0Q19aZmNrQnNjcnBEM3hVNVU0aDJLTndfWTlSTzREU05vZlNWWnNnZmhiWkFUTjV1b0gxSU5VRUU?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-segunda-dose-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "O GLOBO",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio começa a aplicar segunda dose da vacina contra a Mpox nesta sexta-feira",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A cidade do Rio de Janeiro inicia nesta sexta-feira a aplicação da segunda dose da vacina contra a mpox para o público que completou o intervalo recomendado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMjBRWEc4ZEphTlVJZ1VoUGpwakwweUhzUG9LbEVOLWhVUXNSaDBnOHNMSEFnRi0ybWg2aEpydlNTdXZUWTlfX3N4dUpGbThMM2VaVUo0cWVOd3JXVUVDRDlMQmNfdVA0UTcxYy1tdk95QlVLbGRfbjE3V2FSYTlqamVPclRTbzRGdzB1YjdsWjdJWERINDdDSVdoX3E2V2hoaG1FYi10RkppNHJYdXQzajJmdVVZbzR3YTczLXJ5ek5HTU9EYW1OQdIB1wFBVV95cUxNX2haSm5QeVhSZmNJcVdHVmVUMkNRWTlDOHUtTjA2cmxzNDF4V2lNVzhxZjRwVVNfNUFoQzNUUHBqck1OVWVYQWlPbW41NDc4bjN3ay1CTnVraE04dlplYjV5Z0V6a1Nqek5adDRxY29oaGNhUWFSVUJ2b0FhSzc3c2lIWktmYkY3Q1FIZndlVTF1bGRSU0p2Wk12YlFvMEpZNHQtRGEwRy1sRTVCb2ZqSkhyRi1qbEU2cVJULUZCa2RVb0pSTC1WeW1TR2JjQ3NMbVVsZS1ZVQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-obito-casos-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Assine Abril",
+    "ufRelacionada": "RJ",
+    "titulo": "Mpox: RJ registra 2ª morte do país em 2026; casos graves atingem imunossuprimidos",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro registra a segunda morte por mpox no país em 2026, reforçando o alerta para casos graves em pacientes imunossuprimidos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaGd0Rl9tZzN2VlZsdEJ4ampTX0JPbFAzWjlZYmtjY0JaOXBtMHIxN2pGZlpjUWN1WnphYy1Pc2w2LUJ4Wi1WU0RCdDgxQ21iZmIyZ19qMkV5QkRDeERxcXZvV0I4UDZFNUwxV01kSWV1aFFlWldEMzg1Tm1WekhaVGRSenpHR1h3aURKQ3A4TnpxbW5JWTBWZGluR1o4V0VfVFVuZEFuTjVDMjJQMlNTZEQ3TFl5bnM?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-mg-vacinacao-bh-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Conexão 424",
+    "ufRelacionada": "MG",
+    "titulo": "Vacinação contra mpox em BH encerra primeira dose hoje; veja locais",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Belo Horizonte encerra nesta sexta-feira a aplicação da primeira dose da vacina contra mpox nos locais designados da rede municipal.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkU1RlVhY2J4bHNKdzliSW9KWV9GZERpVkNfQzBBVFRWWnZYTWh0VkdKZzFxVXNLc2hCN0g1MGZnWGZoZk1ZcThmdEREajlxTE9wYi1lREJ0d2pjRXQwNldET0lPeFFGT3NLSkQ0N2swRWVWU2FfbWNIRTBoVnlFV2FBVEMzZmJJV3lzZ0hFZUxIaTlSeEhtV19WRzc5ZnlkS3lMNWZpa2NwbXVhLTNPamZBVWc2TVdjb1k0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-morte-casos-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "Midiamax",
