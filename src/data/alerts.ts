@@ -12,6 +12,50 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alerta-df-casos-88-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 88 a 96 casos confirmados de Mpox",
+    "tipo": "alerta_urgente",
+    "resumo": "Boletins epidemiológicos apontam que o Distrito Federal alcançou entre 88 e 96 casos confirmados de mpox, registrando alta expressiva na vigilância epidemiológica local.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOUGtwakFyZWljTF9fSjNpQ2VjdTlYZE1nWnBTT21US05CU09oSF95ZXNFSGpzakR5b0lsSkdGalQyekh2SzRtX01idUN0dWp0eXpXekNQQ29iRjYxYnJYODdpWFNWQTBqdVIzT1dBVlF6QUdQcThfRk4xUk8yNUhYam1SN1I1UGlYOXd5TEtsV1k1MG9ibl9WTTNSVDRvc3pxRy1TQTYtZDVDcWllSnNwUF9LcmJSUTNYaHRhQ3g1WmlfUmc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alerta-vacinacao-restrita-mt-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MT",
+    "titulo": "SES esclarece que vacina contra Mpox não é indicada para toda a população",
+    "tipo": "nota_tecnica",
+    "resumo": "Secretaria de Estado de Saúde reforça que a imunização contra mpox segue restrita a grupos prioritários definidos pelo Ministério da Saúde (como pessoas vivendo com HIV em PrEP e comunicantes), não havendo recomendação de vacinação em massa.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1l1a2luV2R1MGRfSjd2d0tDa2dPdkp2bE9SNXZCQlJ2dmJXOVBScEFvWE5uZGRiYnZMX1ZQNkxuaTZTMjUwSXBUQjQ1NHlkdUh4OHdXcTlwMDNZbnFnWWl5S0JzOTFlR1dFUzU2WWU5VDV0WWYtS0xGTkxFQlRlUnQ1X2NNYmhINmR6OGlIZ2hhMEx5NGdVaG4taUJoZEtOU2thcEl5WENlQU9ZZ0VwdzFwaHNhb3ptRVM0cTZEOWdhZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alerta-rj-criancas-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra quase 30 casos de Mpox em crianças de até 9 anos",
+    "tipo": "alerta_urgente",
+    "resumo": "Estado do Rio de Janeiro contabiliza cerca de 30 casos de mpox em crianças menores de 10 anos, acendendo alerta para diferenciação de sintomas em relação a outras exantemáticas da infância.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNZHFLdjdtRmh2LXFEUzRxMDFRUTlGOHFfdkg0ZnBXLXpQRkoydTkwSE05TTdkbGIzX3BOdUdndW5PUFJlc2ZZbDMtMVByNk14alNOdkc1b09WZUl1S2FkXzgzMXNSUTE2TDF0MzVaNnB2V3ZKelFKajliT25GMEFlclNWN0xpNVhQNUhtbUV6S2tLaVBrTFE5WE55UXlQcXQ3amtUWjBNYlF5SUtlQlRtbUJPSUtxSkRtQnk1WmJibmdLVGFOMFBFLWFjclkxZmd5eEM2T1JqLXlvUTRKV0p1RElvYUVCSmJ5M0JzT3MzN2tsN1I4cl9GSHhNbEJWaGtZdHg1etIBkwJBVV95cUxPNXNScEdsN2x3QkZoc3lSR1RSXzByR19KMy15c0RtYllKT09LVVd0aF81dkhGR3BxSk0ybi1QaU5tS1B6d3FiYUtacldiVFJlVy1RSnc4OG5qRldyYXRjYjhTaDZLdnVUNnR0UVU4S2Y5dXk0R0dvd0I1VE96eE02dHpDeVgtQ2JyelFYTkJ2LW03bkQzQ1pvVHFVRVV3YmxpR0Z6QzBGQ3hHb09KTWh6b0xTZUl3Ykk0MEo2dFI3M3VtNWlKd1paU1ZkeTZoRlRqU200cFgxUi1rMk1PZnFSNlR4TUcwMkFabE5aY1p3emtweFBxbm41bmZkekhCQ3A1bWlyRDh3d1lnTVgyODVSYk1JWQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alerta-brasil-2050-casos-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil soma 2.050 casos de mpox em 2026 e registra o 2º pior ano da série histórica",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamento nacional aponta que 2026 já totalizou 2.050 diagnósticos positivos de mpox, figurando como o segundo ano mais grave desde a emergência sanitária de 2022.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-casos-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "TV Sim Brasil",
@@ -21,6 +65,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Levantamento epidemiológico aponta que o Brasil registra 2.050 casos de mpox no acumulado de 2026, posicionando o ano como o segundo mais crítico desde 2022.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alerta-mt-cuiaba-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "MT",
+    "titulo": "Mato Grosso confirma novos casos de mpox em Cuiabá",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde de Mato Grosso confirma novos casos em Cuiabá, mantendo vigilância ativa sobre os pacientes em isolamento e recuperação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeWtvemJzME5OQ3M3ZWlCcldGTjhuVU96eTNHWDRpSEJHd19sS2ZJcXBjcGlhbVMzbUhBNVQ3NVBIVmV6bDItc0x2YmxuTC02dmNWR1RFZWIxU0hYYzhONXVILWNlWGhuZWVLSnBNaTR0Wl9TMGJvTlM1TEVaTnlJb1RCWDQzSGVSeGY0a1JEcHFQR05oLUZGRGJnUExUck5kZ2Rra190SlY3eDN3SzVpNTRFNXFNVHA1UFFFQWxQWUttdS1PSk9BdHVvTV9uYWs0NVBaeWlNLUZrd9IB6AFBVV95cUxNcWNLa1FZM1R4bzJyRVF5RWlLMThUdFVidVFYUkxNS2hxdU9JOXd2c1Z6LVN4SmFDek9CaEU4d1hQTV82aVFWa0d0OS01YWZVd2FqaGJfbDJzTEJQem5nVnVqZ3RXLUZVM1poZ0JHRWRWRTBHSERWNVl1QVJZRXdZR0JkcHBySzgtLUJna0VmS2tRR0hIUXg5WUJwcUUwZjBqVkJGY3BHRHROWFBQclg5c3RsN0I2UnNfVVBucTIwY3lxQ0NzcnNUbVh6d0pxakxlX2ljNXVSREVvZWpCRXVaazB2Q2phRl9z?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-rj-morte-2026-12-03",
@@ -1561,6 +1616,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A Rede Nacional de Sequenciamento Genômico da SVSA analisou mais de 800 amostras recentes de lesões, confirmando que todos os genomas identificados pertencem à linhagem Clado IIb (circulante desde 2022). Não há detecção até o momento do Clado Ib no Brasil.",
     "linkOficial": "https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alerta-ms-25mil-doses-2026-11-11",
+    "dataPublicacao": "2026-11-11",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde adquire lote de 25 mil doses de vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Negociação internacional intermediada pelo Ministério da Saúde garantiu a compra de 25 mil doses de vacinas para abastecer os estoques estaduais e normalizar a distribuição aos estados prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxObDZwZ0hidnVWZWtDNWRtMElKM00tZXFIS3RvaXhaVTY2bG1YUXgwN0NuSU81X2N4b1poY0xiX3Z0QVdsT08xVTB5d08tcmJwZUxhYWRhWjdYQmxvQzlRTDVCMGlYVGVtdGlmMzdIakk0aUZUNzV2aGgtREx1Z01JRGdETWo1cEpVb2xlWFl2VG9EQmRKWkJIQ3EwS2c4cGpCR19QQUI5U0N6djRHWmtVbXd4cEVyUkRmUDN6M1pVRjVVbHB4QnZydHhIVzVYZ3BIMlMwbmpUOE5OTXYwMEJsQ2xJbTdwQmlUTlR0cndGLW1hWGd3a2t1ZVJvOA?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "mpox-ms-aquisicao-25-mil-doses",
