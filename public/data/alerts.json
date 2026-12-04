@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-rj-2026-12-04-rio-inicia-aplica-o-da-segunda-dose",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio inicia aplicação da segunda dose da vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura do Rio de Janeiro iniciou nesta sexta-feira (4/12) a aplicação da segunda dose da vacina contra a Mpox na rede municipal de saúde para o público elegível.",
+    "linkOficial": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-brasil-2050-casos-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "TV Sim Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil soma 2.050 casos de mpox em 2026, o 2º pior ano desde 2022",
+    "tipo": "alerta_urgente",
+    "resumo": "Balanço epidemiológico nacional aponta que o Brasil ultrapassou a marca de 2.050 casos confirmados de mpox em 2026, consolidando o ano como o segundo maior em volume de registros desde o início da vigilância em 2022.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-mossoro-vacinacao-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "Prefeitura de Mossoró",
@@ -1823,6 +1845,17 @@
     "tipo": "nota_tecnica",
     "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ms-garantia-doses-2026-11-08",
+    "dataPublicacao": "2026-11-08",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde garante 25 mil doses de vacina após negociação internacional",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde firmou acordo em negociação internacional para a entrega de um lote de 25 mil doses de vacinas contra a Mpox, destinadas ao abastecimento gradual da rede do SUS nos estados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
     "categoria": "Imunização"
   },
   {
