@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-rj-morte-casos-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Midiamax",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro tem segunda morte por Mpox confirmada em meio a mais de 600 casos no ano",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro confirmou a segunda morte decorrente da mpox em 2026, acompanhada de um total que ultrapassa 600 casos confirmados no ano, levando a vigilância epidemiológica a intensificar o monitoramento e a atualização diária dos dados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZTltNTZaVzhmX0JWVVo3ZmdzbEFxRGYwdUpJZEpZLVBncmgyYWZvcmVoQjNsOTZkUEsxUk50dnFNT1dzQ012LS1UNmlOaUVROWpHWm9ockZqTGZyNW9acHNKQnhlTUVNTE1wNTFiYlZHZHVjYzByck5SSnd1Qmd5b1p2VUdIQmh2am5VU1M1Vkd6QWk5LVNXbEJ5dzRwZ21EWWdRLVlsNDV3QQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-criancas-sintomas-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-ped-boca",
+    "tipo": "nota_tecnica",
+    "resumo": "Especialistas orientam pais e profissionais de saúde sobre os critérios clínicos para diferenciar lesões e erupções cutâneas de mpox em pacientes pediátricos em comparação com outras enfermidades comuns como catapora, herpes e mão-pé-boca.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXQxZnJxUzd2T2ZjSDY4VmtHT2dEN1NJbnFWd1pfUTZSeUVLNDUzNUlkQlNDSWw2b1NaMG9KTHJhX0VuRUlqTUFYSXVWR0UxU0h2S2RSNkk4VTlxNHFESElPZGxJM2wxR3lkd3hJUndtbVF1bThydUVQTTNjb1NleUhsb2N3SVRmd0lWTS1XaE1BTGk0RTVJQmZTVEZZVS1vSGtuSUlLT1dHOTRBSjNGb3lXQzNkVzNUc25LX0tmZGxaYkRpOHFSbzAybERrc3J6TVZKMXp5OTR6b3BoVWRGUNIB7wFBVV95cUxPeVZoU05sMzdiS2FMcUhjV0JDNU04Y2lBWVRSbU56T0I0NnlVT1NQRWQ1dTJqNGZOd3NDQkJ6ZjNhRGFhUnBoRnd0UUZTa05vS2gyMG1UNmd0MUozMktMTmZsRWxEaF9EZU9CNUtZTVR6bk5nOGNIUWY5aEF5VVZTME5YbmpCcU1uMHlyajNLQnZrd1BscFVWNXotWGZBNTVRNjFDQkFpbDMyUEg4WGJGWWVrTW1uOFBVbklzb0gwdXVqNVkzTVdEZWxVOE9XWGFVQmxtT1BTX3gxSHd2Z3dyVDRqbmUyUVQwekxaMXduOA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-mt-vacina-indicacao-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "A Tribuna MT",
+    "ufRelacionada": "MT",
+    "titulo": "Mpox: SES explica que vacina não é indicada para toda a população",
+    "tipo": "nota_tecnica",
+    "resumo": "A Secretaria de Estado de Saúde reforça que a imunização contra a mpox no SUS segue restrita a grupos prioritários definidos pelo Ministério da Saúde, não sendo recomendada para vacinação em massa de toda a população.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1l1a2luV2R1MGRfSjd2d0tDa2dPdkp2bE9SNXZCQlJ2dmJXOVBScEFvWE5uZGRiYnZMX1ZQNkxuaTZTMjUwSXBUQjQ1NHlkdUh4OHdXcTlwMDNZbnFnWWl5S0JzOTFlR1dFUzU2WWU5VDV0WWYtS0xGTkxFQlRlUnQ1X2NNYmhINmR6OGlIZ2hhMEx5NGdVaG4taUJoZEtOU2thcEl5WENlQU9ZZ0VwdzFwaHNhb3ptRVM0cTZEOWdhZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-brasil-casos-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "TV Sim Brasil / G1",

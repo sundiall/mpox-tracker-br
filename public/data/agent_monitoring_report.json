@@ -1,93 +1,93 @@
 {
-  "timestamp": "2026-12-04T11:27:09.730694",
-  "totalItensVarredura": 36,
+  "timestamp": "2026-12-04T12:34:16.571155",
+  "totalItensVarredura": 45,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "2.050 Casos de Mpox Registrados no Brasil em 2026",
+        "titulo": "Brasil atinge 2.050 casos de mpox em 2026",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "O Brasil acumulou 2.050 casos confirmados de mpox ao longo de 2026, tornando-se o segundo pior ano desde o início da vigilância em 2022, impulsionado pelo avanço de novas variantes e surtos regionais."
+        "descricao": "O Brasil registra 2.050 casos confirmados de mpox no acumulado de 2026, consolidando o período como o segundo pior ano desde o surto global de 2022, com aumento expressivo em capitais como Rio de Janeiro e Brasília."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-brasil-casos-2026-12-04",
+        "id": "alert-rj-morte-casos-2026-12-04",
         "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "TV Sim Brasil / G1",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil soma 2.050 casos de mpox em 2026, configurando o 2º pior ano da doença",
+        "orgaoEmissor": "Midiamax",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio de Janeiro tem segunda morte por Mpox confirmada em meio a mais de 600 casos no ano",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamento nacional aponta que o Brasil registrou 2.050 casos de mpox em 2026, o segundo maior volume histórico desde o surto global de 2022. Especialistas reforçam a vigilância epidemiológica e orientações sobre sintomas.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+        "resumo": "O estado do Rio de Janeiro confirmou a segunda morte decorrente da mpox em 2026, acompanhada de um total que ultrapassa 600 casos confirmados no ano, levando a vigilância epidemiológica a intensificar o monitoramento e a atualização diária dos dados.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZTltNTZaVzhmX0JWVVo3ZmdzbEFxRGYwdUpJZEpZLVBncmgyYWZvcmVoQjNsOTZkUEsxUk50dnFNT1dzQ012LS1UNmlOaUVROWpHWm9ockZqTGZyNW9acHNKQnhlTUVNTE1wNTFiYlZHZHVjYzByck5SSnd1Qmd5b1p2VUdIQmh2am5VU1M1Vkd6QWk5LVNXbEJ5dzRwZ21EWWdRLVlsNDV3QQ?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-criancas-sintomas-2026-12-04",
+        "id": "alert-br-criancas-sintomas-2026-12-04",
         "dataPublicacao": "2026-12-04",
         "orgaoEmissor": "G1",
         "ufRelacionada": "Nacional",
-        "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-pé-boca",
+        "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e doença mão-ped-boca",
         "tipo": "nota_tecnica",
-        "resumo": "Reportagem técnica traz orientações de especialistas sobre o diagnóstico diferencial de lesões cutâneas em pediatria, distinguindo a mpox de outras enfermidades comuns na infância como catapora e mão-pé-boca.",
+        "resumo": "Especialistas orientam pais e profissionais de saúde sobre os critérios clínicos para diferenciar lesões e erupções cutâneas de mpox em pacientes pediátricos em comparação com outras enfermidades comuns como catapora, herpes e mão-pé-boca.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXQxZnJxUzd2T2ZjSDY4VmtHT2dEN1NJbnFWd1pfUTZSeUVLNDUzNUlkQlNDSWw2b1NaMG9KTHJhX0VuRUlqTUFYSXVWR0UxU0h2S2RSNkk4VTlxNHFESElPZGxJM2wxR3lkd3hJUndtbVF1bThydUVQTTNjb1NleUhsb2N3SVRmd0lWTS1XaE1BTGk0RTVJQmZTVEZZVS1vSGtuSUlLT1dHOTRBSjNGb3lXQzNkVzNUc25LX0tmZGxaYkRpOHFSbzAybERrc3J6TVZKMXp5OTR6b3BoVWRGUNIB7wFBVV95cUxPeVZoU05sMzdiS2FMcUhjV0JDNU04Y2lBWVRSbU56T0I0NnlVT1NQRWQ1dTJqNGZOd3NDQkJ6ZjNhRGFhUnBoRnd0UUZTa05vS2gyMG1UNmd0MUozMktMTmZsRWxEaF9EZU9CNUtZTVR6bk5nOGNIUWY5aEF5VVZTME5YbmpCcU1uMHlyajNLQnZrd1BscFVWNXotWGZBNTVRNjFDQkFpbDMyUEg4WGJGWWVrTW1uOFBVbklzb0gwdXVqNVkzTVdEZWxVOE9XWGFVQmxtT1BTX3gxSHd2Z3dyVDRqbmUyUVQwekxaMXduOA?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-mt-cuiaba-2026-12-03",
-        "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "SES-MT",
+        "id": "alert-mt-vacina-indicacao-2026-12-04",
+        "dataPublicacao": "2026-12-04",
+        "orgaoEmissor": "A Tribuna MT",
         "ufRelacionada": "MT",
-        "titulo": "Mato Grosso confirma 2 novos casos de mpox em Cuiabá",
-        "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Estado de Saúde de Mato Grosso confirmou dois novos casos de mpox em Cuiabá. A maioria dos pacientes anteriores já se encontra recuperada, mantendo o monitoramento ativo na capital.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeWtvemJzME5OQ3M3ZWlCcldGTjhuVU96eTNHWDRpSEJHd19sS2ZJcXBjcGlhbVMzbUhBNVQ3NVBIVmV6bDItc0x2YmxuTC02dmNWR1RFZWIxU0hYYzhONXVILWNlWGhuZWVLSnBNaTR0Wl9TMGJvTlM1TEVaTnlJb1RCWDQzSGVSeGY0a1JEcHFQR05oLUZGRGJnUExUck5kZ2Rra190SlY3eDN3SzVpNTRFNXFNVHA1UFFFQWxQWUttdS1PSk9BdHVvTV9uYWs0NVBaeWlNLUZrd9IB6AFBVV95cUxNcWNLa1FZM1R4bzJyRVF5RWlLMThUdFVidVFYUkxNS2hxdU9JOXd2c1Z6LVN4SmFDek9CaEU4d1hQTV82aVFWa0d0OS01YWZVd2FqaGJfbDJzTEJQem5nVnVqZ3RXLUZVM1poZ0JHRWRWRTBHSERWNVl1QVJZRXdZR0JkcHBySzgtLUJna0VmS2tRR0hIUXg5WUJwcUUwZjBqVkJGY3BHRHROWFBQclg5c3RsN0I2UnNfVVBucTIwY3lxQ0NzcnNUbVh6d0pxakxlX2ljNXVSREVvZWpCRXVaazB2Q2phRl9z?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-jundiai-vigilancia-2026-12-03",
-        "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "Prefeitura de Jundiaí",
-        "ufRelacionada": "SP",
-        "titulo": "Mpox: Jundiaí reforça vigilância e orienta população sobre sintomas e prevenção",
+        "titulo": "Mpox: SES explica que vacina não é indicada para toda a população",
         "tipo": "nota_tecnica",
-        "resumo": "Diante do cenário epidemiológico nacional, a Prefeitura de Jundiaí intensificou as ações de vigilância em saúde, capacitando equipes de atendimento e orientando a população sobre formas de transmissão e prevenção.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLXJYaDZqdmI0WTU3ZGstSEpGbk1lTFczMEtEMHo0YlNUN2F2cWR5V0ZWU29CNkdVZHZJQzVPLU41c3RCZXlPSmhwalJYejBHNlVDeXRCRlUzQi15MDk4Szk3ZVRlQ2xTSHZLR3l2OTVMR1NSZURON2pISmgyVFpmOUtvNVhZaHp0SGRFVVJMaE5oeml5WXlxb2JwbmVOT2pETFhIWlJKRWdaRVEzNEYwcjkwR0xTRWRBV0IyQjlCaDlCU1U?oc=5",
-        "categoria": "Vigilância"
+        "resumo": "A Secretaria de Estado de Saúde reforça que a imunização contra a mpox no SUS segue restrita a grupos prioritários definidos pelo Ministério da Saúde, não sendo recomendada para vacinação em massa de toda a população.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1l1a2luV2R1MGRfSjd2d0tDa2dPdkp2bE9SNXZCQlJ2dmJXOVBScEFvWE5uZGRiYnZMX1ZQNkxuaTZTMjUwSXBUQjQ1NHlkdUh4OHdXcTlwMDNZbnFnWWl5S0JzOTFlR1dFUzU2WWU5VDV0WWYtS0xGTkxFQlRlUnQ1X2NNYmhINmR6OGlIZ2hhMEx5NGdVaG4taUJoZEtOU2thcEl5WENlQU9ZZ0VwdzFwaHNhb3ptRVM0cTZEOWdhZw?oc=5",
+        "categoria": "Imunização"
       },
       {
-        "id": "alert-df-alta-2026-12-03",
-        "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta expressiva",
+        "id": "alert-br-2050-casos-2026-12-04",
+        "dataPublicacao": "2026-12-04",
+        "orgaoEmissor": "TV Sim Brasil",
+        "ufRelacionada": "Nacional",
+        "titulo": "Brasil soma 2.050 casos de mpox em 2026, o 2º pior ano",
         "tipo": "alerta_urgente",
-        "resumo": "Boletim epidemiológico do Distrito Federal contabilizou 96 casos de mpox em 2026, representando um aumento acentuado de 35,2% em relação ao levantamento anterior, acendendo o alerta local para a cadeia de transmissão.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+        "resumo": "Balanço epidemiológico nacional aponta a marca de 2.050 diagnósticos positivos de mpox ao longo de 2026, representando o segundo maior volume de registros desde o início da vigilância ampliada em 2022.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
         "categoria": "Epidemiologia"
       },
       {
         "id": "alert-sp-prep-vacinacao-2026-12-01",
         "dataPublicacao": "2026-12-01",
-        "orgaoEmissor": "SES-SP",
+        "orgaoEmissor": "CNN Brasil",
         "ufRelacionada": "SP",
         "titulo": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Secretaria de Estado de Saúde de São Paulo destaca a integração entre o uso da PrEP (profilaxia pré-exposição ao HIV) e a elegibilidade prioritária para a imunização contra a mpox nos centros de referência do estado.",
+        "tipo": "nota_tecnica",
+        "resumo": "Secretaria de Saúde de São Paulo destaca que os quase 60 mil usuários ativos de profilaxia pré-exposição (PrEP) ao HIV no estado integram o público prioritário para a recepção das doses de vacina contra a mpox nos centros de referência.",
         "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-usp-variante-2026-11-30",
+        "id": "alert-br-nova-variante-usp-2026-11-30",
         "dataPublicacao": "2026-11-30",
         "orgaoEmissor": "Jornal da USP",
         "ufRelacionada": "Nacional",
         "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
-        "tipo": "nota_tecnica",
-        "resumo": "Pesquisadores da USP analisam a circulação de nova linhagem/variante de mpox detectada no território nacional, alertando para a necessidade de vigilância genômica rigorosa e monitoramento de quadros clínicos mais severos.",
+        "tipo": "avanco_cientifico",
+        "resumo": "Pesquisadores da USP alertam para a circulação de nova cepa/variante de mpox no território brasileiro, reforçando a necessidade de vigilância genômica rigorosa e atenção médica redobrada para a prevenção de complicações clínicas severas.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
-        "categoria": "Vigilância"
+        "categoria": "Pesquisa e Ensaios"
+      },
+      {
+        "id": "alert-df-alta-casos-2026-12-03",
+        "dataPublicacao": "2026-12-03",
+        "orgaoEmissor": "SES-DF",
+        "ufRelacionada": "DF",
+        "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta é de 35,2% em relação ao boletim anterior",
+        "tipo": "alerta_urgente",
+        "resumo": "Boletim epidemiológico da Secretaria de Saúde do Distrito Federal aponta 96 casos confirmados de mpox no ano, com um crescimento expressivo de 35,2% frente ao levantamento imediatamente anterior.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+        "categoria": "Epidemiologia"
       }
     ]
   }
