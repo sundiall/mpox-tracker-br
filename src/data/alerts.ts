@@ -12,6 +12,39 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-casos-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "TV Sim Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil soma 2.050 casos de mpox em 2026, o 2º pior ano",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamento epidemiológico aponta que o Brasil registra 2.050 casos de mpox no acumulado de 2026, posicionando o ano como o segundo mais crítico desde 2022.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-rj-morte-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "tmc.com.br",
+    "ufRelacionada": "RJ",
+    "titulo": "Com 666 casos já registrados, Rio tem segunda morte confirmada por Mpox no estado",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro atinge a marca de 666 casos confirmados de mpox e registra a segunda morte decorrente da doença no período.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZG4tMmM0SjdVMTVkbGkwWWt1c01uRjNvdy1fS0xNYTE4S011QWFZV1Y2MW53b3pqWGtoaXd2OXNpLUVGWXZPNVV3UHBfRlg2NXFDWGZuUkNrOXFSb3RwTldGVmlwRkF2UFNIeFpSaElyQzdyMmltRUxvRVlrRTNLWmVLZDdpUmxzRXJIZmZueFJjVU8wY19KR053YmhMSXdVYS1HZGhZbGlRMU0?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-mt-casos-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "MT",
+    "titulo": "Mato Grosso confirma 2 novos casos de mpox em Cuiabá; três pacientes estão curados",
+    "tipo": "nota_tecnica",
+    "resumo": "A Secretaria de Estado da Saúde de Mato Grosso confirmou dois novos casos de mpox em Cuiabá, elevando a vigilância local enquanto três pacientes já completaram a recuperação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOeWtvemJzME5OQ3M3ZWlCcldGTjhuVU96eTNHWDRpSEJHd19sS2ZJcXBjcGlhbVMzbUhBNVQ3NVBIVmV6bDItc0x2YmxuTC02dmNWR1RFZWIxU0hYYzhONXVILWNlWGhuZWVLSnBNaTR0Wl9TMGJvTlM1TEVaTnlJb1RCWDQzSGVSeGY0a1JEcHFQR05oLUZGRGJnUExUck5kZ2Rra190SlY3eDN3SzVpNTRFNXFNVHA1UFFFQWxQWUttdS1PSk9BdHVvTV9uYWs0NVBaeWlNLUZrd9IB6AFBVV95cUxNcWNLa1FZM1R4bzJyRVF5RWlLMThUdFVidVFYUkxNS2hxdU9JOXd2c1Z6LVN4SmFDek9CaEU4d1hQTV82aVFWa0d0OS01YWZVd2FqaGJfbDJzTEJQem5nVnVqZ3RXLUZVM1poZ0JHRWRWRTBHSERWNVl1QVJZRXdZR0JkcHBySzgtLUJna0VmS2tRR0hIUXg5WUJwcUUwZjBqVkJGY3BHRHROWFBQclg5c3RsN0I2UnNfVVBucTIwY3lxQ0NzcnNUbVh6d0pxakxlX2ljNXVSREVvZWpCRXVaazB2Q2phRl9z?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-brasil-casos-2026-12-03",
     "dataPublicacao": "2026-12-03",
     "orgaoEmissor": "G1",
