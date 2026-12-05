@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-df-ritmo-contagio-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "DF",
+    "titulo": "Ritmo de contágio no DF desacelera, mas capital reforça alerta de vacinação",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Distrito Federal registra novos casos com ritmo de contágio em desaceleração recente, enquanto a vacinação segue disponível para os públicos prioritários cadastrados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2-morte-segunda-dose-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "SMS-Rio",
@@ -142,6 +153,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-12-04-rio-de-janeiro-confirma-segunda-mor",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro confirma segunda morte por mpox e libera segunda dose",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em homem na faixa etária de 20 a 39 anos. O estado soma 634 casos e a prefeitura iniciou a aplicação da segunda dose da vacina.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-rj-2026-12-04-rio-de-janeiro-registra-segunda-mor",
