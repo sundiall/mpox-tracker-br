@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-rj-segunda-morte-vacinacao-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox e libera segunda dose",
+    "tipo": "alerta_urgente",
+    "resumo": "A SES-RJ confirmou o segundo óbito por mpox no estado em 2026, um homem entre 20 e 39 anos. Com o cenário, a prefeitura e o estado intensificaram a distribuição e liberaram a aplicação da segunda dose da vacina.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-brasil-nova-variante-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
+    "tipo": "alerta_urgente",
+    "resumo": "Veículos de imprensa reportam a chegada de uma nova variante do vírus mpox ao Brasil, elevando o nível de atenção e vigilância epidemiológica nos estados e municípios.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBUZ0hXd2dVd2xvZ0QtRVY3RmJrbnhzWGZhd3Z5SVE2VFNkd1kzdDRjWElnMDVCYk45VWd4OVdUdVJ4M2xJRlhOUFE1LXJHdktLYk9rdzRaUGYyMVQ4UXpOREZtNER4d29lYndYQWJPV29La3UzUFE?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rondonopolis-vacinacao-expostos-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MT",
+    "titulo": "Mpox: Saúde vacina pessoas expostas ao vírus em Rondonópolis",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Secretaria de Saúde de Rondonópolis realizou a vacinação de bloqueio em pessoas que tiveram exposição direta ao vírus mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwWENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-segunda-morte-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "SES-RJ",
@@ -20,6 +53,17 @@
     "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-criancas-rj-diferencial-sintomas-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "RJ",
+    "titulo": "Estado do Rio de Janeiro confirma casos de mpox em crianças e orienta sobre sintomas",
+    "tipo": "nota_tecnica",
+    "resumo": "Secretaria de Estado da Saúde confirmou casos de mpox em crianças, gerando notas orientativas para diferenciar lesões de mpox de catapora, herpes e doença mão-pé-boca.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2g2MF85X0V3TGVLdnN5ZDVDeVhrLThoM2VSSVAyeG5SNVFyc0lBNUU4MndLdkUwM01lQUw1NmJPX2cyQVdFVlN2SnM4Nlh1bVJvdktqQTJnNHVoU3F4TXZQRXVoWFBfcEFZNHNrSUdVRVJERkQ5dFVmUkhFdXJwVG45bEpMZDRzdUNkNmlSMEJ0MlVvNG5sb2RxcXA0SENYVXJrOG84b0R5OGxrdk9nTlZUVWlfcy0zWnJOa3lRUGZ6WjIyclE?oc=5",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-rj-2026-12-04-rio-de-janeiro-registra-segunda-mor",
