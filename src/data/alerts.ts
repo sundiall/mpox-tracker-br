@@ -67,6 +67,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-segunda-morte-casos-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox e soma 634 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026, um homem na faixa etária de 20 a 39 anos, elevando o total para 634 casos confirmados.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-criancas-rj-diferencial-sintomas-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "G1",
