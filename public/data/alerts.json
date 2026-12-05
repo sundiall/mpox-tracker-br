@@ -1,5 +1,27 @@
 [
   {
+    "id": "mpox-rj-segunda-morte-634-casos-2026-12",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox e chega a 634 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026, com 634 casos confirmados e predominância de nova variante nos exames.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "mpox-rondonopolis-vacinacao-expostos-2026-12",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "A Tribuna MT",
+    "ufRelacionada": "MT",
+    "titulo": "Mpox: Saúde vacinou as pessoas que foram expostas ao vírus em Rondonópolis",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Ações de profilaxia pós-exposição foram executadas em Rondonópolis (MT) com a aplicação de vacinas em comunicantes e pessoas expostas ao vírus.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwWENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-df-ritmo-vacinacao-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "G1",
