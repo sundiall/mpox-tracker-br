@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-df-ritmo-vacinacao-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "O Distrito Federal registra desaceleração no contágio semanal, somando 96 casos em 2026, com aplicação limitada a 161 doses de vacina no acumulado do ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rj-634-casos-segunda-morte-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "EBC / Agência Brasil",
@@ -75,6 +86,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "disponibilidade_vacina",
     "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-12-04-rio-libera-segunda-dose-da-vacina-c",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Secretaria Estadual de Saúde do Rio liberou a aplicação da segunda dose da vacina contra mpox na rede de referência após a confirmação do segundo óbito no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
     "categoria": "Imunização"
   },
   {
@@ -1627,6 +1649,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Vacina contra mpox acaba no Rio após 8 mil doses e postos param Povo na Rua",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ODNoYXJXWTlxbHYyQTZ1Z0JBSzVZTFBPV2RmVE50NTZhajVOODNndG42Ul9wRXNxSGsyTTFVQk1WeVRlc19FSnB5eXU1OW1yeHgyczlWQlJTdkVNUU1nc1Z4R2pCMEtwSWtUY0VDTlJuaU5aZ3lMeExkNl9rSnM?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-mg-casos-2026-11-21",
+    "dataPublicacao": "2026-11-21",
+    "orgaoEmissor": "SES-MG",
+    "ufRelacionada": "MG",
+    "titulo": "Mpox em Minas Gerais: 42 casos em 2026, menos de um terço de 2025, e teste grátis na UBS",
+    "tipo": "nota_tecnica",
+    "resumo": "Minas Gerais registra 42 casos de mpox em 2026 (queda em relação ao ano anterior) e mantém testagem gratuita disponível nas Unidades Básicas de Saúde (UBS).",
+    "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-nacional-2026-11-20-cearense-diagnosticado-com-mpox-e-grava",
