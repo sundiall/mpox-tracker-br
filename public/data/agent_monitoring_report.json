@@ -1,99 +1,90 @@
 {
-  "timestamp": "2026-12-05T00:24:36.741714",
-  "totalItensVarredura": 43,
+  "timestamp": "2026-12-05T01:58:32.322276",
+  "totalItensVarredura": 42,
   "analiseAgente": {
-    "alteracoesEstoque": [],
-    "novosMarcos": [
+    "alteracoesEstoque": [
       {
-        "titulo": "Segundo Óbito por Mpox no RJ em 2026",
-        "dataEstimada": "2026-12",
-        "categoria": "vigilancia",
-        "descricao": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado e no país em 2026, acendendo o alerta para casos graves em imunossuprimidos."
+        "siteId": "rj-1",
+        "unidade": "Instituto Nacional de Infectologia Evandro Chagas (CRIE / INI / Fiocruz)",
+        "uf": "RJ",
+        "statusEstoque": "disponivel",
+        "motivo": "Prefeitura do Rio e unidades de referência iniciaram a aplicação da segunda dose da vacina contra mpox e receberam novos lotes de frascos.",
+        "previsaoFutura": "Vacinação em andamento para públicos elegíveis e aplicação de segunda dose.",
+        "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
-        "titulo": "Início da Segunda Dose no Rio de Janeiro",
-        "dataEstimada": "2026-12",
+        "siteId": "rj-2",
+        "unidade": "Super Centro Carioca de Vacinação — Botafogo",
+        "uf": "RJ",
+        "statusEstoque": "disponivel",
+        "motivo": "Início da aplicação da segunda dose e reabastecimento com novos lotes enviados ao estado.",
+        "previsaoFutura": "Atendimento ativo para primeira e segunda doses conforme grupos prioritários.",
+        "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
+      },
+      {
+        "siteId": "rj-3",
+        "unidade": "Super Centro Carioca de Vacinação — Zona Norte (Shopping Nova América)",
+        "uf": "RJ",
+        "statusEstoque": "disponivel",
+        "motivo": "Abastecimento normalizado com a chegada de novos lotes e início da segunda dose.",
+        "previsaoFutura": "Abertura contínua de postos para imunização contra mpox.",
+        "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
+      },
+      {
+        "siteId": "rj-4",
+        "unidade": "Super Centro Carioca de Vacinação — Zona Oeste (ParkShopping Campo Grande)",
+        "uf": "RJ",
+        "statusEstoque": "disponivel",
+        "motivo": "Recebimento de novos frascos e aplicação da segunda dose em andamento.",
+        "previsaoFutura": "Continuidade da vacinação na rede municipal.",
+        "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
+      },
+      {
+        "siteId": "rj-5",
+        "unidade": "Centro Especial de Vacinação Dr. Álvaro Aguiar (CEVAA)",
+        "uf": "RJ",
+        "statusEstoque": "disponivel",
+        "motivo": "Disponibilidade de doses e início da segunda aplicação para o público-alvo.",
+        "previsaoFutura": "Manutenção do estoque com novas remessas.",
+        "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
+      }
+    ],
+    "novosMarcos": [
+      {
+        "titulo": "Início da aplicação da segunda dose da vacina contra Mpox no Rio de Janeiro",
+        "dataEstimada": "2026-12-04",
         "categoria": "vacina",
-        "descricao": "A Prefeitura do Rio iniciou a aplicação da segunda dose da vacina contra a mpox para o público elegível nos postos e centros de referência."
+        "descricao": "A Secretaria Municipal de Saúde do Rio iniciou em 4 de dezembro de 2026 a aplicação da segunda dose da vacina contra mpox, após a chegada de novas remessas de frascos ao estado."
+      },
+      {
+        "titulo": "Alerta epidemiológico para aumento de casos e óbitos em 2026",
+        "dataEstimada": "2026-12-04",
+        "categoria": "vigilancia",
+        "descricao": "O Rio de Janeiro confirmou a segunda morte por mpox em 2026 e mais de 600 casos, acendendo o alerta para grupos vulneráveis e imunossuprimidos."
       }
     ],
     "alertasNoticias": [
-      {
-        "id": "alert-rj-segunda-morte-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026",
-        "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou um segundo óbito pelo vírus mpox no estado, sendo a segunda morte registrada no país em 2026, afetando paciente na faixa etária de 20 a 39 anos.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-rj-casos-criancas-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Estado do Rio de Janeiro confirma quatro casos de mpox em crianças",
-        "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Saúde do Rio de Janeiro confirmou quatro casos de mpox em crianças de até 9 anos, exigindo atenção da rede de saúde para diferenciar os sintomas de outras enfermidades como catapora e mão-pé-boca.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT2g2MF85X0V3TGVLdnN5ZDVDeVhrLThoM2VSSVAyeG5SNVFyc0lBNUU4MndLdkUwM01lQUw1NmJPX2cyQVdFVlN2SnM4Nlh1bVJvdktqQTJnNHVoT3F4TXZQRXVoWFBfcEFZNHNrSUdVRVJERkQ5dFVmUkhFdXJwVG45bEpMZDRzdUNkNmlSMEJ0MlVvNG5sb2RxcXA0SENYVXJrOG84b0R5OGxrdk9nTlZUVWlfcy0zWnJOa3lRUGZ6WjIyclE?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-rn-carnatal-vacinacao-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "RN",
-        "titulo": "Homo e bissexuais enfrentam falta de vacina contra mpox no RN e preocupa no Carnatal",
-        "tipo": "alerta_urgente",
-        "resumo": "Relatos de falta de imunizantes contra mpox no Rio Grande do Norte geram preocupação em grupos prioritários devido à proximidade de grandes eventos como o Carnatal.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmVwX1V6TnM4TzM3SEtDc2ZFN3dheG1wMmJrZk5YTVNuTXFIYk5iOWljdlRWUmYxWFUwUndYS1VMMGpZY05OZk8ycE9oM0YyaHhURTdUcG5FQmFVa2UyRmRId0l4Uy1mOUdpMXRxNEtIeUwtWnlhc1lpcURYUTFJM3RpdG0wa0hmcWlMRVhVZm9sYzdiV1hmOTJtdFNqMXZSb2JkdWkzMmIycGlCd2FmZnNkdmRtdko4emc?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-ba-cenario-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "BA",
-        "titulo": "Bahia ocupa 11° lugar no Brasil em casos de mpox em 2026; Salvador concentra mais da metade",
-        "tipo": "nota_tecnica",
-        "resumo": "Levantamento aponta que a Bahia está na 11ª posição nacional em casos de mpox em 2026, com Salvador concentrando a maioria das confirmações no estado.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQUmdCNHdHRm1Ub3JURTA2ZzlrSEVnSEN3ZjY1bU42bkNhMUFNVGwteTRtVUNYX2UwNk8tR05NVGx0a1pLQzJ4dDFqMVB3cWFYUkJQa21zWU5RaUh5Qm1nVEF2RXZQdDQ1MFNTZ0ZVemVRV1cyWTZva01FRlpFTjFUT3drMXRETUZmZGxiQ3NYTzk5OGUzbXlmTVFMQzVQR2E5MGtiT0dUeTdVT3lteFdjd3ZzampVdFBPcHUxTjFldUVpRlhVT3d2bjAtbG1jeldyYTRiRVBOVVk0VnczUVJXSTBpVTZJdw?oc=5",
-        "categoria": "Epidemiologia"
-      },
       {
         "id": "alert-rj-segunda-dose-2026-12-04",
         "dataPublicacao": "2026-12-04",
         "orgaoEmissor": "SMS-Rio",
         "ufRelacionada": "RJ",
-        "titulo": "Rio começa a aplicar segunda dose da vacina contra Mpox",
+        "titulo": "Rio inicia aplicação da segunda dose da vacina contra Mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "A Prefeitura do Rio de Janeiro iniciou a aplicação da segunda dose do imunizante contra a mpox nos postos habilitados e Super Centros Cariocas de Vacinação.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOOGViVUxXZVowdDdINlgyVHhaVkVsQjFRa3pwNjl0bm16UHQzUzJocFJPNVhUSXlzQkwtODJJT2RpM1d3aFc2aFAyZzVhQktoNVVkMTNIc1ZfaDVXbDFZZ2xZVVptdjhCcF90MWtPaG1VNXItUGdLVUV5ZlQ4Vk9uV0JLRWRoeGpaT3VTeTVQS0FXbmN6WGxTcmJsSjJEdWc?oc=5",
+        "resumo": "A Prefeitura do Rio de Janeiro iniciou a aplicação da segunda dose da vacina contra a mpox nas unidades de referência e super centros de vacinação, contando com novas remessas enviadas ao estado.",
+        "linkOficial": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-df-alta-casos-2026-12-03",
-        "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta é de 35,2%",
+        "id": "alert-rj-segunda-morte-2026-12-04",
+        "dataPublicacao": "2026-12-04",
+        "orgaoEmissor": "SES-RJ",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio de Janeiro registra segunda morte por mpox e ultrapassa 600 casos",
         "tipo": "alerta_urgente",
-        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados da doença em 2026, representando um crescimento expressivo de 35,2% em relação ao levantamento anterior.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026, além de contabilizar mais de 634 casos confirmados da doença, incluindo registros em crianças e grupos vulneráveis.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
         "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-br-panorama-2026-12-02",
-        "dataPublicacao": "2026-12-02",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Mpox no Brasil: 2026 é o segundo ano com mais casos desde 2022",
-        "tipo": "nota_tecnica",
-        "resumo": "Dados consolidados indicam que o ano de 2026 ocupa a segunda posição em volume de diagnósticos de mpox no Brasil desde o início da vigilância ampliada em 2022.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUkyYzZMM3pYQkVCX3VPMDZSTkpZcFN3UjFodzZQaUFWRU5Hb05CWGpfRnoyQ1ZIMFhSZk96bjJZM19pWDlrOU5tcVlTS0JjM2dIblZfZV94Q1JIUjZEanJOdXUxMUhyQTFMNW1KNHBKV0pRS0FWTkk5NmpIVURfUW9uOEoxZmJNUTNmOFVoZmJmaHhwbjlmLU5aeG94UQ?oc=5",
-        "categoria": "Vigilância"
       },
       {
         "id": "alert-sp-prep-vacinacao-2026-12-01",
@@ -101,19 +92,19 @@
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
         "titulo": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Secretaria de Saúde de São Paulo reforça que usuários de PrEP configuram público prioritário na estratégia de imunização contra a mpox no estado.",
+        "tipo": "nota_tecnica",
+        "resumo": "Levantamento em São Paulo destaca que os usuários de PrEP compõem parcela fundamental do público prioritário para a imunização contra a mpox nos postos e centros de referência do estado.",
         "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-br-nova-variante-2026-11-30",
+        "id": "alert-usp-nova-variante-2026-11-30",
         "dataPublicacao": "2026-11-30",
         "orgaoEmissor": "Jornal da USP",
         "ufRelacionada": "Nacional",
         "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
-        "tipo": "alerta_urgente",
-        "resumo": "Estudos e análises acadêmicas destacam a chegada e circulação de nova variante da mpox no país, elevando o nível de vigilância genômica para quadros clínicos de maior gravidade.",
+        "tipo": "avanco_cientifico",
+        "resumo": "Pesquisadores da USP alertam para a circulação de nova variante da mpox no Brasil, reforçando a necessidade de vigilância genômica e atenção redobrada aos sintomas clínicos severos.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
         "categoria": "Vigilância"
       }

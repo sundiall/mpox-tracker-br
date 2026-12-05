@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-rj-2026-12-04-rio-de-janeiro-registra-segunda-mor",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox e ultrapassa 600 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026, além de contabilizar mais de 634 casos confirmados da doença, incluindo registros em crianças e grupos vulneráveis.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-segunda-morte-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "EBC / Agência Brasil",
