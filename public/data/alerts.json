@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-rj-2-morte-casos-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "RJ confirma 2ª morte por mpox, e país soma 2.200 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026, contabilizando 634 casos no território fluminense e cerca de 2.200 casos no país.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "mpox-rj-segunda-morte-634-casos-2026-12",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "EBC / Agência Brasil",
@@ -96,6 +107,17 @@
     "tipo": "disponibilidade_vacina",
     "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-12-04-rio-de-janeiro-inicia-aplica-o-da-s",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro inicia aplicação da segunda dose da vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura do Rio de Janeiro iniciou a aplicação da segunda dose da vacina contra mpox nos postos e super centros de vacinação da rede municipal.",
+    "linkOficial": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/",
     "categoria": "Imunização"
   },
   {
