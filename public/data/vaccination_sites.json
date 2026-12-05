@@ -18,7 +18,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Prefeitura do Rio e SMS iniciam a aplicação da segunda dose da vacina contra a Mpox em 4 de dezembro de 2026.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Vacinação em andamento para públicos elegíveis e aplicação de segunda dose."
+    "previsaoFutura": "Vacinação liberada para segunda dose e grupos elegíveis conforme estoque atual."
   },
   {
     "id": "rj-2",
@@ -39,7 +39,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Prefeitura do Rio inicia a aplicação da segunda dose da vacina contra Mpox na rede municipal de saúde.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Atendimento ativo para primeira e segunda doses conforme grupos prioritários."
+    "previsaoFutura": "Atendimento aos grupos prioritários e aplicação de D2."
   },
   {
     "id": "rj-3",
@@ -60,7 +60,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Início da aplicação da segunda dose da vacina contra Mpox na rede municipal do Rio de Janeiro.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Abertura contínua de postos para imunização contra mpox."
+    "previsaoFutura": "Segunda dose em andamento para o público elegível."
   },
   {
     "id": "rj-4",
@@ -81,7 +81,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "SMS-Rio inicia a vacinação com a segunda dose da vacina contra Mpox.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Continuidade da vacinação na rede municipal."
+    "previsaoFutura": "Continuidade da vacinação na unidade."
   },
   {
     "id": "rj-5",
@@ -102,7 +102,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Início da aplicação da segunda dose da vacina contra Mpox na rede da capital fluminense.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Manutenção do estoque com novas remessas."
+    "previsaoFutura": "Manutenção da imunização com os lotes recém-recebidos."
   },
   {
     "id": "sp-1",

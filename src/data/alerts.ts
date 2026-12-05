@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-segunda-morte-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro confirma segunda morte por mpox e libera segunda dose da vacina",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026 (um homem entre 20 e 39 anos) e o total de casos chegou a 634. A prefeitura liberou a aplicação da segunda dose da vacina nos polos municipais.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-mt-rondonopolis-vacinacao-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MT",
+    "titulo": "Saúde vacina pessoas expostas ao vírus em Rondonópolis",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2026-12-04-rio-de-janeiro-registra-segunda-mor",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "SES-RJ",
