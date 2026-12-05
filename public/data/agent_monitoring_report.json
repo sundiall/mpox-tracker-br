@@ -1,77 +1,77 @@
 {
-  "timestamp": "2026-12-05T18:12:32.095137",
-  "totalItensVarredura": 42,
+  "timestamp": "2026-12-05T19:26:57.484784",
+  "totalItensVarredura": 41,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote nacional com 25 mil doses de vacina contra mpox",
-        "dataEstimada": "2026-11",
-        "categoria": "vacina",
-        "descricao": "Ministério da Saúde garantiu a remessa de 25 mil doses para distribuição aos estados após negociações internacionais e aumento na demanda."
+        "titulo": "Segunda morte por mpox confirmada no Rio de Janeiro em 2026",
+        "dataEstimada": "2026-12",
+        "categoria": "vigilancia",
+        "descricao": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado e no país em 2026, com total de 634 casos confirmados no território fluminense."
       },
       {
-        "titulo": "Distribuição de novas doses e aplicação de 2ª dose no Rio de Janeiro e São Paulo",
+        "titulo": "Predominância de nova variante de mpox em exames no RJ",
         "dataEstimada": "2026-12",
-        "categoria": "vacina",
-        "descricao": "Rio de Janeiro e São Paulo liberaram a segunda dose e ampliaram a vacinação com os novos lotes recebidos."
+        "categoria": "vigilancia",
+        "descricao": "Análises laboratoriais recentes no Rio de Janeiro apontam a predominância de uma variante mais recente do vírus mpox circulando nos casos diagnosticados."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "mpox-df-ritmo-queda-vacina-2026-12",
+        "id": "alert-rj-segunda-morte-2026-12-05",
         "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "DF",
-        "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
-        "tipo": "nota_tecnica",
-        "resumo": "O ritmo de contágio no Distrito Federal apresentou queda com cinco casos em uma semana, totalizando 96 casos no ano, enquanto a capital aplicou 161 doses de vacina.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
+        "tipo": "alerta_urgente",
+        "resumo": "Após confirmação da segunda morte por mpox no estado (homem entre 20 e 39 anos) e com os casos chegando a 634, a Secretaria de Saúde do Rio liberou a aplicação da segunda dose da vacina.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "mpox-rj-segunda-morte-634-casos-2026-12",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "EBC / Agência Brasil",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro registra segunda morte por mpox e chega a 634 casos",
-        "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026, com 634 casos confirmados e predominância de nova variante nos exames.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "mpox-rondonopolis-vacinacao-expostos-2026-12",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "A Tribuna MT",
-        "ufRelacionada": "MT",
-        "titulo": "Mpox: Saúde vacinou as pessoas que foram expostas ao vírus em Rondonópolis",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Ações de profilaxia pós-exposição foram executadas em Rondonópolis (MT) com a aplicação de vacinas em comunicantes e pessoas expostas ao vírus.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwWENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "mpox-mossoro-inicio-vacinacao-2026-12",
+        "id": "alert-mossoro-vacinacao-2026-12-04",
         "dataPublicacao": "2026-12-04",
         "orgaoEmissor": "Prefeitura de Mossoró",
         "ufRelacionada": "RN",
         "titulo": "Mossoró inicia vacinação contra Mpox na próxima segunda-feira",
         "tipo": "disponibilidade_vacina",
-        "resumo": "A Prefeitura de Mossoró anunciou o início da campanha de imunização contra a mpox para grupos elegíveis a partir da próxima segunda-feira.",
+        "resumo": "Prefeitura de Mossoró anuncia o início da campanha de imunização contra mpox para grupos prioritários a partir da próxima segunda-feira.",
         "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc0xncmo1bjBkS19nb194bUVnekc5TVJnZ2NvTlFYcUxDNmtiVUhKYm4yWkdiaHFPakZSYmJyRklOTHV3QnNqaDJFMDM0TlFZYm9WVWpRZEFaN3d1SWNYMUhiOUVmX3lQRU1TQURGcmtyRFlhM1RsUFNDR0NUZTJDTEotOWlDNld0TXVsS2k0cUQwRGNnTk5lNUZ1ZTBSTXJMeXNQdkpNMF95VUJkd2VZ?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "mpox-mg-reducao-casos-2026-11",
-        "dataPublicacao": "2026-11-21",
-        "orgaoEmissor": "SES-MG",
-        "ufRelacionada": "MG",
-        "titulo": "Mpox em Minas Gerais: 42 casos em 2026, menos de um terço de 2025, e teste grátis na UBS",
-        "tipo": "nota_tecnica",
-        "resumo": "Minas Gerais registra 42 casos de mpox em 2026 (menos de um terço do total de 2025), mantendo testagem gratuita nas Unidades Básicas de Saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
+        "id": "alert-df-aumento-casos-2026-12-03",
+        "dataPublicacao": "2026-12-03",
+        "orgaoEmissor": "SES-DF",
+        "ufRelacionada": "DF",
+        "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta expressiva",
+        "tipo": "alerta_urgente",
+        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados de mpox no ano de 2026, representando alta de 35,2% em relação ao levantamento anterior.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
         "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-sp-prep-vacinacao-2026-12-01",
+        "dataPublicacao": "2026-12-01",
+        "orgaoEmissor": "SES-SP",
+        "ufRelacionada": "SP",
+        "titulo": "Quase 60 mil pessoas usaram PrEP em SP; grupo é prioritário para vacinação contra Mpox",
+        "tipo": "nota_tecnica",
+        "resumo": "Secretaria de Saúde de São Paulo reforça que usuários de profilaxia pré-exposição (PrEP) ao HIV constituem grupo prioritário essencial para a vacinação contra mpox no estado.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-ms-25mil-doses-2026-11-08",
+        "dataPublicacao": "2026-11-08",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Ministério da Saúde garante 25 mil doses de vacina após negociação internacional",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Governo federal assegura a chegada de um lote com 25 mil doses de vacinas contra mpox para distribuição aos estados após novas articulações internacionais.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
+        "categoria": "Imunização"
       }
     ]
   }
