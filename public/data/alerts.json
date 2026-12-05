@@ -132,6 +132,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-2026-12-04-rio-de-janeiro-registra-segunda-mor",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox e libera segunda dose da vacina",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em um homem de 20 a 39 anos. Paralelamente, a prefeitura e o estado iniciaram a aplicação da segunda dose da vacina após o recebimento de novas remessas.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-2026-12-04-rio-de-janeiro-inicia-aplica-o-da-s",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "SMS-Rio",
@@ -493,6 +504,17 @@
     "resumo": "Levantamento epidemiológico aponta que o Brasil registra 2.050 casos de mpox no acumulado de 2026, posicionando o ano como o segundo mais crítico desde 2022.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-2026-12-03-distrito-federal-registra-alta-expr",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra alta expressiva nos casos de mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O Distrito Federal registrou novos boletins epidemiológicos apontando alta nos casos de mpox, com recebimento de novos lotes de vacinas para imunização em salas especiais e hospitais de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-df-alta-2026-12-03",
@@ -1628,6 +1650,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-sp-distribuicao-vacinacao-2026-11-23",
+    "dataPublicacao": "2026-11-23",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo inicia distribuição de novas doses de vacina contra mpox para grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado de São Paulo, líder em casos de mpox no país, recebeu mil novas doses da vacina e iniciou a distribuição para centros de referência e unidades cadastradas, priorizando públicos de alto risco, como usuários de PrEP.",
+    "linkOficial": "https://agenciasp.sp.gov.br/sp-ganha-novas-doses-da-vacina-contra-a-mpox-saiba-quem-pode-receber/",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-sp-inicio-vacinacao-2026-11-23",
     "dataPublicacao": "2026-11-23",
     "orgaoEmissor": "SES-SP",
@@ -2175,6 +2208,17 @@
     "tipo": "nota_tecnica",
     "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ms-lote-25mil-2026-11-08",
+    "dataPublicacao": "2026-11-08",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde garante remessa de 25 mil doses de vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após negociação internacional, o Ministério da Saúde garantiu um novo lote com 25 mil doses de vacina contra a mpox para reforçar os estoques nacionais e abastecer estados com maior incidência da doença.",
+    "linkOficial": "https://www.gov.br/saude/pt-br/assuntos/noticias/2026/novembro/mpox-ministerio-da-saude-garante-25-mil-doses-de-vacina-apos-negociacao-internacional",
     "categoria": "Imunização"
   },
   {
