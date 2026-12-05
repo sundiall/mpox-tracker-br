@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-rj-634-casos-segunda-morte-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Mpox chega a 634 casos no Rio, e variante mais recente já predomina em exames",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026, além de acumular 634 casos confirmados. A variante mais recente já é predominante nos exames laboratoriais.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-segunda-morte-vacinacao-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "EBC / Agência Brasil",
