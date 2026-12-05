@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-rj-2-morte-segunda-dose-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "RJ confirma 2ª morte por mpox e libera segunda dose da vacina",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026 (homem entre 20 e 39 anos). O estado soma 634 casos, e a Prefeitura do Rio iniciou a aplicação da segunda dose da vacina após receber novas remessas.",
+    "linkOficial": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-casos-vacinacao-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Ritmo de contágio no DF cai, mas capital aplicou apenas 161 vacinas em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Boletim do Distrito Federal aponta desaceleração no contágio com cinco casos em uma semana, totalizando 96 casos no ano, enquanto a aplicação de vacinas atingiu 161 doses.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSHptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rj-2-morte-casos-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "EBC / Agência Brasil",
