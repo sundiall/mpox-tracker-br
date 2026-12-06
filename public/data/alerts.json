@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-sp-2026-12-06-mpox-praia-grande-divulga-orienta-e",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos da doença",
+    "tipo": "alerta_urgente",
+    "resumo": "Prefeitura de Praia Grande (SP) divulga orientações e reforça a vigilância epidemiológica após registro de aumento de casos da doença no município.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rio-segunda-morte-2026-12-06",
     "dataPublicacao": "2026-12-06",
     "orgaoEmissor": "CNN Brasil",
@@ -75,6 +86,17 @@
     "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026, elevando o total para 634 casos confirmados. A Prefeitura liberou a aplicação da segunda dose da vacina.",
     "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-poder360-variante-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "Poder360",
+    "ufRelacionada": "Nacional",
+    "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
+    "tipo": "nota_tecnica",
+    "resumo": "Reportagem aponta a chegada de nova variante da mpox ao território brasileiro, acendendo o alerta das autoridades sanitárias e redes de vigilância genômica.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-df-2026-12-05-mpox-ritmo-de-cont-gio-no-df-desace",
