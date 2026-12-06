@@ -1914,6 +1914,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-mg-2026-11-21-minas-gerais-registra-42-casos-de-m",
+    "dataPublicacao": "2026-11-21",
+    "orgaoEmissor": "SES-MG",
+    "ufRelacionada": "MG",
+    "titulo": "Minas Gerais registra 42 casos de mpox em 2026 e orienta testagem gratuita nas UBS",
+    "tipo": "nota_tecnica",
+    "resumo": "Minas Gerais contabiliza 42 casos de mpox em 2026 (número inferior ao mesmo período de 2025). As autoridades reforçam a disponibilidade de testes gratuitos na rede de Atenção Básica (UBS) e unidades de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-mg-2026-11-21-mpox-em-minas-gerais-42-casos-em-20",
     "dataPublicacao": "2026-11-21",
     "orgaoEmissor": "SES-MG",
