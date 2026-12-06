@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-rio-segunda-morte-vacinacao-2026-12-06",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio confirma segunda morte por mpox no ano, e Brasil passa de 2 mil casos",
+    "tipo": "alerta_urgente",
+    "resumo": "Com o registro da segunda morte no Rio de Janeiro, o total de casos no Brasil supera a marca de 2 mil em 2026. Autoridades reforçam orientações sobre os grupos elegíveis para vacinação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbHNHM3Z3aEhPNHdFU3NVcTJEQkxqa1g5cXhvSjFzVF9TX213Uk9Cdm9CZ2xMeEZyMF9udVlQQTRsc1JKU05WaFB4N0M1REhta0U3alJTTURCREZidVFuLVhyTkpWWHhqTjdzNWdFRmF4ZTUyTWo5ckM0TjR2OW1hVGJmZWktblF4ZVhESmlyb0poN1Rqd2JiMTRNbHJrOTZlYllreURtTllnZmc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-brasil-2mil-casos-2026-12-06",
     "dataPublicacao": "2026-12-06",
     "orgaoEmissor": "Ministério da Saúde",
