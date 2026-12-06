@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-brasil-2mil-casos-2026-12-06",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa a marca de 2 mil casos de mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados consolidados indicam que o Brasil ultrapassou 2 mil casos confirmados de mpox em 2026, configurando o segundo ano com mais registros desde o surto de 2022.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUkyYzZMM3pYQkVCX3VPMDZSTkpZcFN3UjFodzZQaUFWRU5Hb05CWGpfRnoyQ1ZIMFhSZk96bjJZM19pWDlrOU5tcVlTS0JjM2dIblZfZV94Q1JIUjZEanJOdXUxMUhyQTFMNW1KNHBKV0pRS0FWTkk5NmpIVURfUW9uOEoxZmJNUTNmOFVoZmJmaHhwbjlmLU5aeG94UQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-sp-2026-12-06-mpox-praia-grande-divulga-orienta-e",
     "dataPublicacao": "2026-12-06",
     "orgaoEmissor": "G1",
@@ -1604,6 +1615,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "disponibilidade_vacina",
     "resumo": "RN inicia vacinação contra mpox com doses destinadas a grupos específicos  Portal Diário do RN",
     "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3Z6elpjdXBvX1R0eWxNbmZEbDYxMnpNeTlXaUExUmVXbDZxX2hzLXZhY2k2N05QVVZ4T0o1U21WWmswRXFULVM5QmVONUxrUTRZWHF0RUJWZWJROUJVZDNTeE9tV1JRV0JSQUc2V1lNZzJIUkxMdGNjemNrdnpQVXJkaHRTRnZIU1dOSGh1SFNRZE0taHJhelltci0yRl9nVVE?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-novas-doses-2026-11-25",
+    "dataPublicacao": "2026-11-25",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo inicia distribuição e vacinação contra mpox para grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado de São Paulo iniciou a distribuição e aplicação das novas doses de vacina contra a mpox recebidas do Ministério da Saúde, focando nos grupos prioritários.",
+    "linkOficial": "https://agenciasp.sp.gov.br/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
     "categoria": "Imunização"
   },
   {
