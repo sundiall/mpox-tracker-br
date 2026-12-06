@@ -870,6 +870,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-br-aumento-casos-2026-12-02",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra alta de casos e 2026 se torna o segundo ano com mais registros de mpox desde 2022",
+    "tipo": "nota_tecnica",
+    "resumo": "Dados consolidados apontam que o Brasil ultrapassou a marca de 2 mil casos de mpox em 2026, consolidando o ano como o segundo com maior número de ocorrências desde a emergência sanitária de 2022, mantendo vigilância ativa sobre novas variantes e cepas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUkyYzZMM3pYQkVCX3VPMDZSTkpZcFN3UjFodzZQaUFWRU5Hb05CWGpfRnoyQ1ZIMFhSZk96bjJZM19pWDlrOU5tcVlTS0JjM2dIblZfZV94Q1JIUjZEanJOdXUxMUhyQTFMNW1KNHBKV0pRS0FWTkk5NmpIVURfUW9uOEoxZmJNUTNmOFVoZmJmaHhwbjlmLU5aeG94UQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rondonopolis-2026-12-02",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "Prefeitura de Rondonópolis",
@@ -1857,6 +1868,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "alerta_urgente",
     "resumo": "Após esgotar o lote inicial de 8 mil doses, a aplicação da vacina contra mpox foi temporariamente suspensa nos postos e centros de referência do Rio de Janeiro até nova distribuição.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTmg3d3B6YWVOb0NiWGNoZTI0YnRhOE1FWDFoMHppWWgyLXpfTjF1T2RqSlVtWG45bjYxTDVpeTlZakdldHhfX1FlWWZURXdDdER4TjBQZFlNajBkZ1U0UFZTdC1LOEZxdWxDWEpyNFZYNDVGbS0welJST1NIQjF6dGthd2tQQmRFU2JHRGVfbllzcW1kazNGM25nZVVFTC1rak5KTXQwMkVmelV2a0RSOEVIUExvTUNwZVNweFBpQWl4U05WelhJRE1udGZVYTkwRUtvRmd3?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-2026-11-23-s-o-paulo-come-a-a-distribuir-novas",
+    "dataPublicacao": "2026-11-23",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo começa a distribuir novas doses de vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado de São Paulo iniciou a distribuição de novas doses da vacina contra mpox para unidades de referência, priorizando grupos de alto risco, como usuários de PrEP e contatos diretos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOVHJTeUtFNlE1anVZZGd0Ym00bGstSDJqRDFHdUJEcHFOZmJsTDl1WVBHWlIxYnRualVuN2RJYUNMdEZKMm1VR3FSWDM4RXRva2RLdXNqSS0tYXhrOS1BU1FKVW1NMFlzZlRpNjRvdDg0R1JwREhtM0tMOFBud1VjTkxQWm9kdUtsNmJiU3pHX24zVl9mb1BreXhuaDVkSjU3UkRsXzg4bVRxMWJSLWpiVjRBS1MySUZ5aGFPTFlYWDNYR1gzNkZlRWs4V250MUliRlRwTTI4NnhVTmRzekRFalZVMHZXbnfSAfYBQVVfeXFMTXJCZmJ3c3IxLXk3NnltTVc4S1drbXZHNEFHdUlVOW1SYW5VNGs5T3ZvaVhFXzNSU1QwVDNURklxYk5nS29ELWRLNGdNTnBXd3JSeXp5c200SGV1ZnlOS3ZKa0IyZ05Jb0ZGcDZoYW1oQ1FYNVF4SU5lUkI0WGxJc0lyNXu5YnVNOFFsa2xZYjR2eDA3S25VdlRma3drSTN0Y1NLSWRHYmRhcC1MU2FnQjdoT09IUTlGdV9QQjJ1RUlqX3ZMMl9iNG4tYnp6anRZRnZrMjVQY2M4a3NoeTdnVER0QWU0Qjh0Z0tIcnkzYm1LUC1RZDd3?oc=5",
     "categoria": "Imunização"
   },
   {
