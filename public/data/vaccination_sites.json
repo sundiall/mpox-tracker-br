@@ -18,7 +18,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Prefeitura do Rio e SMS iniciam a aplicação da segunda dose da vacina contra a Mpox em 4 de dezembro de 2026.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Aplicação da 2ª dose e continuidade para grupos prioritários conforme novas remessas."
+    "previsaoFutura": "Liberada segunda dose e atendimento aos grupos prioritários elegíveis."
   },
   {
     "id": "rj-2",
@@ -39,7 +39,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Prefeitura do Rio inicia a aplicação da segunda dose da vacina contra Mpox na rede municipal de saúde.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Atendimento aos grupos prioritários para 1ª e 2ª doses."
+    "previsaoFutura": "Liberada segunda dose e atendimento aos grupos prioritários elegíveis."
   },
   {
     "id": "rj-3",
@@ -60,7 +60,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Início da aplicação da segunda dose da vacina contra Mpox na rede municipal do Rio de Janeiro.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Disponível para o público elegível elegíveis à 1ª e 2ª doses."
+    "previsaoFutura": "Liberada segunda dose e atendimento aos grupos prioritários elegíveis."
   },
   {
     "id": "rj-4",
@@ -81,7 +81,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "SMS-Rio inicia a vacinação com a segunda dose da vacina contra Mpox.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Manutenção da vacinação para os grupos prioritários."
+    "previsaoFutura": "Liberada segunda dose e atendimento aos grupos prioritários elegíveis."
   },
   {
     "id": "rj-5",
@@ -102,7 +102,7 @@
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Início da aplicação da segunda dose da vacina contra Mpox na rede da capital fluminense.",
     "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
-    "previsaoFutura": "Continuidade da imunização com os lotes enviados pelo Ministério da Saúde."
+    "previsaoFutura": "Liberada segunda dose e atendimento aos grupos prioritários elegíveis."
   },
   {
     "id": "sp-1",
@@ -123,7 +123,7 @@
     "dataAtualizacaoStatus": "2026-11-24",
     "notaStatus": "Recebimento e distribuição de novo lote de doses da vacina MVA-BN aos SAEs e CRIEs.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Distribuição contínua para os postos de referência cadastrados."
+    "previsaoFutura": "Vacinação em andamento para público elegível nos postos de referência."
   },
   {
     "id": "sp-2",
@@ -144,7 +144,7 @@
     "dataAtualizacaoStatus": "2026-11-23",
     "notaStatus": "Novo lote estadual de 1.000 doses recebido pelo Estado de SP em 18/11/2026, com 600 doses destinadas à capital. Distribuição aos SAEs iniciada em 23/11.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Atendimento ao público prioritário."
+    "previsaoFutura": "Vacinação em andamento para público elegível nos postos de referência."
   },
   {
     "id": "sp-3",
@@ -165,7 +165,7 @@
     "dataAtualizacaoStatus": "2026-11-23",
     "notaStatus": "Novo lote estadual de 1.000 doses recebido pelo Estado de SP em 18/11/2026, com 600 doses destinadas à capital. Distribuição aos SAEs iniciada em 23/11.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Manutenção da vacinação para grupos elegíveis."
+    "previsaoFutura": "Vacinação em andamento para público elegível nos postos de referência."
   },
   {
     "id": "sp-4",
@@ -186,7 +186,7 @@
     "dataAtualizacaoStatus": "2026-11-24",
     "notaStatus": "Recebimento e distribuição de novo lote de doses da vacina MVA-BN aos SAEs e CRIEs.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Atendimento referenciado para imunobiológicos especiais."
+    "previsaoFutura": "Vacinação em andamento para público elegível nos postos de referência."
   },
   {
     "id": "sp-5",
@@ -207,7 +207,7 @@
     "dataAtualizacaoStatus": "2026-11-23",
     "notaStatus": "Novo lote estadual de 1.000 doses recebido pelo Estado de SP em 18/11/2026, com 600 doses destinadas à capital. Distribuição aos SAEs iniciada em 23/11.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Continuidade da imunização do público-alvo."
+    "previsaoFutura": "Vacinação em andamento para público elegível nos postos de referência."
   },
   {
     "id": "sp-6",
@@ -375,7 +375,7 @@
     "dataAtualizacaoStatus": "2026-11-24",
     "notaStatus": "Vacinação ativa/reabastecida segundo comunicado oficial.",
     "fonteStatus": "https://www.saude.df.gov.br/w/vacina-contra-mpox-chega-a-rede-publica-de-saude-do-df",
-    "previsaoFutura": "Aplicação conforme disponibilidade de doses prioritárias."
+    "previsaoFutura": "Aplicação de doses conforme diretrizes da SES-DF para grupos prioritários."
   },
   {
     "id": "df-2",

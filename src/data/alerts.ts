@@ -12,6 +12,39 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rio-segunda-morte-2026-12-06",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio confirma segunda morte por mpox no ano e libera segunda dose da vacina",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após confirmação da segunda morte por mpox no estado do Rio de Janeiro em um homem de 20 a 39 anos, a Secretaria Municipal de Saúde iniciou a aplicação da segunda dose da vacina contra a doença.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-brasil-2-mil-casos-2026-12-06",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil passa de 2 mil casos de mpox em 2026 com alerta para novas variantes",
+    "tipo": "alerta_urgente",
+    "resumo": "O total de casos confirmados de mpox no Brasil ultrapassou 2 mil em 2026. Estados reforçam vigilância epidemiológica e orientações à população sobre sintomas, transmissão e imunização.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNbHNHM3Z3aEhPNHdFU3NVcTJEQkxqa1g5cXhvSjFzVF9TX213Uk9Cdm9CZ2xMeEZyMF9udVlQQTRsc1JKU05WaFB4N0M1REhta0U3alJTTURCREZidVFuLVhyTkpWWHhqTjdzNWdFRmF4ZTUyTWo5ckM0TjR2OW1hVGJmZWktblF4ZVhESmlyb0poN1Rqd2JiMTRNbHJrOTZlYllreURtTllnZmc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-praia-grande-orientacoes-2026-12-06",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SP",
+    "titulo": "Praia Grande divulga orientações após aumento de casos de mpox",
+    "tipo": "alerta_urgente",
+    "resumo": "Prefeitura de Praia Grande (SP) emite novas diretrizes e orientações preventivas à população devido ao aumento regional de casos da doença.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rj-2026-12-06-rio-confirma-a-segunda-morte-por-mp",
     "dataPublicacao": "2026-12-06",
     "orgaoEmissor": "EBC / Agência Brasil",
