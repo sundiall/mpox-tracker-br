@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-rj-segunda-morte-2026-12-06",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio confirma segunda morte por mpox no ano e soma 634 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026, elevando o total para 634 casos confirmados. A Prefeitura liberou a aplicação da segunda dose da vacina.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ms-compra-doses-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde vai comprar até 20 mil doses de vacina contra a mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Governo federal anuncia a aquisição de até 20 mil doses adicionais de vacinas para assegurar o abastecimento da rede pública e o atendimento aos grupos prioritários em todo o país.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUZFYkNabVA1NnY1cndFcVI2RlUwSVdFMHJTTjBCZnhVNWxTQ3JzQm5RZGVpdkdmVlkxUjFCbVhzMVZQVXd0ZDR5aXA1emQ1cy03dXFVZE56akcwODZzV3NxMzFwdW14bHdRSUYwNUs0M0p2cUlyRXN4VXFxRzR2bzRrS1ZKNUcyNzN3X3h6VXo1ZFk?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-casos-variante-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "Poder360",
