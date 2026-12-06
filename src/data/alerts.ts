@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-2026-12-06-rio-confirma-segunda-morte-por-mpox",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio confirma segunda morte por mpox e libera aplicação da segunda dose",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após a confirmação da segunda morte por mpox no estado do Rio de Janeiro em um homem de 20 a 39 anos, a Secretaria Municipal de Saúde iniciou a aplicação da segunda dose da vacina contra a doença nos postos de referência.",
+    "linkOficial": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-2026-12-06-rio-confirma-a-segunda-morte-por-mp",
     "dataPublicacao": "2026-12-06",
     "orgaoEmissor": "SES-RJ",
