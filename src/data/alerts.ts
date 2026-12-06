@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-casos-variante-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "Poder360",
+    "ufRelacionada": "RJ",
+    "titulo": "RJ soma 634 casos de mpox; nova variante predomina em exames",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro alcançou 634 casos confirmados de mpox, com exames recentes apontando a predominância da nova variante do vírus circulando na região.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc3QxQl9rV1JZZDhZTG0zSWRTSWV2UGlDSHVrYm91Q0d6NEQ3VVJMdTc5NWhOLVJqOTM4NGpLZWVhOThkSWx3V0FUNGpDV1pRczFzb01iQWFoV000b3BheVA0RndpcDZncTF0MDhnZXBjenFzLXQ0Szl0TjBEU1RXV1pVanpRRVFyZ3RSakd3OVRCWW00cUp1V3p4SVA0d2tXRTBV?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-df-ritmo-contagio-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "G1",
@@ -152,6 +163,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "disponibilidade_vacina",
     "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-2026-12-04-mossor-inicia-vacina-o-contra-mpox",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Prefeitura de Mossoró",
+    "ufRelacionada": "RN",
+    "titulo": "Mossoró inicia vacinação contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura de Mossoró anunciou o início da vacinação contra a Mpox na rede municipal para os grupos prioritários definidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc0xncmo1bjBkS19nb194bUVnekc5TVJnZ2NvTlFYcUxDNmtiVUhKYm4yWkdiaHFPakZSYmJyRklOTHV3QnNqaDJFMDM0TlFZYm9WVWpRZEFaN3d1SWNYMUhiOUVmX3lQRU1TQURGcmtyRFlhM1RsUFNDR0NUZTJDTEotOWlDNld0TXVsS2k0cUQwRGNnTk5lNUZ1ZTBSTXJMeXNQdkpNMF95VUJkd2VZ?oc=5",
     "categoria": "Imunização"
   },
   {
