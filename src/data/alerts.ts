@@ -232,6 +232,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Imunização"
   },
   {
+    "id": "alert-criancas-sintomas-diferenciacao-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e mão-ped-boca",
+    "tipo": "nota_tecnica",
+    "resumo": "Especialistas detalham orientações clínicas e dermatológicas para diferenciar lesões e sintomas de mpox em pacientes pediátricos em comparação com outras viroses comuns.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXQxZnJxUzd2T2ZjSDY4VmtHT2dEN1NJbnFWd1pfUTZSeUVLNDUzNUlkQlNDSWw2b1NaMG9KTHJhX0VuRUlqTUFYSXVWR0UxU0h2S2RSNkk4VTlxNHFESElPZGxJM2wxR3lkd3hJUndtbVF1bThydUVQTTNjb1NleUhsb2N3SVRmd0lWTS1XaE1BTGk0RTVJQmZTVEZZVS1vSGtuSUlLT1dHOTRBSjNGb3lXQzNkVzNUc25LX0tmZGxaYkRpOHFSbzAybERrc3J6TVZKMXp5OTR6b3BoVWRGUNIB7wFBVV95cUxPeVZoU05sMzdiS2FMcUhjV0JDNU04Y2lBWVRSbU56T0I0NnlVT1NQRWQ1dTJqNGZOd3NDQkJ6ZjNhRGFhUnBoRnd0UUZTa05vS2gyMG1UNmd0MUozMktMTmZsRWxEaF9EZU9CNUtZTVR6bk5nOGNIUWY5aEF5VVZTME5YbmpCcU1uMHlyajNLQnZrd1BscFVWNXotWGZBNTVRNjFDQkFpbDMyUEg4WGJGWWVrTW1uOFBVbklzb0gwdXVqNVkzTVdEZWxVOE9XWGFVQmxtT1BTX3gxSHd2Z3dyVDRqbmUyUVQwekxaMXduOA",
+    "categoria": "Pesquisa e Ensaios"
+  },
+  {
     "id": "alert-rn-2026-12-04-mossor-inicia-vacina-o-contra-mpox",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "Prefeitura de Mossoró",

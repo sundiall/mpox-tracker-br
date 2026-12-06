@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-06T16:18:17.609924",
-  "totalItensVarredura": 43,
+  "timestamp": "2026-12-06T17:16:47.724709",
+  "totalItensVarredura": 44,
   "analiseAgente": {
     "alteracoesEstoque": [
       {
@@ -8,8 +8,8 @@
         "unidade": "Instituto Nacional de Infectologia Evandro Chagas (CRIE / INI / Fiocruz)",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Prefeitura e Secretaria Municipal de Saúde iniciam aplicação da segunda dose da vacina contra Mpox e recebimento de novas remessas.",
-        "previsaoFutura": "Liberada segunda dose para grupos prioritários elegíveis.",
+        "motivo": "A prefeitura e o estado do Rio de Janeiro liberaram a aplicação da segunda dose da vacina e receberam novas remessas de frascos do Ministério da Saúde.",
+        "previsaoFutura": "Aplicação da 2ª dose e continuidade para grupos prioritários conforme novas remessas.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -17,8 +17,8 @@
         "unidade": "Super Centro Carioca de Vacinação — Botafogo",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Prefeitura do Rio retoma e amplia a vacinação contra Mpox com a chegada de novos lotes e início da segunda dose.",
-        "previsaoFutura": "Disponível para primeira e segunda dose conforme grupos prioritários.",
+        "motivo": "Início da aplicação da segunda dose da vacina contra mpox e chegada de novos lotes federais.",
+        "previsaoFutura": "Atendimento aos grupos prioritários para 1ª e 2ª doses.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -26,8 +26,8 @@
         "unidade": "Super Centro Carioca de Vacinação — Zona Norte (Shopping Nova América)",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Retomada da imunização e início da aplicação da segunda dose após recebimento de novos frascos pelo Ministério da Saúde.",
-        "previsaoFutura": "Atendimento normal para elegíveis à vacinação.",
+        "motivo": "Rede municipal iniciou a aplicação da segunda dose da vacina após o recebimento de novos lotes.",
+        "previsaoFutura": "Disponível para o público elegível elegíveis à 1ª e 2ª doses.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -35,8 +35,8 @@
         "unidade": "Super Centro Carioca de Vacinação — Zona Oeste (ParkShopping Campo Grande)",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Garantia de novas doses e liberação da segunda dose da vacina contra Mpox na rede municipal do Rio.",
-        "previsaoFutura": "Disponível para público prioritário.",
+        "motivo": "Disponibilizada a segunda dose da vacina contra mpox na rede municipal do Rio.",
+        "previsaoFutura": "Manutenção da vacinação para os grupos prioritários.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -44,8 +44,8 @@
         "unidade": "Centro Especial de Vacinação Dr. Álvaro Aguiar (CEVAA)",
         "uf": "RJ",
         "statusEstoque": "disponivel",
-        "motivo": "Início da aplicação da segunda dose e reposição de estoques no município do Rio de Janeiro.",
-        "previsaoFutura": "Aplicação de D1 e D2 para grupos elegíveis.",
+        "motivo": "Retomada e ampliação da vacinação com aplicação da segunda dose.",
+        "previsaoFutura": "Continuidade da imunização com os lotes enviados pelo Ministério da Saúde.",
         "fonte": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/"
       },
       {
@@ -53,58 +53,136 @@
         "unidade": "Centro de Referência e Treinamento DST/Aids-SP (CRT DST/Aids)",
         "uf": "SP",
         "statusEstoque": "disponivel",
-        "motivo": "Estado de São Paulo recebeu novas remessas de mil doses e mantém distribuição e vacinação para grupos prioritários.",
-        "previsaoFutura": "Manutenção da campanha com novas doses recebidas.",
-        "fonte": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSkYzc1Jsbm1KZFk2TXJxYVhJVGd6YmpGZEktc05fWU9weXYtcDFzTGJScFI1SGh6bC1OSWt6VFhqNlJsWlZ0SzhTZFJDVzZTMWJyV0NNcDFJcmpYblpBZVJKV0NJcnJrX3lybjVsVERZdDllWl9sNHFlanpwSXhySFo0MVo5bXhRMGt6OHJzVGFBaEp0T29sS2lsRQ?oc=5"
+        "motivo": "Estado de São Paulo recebeu novas remessas de vacinas contra a mpox para os grupos prioritários.",
+        "previsaoFutura": "Distribuição contínua para os postos de referência cadastrados.",
+        "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNFp0WFpoeTRDdVBhalFMRThhNmxTQ1YydGhIZWZWWWEyaUJfcGoyMGhiODhqTE1OYXBvZV9mTGV3SzY3OE5UcFdzU0lHX1dtZWpWbHlZanR3Ukg5UE05N0Noa3NBQ2RucWdINTZud2ZkQ1lTclZPN3FFWnN4VG16ODc0UXZEMXdGaHNlWmtVTTZhX3lLazJoRVdPNUNKV2JSel90b3VvT3JObDItTVptMDAzWHJJUnY4WkJVQy1XWlBvQVpVNEFCczY1ZlVObW9sZDEzbGNBXzg0cXBxamcxdA"
+      },
+      {
+        "siteId": "sp-2",
+        "unidade": "CTA Henfil (Centro de Testagem e Aconselhamento)",
+        "uf": "SP",
+        "statusEstoque": "disponivel",
+        "motivo": "Recebimento de novos lotes de vacinas pelo estado de São Paulo.",
+        "previsaoFutura": "Atendimento ao público prioritário.",
+        "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNFp0WFpoeTRDdVBhalFMRThhNmxTQ1YydGhIZWZWWWEyaUJfcGoyMGhiODhqTE1OYXBvZV9mTGV3SzY3OE5UcFdzU0lHX1dtZWpWbHlZanR3Ukg5UE05N0Noa3NBQ2RucWdINTZud2ZkQ1lTclZPN3FFWnN4VG16ODc0UXZEMXdGaHNlWmtVTTZhX3lLazJoRVdPNUNKV2JSel90b3VvT3JObDItTVptMDAzWHJJUnY4WkJVQy1XWlBvQVpVNEFCczY1ZlVObW9sZDEzbGNBXzg0cXBxamcxdA"
+      },
+      {
+        "siteId": "sp-3",
+        "unidade": "SAE Campos Elíseos",
+        "uf": "SP",
+        "statusEstoque": "disponivel",
+        "motivo": "Distribuição estadual de novas doses de vacina contra a mpox.",
+        "previsaoFutura": "Manutenção da vacinação para grupos elegíveis.",
+        "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNFp0WFpoeTRDdVBhalFMRThhNmxTQ1YydGhIZWZWWWEyaUJfcGoyMGhiODhqTE1OYXBvZV9mTGV3SzY3OE5UcFdzU0lHX1dtZWpWbHlZanR3Ukg5UE05N0Noa3NBQ2RucWdINTZud2ZkQ1lTclZPN3FFWnN4VG16ODc0UXZEMXdGaHNlWmtVTTZhX3lLazJoRVdPNUNKV2JSel90b3VvT3JObDItTVptMDAzWHJJUnY4WkJVQy1XWlBvQVpVNEFCczY1ZlVObW9sZDEzbGNBXzg0cXBxamcxdA"
+      },
+      {
+        "siteId": "sp-4",
+        "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital das Clínicas / Emílio Ribas)",
+        "uf": "SP",
+        "statusEstoque": "disponivel",
+        "motivo": "Chegada de novas doses de vacinas contra mpox ao estado de SP.",
+        "previsaoFutura": "Atendimento referenciado para imunobiológicos especiais.",
+        "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNFp0WFpoeTRDdVBhalFMRThhNmxTQ1YydGhIZWZWWWEyaUJfcGoyMGhiODhqTE1OYXBvZV9mTGV3SzY3OE5UcFdzU0lHX1dtZWpWbHlZanR3Ukg5UE05N0Noa3NBQ2RucWdINTZud2ZkQ1lTclZPN3FFWnN4VG16ODc0UXZEMXdGaHNlWmtVTTZhX3lLazJoRVdPNUNKV2JSel90b3VvT3JObDItTVptMDAzWHJJUnY4WkJVQy1XWlBvQVpVNEFCczY1ZlVObW9sZDEzbGNBXzg0cXBxamcxdA"
+      },
+      {
+        "siteId": "sp-5",
+        "unidade": "SAE Lapa — Paulo César Bonfim",
+        "uf": "SP",
+        "statusEstoque": "disponivel",
+        "motivo": "Repasse de novas doses de vacina contra a mpox para o estado de São Paulo.",
+        "previsaoFutura": "Continuidade da imunização do público-alvo.",
+        "fonte": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNFp0WFpoeTRDdVBhalFMRThhNmxTQ1YydGhIZWZWWWEyaUJfcGoyMGhiODhqTE1OYXBvZV9mTGV3SzY3OE5UcFdzU0lHX1dtZWpWbHlZanR3Ukg5UE05N0Noa3NBQ2RucWdINTZud2ZkQ1lTclZPN3FFWnN4VG16ODc0UXZEMXdGaHNlWmtVTTZhX3lLazJoRVdPNUNKV2JSel90b3VvT3JObDItTVptMDAzWHJJUnY4WkJVQy1XWlBvQVpVNEFCczY1ZlVObW9sZDEzbGNBXzg0cXBxamcxdA"
+      },
+      {
+        "siteId": "df-1",
+        "unidade": "CRIE DF / Sala de Vacinação Especial — Hospital Universitário de Brasília (HUB / Ebserh / UnB)",
+        "uf": "DF",
+        "statusEstoque": "disponivel",
+        "motivo": "Distrito Federal recebeu novas doses de vacina contra mpox (lotes de 250 doses e novas remessas federais).",
+        "previsaoFutura": "Aplicação conforme disponibilidade de doses prioritárias.",
+        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R"
       }
     ],
     "novosMarcos": [
       {
-        "titulo": "Expansão da Vacinação e Segunda Dose no Rio de Janeiro",
+        "titulo": "Brasil ultrapassa 2 mil casos de mpox em 2026",
         "dataEstimada": "2026-12",
-        "categoria": "vacina",
-        "descricao": "A Secretaria Municipal de Saúde do Rio iniciou a aplicação da segunda dose da vacina contra mpox após o recebimento de novos lotes e registro de óbitos."
+        "categoria": "vigilancia",
+        "descricao": "O Ministério da Saúde e secretarias estaduais confirmam que o Brasil superou a marca de 2 mil casos de mpox em 2026, sendo o segundo ano com mais registros desde 2022."
       },
       {
-        "titulo": "Aquisição Nacional de 25 Mil Doses pelo Ministério da Saúde",
-        "dataEstimada": "2026-11",
+        "titulo": "Aquisição de novas doses de vacina pelo Ministério da Saúde",
+        "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Negociação internacional garantiu a chegada de um lote expressivo de 25 mil doses para reforçar o estoque nacional de vacinas contra mpox."
+        "descricao": "Governo federal assegura compra de até 20 mil novas doses de vacina contra a mpox para reforçar a imunização nos estados mais afetados."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-rj-segunda-morte-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "SES-RJ",
+        "id": "alert-rio-segunda-morte-casos-2026-12-06",
+        "dataPublicacao": "2026-12-06",
+        "orgaoEmissor": "EBC / Agência Brasil",
         "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro registra segunda morte por mpox e libera segunda dose",
+        "titulo": "Rio confirma a segunda morte por mpox no ano, e Brasil passa de 2 mil casos",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado e no Brasil em 2026. Em resposta ao aumento de casos e ao óbito, a prefeitura iniciou a aplicação da segunda dose da vacina para os grupos prioritários.",
+        "resumo": "Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026 (homem na faixa etária de 20 a 39 anos), elevando os casos estaduais para 634, enquanto o país ultrapassa 2 mil diagnósticos.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-sp-novas-doses-2026-11-18",
-        "dataPublicacao": "2026-11-18",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "Estado de São Paulo recebe novas doses de vacina contra mpox",
+        "id": "alert-ms-compra-vacinas-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Ministério da Saúde vai comprar até 20 mil doses de vacina contra a mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Líder em casos de mpox no país, o estado de São Paulo recebeu mil novas doses da vacina para dar continuidade à imunização dos grupos prioritários definidos pelo SUS.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNFp0WFpoeTRDdVBhalFMRThhNmxTQ1YydGhIZWZWWWEyaUJfcGoyMGhiODhqTE1OYXBvZV9mTGV3SzY3OE5UcFdzU0lHX1dtZWpWbHlZanR3Ukg5UE05N0Noa3NBQ2RucWdINTZud2ZkQ1lTclZPN3FFWnN4VG16ODc0UXZEMXdGaHNlWmtVTTZhX3lLazJoRVdPNUNKV2JSel90b3VvT3JObDItTVptMDAzWHJJUnY4WkJVQy1XWlBvQVpVNEFCczY1ZlVObW9sZDEzbGNBXzg0cXBxamcxdNIB7wFBVV95cUxQWGFrNUtmVklkeldnV2htU01haFNIdkYxS05uMDZEN21CS1lzLXVHT0RQT2lub2xZcTJObnQ0ZldhS1NPNG9LQWNBVG10NGtSODFsMEtsMnY0cUhVTFBUeExuYWFyUWxmUklyMlU3eEZCNDBBajFLTFhMbFdPYkdSbTM2SElhRkQ5dGxvMzhCbDF6T1R4R1V5RmxvbjBOdzFSSkRpTUN6bTBrNVBmQVNRb0pwRGdueUhpdFdUNm90VTF5OWpjTGhLNVl3VUZhbVNyY3M3dG8xWW11cEVlOWJlenZBamlEbFVGOWtFSmFOdw?oc=5",
+        "resumo": "Governo federal anuncia a compra de até 20 mil doses adicionais de vacina para suprir a alta na demanda e abastecer estados prioritários como São Paulo e Rio de Janeiro.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUZFYkNabVA1NnY1cndFcVI2RlUwSVdFMHJTTjBCZnhVNWxTQ3JzQm5RZGVpdkdmVlkxUjFCbVhzMVZQVXd0ZDR5aXA1emQ1cy03dXFVZE56akcwODZzV3NxMzFwdW14bHdRSUYwNUs0M0p2cUlyRXN4VXFxRzR2bzRrS1ZKNUcyNzN3X3h6VXo1ZFk",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ms-lote-25mil-2026-11-08",
-        "dataPublicacao": "2026-11-08",
-        "orgaoEmissor": "Ministério da Saúde",
+        "id": "alert-nova-variante-brasil-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "Poder360",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde garante lote de 25 mil doses de vacina contra mpox",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
+        "tipo": "nota_tecnica",
+        "resumo": "Autoridades de saúde monitoram a chegada de nova variante da mpox ao território nacional, elevando o nível de vigilância genômica e epidemiológica em todo o país.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-rio-libera-segunda-dose-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "SMS-Rio",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Após negociação internacional, o Ministério da Saúde garantiu a aquisição de um lote de 25 mil doses de vacina contra mpox para reforçar os estoques da rede pública em todo o país.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
+        "resumo": "Prefeitura do Rio iniciou a aplicação da segunda dose da vacina contra mpox nos postos de referência e Super Centros Cariocas de Vacinação após o recebimento de novas remessas.",
+        "linkOficial": "https://prefeitura.rio/saude/rio-inicia-aplicacao-da-segunda-dose-da-vacina-contra-mpox/",
         "categoria": "Imunização"
+      },
+      {
+        "id": "alert-df-alta-casos-2026-12-03",
+        "dataPublicacao": "2026-12-03",
+        "orgaoEmissor": "SES-DF",
+        "ufRelacionada": "DF",
+        "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta é de 35,2%",
+        "tipo": "alerta_urgente",
+        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados da doença, representando um aumento expressivo de 35,2% em relação ao levantamento anterior.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-criancas-sintomas-diferenciacao-2026-12-04",
+        "dataPublicacao": "2026-12-04",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos de mpox em crianças: como diferenciar sintomas dos de catapora, herpes e mão-ped-boca",
+        "tipo": "nota_tecnica",
+        "resumo": "Especialistas detalham orientações clínicas e dermatológicas para diferenciar lesões e sintomas de mpox em pacientes pediátricos em comparação com outras viroses comuns.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQbXQxZnJxUzd2T2ZjSDY4VmtHT2dEN1NJbnFWd1pfUTZSeUVLNDUzNUlkQlNDSWw2b1NaMG9KTHJhX0VuRUlqTUFYSXVWR0UxU0h2S2RSNkk4VTlxNHFESElPZGxJM2wxR3lkd3hJUndtbVF1bThydUVQTTNjb1NleUhsb2N3SVRmd0lWTS1XaE1BTGk0RTVJQmZTVEZZVS1vSGtuSUlLT1dHOTRBSjNGb3lXQzNkVzNUc25LX0tmZGxaYkRpOHFSbzAybERrc3J6TVZKMXp5OTR6b3BoVWRGUNIB7wFBVV95cUxPeVZoU05sMzdiS2FMcUhjV0JDNU04Y2lBWVRSbU56T0I0NnlVT1NQRWQ1dTJqNGZOd3NDQkJ6ZjNhRGFhUnBoRnd0UUZTa05vS2gyMG1UNmd0MUozMktMTmZsRWxEaF9EZU9CNUtZTVR6bk5nOGNIUWY5aEF5VVZTME5YbmpCcU1uMHlyajNLQnZrd1BscFVWNXotWGZBNTVRNjFDQkFpbDMyUEg4WGJGWWVrTW1uOFBVbklzb0gwdXVqNVkzTVdEZWxVOE9XWGFVQmxtT1BTX3gxSHd2Z3dyVDRqbmUyUVQwekxaMXduOA",
+        "categoria": "Pesquisa e Ensaios"
       }
     ]
   }
