@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-rj-2026-12-06-rio-confirma-a-segunda-morte-por-mp",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio confirma a segunda morte por mpox no ano, e Brasil passa de 2 mil casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou um segundo óbito pelo vírus mpox no estado (homem na faixa etária de 20 a 39 anos), elevando os registros locais e impulsionando a liberação da segunda dose da vacina.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-2026-12-06-rio-confirma-segunda-morte-por-mpox",
     "dataPublicacao": "2026-12-06",
     "orgaoEmissor": "SMS-Rio",
@@ -1835,6 +1846,17 @@
     "resumo": "Vacina contra mpox acaba no Rio após 8 mil doses e postos param Povo na Rua",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE92ODNoYXJXWTlxbHYyQTZ1Z0JBSzVZTFBPV2RmVE50NTZhajVOODNndG42Ul9wRXNxSGsyTTFVQk1WeVRlc19FSnB5eXU1OW1yeHgyczlWQlJTdkVNUU1nc1Z4R2pCMEtwSWtUY0VDTlJuaU5aZ3lMeExkNl9rSnM?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-mg-2026-11-21-mpox-em-minas-gerais-42-casos-em-20",
+    "dataPublicacao": "2026-11-21",
+    "orgaoEmissor": "SES-MG",
+    "ufRelacionada": "MG",
+    "titulo": "Mpox em Minas Gerais: 42 casos em 2026 e teste grátis na UBS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Minas Gerais registra 42 casos da doença em 2026 e mantém a oferta de testagem gratuita nas Unidades Básicas de Saúde (UBS) para casos suspeitos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-mg-casos-2026-11-21",
