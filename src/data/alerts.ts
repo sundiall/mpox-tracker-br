@@ -1123,6 +1123,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-sp-2026-12-01-s-o-paulo-destaca-usu-rios-de-prep",
+    "dataPublicacao": "2026-12-01",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo destaca usuários de PrEP como público prioritário para vacinação contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com quase 60 mil pessoas utilizando PrEP no estado, São Paulo reforça a vacinação contra mpox direcionada aos grupos prioritários após receber novas remessas de imunizantes.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNalJVMDZ2WnZSaTRoR1ZWd3pnWkxFeFNCTkVrdmxfek9SdlQ0OEdEdFF0T29oY0xFMi0tQ1dhWFdFLTBJNmdmeFRwbXVHQWhPSXI5YmxqVjlCYjRCYUtlV0daV0xNel82M3pLb3oxY0RPSWhLLWZLSW5XdWFiVXJpal91MVF6dmZyaVhlZm5sT2kzdzg1NURMTENRMGRGdk5fR0NqTDliX2wwUDZ1S1BYX1luUG9zVDJzNm44Q0R3?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-novembro-disparada-2026-12-01",
     "dataPublicacao": "2026-12-01",
     "orgaoEmissor": "Ministério da Saúde",
@@ -2287,6 +2298,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Mpox: SP recebe doses de vacina; Saiba para quais cidades elas vão e quem pode tomá-las  O GLOBO",
     "linkOficial": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOVzNtZnJ5aERuVEc3S184SWxIMGxaYVJaY1QtMGFmV3JPbEU2TFpBM2UwZ1h5dDNDS3RuU19yZFZQLUE1SFhfVU9yRU45YTJhYlJ1WTdtdDM3dkpkajRHdnRoenprR3pvOGk2WnhzNnJLSHBJR21ibTJaRUF1Z1F5aFptTnBMYTg2NGxhNXBycTFBdTZDU1JicXhqOWxSdEVibFFCZlYtRlRGSmJad29TZDkwRDV6ZDNlalp2dVlrelJKdENUOVFTaE92WFk1MmR1UjBIR25GU0HSAecBQVVfeXFMT04tQW1qbEFtSXV0OU9WRG5ibEJsUEl5Zkw5SkJ2cmxheGROZTZNclV1R1NsOEVoeHF4MGo4dzV1bk5JdnNEOHNsTW9IR0NHbHZCLTVBZGhPS2RYX0NmMkNDU3lqakFJSVo0Qjg5NHduYXVQeHp2QWROdUlZQlFhdGY2Ym9ud1VaZjdUdnRjM3pUNDhpNExEVERHaHhLV1M4eWFNZWVrSkxSdEtrZXVvZDZCM3lackNTSVJkRkI4QUtHRTE1RGVYRnk1V0tzTFNxcGptVHJjOXVzeXg5eU1rVGNHQnF4Sy13?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-balanco-ministerio-2026-11-16",
+    "dataPublicacao": "2026-11-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde aponta que casos e óbitos por mpox estão 90% abaixo de 2022",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço oficial do Ministério da Saúde indica que, embora o Brasil enfrente um aumento de casos em 2026 sendo o segundo ano com mais registros desde 2022, os números gerais e óbitos permanecem cerca de 90% abaixo do pico da emergência sanitária inicial.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOaEEtODZaSHZvbXo5b1RGazNHV2RSOFNMaGpSMWJfcWJhTHUxeXBSbXBwVnNmMVRMbWpmRlhUVnlxaVJMd1FJRUZSWkFsSDNuUkNib0xjbkJLYlIydGdXN2FSZXA0RkZwV0cyVzdLeHEtZTZGMlVrb3JTcFlsa3VjUy1CTDFXZTZxNGNqdFlPNndwbW9LUnBVSHppN0Rfc3ZyZXRDZjVWeEdyRF9kX1dYYmlwbUhSdk1KNC1PVjZIZFVaYWhHeG5vMGJxdzJtWlpYLWRzVGkwS292MVYxMEE?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-rj-2026-11-16-casos-e-bitos-por-mpox-no-brasil-es",
