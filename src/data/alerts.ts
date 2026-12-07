@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-casos-mpox-2026-12-07",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MS",
+    "titulo": "Mato Grosso do Sul chega a 23 casos de Mpox com alta de 53% em cinco dias",
+    "tipo": "alerta_urgente",
+    "resumo": "Mato Grosso do Sul registra crescimento expressivo de 53% nos casos de mpox em apenas cinco dias, totalizando 23 confirmações e acendendo o alerta para a vigilância epidemiológica local.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3o1RXBlSEpXVnJkbFZmRmZDNFBWdEd2YU1nZ01qR3RWTVRWU3ZxbGtWMzNBUnpQMEhQWkVQRzl2WXZ3NkVzTnJvLW82RnBaemJnOEFTa0N4aUlIWmtSQy1uUzVIRk1VOUlPaTMtT3MwX0ZZckI5dU8xNGdLMWpqWlBqakdkR0JUeXhoTFV1T0d3ZkNVdDhJX0lR?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rio-segunda-morte-vacinacao-2026-12-06",
     "dataPublicacao": "2026-12-06",
     "orgaoEmissor": "Fonte Oficial",

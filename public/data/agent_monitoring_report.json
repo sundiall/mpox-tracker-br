@@ -1,19 +1,81 @@
 {
-  "timestamp": "2026-12-07T13:53:21.875252",
-  "totalItensVarredura": 1,
+  "timestamp": "2026-12-07T15:40:34.474542",
+  "totalItensVarredura": 43,
   "analiseAgente": {
     "alteracoesEstoque": [],
-    "novosMarcos": [],
+    "novosMarcos": [
+      {
+        "titulo": "Expansão da Vacinação contra Mpox em Capitais e Estados",
+        "dataEstimada": "2026-12",
+        "categoria": "vacina",
+        "descricao": "Estados e municípios como Rio de Janeiro, São Paulo, Mato Grosso do Sul, Rio Grande do Norte (Mossoró) e Distrito Federal ampliam a vacinação e liberam a segunda dose ou novas remessas de imunizantes diante do aumento de casos em 2026."
+      }
+    ],
     "alertasNoticias": [
       {
-        "id": "alert-rj-segunda-morte-mpox-2026-12-04",
+        "id": "alert-ms-casos-mpox-2026-12-07",
+        "dataPublicacao": "2026-12-07",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "MS",
+        "titulo": "Mato Grosso do Sul chega a 23 casos de Mpox com alta de 53% em cinco dias",
+        "tipo": "alerta_urgente",
+        "resumo": "Mato Grosso do Sul registra crescimento expressivo de 53% nos casos de mpox em apenas cinco dias, totalizando 23 confirmações e acendendo o alerta para a vigilância epidemiológica local.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3o1RXBlSEpXVnJkbFZmRmZDNFBWdEd2YU1nZ01qR3RWTVRWU3ZxbGtWMzNBUnpQMEhQWkVQRzl2WXZ3NkVzTnJvLW82RnBaemJnOEFTa0N4aUlIWmtSQy1uUzVIRk1VOUlPaTMtT3MwX0ZZckI5dU8xNGdLMWpqWlBqakdkR0JUeXhoTFV1T0d3ZkNVdDhJX0lR?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-sp-praia-grande-orientacoes-2026-12-06",
+        "dataPublicacao": "2026-12-06",
+        "orgaoEmissor": "SES-SP",
+        "ufRelacionada": "SP",
+        "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos da doença",
+        "tipo": "alerta_urgente",
+        "resumo": "Prefeitura de Praia Grande (SP) emite orientações à população e reforça medidas de prevenção e vigilância após registrar aumento nos casos de mpox.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-poder360-nova-variante-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
+        "tipo": "nota_tecnica",
+        "resumo": "Notícia veiculada pelo Poder360 aponta a chegada de nova variante da mpox ao território brasileiro, elevando o nível de atenção das autoridades sanitárias.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-rj-segunda-morte-vacina-2026-12-04",
         "dataPublicacao": "2026-12-04",
         "orgaoEmissor": "SES-RJ",
         "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026",
-        "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro (SES-RJ) confirmou um segundo óbito pelo vírus mpox no estado, referente a um homem na faixa etária de 20 a 39 anos. Trata-se da segunda morte registrada pela doença no Brasil em 2026.",
+        "titulo": "Rio de Janeiro registra segunda morte por mpox e libera segunda dose da vacina",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026 e liberou a aplicação da segunda dose da vacina para os grupos elegíveis.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-mossoro-vacinacao-2026-12-04",
+        "dataPublicacao": "2026-12-04",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "RN",
+        "titulo": "Mossoró inicia vacinação contra Mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Prefeitura de Mossoró anuncia o início da campanha de vacinação contra a mpox para proteger os grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOc0xncmo1bjBkS19nb194bUVnekc5TVJnZ2NvTlFYcUxDNmtiVUhKYm4yWkdiaHFPakZSYmJyRklOTHV3QnNqaDJFMDM0TlFZYm9WVWpRZEFaN3d1SWNYMUhiOUVmX3lQRU1TQURGcmtyRFlhM1RsUFNDR0NUZTJDTEotOWlDNld0TXVsS2k0cUQwRGNnTk5lNUZ1ZTBSTXJMeXNQdkpNMF95VUJkd2VZ?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-df-casos-2026-12-03",
+        "dataPublicacao": "2026-12-03",
+        "orgaoEmissor": "SES-DF",
+        "ufRelacionada": "DF",
+        "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta expressiva",
+        "tipo": "alerta_urgente",
+        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados de mpox em 2026, representando um crescimento de 35,2% em relação ao levantamento anterior.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
         "categoria": "Epidemiologia"
       }
     ]
