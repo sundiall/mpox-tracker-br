@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-vacinacao-campogrande-2026-12-07",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Campo Grande News",
+    "ufRelacionada": "MS",
+    "titulo": "Prefeitura de Campo Grande define público-alvo para vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura da Capital de Mato Grosso do Sul definiu os critérios e grupos elegíveis que podem tomar a vacina contra mpox diante do avanço dos casos no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYXFFUVBLV1dHRnlnNFJZVVpJelVOOFpnazdKY0xuVlBYNXE5TmdXOFUzVktJQll5TFdtOXlTS1pRMUZtLWpLbGUtVWZlS2taQ2VmSWlNbWZ3SXA2RTVGdS1EczJfVFpCcVJfSm55MWQtbU53Qk1VTU9ncWNWbG1mT3ItZDVIRzJrd01iM0JSanhnZExrVWJaci1HOXZLXy1LVWZ3TEJVeHpVVndLRHB2UjNDenlZN1E?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ms-casos-mpox-2026-12-07",
     "dataPublicacao": "2026-12-07",
     "orgaoEmissor": "Fonte Oficial",
@@ -735,6 +746,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "alerta_urgente",
     "resumo": "Levantamento epidemiológico aponta que o Brasil registra 2.050 casos de mpox no acumulado de 2026, posicionando o ano como o segundo mais crítico desde 2022.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-2026-12-03-distrito-federal-registra-96-casos",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "CIEVS",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta contínua",
+    "tipo": "alerta_urgente",
+    "resumo": "O Distrito Federal contabilizou 96 casos confirmados de mpox em 2026, apresentando altas sucessivas nos boletins epidemiológicos e recebendo novas doses para reforçar a imunização.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
     "categoria": "Epidemiologia"
   },
   {
