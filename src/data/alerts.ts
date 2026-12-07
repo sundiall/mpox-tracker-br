@@ -12,6 +12,61 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-pi-2026-12-07-piau-registra-8-casos-confirmados-d",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí registra 8 casos confirmados de mpox e 21 sob investigação",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Piauí registrou oito casos confirmados de mpox em 2026, com a maioria concentrada em Teresina, além de 21 casos sob investigação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzNTLTJ0OVY2bXZrTlRnMXh3R0MwUkhxYVhHQUplTV9tYmhUOXZmamlCV3Q4VjFpcFRtUHFNSWNzNEl5MWNlTXF0NjVHLW1vZUZuRi0xdU1zT2h2R3VDWGwtN1BJU1FCZHRmMVhoN2RpcjJ4T0VMNVJVVkZfZVNJUzlqdC1UWkRDS2pCUkZrcWhja2VNMkRkX1gwbHMwRzBxUUdqTdIBswFBVV95cUxObGVDZm5FT3lOUzBsai01MFBOTzJ1bnNoSWY4aHFNb29zUkRLSGljTnNiMG1idWhPMmExNGlsN2N6RkQzbEQ0LWJvZVBKMFVlUGFQQWk1bWhVSXI1SUd6OXFTbDRfd1cxUEpwMnVrOERWTkc1dVBmUEFLcE5SdDYtR2JiazZGdWpoVlVBTlVZMzlyRTRNZFJrSkVldWw4Rlc0ZkxXcGIyNDRRbDU3Nnd5M1A1NA?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ms-2026-12-07-campo-grande-receber-novas-doses-da",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Midiamax",
+    "ufRelacionada": "MS",
+    "titulo": "Campo Grande receberá novas doses da vacina contra mpox em dezembro",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com o aumento dos casos de mpox, a prefeitura de Campo Grande definiu os grupos elegíveis e receberá novas doses da vacina ao longo do mês de dezembro.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-2026-12-07-natal-registra-16-casos-confirmados",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Tribuna do Norte",
+    "ufRelacionada": "RN",
+    "titulo": "Natal registra 16 casos confirmados de mpox e 13 em investigação",
+    "tipo": "alerta_urgente",
+    "resumo": "A cidade de Natal registrou 16 casos confirmados de mpox e mantém outros 13 sob investigação pelas autoridades sanitárias locais.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFJ3elZkT0lDUGh0WVgzNFZfeVo5emphWDh5SWI3Um5WVmxMVm82NUNJWDhPQTlJME5vT2xXcWFGY0plUmUxbGw2cVVuRThuZ09KdHBGMG1aeFp4X2YyRG1zWlRpVWlMR3Q3bHo1RnAyRU5YMXBzd0czRjJyWXJVQ2dia0xKR2RLVUFMZDRKakVEdk5JSFFmWXpkVXFvM2gzRFNwd3dvS0VwejZoQTlpQUFR?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-bahia-ranking-2026-12-07",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Jornal Grande Bahia",
+    "ufRelacionada": "BA",
+    "titulo": "Bahia registra 28 casos de Mpox em 2026; Salvador concentra maioria",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado da Bahia contabiliza 28 casos de mpox em 2026, ocupando a 11ª posição no ranking nacional, com Salvador concentrando a maior parte das confirmações.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-mg-2026-12-07-patos-de-minas-confirma-tr-s-casos",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Patos Já",
+    "ufRelacionada": "MG",
+    "titulo": "Patos de Minas confirma três casos de Mpox e investiga suspeitas",
+    "tipo": "alerta_urgente",
+    "resumo": "O município de Patos de Minas confirmou três casos de mpox e segue investigando novas notificações suspeitas na região.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSV9GMTlHcjNEeG9NQlBVQXg1OGZydnJkTXRldkVmVW5Iem0yNFpnVGt5ZXE3WlZ2eUs1ekZob2EwTkhUajhLWXMwOEUxTlhpSjA3T2JHejJLakR0czFTODFURzdXOUZEeXBnRVhwTXI5NUZxUU15V3NLNkV2anh2alpDVnZveFdqTEpITkd3WllEOVVhSURjZUNZRWgwNFFEQTI2Q1pMbG4yOEtm?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-piaui-casos-2026-12-07",
     "dataPublicacao": "2026-12-07",
     "orgaoEmissor": "CidadeVerde.com",
@@ -2748,6 +2803,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Brasil garante 25 mil doses de vacina contra a mpox  Belém.com.br",
     "linkOficial": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9oZHVPQlQwUlUwYkpia2ZocFlpOWZHcGszamc2cVZONTg4WjRIdzE4VTctU3lwSEJQRzlDS3V3TlRpZTF3ZlpDalF2dk1GNkRyeFZMRnk1NUhzdFNnbFQwaTVRR0Q4ODdaNGkwNGhnWlhnWmpuVkFOTjhpSWM4WjQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ministerio-saude-lote-25mil-2026-11-08",
+    "dataPublicacao": "2026-11-08",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde garante 25 mil doses de vacina contra mpox após negociação internacional",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde garantiu a aquisição de um lote com 25 mil doses de vacina contra a mpox por meio de negociação internacional para suprir a demanda dos estados diante do aumento de casos em 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
     "categoria": "Imunização"
   },
   {
