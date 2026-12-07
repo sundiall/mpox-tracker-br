@@ -297,6 +297,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-segunda-morte-2026-12",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026 e soma 634 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A SES-RJ confirmou o segundo óbito por mpox no estado (homem na faixa etária de 20 a 39 anos) e totaliza 634 casos, motivando a liberação da segunda dose da vacina na capital.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-criancas-sintomas-diferenciacao-2026-12-04",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "G1",
