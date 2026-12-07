@@ -1,104 +1,88 @@
 {
-  "timestamp": "2026-12-07T18:27:22.015948",
-  "totalItensVarredura": 44,
+  "timestamp": "2026-12-07T19:58:53.448079",
+  "totalItensVarredura": 43,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote nacional de 25 mil doses e expansão de vacinação em capitais",
+        "titulo": "Chegada de lote nacional de 25 mil doses de vacina contra mpox",
+        "dataEstimada": "2026-11",
+        "categoria": "vacina",
+        "descricao": "Ministério da Saúde garantiu negociação internacional para a importação de um novo lote com 25 mil doses para reforçar os estoques de imunizantes contra a mpox na rede pública."
+      },
+      {
+        "titulo": "Expansão da vacinação para capitais e estados selecionados",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde garantiu a importação e distribuição de novo lote de 25 mil doses para mitigar o aumento de casos da doença no país e abastecer estados prioritários."
+        "descricao": "Capitais como Campo Grande, Rio de Janeiro, São Paulo, Belo Horizonte e Mossoró iniciaram ou ampliaram a aplicação de doses para os grupos prioritários definidos pelo SUS em meio à alta de casos."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-capital-vacina-2026-12-07",
+        "id": "alert-ms-campo-grande-vacinacao-2026-12-07",
         "dataPublicacao": "2026-12-07",
-        "orgaoEmissor": "Prefeitura Municipal",
+        "orgaoEmissor": "Prefeitura de Campo Grande",
         "ufRelacionada": "MS",
-        "titulo": "Prefeitura define grupos elegíveis para vacinação contra mpox na capital de Mato Grosso do Sul",
+        "titulo": "Vacina contra Mpox em Campo Grande: prefeitura define público e locais de aplicação",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura de Campo Grande define os critérios e público-alvo para a imunização contra mpox na rede municipal após alta expressiva nos registros locais.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYXFFUVBLV1dHRnlnNFJZVVpJelVOOFpnazdKY0xuVlBYNXE5TmdXOFUzVktJQll5TFdtOXlTS1pRMUZtLWpLbGUtVWZlS2taQ2VmSWlNbWZ3SXA2RTVGdS1EczJfVFpCcVJfSm55MWQtbU53Qk1VTU9ncWNWbG1mT3ItZDVIRzJrd01iM0JSanhnZExrVWJaci1HOXZLXy1LVWZ3TEJVeHpVVndLRHB2UjNDenlZN1E?oc=5",
+        "resumo": "Prefeitura de Campo Grande adota novas medidas de vacinação após alta de casos de mpox na capital de Mato Grosso do Sul, definindo os grupos que podem receber as doses e os locais de atendimento.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSWtsdWJsdm12WndZbEVzcld6YUpMTTBGa0NMYllGNTJIZENKVF8zak1aQnhWRUVORlFZTFNwcXEyTWJ1Mjl1U1Nfam1SVDBLRmh3WGluQWFvX3lyclFPQVppelZHM0xGN1M1OVdrZ01May0wZS13MTIwb2JrdHA3V3hsei1PbzZTOExnUDU2eHRiVDZVWkNZYWdIZVlGTER6TEI5QmMtVHdTNjRHT2xOTGpxb0JFRElrVndEelR4MHFLLVRXdERjcFQ1ZE5BazZZV3oxYUJvX0hJNUJPd05jYTcyRVBGclZkMWtWTGV5c9IB_gFBVV95cUxQaFl3U2hZcFRNemMwVXJ4OHhhcFhOc0J2aGNzNTNGY1p6RHZtNjVWZ1ZtdHR4MzRzQzZLYVJ3d3I4WndqSy1HRmFBc3NNdFhVRkk4TjBsYmkzbmVhd1JVay1QY3dha2dqeWtJVDFFRGE4dS1kN0VWR0hGQUpuWmJZc29rODZjQlY0c1h4UkU1dkRaZmN4QjVETGUzdVQzYkxTV2NLMS1JVWVMVmhsQWlVZlh3MVQxbi16S3A5OU80aDZ2elZCbk1KSmJVU3ZkQnJKYjY0LWtuUjJWYzhGYU5rLWZOeU1fa01MR3M4a2lUNzhPUW1Od1RuOFEyaG1tZw?oc=5",
         "categoria": "Imunização"
+      },
+      {
+        "id": "alert-ba-casos-2026-12-07",
+        "dataPublicacao": "2026-12-07",
+        "orgaoEmissor": "SES-BA",
+        "ufRelacionada": "BA",
+        "titulo": "Bahia registra 28 casos de Mpox em 2026 com concentração em Salvador",
+        "tipo": "nota_tecnica",
+        "resumo": "Secretaria de Saúde da Bahia aponta que o estado registrou 28 casos de mpox em 2026, ocupando a 11ª posição no ranking nacional, com a maioria das confirmações concentrada em Salvador.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
+        "categoria": "Epidemiologia"
       },
       {
         "id": "alert-ms-alta-casos-2026-12-07",
         "dataPublicacao": "2026-12-07",
-        "orgaoEmissor": "Secretaria de Saúde",
+        "orgaoEmissor": "SES-MS",
         "ufRelacionada": "MS",
-        "titulo": "Mato Grosso do Sul atinge 23 casos de Mpox com salto de 53% em poucos dias",
+        "titulo": "Mato Grosso do Sul chega a 23 casos de Mpox com alta expressiva",
         "tipo": "alerta_urgente",
-        "resumo": "Estado de Mato Grosso do Sul registra rápida aceleração nos diagnósticos da doença, somando 23 confirmações e acionando medidas locais de vigilância e imunização.",
+        "resumo": "Mato Grosso do Sul atinge a marca de 23 casos confirmados de mpox, registrando aceleração expressiva nos indicadores epidemiológicos recentes.",
         "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3o1RXBlSEpXVnJkbFZmRmZDNFBWdEd2YU1nZ01qR3RWTVRWU3ZxbGtWMzNBUnpQMEhQWkVQRzl2WXZ3NkVzTnJvLW82RnBaemJnOEFTa0N4aUlIWmtSQy1uUzVIRk1VOUlPaTMtT3MwX0ZZckI5dU8xNGdLMWpqWlBqakdkR0JUeXhoTFV1T0d3ZkNVdDhJX0lR?oc=5",
-        "categoria": "Epidemiologia"
+        "categoria": "Vigilância"
       },
       {
-        "id": "alert-mg-casos-2026-12-07",
-        "dataPublicacao": "2026-12-07",
-        "orgaoEmissor": "SES-MG",
-        "ufRelacionada": "MG",
-        "titulo": "Minas Gerais chega a 95 confirmações de Mpox com novos casos no Triângulo Mineiro",
-        "tipo": "nota_tecnica",
-        "resumo": "Cidades como Uberlândia, Uberaba e Patos de Minas concentram novos diagnósticos, elevando o total estadual em Minas Gerais para 95 casos confirmados em 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdXV0VWZRR1hjNXlGdXdqcFpXNUhUVnJwcE9TUkFGMGJnSFBjN2VUWS1zU2ZiWmlKUE5iX3hoNW9RQVhSRncxTDRqQmNwSjJjOVQzeGlTWnQybTY5YXgySnA0elB6YWRKU0pVa182RkhhcjkzRlQ1ek5tYm14a0RMZUZFNmRZMFd4bXU3MEJ4U2w1UVlMZzJVYzBUak5GVml3MzUtenNRQWcxSzJCenlrSnhQYmkxMWtYb2xYZ3djcnMtcmU1?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-sp-litoral-praia-grande-2026-12-06",
+        "id": "alert-sp-praia-grande-2026-12-06",
         "dataPublicacao": "2026-12-06",
-        "orgaoEmissor": "SES-SP",
+        "orgaoEmissor": "Prefeitura de Praia Grande",
         "ufRelacionada": "SP",
-        "titulo": "Praia Grande emite novas orientações sanitárias após crescimento de registros de Mpox no litoral paulista",
+        "titulo": "Praia Grande divulga orientações após aumento de casos de mpox",
         "tipo": "nota_tecnica",
-        "resumo": "Prefeitura e vigilância epidemiológica intensificam alertas à população sobre sintomas, isolamento de casos suspeitos e medidas preventivas na região.",
+        "resumo": "Prefeitura de Praia Grande (SP) emite novas diretrizes e orientações de prevenção e busca ativa de sintomas para conter o avanço de casos da doença no município.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-br-nova-variante-2026-12-05",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Nova cepa/variante da mpox acende alerta sanitário no Brasil",
-        "tipo": "alerta_urgente",
-        "resumo": "Autoridades de saúde monitoram a introdução e circulação de nova variante do vírus mpox no território nacional, reforçando os protocolos de vigilância genômica.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-rj-segunda-morte-vacina-2026-12-05",
-        "dataPublicacao": "2026-12-05",
+        "id": "alert-rj-segunda-morte-2026-12-04",
+        "dataPublicacao": "2026-12-04",
         "orgaoEmissor": "SES-RJ",
         "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro confirma segunda morte por mpox em 2026 e amplia aplicação de segunda dose",
+        "titulo": "Secretaria Estadual de Saúde do Rio de Janeiro confirma segunda morte por mpox no estado",
         "tipo": "alerta_urgente",
-        "resumo": "Paciente do sexo masculino na faixa de 20 a 39 anos é o segundo óbito registrado pela doença no país em 2026; estado iniciou aplicação da D2 após recebimento de novos frascos.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
+        "resumo": "A SES-RJ confirmou o segundo óbito por mpox no estado e no Brasil em 2026. A vítima foi um homem na faixa etária de 20 a 39 anos, acendendo o alerta epidemiológico e gerando debates sobre a disponibilidade de vacinas.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-df-casos-crescimento-2026-12-03",
+        "id": "alert-df-casos-96-2026-12-03",
         "dataPublicacao": "2026-12-03",
         "orgaoEmissor": "SES-DF",
         "ufRelacionada": "DF",
-        "titulo": "Distrito Federal atinge 96 casos de mpox em 2026 com alta contínua nos boletins epidemiológicos",
-        "tipo": "nota_tecnica",
-        "resumo": "Secretaria de Saúde do DF reporta nova alta de 35,2% em relação ao boletim anterior, totalizando 96 casos confirmados e mantendo distribuição de doses recebidas.",
+        "titulo": "Distrito Federal atinge 96 casos de mpox em 2026 com nova alta",
+        "tipo": "alerta_urgente",
+        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados de mpox, representando alta expressiva de 35,2% em relação ao levantamento anterior, impulsionando a distribuição de doses recebidas.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-br-panorama-anual-2026-12-02",
-        "dataPublicacao": "2026-12-02",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "2026 consolida-se como o segundo ano com mais casos de mpox no Brasil desde o surto de 2022",
-        "tipo": "nota_tecnica",
-        "resumo": "Balanço epidemiológico federal aponta que, embora os números estejam abaixo do pico inicial de 2022, o ano corrente apresenta forte ressurgimento da circulação viral.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUkyYzZMM3pYQkVCX3VPMDZSTkpZcFN3UjFodzZQaUFWRU5Hb05CWGpfRnoyQ1ZIMFhSZk96bjJZM19pWDlrOU5tcVlTS0JjM2dIblZfZV94Q1JIUjZEanJOdXUxMUhyQTFMNW1KNHBKV0pRS0FWTkk5NmpIVURfUW9uOEoxZmJNUTNmOFVoZmJmaHhwbjlmLU5aeG94UQ?oc=5",
-        "categoria": "Epidemiologia"
+        "categoria": "Vigilância"
       }
     ]
   }

@@ -12,6 +12,39 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-campo-grande-vacinacao-2026-12-07",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Prefeitura de Campo Grande",
+    "ufRelacionada": "MS",
+    "titulo": "Vacina contra Mpox em Campo Grande: prefeitura define público e locais de aplicação",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura de Campo Grande adota novas medidas de vacinação após alta de casos de mpox na capital de Mato Grosso do Sul, definindo os grupos que podem receber as doses e os locais de atendimento.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSWtsdWJsdm12WndZbEVzcld6YUpMTTBGa0NMYllGNTJIZENKVF8zak1aQnhWRUVORlFZTFNwcXEyTWJ1Mjl1U1Nfam1SVDBLRmh3WGluQWFvX3lyclFPQVppelZHM0xGN1M1OVdrZ01May0wZS13MTIwb2JrdHA3V3hsei1PbzZTOExnUDU2eHRiVDZVWkNZYWdIZVlGTER6TEI5QmMtVHdTNjRHT2xOTGpxb0JFRElrVndEelR4MHFLLVRXdERjcFQ1ZE5BazZZV3oxYUJvX0hJNUJPd05jYTcyRVBGclZkMWtWTGV5c9IB_gFBVV95cUxQaFl3U2hZcFRNemMwVXJ4OHhhcFhOc0J2aGNzNTNGY1p6RHZtNjVWZ1ZtdHR4MzRzQzZLYVJ3d3I4WndqSy1HRmFBc3NNdFhVRkk4TjBsYmkzbmVhd1JVay1QY3dha2dqeWtJVDFFRGE4dS1kN0VWR0hGQUpuWmJZc29rODZjQlY0c1h4UkU1dkRaZmN4QjVETGUzdVQzYkxTV2NLMS1JVWVMVmhsQWlVZlh3MVQxbi16S3A5OU80aDZ2elZCbk1KSmJVU3ZkQnJKYjY0LWtuUjJWYzhGYU5rLWZOeU1fa01MR3M4a2lUNzhPUW1Od1RuOFEyaG1tZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ba-casos-2026-12-07",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "SES-BA",
+    "ufRelacionada": "BA",
+    "titulo": "Bahia registra 28 casos de Mpox em 2026 com concentração em Salvador",
+    "tipo": "nota_tecnica",
+    "resumo": "Secretaria de Saúde da Bahia aponta que o estado registrou 28 casos de mpox em 2026, ocupando a 11ª posição no ranking nacional, com a maioria das confirmações concentrada em Salvador.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ms-2026-12-07-mato-grosso-do-sul-chega-a-23-casos",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "SES-MS",
+    "ufRelacionada": "MS",
+    "titulo": "Mato Grosso do Sul chega a 23 casos de Mpox com alta expressiva",
+    "tipo": "alerta_urgente",
+    "resumo": "Mato Grosso do Sul atinge a marca de 23 casos confirmados de mpox, registrando aceleração expressiva nos indicadores epidemiológicos recentes.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3o1RXBlSEpXVnJkbFZmRmZDNFBWdEd2YU1nZ01qR3RWTVRWU3ZxbGtWMzNBUnpQMEhQWkVQRzl2WXZ3NkVzTnJvLW82RnBaemJnOEFTa0N4aUlIWmtSQy1uUzVIRk1VOUlPaTMtT3MwX0ZZckI5dU8xNGdLMWpqWlBqakdkR0JUeXhoTFV1T0d3ZkNVdDhJX0lR?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ms-capital-vacina-2026-12-07",
     "dataPublicacao": "2026-12-07",
     "orgaoEmissor": "Prefeitura Municipal",
@@ -395,6 +428,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-12-04-secretaria-estadual-de-sa-de-do-rio",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Secretaria Estadual de Saúde do Rio de Janeiro confirma segunda morte por mpox no estado",
+    "tipo": "alerta_urgente",
+    "resumo": "A SES-RJ confirmou o segundo óbito por mpox no estado e no Brasil em 2026. A vítima foi um homem na faixa etária de 20 a 39 anos, acendendo o alerta epidemiológico e gerando debates sobre a disponibilidade de vacinas.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-rj-segunda-morte-2026-12",
@@ -813,6 +857,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Levantamento epidemiológico aponta que o Brasil registra 2.050 casos de mpox no acumulado de 2026, posicionando o ano como o segundo mais crítico desde 2022.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-casos-96-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal atinge 96 casos de mpox em 2026 com nova alta",
+    "tipo": "alerta_urgente",
+    "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados de mpox, representando alta expressiva de 35,2% em relação ao levantamento anterior, impulsionando a distribuição de doses recebidas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-df-casos-crescimento-2026-12-03",
