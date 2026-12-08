@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-rio-surto-mpox-2026-12-08",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "Prefeitura do Rio classifica cenário epidemiológico da Mpox compatível com surto",
+    "tipo": "alerta_urgente",
+    "resumo": "A Prefeitura do Rio de Janeiro identificou e classificou oficialmente o cenário epidemiológico atual da mpox como compatível com surto, reforçando medidas de vigilância, atendimento e ampliação da vacinação na capital.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnNJclR6ZHZ0Y0RKTHZtNGJpRFBaR2I0b0ltWVNOeXh4eExGT2NIUmhiUFJPWWVHdGR3QWpDbkV2dEpJUVJkMkdMNmF3cXFHWElEYnNwa19QVnB1MVNIS0djdjBoOFN2LUtJMlhRcXI1TFp4Q3ZGTUItb2Vza21zaXlsdWlXcFhzcGRkdVlyZS0zZ3Q1Fno3WXRxTS1MVXlNeUttcm8wREIxYU9RNXVHNHE3UXFqQkNBZm9LdlVIY0VjQ1FPRG5hQ08tdFJpMWxrUXNhVmRac21ZZ9IB6AFBVV95cUxQMlhFZ185eklIMWNvY1VFY29TUEc0NEZ5UUtJQ3J2N0MzeS1aVFF4LW4wWmZwLXhzS1diV1ZjUHk2ZUROenpKNEJ4Q3VzY1BZUnh6U2dyLVJDX3l4cDE4OGZYY05yeWlGeHJ3Sldoam8yeEh1NHRnVEI4b3dYYkhpc2JmZUE5bndVT3czUmQwRl8xb0piRUVSUVNwWElGYnBrWWZrZTk5WnJJTGg3M0dOZzVnY1ZnT3lNOXk2OW1FWGdiTHlSbkJ2OVI0NDZyOW5MTk9ZS3BYeXUtVWxtY3pKaFhPOF80Y3F6?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rio-cenario-surto-2026-12-08",
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "SMS-Rio",
@@ -31,6 +42,17 @@
     "resumo": "Mato Grosso atinge 5 casos confirmados da doença e relata ausência de novas remessas de vacinas desde abril de 2026.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxVmRObVp6dERObnVSMWN2NGpYclpkb09sdWdrUWRCWWVUb1lNMkZnRXJQRDFOWF91SXl5ZDNwOFVGR3FhX3ZZTFctREs5d3Q1Qk9QOEV5Smx5TjdIYkNqT29SUXo5Q01rLVE?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-campo-grande-vacina-2026-12-07",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MS",
+    "titulo": "Com aumento dos casos, Campo Grande recebe novas doses da vacina em dezembro",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura de Campo Grande definiu os grupos elegíveis e anunciou a chegada e distribuição de novas doses da vacina contra mpox para conter o avanço dos casos na capital sul-mato-grossense.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-campinas-vacinacao-2026-12-07",

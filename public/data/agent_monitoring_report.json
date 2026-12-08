@@ -1,66 +1,60 @@
 {
-  "timestamp": "2026-12-08T18:15:29.268515",
-  "totalItensVarredura": 44,
+  "timestamp": "2026-12-08T19:32:38.191512",
+  "totalItensVarredura": 43,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Rio de Janeiro decreta cenário de surto de Mpox e libera segunda dose",
-        "dataEstimada": "2026-12",
-        "categoria": "vigilancia",
-        "descricao": "Prefeitura do Rio classifica cenário epidemiológico compatível com surto após registrar 634 casos e duas mortes, liberando a aplicação da segunda dose da vacina."
-      },
-      {
-        "titulo": "Chegada de novas remessas de vacinas e ampliação para estados",
+        "titulo": "Chegada de lote nacional de 25 mil doses",
         "dataEstimada": "2026-11",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde garantiu remessa de 25 mil doses e a imunização foi iniciada ou ampliada em estados como São Paulo, Rio Grande do Norte, Distrito Federal e Minas Gerais para grupos prioritários."
+        "descricao": "Ministério da Saúde garantiu nova remessa de 25 mil doses de vacinas contra mpox após negociação internacional para abastecer os estados brasileiros."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-rio-cenario-surto-2026-12-08",
+        "id": "alert-rio-surto-mpox-2026-12-08",
         "dataPublicacao": "2026-12-08",
         "orgaoEmissor": "SMS-Rio",
         "ufRelacionada": "RJ",
-        "titulo": "Rio identifica cenário de surto de mpox e libera segunda dose",
+        "titulo": "Prefeitura do Rio classifica cenário epidemiológico da Mpox compatível com surto",
         "tipo": "alerta_urgente",
-        "resumo": "Prefeitura do Rio classifica cenário epidemiológico da Mpox compatível com surto após confirmação de 634 casos e dois óbitos no estado, liberando a segunda dose da vacina para os grupos elegíveis.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEQ0RHRpUU1nWFNFUG5QY0dRQVZYbUNZRTEwZy0zLWVvSWlPSXNQMG9NLU5sbFhnR1IyUXgtMjlQX3Zmd0ZBempIRTA2cDh0UDVjQVpoRTYtLVZuRlBCbkItNW1nN1NtU2ZhWW5lYlUzcW5VVFJoaFRNdHdsTWRGNzhsaXMzUW81cF82N3R0SG1YUDFpR0R1U1hGVFhMM3JvdVdaX3JvNktyTVJPWFZz?oc=5",
-        "categoria": "Epidemiologia"
+        "resumo": "A Prefeitura do Rio de Janeiro identificou e classificou oficialmente o cenário epidemiológico atual da mpox como compatível com surto, reforçando medidas de vigilância, atendimento e ampliação da vacinação na capital.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnNJclR6ZHZ0Y0RKTHZtNGJpRFBaR2I0b0ltWVNOeXh4eExGT2NIUmhiUFJPWWVHdGR3QWpDbkV2dEpJUVJkMkdMNmF3cXFHWElEYnNwa19QVnB1MVNIS0djdjBoOFN2LUtJMlhRcXI1TFp4Q3ZGTUItb2Vza21zaXlsdWlXcFhzcGRkdVlyZS0zZ3Q1Fno3WXRxTS1MVXlNeUttcm8wREIxYU9RNXVHNHE3UXFqQkNBZm9LdlVIY0VjQ1FPRG5hQ08tdFJpMWxrUXNhVmRac21ZZ9IB6AFBVV95cUxQMlhFZ185eklIMWNvY1VFY29TUEc0NEZ5UUtJQ3J2N0MzeS1aVFF4LW4wWmZwLXhzS1diV1ZjUHk2ZUROenpKNEJ4Q3VzY1BZUnh6U2dyLVJDX3l4cDE4OGZYY05yeWlGeHJ3Sldoam8yeEh1NHRnVEI4b3dYYkhpc2JmZUE5bndVT3czUmQwRl8xb0piRUVSUVNwWElGYnBrWWZrZTk5WnJJTGg3M0dOZzVnY1ZnT3lNOXk2OW1FWGdiTHlSbkJ2OVI0NDZyOW5MTk9ZS3BYeXUtVWxtY3pKaFhPOF80Y3F6?oc=5",
+        "categoria": "Vigilância"
       },
       {
-        "id": "alert-df-ritmo-contagio-2026-12-05",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana",
-        "tipo": "nota_tecnica",
-        "resumo": "Distrito Federal registra desaceleração no contágio com cinco novos casos em uma semana, totalizando 96 casos em 2026, com baixa adesão inicial à vacinação (161 doses aplicadas no ano).",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
-        "categoria": "Vigilância"
+        "id": "alert-campo-grande-vacina-2026-12-07",
+        "dataPublicacao": "2026-12-07",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "MS",
+        "titulo": "Com aumento dos casos, Campo Grande recebe novas doses da vacina em dezembro",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A Prefeitura de Campo Grande definiu os grupos elegíveis e anunciou a chegada e distribuição de novas doses da vacina contra mpox para conter o avanço dos casos na capital sul-mato-grossense.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
+        "categoria": "Imunização"
       },
       {
         "id": "alert-rio-segunda-morte-2026-12-04",
         "dataPublicacao": "2026-12-04",
         "orgaoEmissor": "SES-RJ",
         "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026",
+        "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026 e libera segunda dose",
         "tipo": "alerta_urgente",
-        "resumo": "Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado e no país em 2026, vitimando um homem na faixa etária de 20 a 39 anos.",
+        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado e no país em 2026, motivando a liberação imediata da aplicação da segunda dose da vacina para os grupos prioritários.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-ms-garantia-doses-2026-11-08",
-        "dataPublicacao": "2026-11-08",
-        "orgaoEmissor": "Ministério da Saúde",
+        "id": "alert-brasil-variante-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "Fiocruz",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde garante 25 mil doses de vacina após negociação internacional",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Governo Federal assegura nova remessa com 25 mil doses de vacinas contra mpox para distribuição aos estados e reforço da imunização de grupos prioritários no SUS.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
-        "categoria": "Imunização"
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
+        "tipo": "nota_tecnica",
+        "resumo": "Especialistas e autoridades de saúde pública confirmam a chegada de uma nova variante do vírus mpox ao território brasileiro, intensificando a vigilância genômica e as recomendações de prevenção e testagem.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
+        "categoria": "Vigilância"
       }
     ]
   }
