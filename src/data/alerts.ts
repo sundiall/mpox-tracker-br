@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-mt-casos-sem-dose-2026-12-08",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "CONEXÃO MT",
+    "ufRelacionada": "MT",
+    "titulo": "Mpox em Mato Grosso: cinco casos e nenhuma dose desde abril",
+    "tipo": "alerta_urgente",
+    "resumo": "Mato Grosso atinge 5 casos confirmados da doença e relata ausência de novas remessas de vacinas desde abril de 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxVmRObVp6dERObnVSMWN2NGpYclpkb09sdWdrUWRCWWVUb1lNMkZnRXJQRDFOWF91SXl5ZDNwOFVGR3FhX3ZZTFctREs5d3Q1Qk9QOEV5Smx5TjdIYkNqT29SUXo5Q01rLVE?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-pi-2026-12-07-piau-chega-a-oito-casos-confirmados",
     "dataPublicacao": "2026-12-07",
     "orgaoEmissor": "G1",
@@ -386,6 +397,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-df-queda-ritmo-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou 161 vacinas em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Distrito Federal registra desaceleração com 5 novos casos em uma semana, totalizando apenas 161 doses aplicadas da vacina ao longo de 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-df-ritmo-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "G1",
@@ -603,6 +625,28 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "disponibilidade_vacina",
     "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-2026-12-04-rio-de-janeiro-registra-segunda-mor",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Agência Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026 e libera segunda dose",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria Estadual de Saúde do Rio de Janeiro confirma o segundo óbito por mpox no estado e no Brasil em 2026, um homem entre 20 e 39 anos, liberando a aplicação da segunda dose.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-mg-bh-vacinacao-2026-12-04",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "Conexão 424",
+    "ufRelacionada": "MG",
+    "titulo": "Vacinação contra mpox em BH encerra primeira dose para grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura de Belo Horizonte encerra etapa de aplicação da primeira dose para grupos elegíveis nas unidades de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkU1RlVhY2J4bHNKdzliSW9KWV9GZERpVkNfQzBBVFRWWnZYTWh0VkdKZzFxVXNLc2hCN0g1MGZnWGZoZk1ZcThmdEREajlxTE9wYi1lREJ0d2pjRXQwNldET0lPeFFGT3NLSkQ0N2swRWVWU2FfbWNIRTBoVnlFV2FBVEMzZmJJV3lzZ0hFZUxIaTlSeEhtV19WRzc5ZnlkS3lMNWZpa2NwbXVhLTNPamZBVWc2TVdjb1k0?oc=5",
     "categoria": "Imunização"
   },
   {
