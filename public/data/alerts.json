@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-pi-2026-12-07-piau-chega-a-oito-casos-confirmados",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí chega a oito casos confirmados de mpox e investiga outras 21 suspeitas",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Piauí registrou oito casos confirmados de mpox em 2026, com a maioria concentrada em Teresina, além de 21 casos sob investigação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzNTLTJ0OVY2bXZrTlRnMXh3R0MwUkhxYVhHQUplTV9tYmhUOXZmamlCV3Q4VjFpcFRtUHFNSWNzNEl5MWNlTXF0NjVHLW1vZUZuRi0xdU1zT2h2R3VDWGwtN1BJU1FCZHRmMVhoN2RpcjJ4T0VMNVJVVkZfZVNJUzlqdC1UWkRDS2pCUkZrcWhja2VNMkRkX1gwbHMwRzBxUUdqTdIBswFBVV95cUxObGVDZm5FT3lOUzBsai01MFBOTzJ1bnNoSWY4aHFNb29zUkRLSGljTnNiMG1idWhPMmExNGlsN2N6RkQzbEQ0LWJvZVBKMFVlUGFQQWk1bWhVSXI1SUd6OXFTbDRfd1cxUEpwMnVrOERWTkc1dVBmUEFLcE5SdDYtR2JiazZGdWpoVlVBTlVZMzlyRTRNZFJrSkVldWw4Rlc0ZkxXcGIyNDRRbDU3Nnd5M1A1NA?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ba-2026-12-07-bahia-registra-28-casos-de-mpox-em",
     "dataPublicacao": "2026-12-07",
     "orgaoEmissor": "Jornal Grande Bahia",
