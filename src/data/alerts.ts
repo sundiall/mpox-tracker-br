@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-estoque-limitado-2026-12-08",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MS",
+    "titulo": "Estoque limitado de vacinas põe em xeque ampliação da imunização contra mpox",
+    "tipo": "alerta_urgente",
+    "resumo": "Estoque limitado de vacinas põe em xeque ampliação da imunização contra mpox em Campo Grande e no estado, gerando desafios para a cobertura dos grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNalljdUtJd2pkTnBhUEVJNmtQTkFmRFcyeDZHWVBycS1hTUZWM2lKMmZhbVJrWFpvc2hFUVN2Ny1FMTBMckJfb0ZkaFllRTJ4bDV6c19vOUUtUFdyNy1FTG1sRy1sNldrN2hWUFJnalVGTEJhWFVySWJlSVM0cHRVaklyYjVrd2k3R3VGX205MzJWV01TUVNsaEhxSXh3ZGxsZy1IQml3bHRHUzJzUFdza0phNFRmRVRQT1VNWTNGeE82eUd4UGtjcg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rio-surto-mpox-2026-12-08",
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "SMS-Rio",
