@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-mossoro-primeiro-caso-2026",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "RN",
+    "titulo": "Mossoró confirma primeiro caso de mpox e monitora notificações",
+    "tipo": "alerta_urgente",
+    "resumo": "Cidade de Mossoró (RN) confirma o primeiro caso da doença e relata outras seis notificações em investigação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNG5UckJpRWRYcTdtbzM0cy1nWDM0ZF9TMzJUSF9rYWpKR1g0cGJCX185S1JwNDBHYjVacGZMZk04N0dSZDJrcVROMHlCRXhKblpiTnZRcC1oV2hDYUZGRG96T0lWQ2JUZk5kWWlLWXROS2c0eVpuSHVzdVdqaUd0NlBXQ0V5R21Xcjh5QVZuRHhUZnl0T2ZXVkxleERHZnBYTTdpY0hVQWVZV2VwQjFpWnFKME1ORThlUHdoQXFzUXppQldDenF5WV9IalkyZ2ZVblFQMlNMT0psYUNXS25PRzZqanQ2TGx00gH3AUFVX3lxTE9MLTVpYU1sM2NvN2s3WTVOMFBwSjVQUE9MRXZ4ZVo5cDhnWHNNSkZZbWJtZWRmOGYwcTh2TUxUdWhlZE5QZlNfblY2X0x4bzNNSW9PYU5ZR2VTTENLTVFuRnlRUWhpLUNyZmFOandVbXFzZ1pkUjU1eGRHbjVyTnJJVm9uMjQ3M2xxRFZtY2R6YnZEcnNjT1hjUEVRX0xEWk1QRXRiSllsT3d1bWJ4eDdnSXNFeDBGQWxRQmRrXzY1SGhJa25jT0tsUVBvWE93SVdSRi1TS0xBdVJKcEpKYkJobDQtdUFUckdJM1lmNEhucUdDc1djTDA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ms-estoque-limitado-2026-12-08",
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "Fonte Oficial",
@@ -702,6 +713,17 @@
     "resumo": "Ações de profilaxia pós-exposição com vacinação foram implementadas em Rondonópolis (MT) para conter a cadeia de transmissão do vírus.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORFo1WHhZeUhabDFUT0dtYW02T1k4SjNCOU4xMGlyV2FSVk5aRWVDb1BIdy1tVlZFVTJYQmpSNVlqNVlGZmt2Qk8zblAxUUQ3akhWQ2VfaVQ1eC1NQTlQenJQcjNJby0tbmZGTGhrV1VKN2lGczJXTXZMRWY0ZjhuUERZRE51c1N3OE9pWlZCWF9jZjZfQ3JQZUVEeUxQZ2FhOFdaa2NwXENteEF5ODJYZkF6eldNWG12RnNFdjBYQjlnM0k?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rio-segunda-morte-2026",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro confirma 634 casos de mpox e segunda morte pela doença",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Estado de Saúde do Rio de Janeiro confirma o segundo óbito por mpox no estado e totaliza 634 casos confirmados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-rj-2026-12-04-rio-de-janeiro-registra-segunda-mor",
