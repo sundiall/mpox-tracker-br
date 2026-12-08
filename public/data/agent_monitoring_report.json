@@ -1,132 +1,66 @@
 {
-  "timestamp": "2026-12-08T14:40:26.590812",
-  "totalItensVarredura": 45,
+  "timestamp": "2026-12-08T16:35:22.174233",
+  "totalItensVarredura": 46,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote nacional com 25 mil doses de vacina contra mpox",
-        "dataEstimada": "2026-11",
-        "categoria": "vacina",
-        "descricao": "Ministério da Saúde garantiu nova remessa de 25 mil doses de vacinas após negociação internacional para suprir a alta na demanda nos estados."
-      },
-      {
-        "titulo": "Aumento expressivo de casos de mpox no Brasil em 2026",
+        "titulo": "Surto de Mpox no Rio de Janeiro e alta nacional",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "O Brasil registra o segundo ano com mais casos desde 2022, com picos expressivos no final de novembro e início de dezembro de 2026 e novos óbitos confirmados."
+        "descricao": "Prefeitura do Rio classifica cenário como compatível com surto após atingir 634 casos e registrar a segunda morte no estado. Novembro apresenta pico expressivo de transmissão no Brasil em 2026."
+      },
+      {
+        "titulo": "Distribuição de novos lotes de vacinas",
+        "dataEstimada": "2026-11/12",
+        "categoria": "vacina",
+        "descricao": "Ministério da Saúde garante remessa de 25 mil doses e estados como RJ, SP, DF, MG e RN iniciam ou ampliam a aplicação da segunda dose e novos grupos prioritários."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-mt-casos-sem-dose-2026-12-08",
+        "id": "alert-rj-surto-2026-12-08",
         "dataPublicacao": "2026-12-08",
-        "orgaoEmissor": "CONEXÃO MT",
-        "ufRelacionada": "MT",
-        "titulo": "Mpox em Mato Grosso: cinco casos e nenhuma dose desde abril",
+        "orgaoEmissor": "SMS-Rio",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio identifica cenário de surto de mpox e reforça vigilância",
         "tipo": "alerta_urgente",
-        "resumo": "Mato Grosso atinge 5 casos confirmados da doença e relata ausência de novas remessas de vacinas desde abril de 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxVmRObVp6dERObnVSMWN2NGpYclpkb09sdWdrUWRCWWVUb1lNMkZnRXJQRDFOWF91SXl5ZDNwOFVGR3FhX3ZZTFctREs5d3Q1Qk9QOEV5Smx5TjdIYkNqT29SUXo5Q01rLVE?oc=5",
+        "resumo": "A Prefeitura do Rio classificou o cenário epidemiológico da mpox como compatível com surto, após acumular 634 casos confirmados e registrar duas mortes pela doença no estado.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEQ0RHRpUU1nWFNFUG5QY0dRQVZYbUNZRTEwZy0zLWVvSWlPSXNQMG9NLU5sbFhnR1IyUXgtMjlQX3Zmd0ZBempIRTA2cDh0UDVjQVpoRTYtLVZuRlBCbkItNW1nN1NtU2ZhWW5lYlUzcW5VVFJoaFRNdHdsTWRGNzhsaXMzUW81cF82N3R0SG1YUDFpR0R1U1hGVFhMM3JvdVdaZ3JvNktyTVJPWFZz?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-pi-casos-2026-12-07",
+        "id": "alert-campinas-vacinacao-2026-12-07",
         "dataPublicacao": "2026-12-07",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "PI",
-        "titulo": "Piauí chega a oito casos confirmados de mpox e investiga outras 21 suspeitas",
-        "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde do Piauí confirma 8 casos da doença no estado e monitora 21 casos suspeitos em investigação.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9HZ3ljbE5VdjBPdGp0MzY4TUJ5T1RidnZwQmFxNnU5b0xBUk1EZHJkQndnSTRsUXhpYTBzT09fYk5zbUdrQTN3NDZDZmo2R3g3eXpIUWJJd0RvNzlLR3J0QWthc0NmcHpjMlE?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-ms-vacinacao-dezembro-2026-12-07",
-        "dataPublicacao": "2026-12-07",
-        "orgaoEmissor": "Midiamax",
+        "orgaoEmissor": "Prefeitura",
         "ufRelacionada": "MS",
-        "titulo": "Com aumento dos casos de Mpox, Campo Grande receberá novas doses da vacina em dezembro",
+        "titulo": "Campo Grande define diretrizes e recebe novas doses da vacina em dezembro",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura de Campo Grande define público elegível e aguarda novas doses da vacina contra mpox para distribuição na capital em dezembro.",
+        "resumo": "Com o aumento dos casos de mpox, a capital de Mato Grosso do Sul recebe novas doses da vacina e define os critérios para imunização dos grupos prioritários.",
         "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ba-ranking-2026-12-07",
-        "dataPublicacao": "2026-12-07",
-        "orgaoEmissor": "Jornal Grande Bahia",
-        "ufRelacionada": "BA",
-        "titulo": "Bahia registra 28 casos de Mpox em 2026 e ocupa 11ª posição no ranking nacional",
-        "tipo": "nota_tecnica",
-        "resumo": "Estado da Bahia atinge 28 confirmações de mpox em 2026, com Salvador concentrando a maioria absoluta dos casos.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-sp-praia-grande-2026-12-06",
-        "dataPublicacao": "2026-12-06",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "SP",
-        "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos da doença",
-        "tipo": "nota_tecnica",
-        "resumo": "Prefeitura de Praia Grande reforça diretrizes de prevenção e sintomatologia para a população devido ao acréscimo de ocorrências no litoral paulista.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-df-queda-ritmo-2026-12-05",
+        "id": "alert-rj-morte-segundadose-2026-12-05",
         "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "DF",
-        "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou 161 vacinas em 2026",
-        "tipo": "nota_tecnica",
-        "resumo": "Distrito Federal registra desaceleração com 5 novos casos em uma semana, totalizando apenas 161 doses aplicadas da vacina ao longo de 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rj-segunda-morte-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Agência Brasil",
+        "orgaoEmissor": "SES-RJ",
         "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026 e libera segunda dose",
-        "tipo": "alerta_urgente",
-        "resumo": "Secretaria Estadual de Saúde do Rio de Janeiro confirma o segundo óbito por mpox no estado e no Brasil em 2026, um homem entre 20 e 39 anos, liberando a aplicação da segunda dose.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-mg-bh-vacinacao-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Conexão 424",
-        "ufRelacionada": "MG",
-        "titulo": "Vacinação contra mpox em BH encerra primeira dose para grupos prioritários",
+        "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura de Belo Horizonte encerra etapa de aplicação da primeira dose para grupos elegíveis nas unidades de referência.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkU1RlVhY2J4bHNKdzliSW9KWV9GZERpVkNfQzBBVFRWWnZYTWh0VkdKZzFxVXNLc2hCN0g1MGZnWGZoZk1ZcThmdEREajlxTE9wYi1lREJ0d2pjRXQwNldET0lPeFFGT3NLSkQ0N2swRWVWU2FfbWNIRTBoVnlFV2FBVEMzZmJJV3lzZ0hFZUxIaTlSeEhtV19WRzc5ZnlkS3lMNWZpa2NwbXVhLTNPamZBVWc2TVdjb1k0?oc=5",
+        "resumo": "Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado (homem entre 20 e 39 anos) e liberou a aplicação da segunda dose da vacina para completar o esquema de imunização.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-jundiai-vigilancia-2026-12-03",
-        "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "Prefeitura de Jundiaí",
-        "ufRelacionada": "SP",
-        "titulo": "Mpox: Jundiaí reforça vigilância e orienta população sobre sintomas e prevenção",
+        "id": "alert-nacional-variante-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "Poder360",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
         "tipo": "nota_tecnica",
-        "resumo": "Município de Jundiaí intensifica o monitoramento epidemiológico e orienta redes de saúde para notificação precoce de casos suspeitos.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLXJYaDZqdmI0WTU3ZGstSEpGbk1lTFczMEtEMHo0YlNUN2F2cWR5V0ZWU29CNkdVZHZJQzVPLU41c3RCZXlPSmhwalJYejBHNlVDeXRCRlUzQi15MDk4Szk3ZVRlQ2xTSHZLR3l2OTVMR1NSZURON2pISmgyVFpmOUtvNVhZaHp0SGRFVVJMaE5oeml5WXlxb2JwbmVOT2pETFhIWlJKRWdaRVEzNEYwcjkwR0xTRWRBV0IyQjlCaDlCU1U?oc=5",
+        "resumo": "Notícia sobre a chegada de nova variante da mpox ao território brasileiro eleva o nível de vigilância genômica e monitoramento epidemiológico pelos órgãos de saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
         "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-df-alta-96-casos-2026-12-03",
-        "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "Francês News",
-        "ufRelacionada": "DF",
-        "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta é de 35,2%",
-        "tipo": "alerta_urgente",
-        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados da doença em 2026, representando acréscimo de 35,2% em relação aos relatórios anteriores.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
-        "categoria": "Epidemiologia"
       }
     ]
   }

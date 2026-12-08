@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-surto-2026-12-08",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio identifica cenário de surto de mpox e reforça vigilância",
+    "tipo": "alerta_urgente",
+    "resumo": "A Prefeitura do Rio classificou o cenário epidemiológico da mpox como compatível com surto, após acumular 634 casos confirmados e registrar duas mortes pela doença no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEQ0RHRpUU1nWFNFUG5QY0dRQVZYbUNZRTEwZy0zLWVvSWlPSXNQMG9NLU5sbFhnR1IyUXgtMjlQX3Zmd0ZBempIRTA2cDh0UDVjQVpoRTYtLVZuRlBCbkItNW1nN1NtU2ZhWW5lYlUzcW5VVFJoaFRNdHdsTWRGNzhsaXMzUW81cF82N3R0SG1YUDFpR0R1U1hGVFhMM3JvdVdaZ3JvNktyTVJPWFZz?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-mt-casos-sem-dose-2026-12-08",
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "CONEXÃO MT",
@@ -21,6 +32,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Mato Grosso atinge 5 casos confirmados da doença e relata ausência de novas remessas de vacinas desde abril de 2026.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBxVmRObVp6dERObnVSMWN2NGpYclpkb09sdWdrUWRCWWVUb1lNMkZnRXJQRDFOWF91SXl5ZDNwOFVGR3FhX3ZZTFctREs5d3Q1Qk9QOEV5Smx5TjdIYkNqT29SUXo5Q01rLVE?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-campinas-vacinacao-2026-12-07",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Prefeitura",
+    "ufRelacionada": "MS",
+    "titulo": "Campo Grande define diretrizes e recebe novas doses da vacina em dezembro",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com o aumento dos casos de mpox, a capital de Mato Grosso do Sul recebe novas doses da vacina e define os critérios para imunização dos grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-pi-2026-12-07-piau-chega-a-oito-casos-confirmados",
