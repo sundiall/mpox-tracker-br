@@ -1,102 +1,86 @@
 {
-  "timestamp": "2026-12-07T22:36:17.740585",
+  "timestamp": "2026-12-08T00:19:26.045114",
   "totalItensVarredura": 44,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Surto de Mpox em 2026 e chegada de novas doses",
+        "titulo": "Chegada de lote nacional de 25 mil doses de vacina contra mpox",
+        "dataEstimada": "2026-11",
+        "categoria": "vacina",
+        "descricao": "Ministério da Saúde garantiu negociação internacional para a entrega de um novo lote com 25 mil doses de vacina contra mpox para distribuição aos estados."
+      },
+      {
+        "titulo": "Ampliação de grupos prioritários e aplicação de segunda dose",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Brasil registra aumento de casos de mpox em 2026, com estados como Rio de Janeiro, São Paulo, Distrito Federal e Bahia ampliando a vacinação e recebendo novas remessas de doses do Ministério da Saúde."
+        "descricao": "Capitais como Rio de Janeiro, São Paulo e Campo Grande iniciaram ou ampliaram a aplicação da segunda dose e reforçaram a distribuição de vacinas para grupos prioritários frente ao aumento de casos."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-piaui-casos-2026-12-07",
+        "id": "alert-piaui-casos-dez-2026",
         "dataPublicacao": "2026-12-07",
         "orgaoEmissor": "G1",
         "ufRelacionada": "PI",
-        "titulo": "Piauí registra 8 casos confirmados de mpox e 21 sob investigação",
+        "titulo": "Mpox: Piauí registra 8 casos confirmados e 21 sob investigação",
         "tipo": "alerta_urgente",
-        "resumo": "O estado do Piauí registrou oito casos confirmados de mpox em 2026, com a maioria concentrada em Teresina, além de 21 casos sob investigação.",
+        "resumo": "Secretaria de Saúde e boletins epidemiológicos confirmam 8 casos de mpox no Piauí em 2026, com a maioria concentrada em Teresina, além de 21 casos sob investigação.",
         "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzNTLTJ0OVY2bXZrTlRnMXh3R0MwUkhxYVhHQUplTV9tYmhUOXZmamlCV3Q4VjFpcFRtUHFNSWNzNEl5MWNlTXF0NjVHLW1vZUZuRi0xdU1zT2h2R3VDWGwtN1BJU1FCZHRmMVhoN2RpcjJ4T0VMNVJVVkZfZVNJUzlqdC1UWkRDS2pCUkZrcWhja2VNMkRkX1gwbHMwRzBxUUdqTdIBswFBVV95cUxObGVDZm5FT3lOUzBsai01MFBOTzJ1bnNoSWY4aHFNb29zUkRLSGljTnNiMG1idWhPMmExNGlsN2N6RkQzbEQ0LWJvZVBKMFVlUGFQQWk1bWhVSXI1SUd6OXFTbDRfd1cxUEpwMnVrOERWTkc1dVBmUEFLcE5SdDYtR2JiazZGdWpoVlVBTlVZMzlyRTRNZFJrSkVldWw4Rlc0ZkxXcGIyNDRRbDU3Nnd5M1A1NA?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-campo-grande-vacinacao-2026-12-07",
+        "id": "alert-campogrande-vacina-dez-2026",
         "dataPublicacao": "2026-12-07",
         "orgaoEmissor": "Midiamax",
         "ufRelacionada": "MS",
-        "titulo": "Campo Grande receberá novas doses da vacina contra mpox em dezembro",
+        "titulo": "Com aumento dos casos de Mpox, Campo Grande receberá novas doses da vacina em dezembro",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Com o aumento dos casos de mpox, a prefeitura de Campo Grande definiu os grupos elegíveis e receberá novas doses da vacina ao longo do mês de dezembro.",
+        "resumo": "Prefeitura define critérios para vacinação na capital de Mato Grosso do Sul e anuncia chegada de novas doses em dezembro devido ao aumento de casos.",
         "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-natal-casos-2026-12-07",
-        "dataPublicacao": "2026-12-07",
-        "orgaoEmissor": "Tribuna do Norte",
-        "ufRelacionada": "RN",
-        "titulo": "Natal registra 16 casos confirmados de mpox e 13 em investigação",
-        "tipo": "alerta_urgente",
-        "resumo": "A cidade de Natal registrou 16 casos confirmados de mpox e mantém outros 13 sob investigação pelas autoridades sanitárias locais.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaFJ3elZkT0lDUGh0WVgzNFZfeVo5emphWDh5SWI3Um5WVmxMVm82NUNJWDhPQTlJME5vT2xXcWFGY0plUmUxbGw2cVVuRThuZ09KdHBGMG1aeFp4X2YyRG1zWlRpVWlMR3Q3bHo1RnAyRU5YMXBzd0czRjJyWXJVQ2dia0xKR2RLVUFMZDRKakVEdk5JSFFmWXpkVXFvM2gzRFNwd3dvS0VwejZoQTlpQUFR?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-bahia-ranking-2026-12-07",
+        "id": "alert-bahia-casos-dez-2026",
         "dataPublicacao": "2026-12-07",
         "orgaoEmissor": "Jornal Grande Bahia",
         "ufRelacionada": "BA",
         "titulo": "Bahia registra 28 casos de Mpox em 2026; Salvador concentra maioria",
-        "tipo": "alerta_urgente",
-        "resumo": "O estado da Bahia contabiliza 28 casos de mpox em 2026, ocupando a 11ª posição no ranking nacional, com Salvador concentrando a maior parte das confirmações.",
+        "tipo": "nota_tecnica",
+        "resumo": "Boletim aponta 28 casos confirmados de mpox no estado da Bahia em 2026, com Salvador concentrando a maioria das ocorrências.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-patos-minas-2026-12-07",
-        "dataPublicacao": "2026-12-07",
-        "orgaoEmissor": "Patos Já",
-        "ufRelacionada": "MG",
-        "titulo": "Patos de Minas confirma três casos de Mpox e investiga suspeitas",
-        "tipo": "alerta_urgente",
-        "resumo": "O município de Patos de Minas confirmou três casos de mpox e segue investigando novas notificações suspeitas na região.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSV9GMTlHcjNEeG9NQlBVQXg1OGZydnJkTXRldkVmVW5Iem0yNFpnVGt5ZXE3WlZ2eUs1ekZob2EwTkhUajhLWXMwOEUxTlhpSjA3T2JHejJLakR0czFTODFURzdXOUZEeXBnRVhwTXI5NUZxUU15V3NLNkV2anh2alpDVnZveFdqTEpITkd3WllEOVVhSURjZUNZRWgwNFFEQTI2Q1pMbG4yOEtm?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-rio-segunda-morte-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026",
-        "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado e no país em 2026, em um paciente do sexo masculino na faixa etária de 20 a 39 anos. O estado acumula 634 casos confirmados.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-df-casos-2026-12-03",
-        "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "CIEVS / SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta expressiva",
+        "id": "alert-rio-segunda-morte-dez-2026",
+        "dataPublicacao": "2026-12-04",
+        "orgaoEmissor": "SES-RJ",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio de Janeiro registra segunda morte por mpox e libera segunda dose",
         "tipo": "alerta_urgente",
-        "resumo": "O Distrito Federal atingiu 96 casos confirmados de mpox em 2026, representando uma alta de 35,2% em relação ao boletim anterior, acompanhado pelo recebimento de novas doses de vacina.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+        "resumo": "Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado em 2026 (paciente masculino entre 20 e 39 anos) e liberou a aplicação da segunda dose da vacina.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-ministerio-saude-lote-25mil-2026-11-08",
+        "id": "alert-df-alta-casos-dez-2026",
+        "dataPublicacao": "2026-12-03",
+        "orgaoEmissor": "Francês News",
+        "ufRelacionada": "DF",
+        "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta expressiva",
+        "tipo": "alerta_urgente",
+        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados de mpox em 2026, representando alta de 35,2% em relação ao boletim anterior.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-ministerio-saude-lote-nov-2026",
         "dataPublicacao": "2026-11-08",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde garante 25 mil doses de vacina contra mpox após negociação internacional",
+        "titulo": "Ministério da Saúde garante 25 mil doses de vacina após negociação internacional",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde garantiu a aquisição de um lote com 25 mil doses de vacina contra a mpox por meio de negociação internacional para suprir a demanda dos estados diante do aumento de casos em 2026.",
+        "resumo": "Governo Federal garantiu a aquisição de um lote com 25 mil doses de vacinas contra mpox via negociação internacional para reforçar a imunização nos estados prioritários.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
         "categoria": "Imunização"
       }

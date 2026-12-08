@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-piaui-casos-dez-2026",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Mpox: Piauí registra 8 casos confirmados e 21 sob investigação",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde e boletins epidemiológicos confirmam 8 casos de mpox no Piauí em 2026, com a maioria concentrada em Teresina, além de 21 casos sob investigação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzNTLTJ0OVY2bXZrTlRnMXh3R0MwUkhxYVhHQUplTV9tYmhUOXZmamlCV3Q4VjFpcFRtUHFNSWNzNEl5MWNlTXF0NjVHLW1vZUZuRi0xdU1zT2h2R3VDWGwtN1BJU1FCZHRmMVhoN2RpcjJ4T0VMNVJVVkZfZVNJUzlqdC1UWkRDS2pCUkZrcWhja2VNMkRkX1gwbHMwRzBxUUdqTdIBswFBVV95cUxObGVDZm5FT3lOUzBsai01MFBOTzJ1bnNoSWY4aHFNb29zUkRLSGljTnNiMG1idWhPMmExNGlsN2N6RkQzbEQ0LWJvZVBKMFVlUGFQQWk1bWhVSXI1SUd6OXFTbDRfd1cxUEpwMnVrOERWTkc1dVBmUEFLcE5SdDYtR2JiazZGdWpoVlVBTlVZMzlyRTRNZFJrSkVldWw4Rlc0ZkxXcGIyNDRRbDU3Nnd5M1A1NA?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-campogrande-vacina-dez-2026",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Midiamax",
+    "ufRelacionada": "MS",
+    "titulo": "Com aumento dos casos de Mpox, Campo Grande receberá novas doses da vacina em dezembro",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura define critérios para vacinação na capital de Mato Grosso do Sul e anuncia chegada de novas doses em dezembro devido ao aumento de casos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-pi-2026-12-07-piau-registra-8-casos-confirmados-d",
     "dataPublicacao": "2026-12-07",
     "orgaoEmissor": "G1",
@@ -955,6 +977,17 @@
     "resumo": "Levantamento epidemiológico aponta que o Brasil registra 2.050 casos de mpox no acumulado de 2026, posicionando o ano como o segundo mais crítico desde 2022.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-alta-casos-dez-2026",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "Francês News",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta expressiva",
+    "tipo": "alerta_urgente",
+    "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados de mpox em 2026, representando alta de 35,2% em relação ao boletim anterior.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-df-casos-96-2026-12-03",
