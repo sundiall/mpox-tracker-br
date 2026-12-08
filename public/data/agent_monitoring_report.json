@@ -1,30 +1,36 @@
 {
-  "timestamp": "2026-12-08T07:53:34.483780",
+  "timestamp": "2026-12-08T11:28:03.685762",
   "totalItensVarredura": 45,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote nacional de 25 mil doses",
+        "titulo": "Chegada de lote nacional de 25 mil doses da vacina contra mpox",
         "dataEstimada": "2026-11",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde garantiu nova remessa de 25 mil doses de vacina contra mpox após negociação internacional para abastecer os estados brasileiros."
+        "descricao": "Ministério da Saúde garantiu nova remessa de 25 mil doses de vacinas contra mpox via negociação internacional para distribuição aos estados."
+      },
+      {
+        "titulo": "Aumento dos registros de mpox no Brasil em 2026",
+        "dataEstimada": "2026-12",
+        "categoria": "vigilancia",
+        "descricao": "O Brasil registra alta expressiva de casos de mpox em 2026, configurando o segundo ano com mais casos desde 2022, com estados como Rio de Janeiro, Distrito Federal, Piauí e Bahia reforçando a vigilância."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-pi-casos-2026-12-07",
+        "id": "alert-piaui-casos-mpox-2026-12-07",
         "dataPublicacao": "2026-12-07",
         "orgaoEmissor": "G1",
         "ufRelacionada": "PI",
         "titulo": "Mpox: Piauí registra 8 casos confirmados e 21 sob investigação",
         "tipo": "alerta_urgente",
-        "resumo": "O estado do Piauí registra 8 casos confirmados de mpox em 2026, com a maioria concentrada em Teresina, além de 21 casos sob investigação.",
+        "resumo": "O estado do Piauí chegou a oito casos confirmados de mpox em 2026, com a maioria concentrada em Teresina, além de investigar outras 21 suspeitas.",
         "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPXzNTLTJ0OVY2bXZrTlRnMXh3R0MwUkhxYVhHQUplTV9tYmhUOXZmamlCV3Q4VjFpcFRtUHFNSWNzNEl5MWNlTXF0NjVHLW1vZUZuRi0xdU1zT2h2R3VDWGwtN1BJU1FCZHRmMVhoN2RpcjJ4T0VMNVJVVkZfZVNJUzlqdC1UWkRDS2pCUkZrcWhja2VNMkRkX1gwbHMwRzBxUUdqTdIBswFBVV95cUxObGVDZm5FT3lOUzBsai01MFBOTzJ1bnNoSWY4aHFNb29zUkRLSGljTnNiMG1idWhPMmExNGlsN2N6RkQzbEQ0LWJvZVBKMFVlUGFQQWk1bWhVSXI1SUd6OXFTbDRfd1cxUEpwMnVrOERWTkc1dVBmUEFLcE5SdDYtR2JiazZGdWpoVlVBTlVZMzlyRTRNZFJrSkVldWw4Rlc0ZkxXcGIyNDRRbDU3Nnd5M1A1NA?oc=5",
-        "categoria": "Vigilância"
+        "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-ms-vacinacao-2026-12-07",
+        "id": "alert-campogrande-vacinacao-2026-12-07",
         "dataPublicacao": "2026-12-07",
         "orgaoEmissor": "Midiamax",
         "ufRelacionada": "MS",
@@ -35,92 +41,37 @@
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ba-casos-2026-12-07",
+        "id": "alert-bahia-casos-2026-12-07",
         "dataPublicacao": "2026-12-07",
         "orgaoEmissor": "Jornal Grande Bahia",
         "ufRelacionada": "BA",
-        "titulo": "Bahia registra 28 casos de Mpox em 2026 e Salvador concentra maioria",
-        "tipo": "alerta_urgente",
-        "resumo": "Bahia contabiliza 28 casos de mpox em 2026, ocupando a 11ª posição no ranking nacional, com Salvador concentrando a maioria das confirmações.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-sp-praia-grande-2026-12-06",
-        "dataPublicacao": "2026-12-06",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "SP",
-        "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos da doença",
-        "tipo": "alerta_urgente",
-        "resumo": "Prefeitura de Praia Grande emite orientações à população sobre sintomas e prevenção em virtude do aumento de casos da doença na região.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-df-ritmo-2026-12-05",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "DF",
-        "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou 161 vacinas",
+        "titulo": "Bahia registra 28 casos de Mpox em 2026 com Salvador concentrando confirmações",
         "tipo": "nota_tecnica",
-        "resumo": "Distrito Federal registra desaceleração com cinco novos casos em uma semana, totalizando 161 vacinas aplicadas no acumulado de 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-br-variante-2026-12-05",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "Poder360",
-        "ufRelacionada": "Nacional",
-        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
-        "tipo": "alerta_urgente",
-        "resumo": "Identificada a chegada de nova variante da mpox ao território brasileiro, elevando o nível de vigilância epidemiológica e genômica pelas autoridades de saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
+        "resumo": "A Bahia contabiliza 28 casos de mpox em 2026, ocupando a 11ª posição no ranking nacional, com Salvador concentrando a maioria das confirmações.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
         "categoria": "Vigilância"
       },
       {
         "id": "alert-rj-segunda-morte-2026-12-04",
         "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Agência Brasil",
+        "orgaoEmissor": "EBC / Agência Brasil",
         "ufRelacionada": "RJ",
         "titulo": "Rio de Janeiro registra segunda morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Secretaria Estadual de Saúde do Rio de Janeiro (SES-RJ) confirma o segundo óbito por mpox no estado e no país em 2026, referente a um homem de 20 a 39 anos.",
+        "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou o segundo óbito por mpox no estado e no país em 2026, em um homem na faixa etária de 20 a 39 anos.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rj-segunda-dose-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "CNN Brasil",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio libera aplicação da segunda dose da vacina contra Mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura do Rio de Janeiro inicia a aplicação da segunda dose da vacina contra mpox para completar o esquema de imunização dos grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-mg-bh-1dose-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "Prefeitura de Belo Horizonte",
-        "ufRelacionada": "MG",
-        "titulo": "Belo Horizonte encerra etapa de aplicação de primeira dose da vacina contra mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura de Belo Horizonte conclui ciclo de aplicação de primeiras doses da vacina para grupos prioritários nos postos designados.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdkU1RlVhY2J4bHNKdzliSW9KWV9GZERpVkNfQzBBVFRWWnZYTWh0VkdKZzFxVXNLc2hCN0g1MGZnWGZoZk1ZcThmdEREajlxTE9wYi1lREJ0d2pjRXQwNldET0lPeFFGT3NLSkQ0N2swRWVWU2FfbWNIRTBoVnlFV2FBVEMzZmJJV3lzZ0hFZUxIaTlSeEhtV19WRzc5ZnlkS3lMNWZpa2NwbXVhLTNPamZBVWc2TVdjb1k0?oc=5",
-        "categoria": "Imunização"
-      },
-      {
         "id": "alert-df-alta-casos-2026-12-03",
         "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "SES-DF",
+        "orgaoEmissor": "G1",
         "ufRelacionada": "DF",
-        "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta é de 35,2%",
-        "tipo": "alerta_urgente",
-        "resumo": "Boletim epidemiológico do Distrito Federal aponta 96 casos confirmados de mpox no ano, representando um crescimento expressivo de 35,2% em relação ao levantamento anterior.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
-        "categoria": "Vigilância"
+        "titulo": "Ritmo de contágio de mpox no DF desacelera, mas total chega a 96 casos em 2026",
+        "tipo": "nota_tecnica",
+        "resumo": "Distrito Federal registra 96 casos de mpox em 2026, com aplicação acumulada de 161 doses de vacina e desaceleração recente no ritmo de contágio semanal.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+        "categoria": "Epidemiologia"
       }
     ]
   }

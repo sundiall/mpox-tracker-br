@@ -4,6 +4,17 @@
     "dataPublicacao": "2026-12-07",
     "orgaoEmissor": "Jornal Grande Bahia",
     "ufRelacionada": "BA",
+    "titulo": "Bahia registra 28 casos de Mpox em 2026 com Salvador concentrando confirmações",
+    "tipo": "nota_tecnica",
+    "resumo": "A Bahia contabiliza 28 casos de mpox em 2026, ocupando a 11ª posição no ranking nacional, com Salvador concentrando a maioria das confirmações.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ba-2026-12-07-bahia-registra-28-casos-de-mpox-em",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Jornal Grande Bahia",
+    "ufRelacionada": "BA",
     "titulo": "Bahia registra 28 casos de Mpox em 2026 e Salvador concentra maioria",
     "tipo": "nota_tecnica",
     "resumo": "Estado da Bahia atinge 28 confirmações de mpox em 2026, ocupando a 11ª posição no ranking nacional, com foco principal de incidência em Salvador.",
@@ -1020,6 +1031,17 @@
     "tipo": "alerta_urgente",
     "resumo": "Levantamento epidemiológico aponta que o Brasil registra 2.050 casos de mpox no acumulado de 2026, posicionando o ano como o segundo mais crítico desde 2022.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLXRNckotSERzaWk1ck9OWVlnRU9sVjF5ek1PekloQ0pJcnpqaGlNVWdReC10QmhpVl82R3hhb2dqemE2QThDSnc5cGtDamhmMmxKSTJmU1VhU01kQ2xsZm9qNDB2WFNKX1hBTUl4SUtUZHAtZUFiSmkwdkNRamRVcHlNMElDYnJhcGlZN1BqN1ozSTNSam5EYw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-2026-12-03-ritmo-de-cont-gio-de-mpox-no-df-des",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "DF",
+    "titulo": "Ritmo de contágio de mpox no DF desacelera, mas total chega a 96 casos em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Distrito Federal registra 96 casos de mpox em 2026, com aplicação acumulada de 161 doses de vacina e desaceleração recente no ritmo de contágio semanal.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
     "categoria": "Epidemiologia"
   },
   {
