@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-ba-2026-12-07-bahia-registra-28-casos-de-mpox-em",
+    "dataPublicacao": "2026-12-07",
+    "orgaoEmissor": "Jornal Grande Bahia",
+    "ufRelacionada": "BA",
+    "titulo": "Bahia registra 28 casos de Mpox em 2026 e Salvador concentra maioria",
+    "tipo": "nota_tecnica",
+    "resumo": "Estado da Bahia atinge 28 confirmações de mpox em 2026, ocupando a 11ª posição no ranking nacional, com foco principal de incidência em Salvador.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNEhjWmQzaC04TTdZLUMzNHJzVnZ0ZW1lcEh5NWQtS2k0ODhKSFlMaVB5aVFkZnEtNFpFZjNDa1ZXdmRpcG5aLWxEWld5eUxxaFk0bUo3ZUQtSXBHODdGanVsTDFXdENLU0NteEUyTkg0T3dzUVNDeXBkdjZudW5xSW5WUHFDUkFwc3Nxa3I3Z3NINWFCOGc5Rl95enB5dGlDTjZWeEhhTFU0VFFxTXBXbnQ1d0plNWptLVBQTHlfNlN4N25ZLUFHUTJGQnl3YzY5TnExUXgtNTlNaExyZ0VnckNTT0NvZm9yNW14ZUFzM3FOdkc1dnZnbQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-piaui-casos-dez-2026",
     "dataPublicacao": "2026-12-07",
     "orgaoEmissor": "G1",
@@ -1835,6 +1846,17 @@
     "resumo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas  G1",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-surto-novembro-2026-11-27",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos no Brasil",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamento epidemiológico nacional aponta que o mês de novembro de 2026 concentrou o maior volume de diagnósticos de mpox no país, superando a soma de todos os meses anteriores do ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnd2VDVqenFmWU04TWVhbHVrSGk0MXIwNGZjXzdkdXVkaEUyMDdvR01UOUNKb2pzaElpcTlwZUFDNjhaUVNBUlVvRnhxcmx3cmNMM09jQ0ZJeVZrZGRqNmE1cGJfbGNRam95eE9TZm1leDJKVXkyajE2UVBqN0pEREp3bjgtM0ltR1ZRS01QQ2w5bnJmbXJ6YUxrU092eEtPd1NhYnVFUUtVejJwcGZv?oc=5",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-fortaleza-orientacoes-2026-11-27",
