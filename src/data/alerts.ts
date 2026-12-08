@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rio-cenario-surto-2026-12-08",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio identifica cenário de surto de mpox e libera segunda dose",
+    "tipo": "alerta_urgente",
+    "resumo": "Prefeitura do Rio classifica cenário epidemiológico da Mpox compatível com surto após confirmação de 634 casos e dois óbitos no estado, liberando a segunda dose da vacina para os grupos elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPbEQ0RHRpUU1nWFNFUG5QY0dRQVZYbUNZRTEwZy0zLWVvSWlPSXNQMG9NLU5sbFhnR1IyUXgtMjlQX3Zmd0ZBempIRTA2cDh0UDVjQVpoRTYtLVZuRlBCbkItNW1nN1NtU2ZhWW5lYlUzcW5VVFJoaFRNdHdsTWRGNzhsaXMzUW81cF82N3R0SG1YUDFpR0R1U1hGVFhMM3JvdVdaX3JvNktyTVJPWFZz?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-surto-2026-12-08",
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "SMS-Rio",
@@ -417,6 +428,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026, elevando o total para 634 casos confirmados. A Prefeitura liberou a aplicação da segunda dose da vacina.",
     "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-2026-12-05-mpox-ritmo-de-cont-gio-no-df-cai-co",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana",
+    "tipo": "nota_tecnica",
+    "resumo": "Distrito Federal registra desaceleração no contágio com cinco novos casos em uma semana, totalizando 96 casos em 2026, com baixa adesão inicial à vacinação (161 doses aplicadas no ano).",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-df-queda-ritmo-2026-12-05",
