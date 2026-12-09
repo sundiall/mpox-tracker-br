@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-09T17:17:10Z",
+  "updated_at_utc": "2026-12-09T17:44:48Z",
   "latest_origin_week": "2026-SE48",
   "latest_submission_file": "submissions/origin-2026-SE48_asof-2026-12-07_331ba535.csv",
-  "new_submission_created_in_run": true,
+  "new_submission_created_in_run": false,
   "evaluation_summary": {
     "total_submissions_files": 2,
     "total_forecast_rows": 378,
