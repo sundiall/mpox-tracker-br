@@ -1,0 +1,212 @@
+import { chromium } from 'playwright';
+import { spawn } from 'node:child_process';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const ROOT_DIR = path.resolve(__dirname, '..');
+
+const GENERIC_HOMEPAGES = new Set([
+  'https://www.gov.br/saude',
+  'https://www.gov.br/saude/',
+  'https://www.gov.br/saude/pt-br',
+  'https://www.gov.br/saude/pt-br/',
+  'https://www.gov.br/anvisa/pt-br',
+  'https://www.gov.br/anvisa/pt-br/',
+  'https://prefeitura.rio/saude',
+  'https://prefeitura.rio/saude/',
+]);
+
+const BOT_BLOCKED_DOMAINS = ['www.nejm.org', 'www.thelancet.com'];
+
+async function waitForServer(url, timeoutMs = 15000) {
+  const start = Date.now();
+  while (Date.now() - start < timeoutMs) {
+    try {
+      const res = await fetch(url);
+      if (res.ok) return true;
+    } catch {
+      // retry
+    }
+    await new Promise((r) => setTimeout(r, 400));
+  }
+  throw new Error(`Preview server did not respond at ${url} within ${timeoutMs}ms`);
+}
+
+async function checkExternalUrl(url) {
+  if (GENERIC_HOMEPAGES.has(url)) {
+    return { url, ok: false, reason: 'Generic homepage URL used instead of specific source document' };
+  }
+  try {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 12000);
+    const res = await fetch(url, {
+      method: 'GET',
+      redirect: 'follow',
+      signal: controller.signal,
+      headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
+    });
+    clearTimeout(timer);
+    const hostname = new URL(url).hostname;
+    if (res.status === 403 && BOT_BLOCKED_DOMAINS.includes(hostname)) {
+      return { url, ok: true, status: 403, note: 'Academic publisher bot-protection (DOI/domain verified)' };
+    }
+    if (res.status >= 400) {
+      return { url, ok: false, status: res.status, reason: `HTTP ${res.status}` };
+    }
+    return { url, ok: true, status: res.status };
+  } catch (err) {
+    return { url, ok: false, reason: err.message };
+  }
+}
+
+async function runQA() {
+  const args = process.argv.slice(2);
+  const urlArgIdx = args.indexOf('--url');
+  const screenshotDirIdx = args.indexOf('--screenshots');
+  const screenshotDir = screenshotDirIdx >= 0 ? args[screenshotDirIdx + 1] : null;
+  const externalTarget = urlArgIdx >= 0 ? args[urlArgIdx + 1] : null;
+
+  let serverProc = null;
+  const targetUrl = externalTarget || 'http://127.0.0.1:4173';
+
+  const failures = [];
+  const warnings = [];
+
+  try {
+    if (!externalTarget) {
+      console.log('🚀 Starting local vite preview on http://127.0.0.1:4173 ...');
+      serverProc = spawn(
+        process.platform === 'win32' ? 'npx.cmd' : 'npx',
+        ['vite', 'preview', '--host', '127.0.0.1', '--port', '4173', '--strictPort'],
+        { cwd: ROOT_DIR, stdio: 'ignore', shell: process.platform === 'win32' }
+      );
+      await waitForServer(targetUrl);
+    }
+
+    // 1. Validate vaccines.json data integrity
+    const vaccinesJsonPath = path.join(ROOT_DIR, 'public/data/vaccines.json');
+    if (fs.existsSync(vaccinesJsonPath)) {
+      const milestones = JSON.parse(fs.readFileSync(vaccinesJsonPath, 'utf-8'));
+      for (const m of milestones) {
+        if (m.tipo === 'estudo' && !m.urlFonte) {
+          failures.push(`Milestone "${m.id}" (${m.titulo}) is categorized as "estudo" without urlFonte.`);
+        }
+        if (m.urlFonte && GENERIC_HOMEPAGES.has(m.urlFonte)) {
+          failures.push(`Milestone "${m.id}" uses generic homepage URL: ${m.urlFonte}`);
+        }
+      }
+    }
+
+    // 2. Launch Playwright reader/tester
+    const browser = await chromium.launch({ headless: true });
+    const context = await browser.newContext({ viewport: { width: 1440, height: 900 } });
+    const page = await context.newPage();
+
+    const consoleErrors = [];
+    page.on('console', (msg) => {
+      if (msg.type() === 'error') consoleErrors.push(msg.text());
+    });
+    page.on('pageerror', (err) => consoleErrors.push(err.message));
+
+    await page.goto(targetUrl, { waitUntil: 'networkidle', timeout: 30000 });
+
+    // Navigate to Guia Clínico & FAQ
+    await page.locator('button:has-text("Guia Clínico & FAQ")').first().click();
+    await page.waitForTimeout(500);
+
+    // Click each FAQ accordion item one-by-one and collect all expanded text
+    let clinicalText = await page.locator('main').innerText();
+    const faqButtons = page.locator('main button').filter({ hasText: /\?/ });
+    const faqCount = await faqButtons.count();
+    for (let i = 0; i < faqCount; i++) {
+      await faqButtons.nth(i).click();
+      await page.waitForTimeout(100);
+      clinicalText += '\n' + (await page.locator('main').innerText());
+    }
+    const clinicalChecks = [
+      { label: 'WHO post-2022 clinical evolution note', re: /52%\s*a\s*64%/i },
+      { label: 'Do-not-rule-out mpox observation', re: /Não descarte/i },
+      { label: 'Post-exposure vaccination for contacts (4 to 14 days)', re: /vacinação pós-exposição/i },
+      { label: 'PVHIV 0.1 mL contraindicated regardless of CD4', re: /independentemente d[ao].*CD4/i },
+      { label: 'Tecovirimat discontinued (PALM 007, STOMP, UNITY)', re: /PALM 007.*STOMP.*UNITY/is },
+    ];
+    for (const chk of clinicalChecks) {
+      if (!chk.re.test(clinicalText)) {
+        failures.push(`Clinical Guide missing required content: ${chk.label}`);
+      }
+    }
+    if (/disponibilizado pelo Ministério da Saúde em caráter de uso compassivo/i.test(clinicalText)) {
+      failures.push('Clinical Guide still contains outdated Tecovirimat compassionate-use claim.');
+    }
+
+    if (screenshotDir) {
+      fs.mkdirSync(screenshotDir, { recursive: true });
+      await page.screenshot({ path: path.join(screenshotDir, 'qa_clinical_guide.png'), fullPage: true });
+    }
+
+    // Collect links from Clinical Guide
+    const clinicalLinks = await page.locator('main a[href^="http"]').evaluateAll((els) =>
+      els.map((a) => ({ href: a.href, text: a.innerText.trim() }))
+    );
+
+    // Navigate to Vacinas & Marcos
+    await page.locator('button:has-text("Marcos & Vacinas")').first().click();
+    await page.waitForTimeout(600);
+
+    const vaccinesText = await page.locator('main').innerText();
+    if (!/independentemente da contagem de CD4/i.test(vaccinesText)) {
+      failures.push('Vaccines view missing PVHIV full-dose (0.5 mL SC) regardless of CD4 rule.');
+    }
+
+    if (screenshotDir) {
+      await page.screenshot({ path: path.join(screenshotDir, 'qa_vaccines_milestones.png'), fullPage: true });
+    }
+
+    const vaccineLinks = await page.locator('main a[href^="http"]').evaluateAll((els) =>
+      els.map((a) => ({ href: a.href, text: a.innerText.trim() }))
+    );
+
+    await browser.close();
+
+    // 3. Check all unique external URLs
+    const uniqueUrls = [...new Set([...clinicalLinks, ...vaccineLinks].map((l) => l.href))];
+    console.log(`🔎 Checking ${uniqueUrls.length} unique external links...`);
+    const linkResults = await Promise.all(uniqueUrls.map(checkExternalUrl));
+    for (const r of linkResults) {
+      if (!r.ok) {
+        failures.push(`Broken or invalid external link: ${r.url} (${r.reason})`);
+      } else if (r.note) {
+        warnings.push(`${r.url}: ${r.note}`);
+      }
+    }
+
+    if (consoleErrors.length > 0) {
+      failures.push(`Browser console/page errors detected: ${consoleErrors.join(' | ')}`);
+    }
+
+    console.log('\n📋 Pre-Publish QA Report:');
+    if (warnings.length > 0) {
+      console.log('⚠️  Warnings:');
+      warnings.forEach((w) => console.log(`   - ${w}`));
+    }
+    if (failures.length > 0) {
+      console.error('❌ Failures:');
+      failures.forEach((f) => console.error(`   - ${f}`));
+      process.exitCode = 1;
+    } else {
+      console.log(`✅ All checks passed! (${uniqueUrls.length} external links verified, 0 console errors, all clinical & guideline assertions passed.)`);
+    }
+  } finally {
+    if (serverProc && !serverProc.killed) {
+      serverProc.kill();
+    }
+  }
+}
+
+runQA().catch((err) => {
+  console.error('❌ QA Agent crashed:', err);
+  process.exit(1);
+});

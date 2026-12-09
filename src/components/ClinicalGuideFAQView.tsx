@@ -98,7 +98,8 @@ export const ClinicalGuideFAQView: FC = () => {
             </span>
             <h4 className="font-semibold text-white">Avise Seus Contatos</h4>
             <p className="text-slate-300 leading-relaxed">
-              Comunique pessoas com quem você teve contato íntimo ou sexual nos últimos 21 dias para que fiquem atentas a sintomas.
+              Comunique pessoas com quem você teve contato íntimo ou sexual nos últimos 21 dias para que monitorem sintomas e busquem{' '}
+              <strong className="text-emerald-300">vacinação pós-exposição</strong> (18–49 anos, exposição de médio/alto risco, preferencialmente em até 4 dias ou até 14 dias se assintomáticos — MS).
             </p>
           </div>
         </div>
@@ -159,6 +160,13 @@ export const ClinicalGuideFAQView: FC = () => {
               </div>
             );
           })}
+        </div>
+
+        <div className="p-3 bg-amber-950/30 border border-amber-700/40 rounded-xl text-xs text-amber-100 leading-relaxed flex items-start gap-2">
+          <AlertCircle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+          <div>
+            <strong>Observação Clínica (Padrão Pós-2022 / Clado IIb — OMS):</strong> Nem todos os pacientes apresentam a evolução clássica em duas fases sequenciais (pródromo seguido de erupção) nem lesões sincrônicas. Desde 2022, <strong>52% a 64% dos pacientes</strong> apresentaram lesões cutâneas antes ou simultaneamente aos sintomas sistêmicos, e a erupção pode iniciar como pseudopústula ou úlcera ou coexistir em múltiplos estágios. <strong>Não descarte a suspeita de mpox</strong> apenas por não preencher exatamente a sequência típica.
+          </div>
         </div>
 
         <div className="p-3 bg-indigo-950/30 border border-indigo-800/40 rounded-xl text-xs text-indigo-200 leading-relaxed flex items-start gap-2">

@@ -67,6 +67,8 @@ jobs:
           npm ci
           node --experimental-strip-types scripts/export_json.js
           npm run build
+          npx playwright install chromium
+          npm run qa:prepublish
 
       - name: Commit e Push dos Dados Atualizados
         if: (steps.gatekeeper.outputs.should_run == 'true' || github.event_name != 'schedule') && steps.data_pipeline.outputs.has_changes == 'true'

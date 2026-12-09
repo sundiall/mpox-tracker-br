@@ -37,8 +37,8 @@ export const clinicalStages: ClinicalStage[] = [
   },
   {
     fase: '2. Fase Prodrômica (Início Sistêmico)',
-    periodoDias: 'Dias 1 a 3 do início dos sintomas',
-    descricao: 'Primeiros sinais sistêmicos da infecção. A linfadenopatia (gânglios ou ínguas inchadas e dolorosas na região do pescoço, axilas e virilha) é o marco diagnóstico diferencial contra catapora e varíola clássica.',
+    periodoDias: 'Dias 1 a 3 (quando presente)',
+    descricao: 'Primeiros sinais sistêmicos da infecção. Observação pós-2022: no surto de Clado IIb (OMS), 52% a 64% dos pacientes apresentam lesões cutâneas ANTES ou simultaneamente aos sintomas sistêmicos, e nem todos desenvolvem pródromo típico.',
     sinaisPrincipais: [
       'Febre súbita (> 38,5°C)',
       'Linfadenopatia acentuada (ínguas cervicais, inguinais e axilares)',
@@ -51,8 +51,8 @@ export const clinicalStages: ClinicalStage[] = [
   },
   {
     fase: '3. Fase Eruptiva / Lesões Cutâneas',
-    periodoDias: 'Dias 4 a 14',
-    descricao: 'Desenvolvimento das lesões na pele e mucosas. A erupção progride de forma sincrônica: Máculas (manchas planas) → Pápulas (lesões elevadas sólidas) → Vesículas (pequenas bolhas com líquido transparente) → Pústulas (bolhas com líquido turvo/amarelado com umbilicação central característica).',
+    periodoDias: 'Dias 4 a 14 (ou manifestação inicial)',
+    descricao: 'Desenvolvimento das lesões na pele e mucosas. Embora a descrição clássica pré-2022 cite progressão sincrônica (Máculas → Pápulas → Vesículas → Pústulas), desde 2022 a erupção frequentemente NÃO ocorre de forma sequencial ou sincrônica: pode iniciar como pseudopústula ou úlcera e apresentar múltiplos estágios simultâneos.',
     sinaisPrincipais: [
       'Lesões em áreas genitais, perianais e orais (frequentes na transmissão íntima)',
       'Lesões na face, palmas das mãos e solas dos pés',
@@ -121,12 +121,30 @@ export const scientificReferences: ScientificReference[] = [
     relevancia: 'Avaliou a cinética de eliminação viral em swabs de lesões, orofaringe e sêmen, correlacionando o período de incubação curto em transmissão íntima e a persistência do DNA viral em crostas.'
   },
   {
-    autores: 'Ministério da Saúde do Brasil / SVSA',
-    ano: 2024,
-    titulo: 'Nota Técnica Conjunta nº 17/2024-SVSA/MS: Recomendações sobre vacinação contra mpox e manejo clínico',
-    periodico: 'Secretaria de Vigilância em Saúde e Ambiente (SVSA/MS)',
-    url: 'https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox',
-    relevancia: 'Documento normativo do SUS que define os critérios de priorização para vacinação de PVHIV com imunossupressão grave e a recomendação técnica de dose fracionada intradérmica de 0,1 mL para usuários de PrEP.'
+    autores: 'Ministério da Saúde do Brasil / DPNI / SVSA',
+    ano: 2026,
+    titulo: 'Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS: Atualização das recomendações de vacinação contra a mpox (pré e pós-exposição)',
+    periodico: 'Departamento do Programa Nacional de Imunizações (DPNI/SVSA/MS)',
+    url: 'https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf',
+    relevancia: 'Define a vacinação pós-exposição para contatos de 18 a 49 anos com exposição de médio ou alto risco (preferencialmente até 4 dias, podendo ir até 14 dias se assintomáticos) e contraindica a dose intradérmica de 0,1 mL em todas as PVHIV, independentemente do CD4 (todas devem receber 0,5 mL SC).'
+  },
+  {
+    autores: 'PALM007 Writing Group (NIH / NIAID)',
+    ano: 2025,
+    titulo: 'Tecovirimat for Clade I MPXV Infection in the Democratic Republic of Congo',
+    periodico: 'The New England Journal of Medicine (NEJM)',
+    doi: '10.1056/NEJMoa2412439',
+    url: 'https://www.nejm.org/doi/full/10.1056/NEJMoa2412439',
+    relevancia: 'Ensaio clínico randomizado controlado por placebo (PALM 007) que demonstrou ausência de eficácia do tecovirimat na aceleração da resolução das lesões ou clareamento viral em pacientes com mpox Clado I.'
+  },
+  {
+    autores: 'Zucker J, Fischer WA 2nd, Zheng L, et al. (STOMP / ACTG A5418)',
+    ano: 2026,
+    titulo: 'Tecovirimat for the Treatment of Mpox',
+    periodico: 'The New England Journal of Medicine (NEJM)',
+    doi: '10.1056/NEJMoa2506495',
+    url: 'https://www.nejm.org/doi/full/10.1056/NEJMoa2506495',
+    relevancia: 'Ensaio clínico internacional duplo-cego (STOMP) interrompido por futilidade ao comprovar que o tecovirimat não reduziu o tempo de resolução clínica, dor ou carga viral em adultos com mpox Clado II.'
   }
 ];
 
@@ -151,8 +169,9 @@ export const faqList: FAQItem[] = [
     id: 'faq-3',
     categoria: 'cuidados',
     pergunta: 'O que devo fazer imediatamente se suspeitar que estou com mpox?',
-    resposta: '1. Isole-se imediatamente em um quarto individual em sua casa.\n2. Não compartilhe roupas de cama, toalhas, pratos ou talheres.\n3. Cubra as lesões visíveis com roupas compridas de algodão ou gaze limpa sem apertar.\n4. Use máscara cirúrgica caso precise interagir com outras pessoas no mesmo ambiente ou sair de casa.\n5. Dirija-se a uma Unidade Básica de Saúde (UBS), UPA ou Centro de Testagem e Aconselhamento (CTA) para avaliação médica e coleta do exame de PCR em swab da lesão.\n6. Avise seus contatos íntimos e sexuais dos últimos 21 dias para que monitorem possíveis sintomas.',
-    destaque: 'Não tente remover ou estourar as pústulas. O exame padrão-ouro no SUS é o teste molecular RT-PCR a partir do fluido da lesão.'
+    resposta: '1. Isole-se imediatamente em um quarto individual em sua casa.\n2. Não compartilhe roupas de cama, toalhas, pratos ou talheres.\n3. Cubra as lesões visíveis com roupas compridas de algodão ou gaze limpa sem apertar.\n4. Use máscara cirúrgica caso precise interagir com outras pessoas no mesmo ambiente ou sair de casa.\n5. Dirija-se a uma Unidade Básica de Saúde (UBS), UPA ou Centro de Testagem e Aconselhamento (CTA) para avaliação médica e coleta do exame de PCR em swab da lesão.\n6. Avise seus contatos íntimos e sexuais dos últimos 21 dias para que monitorem sintomas e busquem vacinação pós-exposição: o Ministério da Saúde recomenda vacinação pós-exposição para pessoas de 18 a 49 anos com exposição de médio ou alto risco a casos suspeitos, prováveis ou confirmados, preferencialmente nos primeiros 4 dias após a exposição (podendo ser realizada até 14 dias, desde que não haja sinais ou sintomas da doença).',
+    destaque: 'Não tente remover ou estourar as pústulas. O exame padrão-ouro no SUS é o teste molecular RT-PCR a partir do fluido da lesão. Contatos assintomáticos elegíveis devem buscar a vacinação pós-exposição em até 4 a 14 dias.',
+    referencias: [scientificReferences[4]]
   },
   {
     id: 'faq-4',
@@ -166,8 +185,9 @@ export const faqList: FAQItem[] = [
     id: 'faq-5',
     categoria: 'vacina',
     pergunta: 'Quem pode tomar a dose fracionada de 0,1 mL e quem deve tomar a dose cheia de 0,5 mL?',
-    resposta: 'A dose fracionada intradérmica de 0,1 mL é indicada para usuários de PrEP (Profilaxia Pré-Exposição ao HIV) e profissionais de laboratório que manipulam o vírus. Por outro lado, para pessoas vivendo com HIV com imunossupressão grave (contagem de Linfócitos T-CD4 < 200 céls/mm³) ou outras condições de imunodeficiência severa, a recomendação formal do Ministério da Saúde é a aplicação do volume padrão de 0,5 mL por via subcutânea, garantindo máxima estimulação sistêmica.',
-    destaque: 'O esquema vacinal completo exige 2 doses com intervalo de 28 dias entre a primeira e a segunda dose.'
+    resposta: 'A dose fracionada intradérmica de 0,1 mL é indicada para usuários de PrEP (Profilaxia Pré-Exposição ao HIV) e profissionais de laboratório que manipulam o vírus, desde que não vivam com HIV nem apresentem imunodeficiências. Por outro lado, o Ministério da Saúde contraindica a dose fracionada de 0,1 mL em TODAS as pessoas vivendo com HIV (PVHIV), independentemente da contagem de linfócitos T-CD4, devido à carência de estudos nessa população. Todas as PVHIV (e demais indivíduos com imunossupressão) devem receber obrigatoriamente a dose cheia de 0,5 mL por via subcutânea (SC).',
+    destaque: 'O esquema vacinal completo exige 2 doses com intervalo de 28 dias entre a primeira e a segunda dose. Todas as PVHIV recebem 0,5 mL SC, independentemente do CD4.',
+    referencias: [scientificReferences[4]]
   },
   {
     id: 'faq-6',
@@ -187,15 +207,17 @@ export const faqList: FAQItem[] = [
     id: 'faq-7',
     categoria: 'sintomas',
     pergunta: 'Como diferenciar as lesões da mpox de catapora, sífilis ou herpes?',
-    resposta: 'A mpox costuma apresentar lesões que evoluem todas no mesmo estágio em uma mesma área corporal (ao contrário da catapora, onde coexistem manchas, bolhas e crostas ao mesmo tempo). Além disso, a presença de ínguas dolorosas pronunciadas (linfadenopatia) no pescoço e na virilha é quase universal na mpox e rara na catapora. As lesões de mpox frequentemente apresentam umbilicação central (parecem ter um pequeno "furinho" ou depressão no centro da bolha). A sífilis primária (cancro duro) geralmente é uma lesão única e indolor, enquanto o herpes causa pequenas vesículas agrupadas em base avermelhada que ardem intensamente.',
-    destaque: 'Apenas a avaliação clínica e o exame laboratorial por biologia molecular (RT-PCR) podem confirmar com precisão o diagnóstico.'
+    resposta: 'Na apresentação clássica, a mpox costuma ter lesões no mesmo estágio em uma mesma área corporal (ao contrário da catapora, onde coexistem manchas, bolhas e crostas ao mesmo tempo) e linfadenopatia dolorosa. Contudo, desde o surto de Clado IIb em 2022, nem todos os casos seguem essa evolução típica: lesões podem surgir antes dos sintomas sistêmicos, iniciar diretamente como pseudopústulas ou úlceras (inclusive lesão única em área anogenital, confundível com sífilis ou herpes) ou coexistir em estágios diferentes. Por isso, não se deve descartar mpox apenas pela ausência do padrão clássico.',
+    destaque: 'Apenas a avaliação clínica e o exame laboratorial por biologia molecular (RT-PCR) podem confirmar com precisão o diagnóstico.',
+    referencias: [scientificReferences[1], scientificReferences[2]]
   },
   {
     id: 'faq-8',
     categoria: 'tratamento',
     pergunta: 'Existe remédio específico contra a mpox no Brasil?',
-    resposta: 'Na grande maioria dos casos com pessoas sem imunossupressão severa, a doença é autolimitada e o tratamento é sintomático (analgésicos para dor e febre, hidratação e higiene rigorosa das lesões com água e sabão neutro para evitar infecção bacteriana secundária). Em casos graves com risco de evolução para sepse ou encefalite (especialmente em indivíduos com CD4 muito baixo), o antiviral Tecovirimat (TPOXX) pode ser disponibilizado pelo Ministério da Saúde em caráter de uso compassivo sob protocolo hospitalar.',
-    destaque: 'Evite o uso de pomadas caseiras, álcool ou substâncias irritantes diretamente sobre as lesões abertas.'
+    resposta: 'Não há antiviral específico recomendado para uso rotineiro contra a mpox. Na grande maioria dos casos, a doença é autolimitada e o manejo clínico é sintomático e de suporte (analgésicos para dor e febre, hidratação, manejo de dor anorretal/proctite e higiene rigorosa das lesões com água e sabão neutro para evitar infecção bacteriana secundária). O antiviral Tecovirimat (TPOXX) deixou de ser administrado porque três grandes ensaios clínicos randomizados demonstraram que ele não tem eficácia clínica na redução do tempo de resolução das lesões nem no clareamento viral: PALM 007 (Clado I, publicado no NEJM), STOMP (Clado II, publicado no NEJM) e UNITY (apresentado em congresso científico, aguardando publicação).',
+    destaque: 'Evite o uso de pomadas caseiras, álcool ou substâncias irritantes diretamente sobre as lesões abertas. Em casos graves ou imunossuprimidos, procure atendimento hospitalar para suporte clínico especializado.',
+    referencias: [scientificReferences[5], scientificReferences[6]]
   }
 ];
 

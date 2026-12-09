@@ -320,7 +320,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
                 Estratégia Rio de Janeiro & Nacional
               </span>
               <span className="text-xs text-slate-400">
-                Nota Técnica Conjunta nº 17/2024-SVSA/MS & Resolução Anvisa
+                Nota Técnica Conjunta nº 403/2026-DPNI/SVSA/MS & Resolução Anvisa
               </span>
             </div>
 
@@ -331,7 +331,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
               Frente à escassez mundial de doses decorrente da capacidade produtiva limitada internacionalmente, o Ministério da Saúde
               e a Secretaria Municipal de Saúde do Rio de Janeiro (SMS-Rio) adotaram a aplicação por <strong>via intradérmica</strong> no
-              volume de <strong>0,1 mL</strong> para populações elegíveis imunocompetentes e usuários de PrEP.
+              volume de <strong>0,1 mL</strong> para usuários de PrEP e profissionais de laboratório sem HIV nem outras imunodeficiências.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1">
@@ -383,9 +383,9 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
             <div className="p-3 bg-amber-950/20 border border-amber-800/40 rounded-lg text-xs text-amber-200/90 leading-relaxed flex items-start gap-2">
               <AlertCircle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
               <div>
-                <strong>Atenção ao esquema integral (0,5 mL SC):</strong> Para pessoas vivendo com HIV com imunossupressão grave
-                (contagem de CD4 &lt; 200 céls/mm³), mantém-se a indicação estrita de <strong>0,5 mL por via subcutânea</strong> em 2 doses,
-                com intervalo de 28 dias.
+                <strong>Atenção ao esquema integral (0,5 mL SC):</strong> O Ministério da Saúde contraindica a dose fracionada de 0,1 mL em{' '}
+                <strong>todas as pessoas vivendo com HIV (PVHIV), independentemente da contagem de CD4</strong>, devido à carência de estudos.
+                Todas as PVHIV e pessoas com outras imunodeficiências devem receber <strong>0,5 mL por via subcutânea</strong> em 2 doses, com intervalo de 28 dias.
               </div>
             </div>
           </div>
@@ -437,7 +437,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
                   <div className="flex items-center gap-2">
                     <span className="flex items-center gap-1 text-xs font-semibold text-slate-300 font-mono">
                       <Calendar className="w-3.5 h-3.5 text-cyan-400" />
-                      {new Date(milestone.data).toLocaleDateString('pt-BR', {
+                      {new Date(`${milestone.data}T12:00:00`).toLocaleDateString('pt-BR', {
                         day: '2-digit',
                         month: 'long',
                         year: 'numeric'
