@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-mossoro-primeiro-caso-2026-12-08",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "RN",
+    "titulo": "Mossoró confirma primeiro caso de mpox e soma notificações",
+    "tipo": "alerta_urgente",
+    "resumo": "A Prefeitura de Mossoró (RN) confirmou o primeiro caso de mpox no município, que acumula outras seis notificações suspeitas sob monitoramento da vigilância em saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNG5UckJpRWRYcTdtbzM0cy1nWDM0ZF9TMzJUSF9rYWpKR1g0cGJCX185S1JwNDBHYjVacGZMZk04N0dSZDJrcVROMHlCRXhKblpiTnZRcC1oV2hDYUZGRG96T0lWQ2JUZk5kWWlLWXROS2c0eVpuSHVzdVdqaUd0NlBXQ0V5R21Xcjh5QVZuRHhUZnl0T2ZXVkxleERHZnBYTTdpY0hVQWVZV2VwQjFpWnFKME1ORThlUHdoQXFzUXppQldDenF5WV9IalkyZ2ZVblFQMlNMT0psYUNXS25PRzZqanQ2TGx00gH3AUFVX3lxTE9MLTVpYU1sM2NvN2s3WTVOMFBwSjVQUE9MRXZ4ZVo5cDhnWHNNSkZZbWJtZWRmOGYwcTh2TUxUdWhlZE5QZlNfblY2X0x4bzNNSW9PYU5ZR2VTTENLTVFuRnlRUWhpLUNyZmFOandVbXFzZ1pkUjU1eGRHbjVyTnJJVm9uMjQ3M2xxRFZtY2R6YnZEcnNjT1hjUEVRX0xEWk1QRXRiSllsT3d1bWJ4eDdnSXNFeDBGQWxRQmRrXzY1SGhJa25jT0tsUVBvWE93SVdSRi1TS0xBdVJKcEpKYkJobDQtdUFUckdJM1lmNEhucUdDc1djTDA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-mossoro-primeiro-caso-2026",
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "G1",
