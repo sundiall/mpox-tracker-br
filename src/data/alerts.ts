@@ -408,6 +408,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-sp-2026-12-06-mpox-praia-grande-divulga-orienta-e",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos no litoral paulista",
+    "tipo": "nota_tecnica",
+    "resumo": "A prefeitura de Praia Grande divulgou novas diretrizes e orientações à população após constatar aumento no número de casos da doença no município.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaHodQzE2Q2FST3Jrd01iM0JSanhnZExrVWJaci1HOXZLXy1LVWZ3TEJVeHpVVndLRHB2UjNDenlZN1E?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-sp-litoral-praia-grande-2026-12-06",
     "dataPublicacao": "2026-12-06",
     "orgaoEmissor": "SES-SP",
@@ -527,6 +538,28 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026, elevando o total para 634 casos confirmados. A Prefeitura liberou a aplicação da segunda dose da vacina.",
     "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-2026-12-05-mpox-ritmo-de-cont-gio-no-df-desace",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: ritmo de contágio no DF desacelera, mas vacinação segue baixa com 161 doses aplicadas em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço do Distrito Federal indica cinco novos casos em uma semana, apontando desaceleração no ritmo, embora o total de vacinas aplicadas ao longo de 2026 permaneça em patamar reduzido (161 doses).",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-rj-segunda-morte-segunda-dose-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro libera segunda dose da vacina contra mpox após registro de segunda morte",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após confirmar 634 casos e registrar o segundo óbito por mpox no estado, a Secretaria de Saúde do Rio de Janeiro liberou a aplicação da segunda dose da vacina para os grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-df-2026-12-05-mpox-ritmo-de-cont-gio-no-df-desace",
@@ -1486,6 +1519,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-brasil-segundo-ano-casos-2026-12-02",
+    "dataPublicacao": "2026-12-02",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox no Brasil: 2026 é o segundo ano com mais casos desde o início da vigilância em 2022",
+    "tipo": "nota_tecnica",
+    "resumo": "Levantamento epidemiológico nacional aponta que o ano de 2026 já se consolida como o segundo com maior número de diagnósticos de mpox no país desde o surto global de 2022, mantendo autoridades em alerta.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUkyYzZMM3pYQkVCX3VPMDZSTkpZcFN3UjFodzZQaUFWRU5Hb05CWGpfRnoyQ1ZIMFhSZk96bjJZM19pWDlrOU5tcVlTS0JjM2dIblZfZV94Q1JIUjZEanJOdXUxMUhyQTFMNW1KNHBKV0pRS0FWTkk5NmpIVURfUW9uOEoxZmJNUTNmOFVoZmJmaHhwbjlmLU5aeG94UQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-panorama-anual-2026-12-02",
     "dataPublicacao": "2026-12-02",
     "orgaoEmissor": "Ministério da Saúde",
@@ -2135,6 +2179,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Imunização"
   },
   {
+    "id": "alert-novembro-pico-casos-2026-11-27",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox dispara no Brasil e novembro registra mais casos do que todos os meses anteriores juntos",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados consolidados pelo Ministério da Saúde mostram um crescimento exponencial nos diagnósticos de mpox durante o mês de novembro de 2026, superando a soma de todos os meses anteriores do ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnd2VDVqenFmWU04TWVhbHVrSGk0MXIwNGZjXzdkdXVkaEUyMDdvR01UOUNKb2pzaElpcTlwZUFDNjhaUVNBUlVvRnhxcmx3cmNMM09jQ0ZJeVZrZGRqNmE1cGJfbGNRam95eE9TZm1leDJKVXkyajE2UVBqN0pEREp3bjgtM0ltR1ZRS01QQ2w5bnJmbXJ6YUxrU092eEtPd1NhYnVFUUtVejJwcGZv?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-surto-novembro-2026-11-27",
     "dataPublicacao": "2026-11-27",
     "orgaoEmissor": "CNN Brasil",
@@ -2649,6 +2704,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Minas Gerais registra 42 casos de mpox em 2026 (queda em relação ao ano anterior) e mantém testagem gratuita disponível nas Unidades Básicas de Saúde (UBS).",
     "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ceara-diagnostico-alerta-2026-11-20",
+    "dataPublicacao": "2026-11-20",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "CE",
+    "titulo": "Cearense diagnosticado com mpox grava vídeo de alerta em meio à alta de casos no estado",
+    "tipo": "nota_tecnica",
+    "resumo": "Paciente diagnosticado com mpox no Ceará produziu conteúdo educativo para conscientizar a população sobre os sintomas e formas de prevenção, diante do aumento de registros monitorados pela SESA-CE.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
     "categoria": "Vigilância"
   },
   {
