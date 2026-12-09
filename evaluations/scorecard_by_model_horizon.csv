@@ -1,1 +1,7 @@
 model_id,horizon_weeks,n_obs,MAE,RMSE,Sesgo_Medio,WIS,Cobertura_PI60_pct,Cobertura_PI80_pct
+naive_persistent,1,12,10.333,18.952,10.0,,,
+timesfm_2p5_hybrid_ensemble,1,9,1.431,1.647,-0.726,0.969,44.444,66.667
+timesfm_2p5_univariate,1,12,7.792,14.205,-7.359,6.925,33.333,33.333
+timesfm_2p5_univariate_sens_prevweek,1,12,7.454,13.028,-6.912,6.258,25.0,25.0
+timesfm_2p5_xreg_sprj_cascadelag13,1,9,3.835,8.113,2.956,2.654,11.111,55.556
+timesfm_2p5_xreg_sprj_obslag34,1,9,3.552,7.471,2.825,2.457,22.222,44.444
