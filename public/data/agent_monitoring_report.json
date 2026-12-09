@@ -1,76 +1,98 @@
 {
-  "timestamp": "2026-12-09T17:56:39.999276",
+  "timestamp": "2026-12-09T19:36:09.374618",
   "totalItensVarredura": 40,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Aumento dos casos de mpox no Brasil em novembro de 2026",
-        "dataEstimada": "2026-11",
+        "titulo": "Casos confirmados de mpox mais que dobram em 2026 no Brasil",
+        "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "O Brasil registrou um aumento expressivo nos casos de mpox no final de 2026, com foco em estados como São Paulo, Rio de Janeiro e Distrito Federal."
+        "descricao": "Balanços oficiais e grande mídia apontam duplicação dos casos confirmados de mpox no Brasil em 2026, com aceleração expressiva e concentração de registros em estados como São Paulo, Rio de Janeiro e Distrito Federal."
       },
       {
-        "titulo": "Chegada de lote de 25 mil doses de vacina ao Brasil",
-        "dataEstimada": "2026-11",
+        "titulo": "Chegada de novas doses e ampliação da vacinação em capitais",
+        "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde garantiu e distribuiu novos lotes de vacinas para estados prioritários após negociação internacional."
+        "descricao": "Ministério da Saúde distribui novos lotes de vacinas contra mpox para estados e municípios prioritários, enquanto capitais como Rio de Janeiro, São Paulo, Belo Horizonte e Brasília ajustam os critérios de elegibilidade e aplicam segundas doses."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-mossoro-primeiro-caso-2026-12",
+        "id": "alert-brasil-casos-dobram-2026-12",
         "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Prefeitura de Mossoró",
-        "ufRelacionada": "RN",
-        "titulo": "Mossoró confirma primeiro caso de mpox e inicia vacinação para grupos prioritários",
+        "orgaoEmissor": "Folha de S.Paulo",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Município de Mossoró (RN) confirmou o primeiro caso de mpox e iniciou a vacinação direcionada aos grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmF4ZXY4dlY2bG9HVGUzcXlMRmxHakNuWDNJVWJXc0FFelpDZS03TThQd0xNeHRKbjBhcHJXNTJBbHRLcm1zbGt4NDZiTTZPazFJQUtlY2NQRzdoMXFreGs3UVVXZ3Y0YzZncXRmc3NqQW1CQTFLOF9FVUhXeEo3MjdYeGdiRUNYdnVFRndvVQ?oc=5",
+        "resumo": "Levantamentos recentes publicados em dezembro de 2026 indicam que os casos confirmados de mpox no país mais que dobraram ao longo do ano, elevando a vigilância epidemiológica e a necessidade de reforço na imunização.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rio-segunda-dose-2026-12",
+        "id": "alert-mossoro-primeiro-caso-2026-12",
+        "dataPublicacao": "2026-12-09",
+        "orgaoEmissor": "Agora RN",
+        "ufRelacionada": "RN",
+        "titulo": "Mossoró confirma primeiro caso de mpox e inicia vacinação para grupos prioritários",
+        "tipo": "alerta_urgente",
+        "resumo": "O município de Mossoró (RN) confirmou o seu primeiro caso da doença e iniciou a imunização voltada aos grupos prioritários estabelecidos pelo Ministério da Saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmF4ZXY4dlY2bG9HVGUzcXlMRmxHakNuWDNJVWJXc0FFelpDZS03TThQd0xNeHRKbjBhcHJXNTJBbHRLcm1zbGt4NDZiTTZPazFJQUtlY2NQRzdoMXFreGs3UVVXZ3Y0YzZncXRmc3NqQW1CQTFLOF9FVUhXeEo3MjdYeGdiRUNYdnVFRndvVQ?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-campo-grande-vacinacao-2026-12",
+        "dataPublicacao": "2026-12-07",
+        "orgaoEmissor": "Campo Grande News",
+        "ufRelacionada": "MS",
+        "titulo": "Prefeitura define quem pode tomar a vacina contra mpox na Capital",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A prefeitura de Campo Grande definiu os públicos-alvo elegíveis e os fluxos para a aplicação das doses de vacina contra a mpox na rede municipal de saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYXFFUVBLV1dHRnlnNFJZVVpJelVOOFpnazdKY0xuVlBYNXE5TmdXOFUzVktJQll5TFdtOXlTS1pRMUZtLWpLbGUtVWZlS2taQ2VmSWlNbWZ3SXA2RTVGdS1EczJfVFpCcVJfSm55MWQtbU53Qk1VTU9ncWNWbG1mT3ItZDVIRzJrd01iM0JSanhnZExrVWJaci1HOXZLXy1LVWZ3TEJVeHpVVndLRHB2UjNDenlZN1E?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-praia-grande-orientacoes-2026-12",
+        "dataPublicacao": "2026-12-06",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "SP",
+        "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos da doença",
+        "tipo": "nota_tecnica",
+        "resumo": "Diante da alta de notificações no litoral paulista, a Prefeitura de Praia Grande emitiu novas diretrizes de prevenção, busca ativa de sintomáticos e orientações para a rede de saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-df-ritmo-contagio-2026-12",
         "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "SMS-Rio",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "DF",
+        "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou 161 vacinas em 2026",
+        "tipo": "nota_tecnica",
+        "resumo": "Balanço da Secretaria de Saúde do Distrito Federal aponta desaceleração pontual nos registros, acumulando 161 doses aplicadas da vacina ao longo do ano de 2026.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-rj-segunda-dose-2026-12",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "CNN Brasil",
         "ufRelacionada": "RJ",
         "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura do Rio liberou a aplicação da segunda dose da vacina contra mpox após registro de óbitos e oscilações no estoque.",
+        "resumo": "A Secretaria de Saúde do Rio de Janeiro liberou a aplicação da segunda dose do imunizante após o registro de um segundo óbito por mpox no estado, reforçando a urgência da proteção completa para os grupos elegíveis.",
         "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-df-casos-2026-12",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Ritmo de contágio no DF cai, mas capital registra dezenas de casos e aplica vacinas",
-        "tipo": "nota_tecnica",
-        "resumo": "Distrito Federal monitora os casos de mpox e mantém aplicação de vacinas para o público elegível conforme novas remessas.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-brasil-novembro-disparada-2026-11",
-        "dataPublicacao": "2026-11-27",
+        "id": "alert-ms-garante-25mil-doses-2026-11",
+        "dataPublicacao": "2026-11-08",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Mpox dispara no Brasil em novembro com centenas de novos casos",
-        "tipo": "alerta_urgente",
-        "resumo": "Levantamento aponta que o mês de novembro de 2026 concentrou um volume expressivo de casos de mpox, impulsionando a distribuição de vacinas pelo Ministério da Saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnd2VDVqenFmWU04TWVhbHVrSGk0MXIwNGZjXzdkdXVkaEUyMDdvR01UOUNKb2pzaElpcTlwZUFDNjhaUVNBUlVvRnhxcmx3cmNMM09jQ0ZJeVZrZGRqNmE1cGJfbGNRam95eE9TZm1leDJKVXkyajE2UVBqN0pEREp3bjgtM0ltR1ZRS01QQ2w5bnJmbXJ6YUxrU092eEtPd1NhYnVFUUtVejJwcGZv?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-sp-recebe-lotes-2026-11",
-        "dataPublicacao": "2026-11-23",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "São Paulo inicia distribuição e aplicação de vacinas contra mpox para grupos prioritários",
+        "titulo": "Mpox: Ministério da Saúde garante 25 mil doses de vacina após negociação internacional",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Estado de São Paulo, líder em número de casos no país, recebeu novos lotes e iniciou a distribuição de vacinas para postos de referência.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPOTNKSmUyaUFiWHZIRUZiQ1R6aGNaOW1GVm5uRWVwSWZoTjQ4NzU3STF5dDF5OXRkWHNxczBKZ1BvZE40QnhfY09FRmdjR3RzdWJlNlVReGhsYlNGQmdGZy1RWmVsbWE2QUlKVldkVTNSLUZ0UjlpWWZJaldqOHpLQXVodGlZVldjTE9VNDhPM2NFdENhak9lS3ZHNmxqWG9OLXdz?oc=5",
+        "resumo": "O Ministério da Saúde firmou acordo internacional para garantir a entrega de um lote de 25 mil doses da vacina contra a mpox ao Brasil, com distribuição escalonada para as secretarias estaduais de saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRmVKTFRmZHlRajRWVWcydFdJRGVyVHVTSTdjc25LLVdWT2tueWNsZXBsZkgwaTg2dXk4V09jUGZmSHNhTmh4SkFGMlNxaUNsMm1DTWFKVFNtWjdaZWxEWFlud1dfYXN4emZmbHFYNHdYNXBpaW1yUlRxNzhMczliSXl0VWFuQ0lxNlpoRVFGTXpIR1p5OFdicHhtS2pqQTkteHZYRUUycm5abW1FU05rUW9HV2xneTYwT2Y3UVhvQldrUFdpQnJGa2JsQk5vZE1LSGJ5ZVAwRDIwakVGcy1IZmZn?oc=5",
         "categoria": "Imunização"
       }
     ]

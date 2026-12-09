@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-brasil-casos-dobram-2026-12",
+    "dataPublicacao": "2026-12-09",
+    "orgaoEmissor": "Folha de S.Paulo",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamentos recentes publicados em dezembro de 2026 indicam que os casos confirmados de mpox no país mais que dobraram ao longo do ano, elevando a vigilância epidemiológica e a necessidade de reforço na imunização.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-mossoro-primeiro-caso-2026-12-09",
     "dataPublicacao": "2026-12-09",
     "orgaoEmissor": "Fonte Oficial",
