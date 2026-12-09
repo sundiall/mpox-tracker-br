@@ -16,6 +16,28 @@ export const officialAlerts: OfficialAlert[] = [
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "G1",
     "ufRelacionada": "RN",
+    "titulo": "Mossoró confirma primeiro caso de mpox; cidade tem outras seis notificações",
+    "tipo": "alerta_urgente",
+    "resumo": "O município de Mossoró (RN) confirmou o seu primeiro caso de mpox e monitora outras seis notificações suspeitas da doença.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNG5UckJpRWRYcTdtbzM0cy1nWDM0ZF9TMzJUSF9rYWpKR1g0cGJCX185S1JwNDBHYjVacGZMZk04N0dSZDJrcVROMHlCRXhKblpiTnZRcC1oV2hDYUZGRG96T0lWQ2JUZk5kWWlLWXROS2c0eVpuSHVzdVdqaUd0NlBXQ0V5R21Xcjh5QVZuRHhUZnl0T2ZXVkxleERHZnBYTTdpY0hVQWVZV2VwQjFpWnFKME1ORThlUHdoQXFzUXppQldDenF5WV9IalkyZ2ZVblFQMlNMT0psYUNXS25PRzZqanQ2TGx00gH3AUFVX3lxTE9MLTVpYU1sM2NvN2s3WTVOMFBwSjVQUE9MRXZ4ZVo5cDhnWHNNSkZZbWJtZWRmOGYwcTh2TUxUdWhlZE5QZlNfblY2X0x4bzNNSW9PYU5ZR2VTTENLTVFuRnlRUWhpLUNyZmFOandVbXFzZ1pkUjU1eGRHbjVyTnJJVm9uMjQ3M2xxRFZtY2R6YnZEcnNjT1hjUEVRX0xEWk1QRXRiSllsT3d1bWJ4eDdnSXNFeDBGQWxRQmRrXzY1SGhJa25jT0tsUVBvWE93SVdSRi1TS0xBdVJKcEpKYkJobDQtdUFUckdJM1lmNEhucUdDc1djTDA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-surto-recomendacao-vacinacao-2026-12-08",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "UOL Notícias",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio vê cenário de surto de mpox; comitê recomenda ampliar vacinação",
+    "tipo": "alerta_urgente",
+    "resumo": "Diante do cenário de surto no Rio de Janeiro, comitê técnico recomenda a ampliação da vacinação para conter a disseminação da doença após mortes e centenas de casos confirmados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOLXBFcGFZRHEyYV9tQnAwemh2U01JYngxTzZuWWZNSG4yRWx6b2xud2ctM0I4OUdrak5hVGY1b0NNSWw0NW9IaU9VY1JvMXZQYlFmX1h4QTlqSi1zdVRubWpJVXJmTUNzQkYxNHFGWk9yRm9FTVZNbXhlZ05FV0tEYTAtdTlHOWxQNmR5WFd6b3ZjZFR6VWtveFRSVDJrbzlCRk1kQTEyMVJ2c1Z5cGU5Y0J0MWhFUEp1NVJsaTRweWlwRl9RT2paa1FhY3A2dkREeGNqQl9WY08?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-rn-2026-12-08-mossor-confirma-primeiro-caso-de-mp",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "RN",
     "titulo": "Mossoró confirma primeiro caso de mpox; cidade tem outras seis notificações da doença",
     "tipo": "alerta_urgente",
     "resumo": "A cidade de Mossoró, no Rio Grande do Norte, confirmou o seu primeiro caso de mpox, contando com outras seis notificações em investigação pela vigilância local.",
