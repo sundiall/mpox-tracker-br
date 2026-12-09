@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-mossoro-primeiro-caso-2026-12-09",
+    "dataPublicacao": "2026-12-09",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "RN",
+    "titulo": "Mossoró confirma primeiro caso de mpox e inicia vacinação para grupos prioritários",
+    "tipo": "alerta_urgente",
+    "resumo": "O município de Mossoró (RN) confirmou o seu primeiro caso de mpox e iniciou a imunização voltada para os grupos prioritários definidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWmF4ZXY4dlY2bG9HVGUzcXlMRmxHakNuWDNJVWJXc0FFelpDZS03TThQd0xNeHRKbjBhcHJXNTJBbHRLcm1zbGt4NDZiTTZPazFJQUtlY2NQRzdoMXFreGs3UVVXZ3Y0YzZncXRmc3NqQW1CQTFLOF9FVUhXeEo3MjdYeGdiRUNYdnVFRndvVQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rn-2026-12-08-mossor-confirma-primeiro-caso-de-mp",
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "G1",
