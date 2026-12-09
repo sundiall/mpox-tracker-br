@@ -1,60 +1,60 @@
 {
-  "timestamp": "2026-12-09T21:37:30.143781",
-  "totalItensVarredura": 41,
+  "timestamp": "2026-12-09T23:34:57.777033",
+  "totalItensVarredura": 42,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Casos de mpox superam marca de 2,3 mil confirmações no Brasil em 2026",
+        "titulo": "Avanço de Casos e Alerta Epidemiológico em 2026",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "O Brasil registra mais de 2.371 casos confirmados e duas mortes pela doença em 2026, com pico de contágio observado ao longo do segundo semestre."
+        "descricao": "Casos de mpox no Brasil superam 2,3 mil em 2026, com registro de óbitos e mobilização de secretarias de saúde estaduais e municipais para ampliação e organização da vacinação de grupos prioritários."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-casos-dobram-2026-12-09",
+        "id": "casos-mpox-avancam-brasil-2026",
         "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Ministério da Saúde",
+        "orgaoEmissor": "Fonte Oficial",
         "ufRelacionada": "Nacional",
-        "titulo": "Casos confirmados de mpox no Brasil mais que dobram e chegam a 2.371 em 2026",
+        "titulo": "Casos de mpox avançam 119% no Brasil e superam 2,3 mil em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamentos epidemiológicos publicados em dezembro de 2026 apontam que o país já soma 2.371 casos confirmados e duas mortes pela doença no ano, motivando reforço na vigilância e orientações sobre vacinação para grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
+        "resumo": "Dados recentes indicam que os casos confirmados de mpox no Brasil mais que dobraram em 2026, chegando a 2.371 ocorrências e registrando óbitos, o que mantém autoridades sanitárias em alerta.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvbFFxZ2o0TC0zcWh6aTkxb2ZsUHJuQWdXV2NTa3IxcXVlQk1yeHhJcmlvNGxQdy1ja1loUzFPTTNmNlNYMUdrRW5rUTFHRXZZTjNDYlF3S1JGRHFmeDM4bU9sZ0E?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-campina-grande-vacinacao-2026-12-09",
+        "id": "campina-grande-vacinacao-prioritarios",
         "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Prefeitura de Campina Grande",
+        "orgaoEmissor": "Fonte Oficial",
         "ufRelacionada": "PB",
-        "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação contra mpox para grupos prioritários",
+        "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Secretaria municipal reforça diretrizes de imunização voltadas aos grupos prioritários em meio ao cenário de alerta epidemiológico nacional.",
+        "resumo": "A Prefeitura de Campina Grande emitiu orientações reforçando que a imunização contra a mpox permanece voltada para os grupos prioritários definidos pelo Ministério da Saúde.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-df-ritmo-contagio-2026-12-05",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Mpox: ritmo de contágio no DF desacelera, mas capital mantém aplicação de vacinas",
-        "tipo": "nota_tecnica",
-        "resumo": "Distrito Federal registra estabilização temporária no ritmo de contágio semanal, mantendo a campanha de imunização para o público elegível.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-rio-segunda-dose-2026-12-05",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "SMS-Rio",
+        "id": "rio-libera-segunda-dose-mpox",
+        "dataPublicacao": "2026-12-04",
+        "orgaoEmissor": "SES-RJ",
         "ufRelacionada": "RJ",
-        "titulo": "Rio libera aplicação da segunda dose da vacina contra Mpox",
+        "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura do Rio iniciou a aplicação da segunda dose do imunizante para completar o esquema de proteção após novos lotes e registro de óbitos recentes na capital.",
+        "resumo": "A Secretaria de Saúde do Rio de Janeiro liberou a aplicação da segunda dose da vacina contra a mpox nos postos de referência após o registro de nova morte e chegada de lotes de imunizantes.",
         "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
         "categoria": "Imunização"
+      },
+      {
+        "id": "nova-variante-mpox-brasil",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
+        "tipo": "nota_tecnica",
+        "resumo": "Identificação da chegada de nova linhagem/variante do vírus da mpox ao território nacional eleva o rigor na vigilância epidemiológica e genômica pelas autoridades de saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
+        "categoria": "Vigilância"
       }
     ]
   }

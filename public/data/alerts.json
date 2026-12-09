@@ -1,5 +1,27 @@
 [
   {
+    "id": "casos-mpox-avancam-brasil-2026",
+    "dataPublicacao": "2026-12-09",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de mpox avançam 119% no Brasil e superam 2,3 mil em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados recentes indicam que os casos confirmados de mpox no Brasil mais que dobraram em 2026, chegando a 2.371 ocorrências e registrando óbitos, o que mantém autoridades sanitárias em alerta.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvbFFxZ2o0TC0zcWh6aTkxb2ZsUHJuQWdXV2NTa3IxcXVlQk1yeHhJcmlvNGxQdy1ja1loUzFPTTNmNlNYMUdrRW5rUTFHRXZZTjNDYlF3S1JGRHFmeDM4bU9sZ0E?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "campina-grande-vacinacao-prioritarios",
+    "dataPublicacao": "2026-12-09",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "PB",
+    "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura de Campina Grande emitiu orientações reforçando que a imunização contra a mpox permanece voltada para os grupos prioritários definidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-casos-dobram-2026-12-09",
     "dataPublicacao": "2026-12-09",
     "orgaoEmissor": "Ministério da Saúde",
