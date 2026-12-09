@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-09T00:31:05.643735",
-  "totalItensVarredura": 44,
+  "timestamp": "2026-12-09T02:37:15.182342",
+  "totalItensVarredura": 42,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Aumento dos Casos de Mpox no Brasil em 2026",
-        "dataEstimada": "2026-12",
-        "categoria": "vigilancia",
-        "descricao": "O Brasil registra alta expressiva de casos de mpox em 2026, com estados como Rio de Janeiro, São Paulo, Distrito Federal e Ceará reforçando a vigilância epidemiológica e campanhas de vacinação para grupos prioritários, enquanto enfrentam limitações e chegadas escalonadas de novos lotes de vacinas."
+        "titulo": "Chegada de lote nacional de 25 mil doses de vacina contra mpox",
+        "dataEstimada": "2026-11",
+        "categoria": "vacina",
+        "descricao": "Ministério da Saúde garantiu a importação e distribuição de um novo lote de 25 mil doses de vacinas para suprir a demanda prioritária nos estados."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-campogrande-vacinas-2026-12-08",
+        "id": "alert-campogrande-vacina-limitada-2026-12-08",
         "dataPublicacao": "2026-12-08",
         "orgaoEmissor": "Campo Grande News",
         "ufRelacionada": "MS",
         "titulo": "Estoque limitado de vacinas põe em xeque ampliação da imunização contra mpox",
         "tipo": "alerta_urgente",
-        "resumo": "Reportagem aponta que o estoque limitado de vacinas contra mpox em Campo Grande e outras capitais desafia a ampliação da imunização para além dos grupos prioritários restritos.",
+        "resumo": "Reportagem aponta que estoques limitados de vacinas no país afetam a capacidade de ampliação da imunização para além dos grupos prioritários definidos pelo SUS.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNalljdUtJd2pkTnBhUEVJNmtQTkFmRFcyeDZHWVBycS1hTUZWM2lKMmZhbVJrWFpvc2hFUVN2Ny1FMTBMckJfb0ZkaFllRTJ4bDV6c19vOUUtUFdyNy1FTG1sRy1sNldrN2hWUFJnalVGTEJhWFVySWJlSVM0cHRVaklyYjVrd2k3R3VGX205MzJWV01TUVNsaEhxSXh3ZGxsZy1IQml3bHRHUzJzUFdza0phNFRmRVRQT1VNWTNGeE82eUd4UGtjcg?oc=5",
         "categoria": "Imunização"
       },
@@ -28,21 +28,21 @@
         "dataPublicacao": "2026-12-08",
         "orgaoEmissor": "G1",
         "ufRelacionada": "RN",
-        "titulo": "Mossoró confirma primeiro caso de mpox e soma notificações",
+        "titulo": "Mossoró confirma primeiro caso de mpox; cidade tem outras seis notificações da doença",
         "tipo": "alerta_urgente",
-        "resumo": "A Prefeitura de Mossoró (RN) confirmou o primeiro caso de mpox no município, que acumula outras seis notificações suspeitas sob monitoramento da vigilância em saúde.",
+        "resumo": "A cidade de Mossoró, no Rio Grande do Norte, confirmou o seu primeiro caso de mpox, contando com outras seis notificações em investigação pela vigilância local.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNG5UckJpRWRYcTdtbzM0cy1nWDM0ZF9TMzJUSF9rYWpKR1g0cGJCX185S1JwNDBHYjVacGZMZk04N0dSZDJrcVROMHlCRXhKblpiTnZRcC1oV2hDYUZGRG96T0lWQ2JUZk5kWWlLWXROS2c0eVpuSHVzdVdqaUd0NlBXQ0V5R21Xcjh5QVZuRHhUZnl0T2ZXVkxleERHZnBYTTdpY0hVQWVZV2VwQjFpWnFKME1ORThlUHdoQXFzUXppQldDenF5WV9IalkyZ2ZVblFQMlNMT0psYUNXS25PRzZqanQ2TGx00gH3AUFVX3lxTE9MLTVpYU1sM2NvN2s3WTVOMFBwSjVQUE9MRXZ4ZVo5cDhnWHNNSkZZbWJtZWRmOGYwcTh2TUxUdWhlZE5QZlNfblY2X0x4bzNNSW9PYU5ZR2VTTENLTVFuRnlRUWhpLUNyZmFOandVbXFzZ1pkUjU1eGRHbjVyTnJJVm9uMjQ3M2xxRFZtY2R6YnZEcnNjT1hjUEVRX0xEWk1QRXRiSllsT3d1bWJ4eDdnSXNFeDBGQWxRQmRrXzY1SGhJa25jT0tsUVBvWE93SVdSRi1TS0xBdVJKcEpKYkJobDQtdUFUckdJM1lmNEhucUdDc1djTDA?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-rio-surto-mpox-2026-12-08",
+        "id": "alert-icl-sintomas-transmissao-2026-12-08",
         "dataPublicacao": "2026-12-08",
-        "orgaoEmissor": "CBN",
-        "ufRelacionada": "RJ",
-        "titulo": "Prefeitura do Rio classifica cenário epidemiológico da Mpox compatível com surto",
-        "tipo": "alerta_urgente",
-        "resumo": "Diante da alta de casos e confirmação de óbitos, a Prefeitura do Rio de Janeiro classificou o atual cenário epidemiológico da mpox como compatível com surto, intensificando as ações de controle.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcnNJclR6ZHZ0Y0RKTHZtNGJpRFBaR2I0b0ltWVNOeXh4eExGT2NIUmhiUFJPWWVHdGR3QWpDbkV2dEpJUVJkMkdMNmF3cXFHWElEYnNwa19QVnB1MVNIS0djdjBoOFN2LUtJMlhRcXI1TFp4Q3ZGTUItb2Vza21zaXlsdWlXcFhzcGRkdVlyZS0zZ3Q1Rno3WXRxTS1MVXlNeUttcm8wREIxYU9RNXVHNHE3UXFqQkNBZm9LdlVIY0VjQ1FPRG5hQ08tdFJpMWxrUXNhVmRac21ZZ9IB6AFBVV95cUxQMlhFZ185eklIMWNvY1VFY29TUEc0NEZ5UUtJQ3J2N0MzeS1aVFF4LW4wWmZwLXhzS1diV1ZjUHk2ZUROenpKNEJ4Q3VzY1BZUnh6U2dyLVJDX3l4cDE4OGZYY05yeWlGeHJ3Sldoam8yeEh1NHRnVEI4b3dYYkhpc2JmZUE5bndVT3czUmQwRl8xb0piRUVSUVNwWElGYnBrWWZrZTk5WnJJTGg3M0dOZzVnY1ZnT3lNOXk2OW1FWGdiTHlSbkJ2OVI0NDZyOW5MTk9ZS3BYeXUtVWxtY3pKaFhPOF80Y3F6?oc=5",
+        "orgaoEmissor": "ICL Notícias",
+        "ufRelacionada": "Nacional",
+        "titulo": "Mpox: sintomas, transmissão, prevenção e riscos",
+        "tipo": "nota_tecnica",
+        "resumo": "Materia educativa aborda os principais sintomas da mpox, formas de transmissão, medidas preventivas e os riscos associados ao contágio.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tdU5ENTVnZi1ta0UwMXdnd25lVGlFMEVhc3NoM3ZmYllPXzZhdjZ6RE1xMFBacWFwSUtGNjktMW5ZVTNiYVpLZTcxUC13NnhRejNGOFZlWXc?oc=5",
         "categoria": "Epidemiologia"
       },
       {
@@ -51,21 +51,76 @@
         "orgaoEmissor": "G1",
         "ufRelacionada": "SP",
         "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos da doença",
-        "tipo": "nota_tecnica",
-        "resumo": "Prefeitura de Praia Grande (SP) emitiu novas diretrizes e orientações para a rede municipal de saúde após registrar alta nos atendimentos e casos suspeitos e confirmados de mpox.",
+        "tipo": "alerta_urgente",
+        "resumo": "Prefeitura de Praia Grande emitiu orientações para a população e reforçou a vigilância epidemiológica municipal em decorrência do aumento de casos da doença no estado de São Paulo.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
         "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-df-contagio-queda-vacinacao-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "DF",
+        "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou só 161 vacinas em 2026",
+        "tipo": "nota_tecnica",
+        "resumo": "Secretaria de Saúde do Distrito Federal aponta estabilização recente nos contágios, mas destaca baixa adesão ou aplicação restrita com apenas 161 doses aplicadas ao longo do ano.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+        "categoria": "Epidemiologia"
       },
       {
         "id": "alert-poder360-nova-variante-2026-12-05",
         "dataPublicacao": "2026-12-05",
         "orgaoEmissor": "Poder360",
         "ufRelacionada": "Nacional",
-        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
         "tipo": "alerta_urgente",
-        "resumo": "Autoridades de saúde monitoram a chegada de uma nova variante da mpox ao território brasileiro, elevando o nível de vigilância genômica e alerta epidemiológico em todo o país.",
+        "resumo": "Autoridades sanitárias e pesquisadores monitoram a chegada de uma nova variante da mpox ao território brasileiro, elevando o nível de vigilância genômica.",
         "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
         "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-rj-segunda-dose-morte-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
+        "tipo": "alerta_urgente",
+        "resumo": "Após confirmação da segunda morte por mpox no estado, a Prefeitura do Rio de Janeiro liberou a aplicação da segunda dose da vacina para os grupos elegíveis.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-jundiai-vigilancia-2026-12-03",
+        "dataPublicacao": "2026-12-03",
+        "orgaoEmissor": "Prefeitura de Jundiaí",
+        "ufRelacionada": "SP",
+        "titulo": "Mpox: Jundiaí reforça vigilância e orienta população sobre sintomas e prevenção",
+        "tipo": "nota_tecnica",
+        "resumo": "Município de Jundiaí intensificou as ações de vigilância epidemiológica e comunicação com a população para detecção precoce de casos suspeitos.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQLXJYaDZqdmI0WTU3ZGstSEpGbk1lTFczMEtEMHo0YlNUN2F2cWR5V0ZWU29CNkdVZHZJQzVPLU41c3RCZXlPSmhwalJYejBHNlVDeXRCRlUzQi15MDk4Szk3ZVRlQ2xTSHZLR3l2OTVMR1NSZURON2pISmgyVFpmOUtvNVhZaHp0SGRFVVJMaE5oeml5WXlxb2JwbmVOT2pETFhIWlJKRWdaRVEzNEYwcjkwR0xTRWRBV0IyQjlCaDlCU1U?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-cnn-brasil-segundo-ano-casos-2026-12-02",
+        "dataPublicacao": "2026-12-02",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "Nacional",
+        "titulo": "Mpox no Brasil: 2026 é o segundo ano com mais casos desde 2022",
+        "tipo": "nota_tecnica",
+        "resumo": "Balanço epidemiológico nacional aponta que 2026 já figura como o segundo ano com maior número de registros de mpox no Brasil desde o pico histórico de 2022.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcUkyYzZMM3pYQkVCX3VPMDZSTkpZcFN3UjFodzZQaUFWRU5Hb05CWGpfRnoyQ1ZIMFhSZk96bjJZM19pWDlrOU5tcVlTS0JjM2dIblZfZV94Q1JIUjZEanJOdXUxMUhyQTFMNW1KNHBKV0pRS0FWTkk5NmpIVURfUW9uOEoxZmJNUTNmOFVoZmJmaHhwbjlmLU5aeG94UQ?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-cnn-novembro-disparada-2026-11-27",
+        "dataPublicacao": "2026-11-27",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "Nacional",
+        "titulo": "Mpox dispara e novembro tem mais casos do que todos os outros meses juntos",
+        "tipo": "alerta_urgente",
+        "resumo": "Dados consolidados mostram um crescimento expressivo na curva epidemiológica em novembro, superando a soma de casos de todos os meses anteriores de 2026.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcnd2VDVqenFmWU04TWVhbHVrSGk0MXIwNGZjXzdkdXVkaEUyMDdvR01UOUNKb2pzaElpcTlwZUFDNjhaUVNBUlVvRnhxcmx3cmNMM09jQ0ZJeVZrZGRqNmE1cGJfbGNRam95eE9TZm1leDJKVXkyajE2UVBqN0pEREp3bjgtM0ltR1ZRS01QQ2w5bnJmbXJ6YUxrU092eEtPd1NhYnVFUUtVejJwcGZv?oc=5",
+        "categoria": "Epidemiologia"
       }
     ]
   }

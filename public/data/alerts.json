@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-rn-2026-12-08-mossor-confirma-primeiro-caso-de-mp",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "RN",
+    "titulo": "Mossoró confirma primeiro caso de mpox; cidade tem outras seis notificações da doença",
+    "tipo": "alerta_urgente",
+    "resumo": "A cidade de Mossoró, no Rio Grande do Norte, confirmou o seu primeiro caso de mpox, contando com outras seis notificações em investigação pela vigilância local.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQNG5UckJpRWRYcTdtbzM0cy1nWDM0ZF9TMzJUSF9rYWpKR1g0cGJCX185S1JwNDBHYjVacGZMZk04N0dSZDJrcVROMHlCRXhKblpiTnZRcC1oV2hDYUZGRG96T0lWQ2JUZk5kWWlLWXROS2c0eVpuSHVzdVdqaUd0NlBXQ0V5R21Xcjh5QVZuRHhUZnl0T2ZXVkxleERHZnBYTTdpY0hVQWVZV2VwQjFpWnFKME1ORThlUHdoQXFzUXppQldDenF5WV9IalkyZ2ZVblFQMlNMT0psYUNXS25PRzZqanQ2TGx00gH3AUFVX3lxTE9MLTVpYU1sM2NvN2s3WTVOMFBwSjVQUE9MRXZ4ZVo5cDhnWHNNSkZZbWJtZWRmOGYwcTh2TUxUdWhlZE5QZlNfblY2X0x4bzNNSW9PYU5ZR2VTTENLTVFuRnlRUWhpLUNyZmFOandVbXFzZ1pkUjU1eGRHbjVyTnJJVm9uMjQ3M2xxRFZtY2R6YnZEcnNjT1hjUEVRX0xEWk1QRXRiSllsT3d1bWJ4eDdnSXNFeDBGQWxRQmRrXzY1SGhJa25jT0tsUVBvWE93SVdSRi1TS0xBdVJKcEpKYkJobDQtdUFUckdJM1lmNEhucUdDc1djTDA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-icl-sintomas-transmissao-2026-12-08",
+    "dataPublicacao": "2026-12-08",
+    "orgaoEmissor": "ICL Notícias",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: sintomas, transmissão, prevenção e riscos",
+    "tipo": "nota_tecnica",
+    "resumo": "Materia educativa aborda os principais sintomas da mpox, formas de transmissão, medidas preventivas e os riscos associados ao contágio.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0tdU5ENTVnZi1ta0UwMXdnd25lVGlFMEVhc3NoM3ZmYllPXzZhdjZ6RE1xMFBacWFwSUtGNjktMW5ZVTNiYVpLZTcxUC13NnhRejNGOFZlWXc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-mossoro-primeiro-caso-2026-12-08",
     "dataPublicacao": "2026-12-08",
     "orgaoEmissor": "G1",
