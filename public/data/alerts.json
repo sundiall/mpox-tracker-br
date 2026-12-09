@@ -1298,6 +1298,17 @@
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-df-96-casos-2026-12-03",
+    "dataPublicacao": "2026-12-03",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal registra 96 casos de mpox em 2026; alta de 35,2% em relação ao boletim anterior",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde do Distrito Federal atualiza dados epidemiológicos, reportando 96 casos confirmados e expressiva alta percentual no acumulado do ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-df-2026-12-03-ritmo-de-cont-gio-de-mpox-no-df-des",
     "dataPublicacao": "2026-12-03",
     "orgaoEmissor": "G1",
