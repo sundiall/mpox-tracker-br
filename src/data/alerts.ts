@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-casos-dobram-2026-12-09",
+    "dataPublicacao": "2026-12-09",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos confirmados de mpox no Brasil mais que dobram e chegam a 2.371 em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamentos epidemiológicos publicados em dezembro de 2026 apontam que o país já soma 2.371 casos confirmados e duas mortes pela doença no ano, motivando reforço na vigilância e orientações sobre vacinação para grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-campina-grande-vacinacao-2026-12-09",
+    "dataPublicacao": "2026-12-09",
+    "orgaoEmissor": "Prefeitura de Campina Grande",
+    "ufRelacionada": "PB",
+    "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação contra mpox para grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Secretaria municipal reforça diretrizes de imunização voltadas aos grupos prioritários em meio ao cenário de alerta epidemiológico nacional.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-brasil-casos-dobram-2026-12",
     "dataPublicacao": "2026-12-09",
     "orgaoEmissor": "Folha de S.Paulo",
@@ -560,6 +582,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026, elevando o total para 634 casos confirmados. A Prefeitura liberou a aplicação da segunda dose da vacina.",
     "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-2026-12-05-mpox-ritmo-de-cont-gio-no-df-desace",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: ritmo de contágio no DF desacelera, mas capital mantém aplicação de vacinas",
+    "tipo": "nota_tecnica",
+    "resumo": "Distrito Federal registra estabilização temporária no ritmo de contágio semanal, mantendo a campanha de imunização para o público elegível.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-df-casos-2026-12",
