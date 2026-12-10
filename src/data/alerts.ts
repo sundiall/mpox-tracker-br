@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-casos-dobram-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026 e superam 2,3 mil",
+    "tipo": "alerta_urgente",
+    "resumo": "Balanço divulgado em dezembro de 2026 aponta que os casos confirmados de mpox no Brasil mais que dobraram, ultrapassando 2.371 ocorrências e registrando óbitos no período.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejJxY3BLUWhrQS1BLWlrZE9vX2t0X1dWeUJvZXZaSnBOVVgzUmlRX0dPRFNyNHlCcGtQQzFoLVdyYW5sME5iUzVlVk1BdVpXeXZRSG5qOE51bmZYMDNPUWc2V0pzNTBlZjZOejdRQVdCQTBSM1A4aVJDRnZoVXUyNmRELXNxTmtKQ0l0RmROTFFqMXZ5NjVSc0diSQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-pb-2026-12-09-secretaria-de-sa-de-de-campina-gran",
+    "dataPublicacao": "2026-12-09",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "PB",
+    "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação para grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura orienta a população sobre a continuidade da vacinação contra mpox voltada estritamente para os grupos prioritários definidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "casos-mpox-avancam-brasil-2026",
     "dataPublicacao": "2026-12-09",
     "orgaoEmissor": "Fonte Oficial",
@@ -472,6 +494,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Mato Grosso do Sul registra crescimento expressivo de 53% nos casos de mpox em apenas cinco dias, totalizando 23 confirmações e acendendo o alerta para a vigilância epidemiológica local.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3o1RXBlSEpXVnJkbFZmRmZDNFBWdEd2YU1nZ01qR3RWTVRWU3ZxbGtWMzNBUnpQMEhQWkVQRzl2WXZ3NkVzTnJvLW82RnBaemJnOEFTa0N4aUlIWmtSQy1uUzVIRk1VOUlPaTMtT3MwX0ZZckI5dU8xNGdLMWpqWlBqakdkR0JUeXhoTFV1T0d3ZkNVdDhJX0lR?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-sp-2026-12-06-praia-grande-divulga-orienta-es-ap",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Praia Grande divulga orientações após aumento de casos da doença",
+    "tipo": "nota_tecnica",
+    "resumo": "Prefeitura do litoral paulista reforça medidas de prevenção, sintomas e fluxo de atendimento diante do crescimento de casos de mpox na região.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaHNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-sp-2026-12-06-mpox-praia-grande-divulga-orienta-e",
