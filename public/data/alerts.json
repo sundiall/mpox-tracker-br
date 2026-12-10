@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-ms-25mil-doses-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde recebe 25 mil doses da vacina contra a mpox para reforçar estoque do SUS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra a mpox para reforçar o estoque da rede pública de saúde (SUS), destinadas aos grupos prioritários em meio ao avanço dos casos no país em 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX2tNUmtkdmg1NkNSajRRc09ySzZCYmJNekRLQ05wX2pEal93UXNtV0pvNzlIbi05SnZsY2pSUi1UalZOQTFBb1gzZGsxQ25wQVI1RmpfUy1fUTJNbWxHbTJoVWVVMGdyb0EyT1BIdS1IMFc0NFJnM0tSVWs3SlhnMWdWMXBsQ0hzMVQyVFhyYlJRRDh6ZkpYT1BkU3A4RWxaRjVVZk1NSS1Mb1dPRkZiQXdodGk4MllzYkxkVFNQWHozbjJwTVQ1Ul85WmZpWXJ6N2YxdEtNMHhzeEY3bGdBTEFHRHZTX1p0Y2NV?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sc-alerta-mpox-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "SC",
+    "titulo": "Mpox avança no Brasil e Santa Catarina reforça alerta sanitário",
+    "tipo": "alerta_urgente",
+    "resumo": "Diante do crescimento de casos de mpox em território nacional, a Secretaria de Saúde de Santa Catarina intensificou o monitoramento e emitiu novos alertas preventivos para a rede de saúde estadual.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnRHckhGM1AtZzJYdDhOWC1qb3RHb0ZpRTRoU2c3LWNZZ1NZTGR0TE9icDZ2c2dYRjFwUjJya1NQejQxajg5UVo3cWw3MC1VZEllQzJFTjZJSHp5YTdsdXBtSHFhRDlqMkVwNzlXXzRuaE44Z3RVcjdXcm53OXNVWWRvRnc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ms-recebe-25mil-doses-2026-12-10",
     "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "Ministério da Saúde",
@@ -679,6 +701,17 @@
     "tipo": "alerta_urgente",
     "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026, elevando o total para 634 casos confirmados. A Prefeitura liberou a aplicação da segunda dose da vacina.",
     "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-2026-12-05-mpox-ritmo-de-cont-gio-no-df-desace",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: ritmo de contágio no DF desacelera, com cinco novos casos em uma semana",
+    "tipo": "nota_tecnica",
+    "resumo": "Boletim epidemiológico do Distrito Federal indica estabilização na curva de contágio da mpox, somando cinco novos casos em uma semana, enquanto a capital registra o total de aplicações de vacinas na rede pública em 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
     "categoria": "Epidemiologia"
   },
   {
