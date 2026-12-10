@@ -5,9 +5,6 @@ import {
   AlertTriangle, 
   ShieldCheck, 
   Syringe, 
-  TrendingDown, 
-  TrendingUp, 
-  Minus, 
   HelpCircle, 
   Building2, 
   Clock, 
@@ -239,18 +236,6 @@ export const DashboardView: FC<DashboardViewProps> = ({
 
   const taxaLetalidade = totalConfirmados > 0 ? (totalObitos / totalConfirmados) * 100 : 0;
 
-  const getTrendBadge = (trend?: 'crescimento' | 'estavel' | 'queda') => {
-    if (trend === 'queda') {
-      return { texto: 'Tendência: Queda', tipo: 'positivo' as const, icon: TrendingDown };
-    }
-    if (trend === 'crescimento') {
-      return { texto: 'Tendência: Alta', tipo: 'alerta' as const, icon: TrendingUp };
-    }
-    return { texto: 'Tendência: Estável', tipo: 'neutro' as const, icon: Minus };
-  };
-
-  const trendInfo = getTrendBadge(currentState?.tendencia);
-
   return (
     <div className="space-y-6">
       {/* Banner Institucional & Filtros Globais Unificados (Período e Estado) */}
@@ -434,7 +419,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
           subtexto={selectedUF ? `Em ${currentState?.nome} (+ ${totalProvaveis} prováveis)` : `+ ${totalProvaveis} prováveis no período`}
           icon={Activity}
           destaqueCor="cyan"
-          badge={currentState ? { texto: trendInfo.texto, tipo: trendInfo.tipo } : { texto: periodConfig.nome, tipo: 'neutro' }}
+          badge={{ texto: selectedUF ? `${currentState?.uf} • ${periodConfig.nome}` : periodConfig.nome, tipo: 'neutro' }}
         />
 
         <KPICard
@@ -448,7 +433,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
           }
           icon={AlertTriangle}
           destaqueCor="amber"
-          badge={{ texto: 'Últ. 2 Sem. Consolidadas', tipo: 'alerta' }}
+          badge={{ texto: `${selectedUF ? currentState?.uf : 'Brasil'} • Últ. 2 Sem.`, tipo: 'alerta' }}
         />
 
         <KPICard
@@ -458,7 +443,10 @@ export const DashboardView: FC<DashboardViewProps> = ({
           subtexto={`Taxa de letalidade no recorte: ${taxaLetalidade.toFixed(2)}%`}
           icon={ShieldCheck}
           destaqueCor="purple"
-          badge={{ texto: 'Letalidade Baixa', tipo: 'positivo' }}
+          badge={{
+            texto: `${selectedUF ? currentState?.uf : 'Brasil'} • Let. ${taxaLetalidade.toFixed(2)}%`,
+            tipo: totalObitos > 0 ? 'alerta' : 'positivo'
+          }}
         />
 
         <KPICard
@@ -474,8 +462,8 @@ export const DashboardView: FC<DashboardViewProps> = ({
           destaqueCor="emerald"
           badge={
             vacinasAdquiridas === null
-              ? { texto: 'Sem repasse publicado', tipo: 'neutro' }
-              : { texto: 'Até 5x via ID (0,1 mL)', tipo: 'positivo' }
+              ? { texto: `${currentState?.uf} • Sem repasse`, tipo: 'neutro' }
+              : { texto: `${selectedUF ? currentState?.uf : 'Brasil'} • Até 5x ID (0,1 mL)`, tipo: 'positivo' }
           }
         />
       </div>

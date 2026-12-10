@@ -75,13 +75,15 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
         ...item,
         totalCasos: Math.round(item.totalCasos * scale)
       })),
-      symptomsPrevalence: rawBreakdown.symptomsPrevalence.map(item => ({
-        ...item,
-        casosReportados: Math.round(item.casosReportados * scale)
-      })),
-      lesionLocation: rawBreakdown.lesionLocation.map(item => ({
-        ...item
-      }))
+      symptomsPrevalence: [...rawBreakdown.symptomsPrevalence]
+        .map(item => ({
+          ...item,
+          casosReportados: Math.round(item.casosReportados * scale)
+        }))
+        .sort((a, b) => b.prevalenciaPercentual - a.prevalenciaPercentual),
+      lesionLocation: [...rawBreakdown.lesionLocation]
+        .map(item => ({ ...item }))
+        .sort((a, b) => b.frequenciaPercentual - a.frequenciaPercentual)
     };
   }, [rawBreakdown, scale, activeBaseCasos]);
 
