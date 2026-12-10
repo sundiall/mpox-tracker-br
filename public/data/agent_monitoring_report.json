@@ -1,55 +1,77 @@
 {
-  "timestamp": "2026-12-10T23:26:27.477415",
-  "totalItensVarredura": 40,
+  "timestamp": "2026-12-10T23:36:09.569900",
+  "totalItensVarredura": 39,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote nacional de 25 mil doses de vacina contra mpox",
+        "titulo": "Recebimento de novo lote de 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox via Fundos Rotatórios da OPAS, com frascos que permitem até cinco aplicações, ampliando a capacidade de atendimento do SUS."
+        "descricao": "Ministério da Saúde recebeu 25 mil doses de vacinas contra mpox via Fundos Rotatórios da OPAS para reforçar o estoque do SUS, com potencial para mais de 60 mil aplicações."
       },
       {
-        "titulo": "Casos confirmados de mpox dobram no Brasil em 2026",
+        "titulo": "Aumento dos casos confirmados de mpox no Brasil em 2026",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "Dados oficiais indicam que os casos confirmados de mpox no Brasil mais que dobraram em 2026, alcançando 2.371 ocorrências e motivando reforços na vigilância e campanhas de orientação."
+        "descricao": "Casos confirmados de mpox no Brasil mais que dobram em 2026, atingindo 2.371 registros e acendendo o alerta das autoridades sanitárias."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-25mil-doses-2026-12-10",
+        "id": "alert-br-recebimento-25mil-doses-2026-12-10",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para o SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox via OPAS para reforçar o estoque do SUS. Cada frasco permite até 5 aplicações, potencializando a vacinação para mais de 60 mil pessoas em esquema de duas doses.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. O frasco permite até 5 aplicações, viabilizando a imunização de mais de 60 mil pessoas com esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-brasil-casos-dobram-2026-12-09",
+        "id": "alert-br-alta-casos-2026-12-09",
         "dataPublicacao": "2026-12-09",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de mpox no Brasil mais que dobram e chegam a 2.371 em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamento epidemiológico indica que os casos de mpox mais que dobraram no Brasil em 2026, atingindo 2.371 registros confirmados e acendendo o alerta em diversos estados como São Paulo, Rio de Janeiro e Santa Catarina.",
+        "resumo": "Balanço epidemiológico aponta que o número de casos confirmados de mpox mais que dobrou no Brasil em 2026, totalizando 2.371 ocorrências e motivando reforço nas orientações de prevenção e vacinação para grupos prioritários.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-poder360-nova-variante-2026-12-05",
+        "id": "alert-campina-grande-vacinacao-2026-12-09",
+        "dataPublicacao": "2026-12-09",
+        "orgaoEmissor": "Prefeitura de Campina Grande",
+        "ufRelacionada": "PB",
+        "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação contra mpox para grupos prioritários",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Prefeitura orienta a população e reforça que a vacinação contra mpox permanece disponível exclusivamente para os grupos prioritários definidos pelo Ministério da Saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-brasil-nova-variante-2026-12-05",
         "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "Poder360",
         "ufRelacionada": "Nacional",
-        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
         "tipo": "nota_tecnica",
-        "resumo": "Especialistas e autoridades sanitárias monitoram a chegada de uma nova variante da mpox ao território brasileiro, intensificando as diretrizes de vigilância genômica e prevenção.",
+        "resumo": "Especialistas e autoridades monitoram a chegada de nova variante da mpox ao território brasileiro, elevando o nível de vigilância genômica e epidemiológica no país.",
         "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
         "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-df-vacinacao-casos-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "SES-DF",
+        "ufRelacionada": "DF",
+        "titulo": "Mpox: ritmo de contágio no DF cai, mas capital aplicou apenas 161 vacinas em 2026",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Distrito Federal registra desaceleração temporária nos contágios (cinco casos em uma semana), acumulando 161 doses aplicadas da vacina ao longo do ano de 2026.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+        "categoria": "Imunização"
       }
     ]
   }
