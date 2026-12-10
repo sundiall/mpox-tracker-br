@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-ms-recebe-25mil-doses-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Governo federal recebe novo lote com 25 mil doses da vacina contra a mpox para reforçar o estoque do SUS e abastecer os estados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdklORkNLOUdJWU9QQ2tENjFKQW9seElBTmRHSS05VXNkcnBTbHF2dXpGakVQNkxybU5EalQ5WDRrRWdNdlBFbl9RWFdXY1VBMTRFUnJ2YTdac2pfcmZWUkxiLVVyTnFZSXdPOHJaMmRpeHlCcHp5SnU3c2JWRDlKOENROXFCazFtNTFuZE9PNXhxOXNlbzZiM0FoMTViZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sc-reforca-alerta-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "SC",
+    "titulo": "Mpox avança no Brasil e Santa Catarina reforça alerta",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Estado da Saúde de Santa Catarina reforça orientações de vigilância e prevenção devido ao avanço dos casos da doença no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnRHckhGM1AtZzJYdDhOWC1qb3RHb0ZpRTRoU2c3LWNZZ1NZTGR0TE9icDZ2c2dYRjFwUjJya1NQejQxajg5UVo3cWw3MC1VZEllQzJFTjZJSHp5YTdsdXBtSHFhRDlqMkVwNzlXXzRuaE44Z3RVcjdXcm53OXNVWWRvRnc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-sc-aumento-casos-2026-12-10",
     "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "NSC Total",
@@ -20,6 +42,17 @@
     "resumo": "Balanço divulgado em dezembro de 2026 aponta que os casos confirmados de mpox no Brasil mais que dobraram, ultrapassando 2.371 ocorrências e registrando óbitos no período.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejJxY3BLUWhrQS1BLWlrZE9vX2t0X1dWeUJvZXZaSnBOVVgzUmlRX0dPRFNyNHlCcGtQQzFoLVdyYW5sME5iUzVlVk1BdVpXeXZRSG5qOE51bmZYMDNPUWc2V0pzNTBlZjZOejdRQVdCQTBSM1A4aVJDRnZoVXUyNmRELXNxTmtKQ0l0RmROTFFqMXZ5NjVSc0diSQ?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-pb-2026-12-09-secretaria-de-sa-de-de-campina-gran",
+    "dataPublicacao": "2026-12-09",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "PB",
+    "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação direcionada a grupos prioritários",
+    "tipo": "nota_tecnica",
+    "resumo": "Prefeitura orienta a população sobre a vacinação contra mpox, que permanece restrita aos grupos prioritários estabelecidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-pb-2026-12-09-secretaria-de-sa-de-de-campina-gran",
@@ -493,6 +526,17 @@
     "resumo": "Mato Grosso do Sul registra crescimento expressivo de 53% nos casos de mpox em apenas cinco dias, totalizando 23 confirmações e acendendo o alerta para a vigilância epidemiológica local.",
     "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU3o1RXBlSEpXVnJkbFZmRmZDNFBWdEd2YU1nZ01qR3RWTVRWU3ZxbGtWMzNBUnpQMEhQWkVQRzl2WXZ3NkVzTnJvLW82RnBaemJnOEFTa0N4aUlIWmtSQy1uUzVIRk1VOUlPaTMtT3MwX0ZZckI5dU8xNGdLMWpqWlBqakdkR0JUeXhoTFV1T0d3ZkNVdDhJX0lR?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-sp-2026-12-06-mpox-praia-grande-divulga-orienta-e",
+    "dataPublicacao": "2026-12-06",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: Praia Grande divulga orientações após aumento de casos",
+    "tipo": "nota_tecnica",
+    "resumo": "Prefeitura de Praia Grande (SP) emite diretrizes e orientações de prevenção e busca ativa de sintomas após registro de aumento nos casos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-sp-2026-12-06-praia-grande-divulga-orienta-es-ap",
