@@ -7,8 +7,8 @@
     "totalAno2026": 2686,
     "totalObitos": 19,
     "taxaLetalidadeNacional": 0.12,
-    "totalDosesDistribuidas": 48500,
-    "totalDosesAplicadas": 41200,
+    "totalDosesDistribuidas": null,
+    "totalDosesAplicadas": null,
     "perfilDemografico": {
       "faixaEtariaPredominante": "30 a 39 anos (Média: 33a, Mediana: 32a)",
       "idadeMedia": 33,

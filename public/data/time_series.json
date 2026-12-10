@@ -3981,8 +3981,8 @@
       "casosAcumulados": 17270,
       "obitosNovos": 0,
       "obitosAcumulados": 12,
-      "dosesNovas": 65,
-      "dosesAcumuladas": 48034,
+      "dosesNovas": 0,
+      "dosesAcumuladas": 47969,
       "mediaMovel7d": 425,
       "tendencia3s": 404,
       "tendencia5s": 391,
@@ -3998,8 +3998,8 @@
       "casosAcumulados": 17518,
       "obitosNovos": 0,
       "obitosAcumulados": 12,
-      "dosesNovas": 65,
-      "dosesAcumuladas": 48099,
+      "dosesNovas": 0,
+      "dosesAcumuladas": 47969,
       "mediaMovel7d": 393,
       "tendencia3s": 373,
       "tendencia5s": 362,
@@ -4015,14 +4015,13 @@
       "casosAcumulados": 17575,
       "obitosNovos": 0,
       "obitosAcumulados": 12,
-      "dosesNovas": 65,
-      "dosesAcumuladas": 48164,
+      "dosesNovas": 0,
+      "dosesAcumuladas": 47969,
       "mediaMovel7d": 264,
       "tendencia3s": 251,
       "tendencia5s": 243,
       "statusConsolidacao": "preliminar_em_curso",
       "dadosTempoReal": {
-        "statusEstoqueVacinas": "esgotado",
         "notaVigilancia": "Semana epidemiológica aberta em monitoramento contínuo. Sujeito à consolidação oficial pelo Ministério da Saúde."
       }
     }
@@ -6863,6 +6862,7 @@
       "2023-SE13": 1
     }
   },
+  "ufWeeklySuspeitos": {},
   "epidemicMilestones": [
     {
       "id": "m1",
@@ -7436,5 +7436,5 @@
       "marcoCategoria": "distribuicao"
     }
   ],
-  "ultimaAtualizacao": "2026-12-10T20:50:20.808Z"
+  "ultimaAtualizacao": "2026-12-10T21:26:55.923Z"
 }

@@ -22,8 +22,8 @@ export interface NationalSummary {
   totalAno2026: number;
   totalObitos: number;
   taxaLetalidadeNacional: number;
-  totalDosesDistribuidas: number;
-  totalDosesAplicadas: number;
+  totalDosesDistribuidas: number | null;
+  totalDosesAplicadas: number | null;
   perfilDemografico: {
     faixaEtariaPredominante: string;
     idadeMedia: number;
@@ -45,8 +45,8 @@ export const nationalSummary: NationalSummary = {
   "totalAno2026": 2686,
   "totalObitos": 19,
   "taxaLetalidadeNacional": 0.12,
-  "totalDosesDistribuidas": 48500,
-  "totalDosesAplicadas": 41200,
+  "totalDosesDistribuidas": null,
+  "totalDosesAplicadas": null,
   "perfilDemografico": {
     "faixaEtariaPredominante": "30 a 39 anos (M\u00e9dia: 33a, Mediana: 32a)",
     "idadeMedia": 33,

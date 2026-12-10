@@ -5,11 +5,13 @@ export interface EpidemiologicalWeekData {
   casosNovos: number;
   casosConfirmados?: number;
   casosProvaveis?: number;
+  casosSuspeitos?: number;
   casosAcumulados: number;
   obitosNovos: number;
   obitosAcumulados: number;
   dosesNovas: number;
   dosesAcumuladas: number;
+  dosesAdquiridasAcumuladas?: number;
   mediaMovel7d: number;
   tendencia3s?: number | null;
   tendencia5s?: number | null;
@@ -4574,8 +4576,8 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "casosAcumulados": 17270,
     "obitosNovos": 0,
     "obitosAcumulados": 12,
-    "dosesNovas": 65,
-    "dosesAcumuladas": 48034,
+    "dosesNovas": 0,
+    "dosesAcumuladas": 47969,
     "mediaMovel7d": 425,
     "tendencia3s": 404,
     "tendencia5s": 391,
@@ -4591,8 +4593,8 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "casosAcumulados": 17518,
     "obitosNovos": 0,
     "obitosAcumulados": 12,
-    "dosesNovas": 65,
-    "dosesAcumuladas": 48099,
+    "dosesNovas": 0,
+    "dosesAcumuladas": 47969,
     "mediaMovel7d": 393,
     "tendencia3s": 373,
     "tendencia5s": 362,
@@ -4608,14 +4610,13 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "casosAcumulados": 17575,
     "obitosNovos": 0,
     "obitosAcumulados": 12,
-    "dosesNovas": 65,
-    "dosesAcumuladas": 48164,
+    "dosesNovas": 0,
+    "dosesAcumuladas": 47969,
     "mediaMovel7d": 264,
     "tendencia3s": 251,
     "tendencia5s": 243,
     "statusConsolidacao": "preliminar_em_curso",
     "dadosTempoReal": {
-      "statusEstoqueVacinas": "esgotado",
       "notaVigilancia": "Semana epidemiol\u00f3gica aberta em monitoramento cont\u00ednuo. Sujeito \u00e0 consolida\u00e7\u00e3o oficial pelo Minist\u00e9rio da Sa\u00fade."
     }
   }
@@ -7033,6 +7034,8 @@ export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {
   }
 };
 
+export const ufWeeklySuspeitos: Record<string, Record<string, number>> = {};
+
 import { statesData } from './epidemiology.ts';
 
 export function getApplicableMilestones(selectedUF: string | null): MilestoneNote[] {
@@ -7040,6 +7043,47 @@ export function getApplicableMilestones(selectedUF: string | null): MilestoneNot
   return epidemicMilestones.filter(
     (m) => m.estadosAplicaveis.includes('todos') || m.estadosAplicaveis.includes(selectedUF)
   );
+}
+
+// Escalões de referência baseados exclusivamente em aquisições/remessas oficiais anunciadas (MS / OPAS / SES)
+export const nationalAcquiredDosesSteps: Record<string, number> = {
+  '2022-SE40': 9800,  // 04/10/2022 - 1ª remessa Fundo Rotatório OPAS (Guarulhos/SP)
+  '2023-SE11': 26000, // 13/03/2023 - Campanha nacional PNI
+  '2024-SE34': 25000, // 22/08/2024 - Compra COE Mpox / ESPII
+  '2026-SE47': 25000  // Nov-Dez/2026 - Compra Fundo Rotatório OPAS (20 mil + 5 mil)
+};
+
+export const ufAnnouncedDosesSteps: Record<string, Record<string, number>> = {
+  RJ: {
+    '2026-SE46': 2000, // Remessa federal anunciada ao RJ
+    '2026-SE47': 1000  // 19/11/2026 - +1.000 frascos adicionais (SMS-Rio / MS)
+  },
+  SP: {
+    '2026-SE47': 1000  // 19/11/2026 - Remessa anunciada a SP (SES-SP / MS)
+  },
+  DF: {
+    '2026-SE47': 100   // Nov/2026 - Cota anunciada ao DF (SES-DF / MS)
+  }
+};
+
+export function hasStateAnnouncedDoses(selectedUF: string | null): boolean {
+  if (!selectedUF) return true;
+  return Boolean(ufAnnouncedDosesSteps[selectedUF]);
+}
+
+function buildStepCumulativeMap(
+  series: EpidemiologicalWeekData[],
+  steps: Record<string, number>
+): Record<string, number> {
+  const result: Record<string, number> = {};
+  let acc = 0;
+  for (const d of series) {
+    if (steps[d.semana]) {
+      acc += steps[d.semana];
+    }
+    result[d.semana] = acc;
+  }
+  return result;
 }
 
 export function getEpidemicCurve(
@@ -7061,12 +7105,17 @@ export function getEpidemicCurve(
   };
 
   if (!selectedUF) {
+    const acquiredMap = buildStepCumulativeMap(fullSeries, nationalAcquiredDosesSteps);
     return filterByRange(fullSeries).map((d) => ({
       ...d,
+      dosesAdquiridasAcumuladas: acquiredMap[d.semana] ?? 0,
       casosConfirmados: d.casosConfirmados ?? Math.max(0, d.casosNovos - (d.casosProvaveis ?? 0)),
       casosProvaveis: d.casosProvaveis ?? 0
     }));
   }
+
+  const ufDoseSteps = ufAnnouncedDosesSteps[selectedUF];
+  const ufDoseMap = ufDoseSteps ? buildStepCumulativeMap(fullSeries, ufDoseSteps) : null;
 
   const state = statesData.find((s) => s.uf === selectedUF);
   const totalCasosNacionais = fullSeries.length > 0 ? fullSeries[fullSeries.length - 1].casosAcumulados : 16477;
@@ -7095,7 +7144,8 @@ export function getEpidemicCurve(
         tendencia3s: d.tendencia3s !== null && d.tendencia3s !== undefined ? Math.round(mediaMovel7d * 0.95) : null,
         tendencia5s: d.tendencia5s !== null && d.tendencia5s !== undefined ? Math.round(mediaMovel7d * 0.92) : null,
         dosesNovas: 0,
-        dosesAcumuladas: 0
+        dosesAcumuladas: 0,
+        dosesAdquiridasAcumuladas: ufDoseMap ? (ufDoseMap[d.semana] ?? 0) : undefined
       };
     });
     return filterByRange(mapped);
@@ -7114,7 +7164,8 @@ export function getEpidemicCurve(
       tendencia3s: d.tendencia3s !== null && d.tendencia3s !== undefined ? Math.round(d.tendencia3s * doseRatio) : null,
       tendencia5s: d.tendencia5s !== null && d.tendencia5s !== undefined ? Math.round(d.tendencia5s * doseRatio) : null,
       dosesNovas: 0,
-      dosesAcumuladas: 0
+      dosesAcumuladas: 0,
+      dosesAdquiridasAcumuladas: ufDoseMap ? (ufDoseMap[d.semana] ?? 0) : undefined
     };
   });
 }

@@ -11,6 +11,7 @@ node_modules
 dist
 dist-ssr
 *.local
+.codegraph/
 
 # Editor directories and files
 .vscode/*
@@ -28,6 +29,10 @@ __pycache__/
 *.py[cod]
 *$py.class
 scratch/
+.codegraph/
+.codegraph/
+.codegraph/
+.codegraph/
 
 # Security & Credentials
 .env
@@ -38,3 +43,4 @@ scratch/
 *serviceAccount*.json
 .firebase/
 .firebaserc.local
+.codegraph/

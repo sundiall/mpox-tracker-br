@@ -14,7 +14,7 @@ import {
   ReferenceLine,
   Cell
 } from 'recharts';
-import { getEpidemicCurve, getApplicableMilestones, getWeeklyByYear, epidemicTimeSeries } from '../data/time_series';
+import { getEpidemicCurve, getApplicableMilestones, getWeeklyByYear, epidemicTimeSeries, hasStateAnnouncedDoses } from '../data/time_series';
 import type { EpidemiologicalWeekData } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 import { statesData } from '../data/epidemiology';
@@ -153,7 +153,8 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
   const [metricView, setMetricView] = useState<'novos' | 'acumulados'>('novos');
   const [showMilestones, setShowMilestones] = useState(true);
   const [showVaccines, setShowVaccines] = useState(true);
-  const canShowVaccines = !selectedUF && showVaccines;
+  const hasVaccineData = hasStateAnnouncedDoses(selectedUF);
+  const canShowVaccines = hasVaccineData && showVaccines;
   const [isMilestonesExpanded, setIsMilestonesExpanded] = useState(false);
   const [compareAllYears, setCompareAllYears] = useState(false);
 
@@ -338,10 +339,12 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
             </p>
           )}
 
-          {dataPoint?.dosesAcumuladas > 0 && (
+          {dataPoint?.dosesAdquiridasAcumuladas !== undefined && dataPoint?.dosesAdquiridasAcumuladas > 0 && (
             <p className="text-emerald-400 font-semibold border-t border-slate-800/80 pt-1">
-              <span className="text-slate-400 font-normal">Doses SUS Acumuladas: </span>
-              {dataPoint?.dosesAcumuladas?.toLocaleString('pt-BR')}
+              <span className="text-slate-400 font-normal">
+                {selectedUF ? `Doses Anunciadas ${selectedUF} (Ref.): ` : 'Doses Adquiridas MS (Ref.): '}
+              </span>
+              {dataPoint?.dosesAdquiridasAcumuladas?.toLocaleString('pt-BR')}
             </p>
           )}
 
@@ -557,10 +560,14 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
 
               {/* Toggles de Hitos, Doses e Tendências */}
               <div className="flex items-center gap-1 text-[11px]">
-                {!selectedUF && (
+                {hasVaccineData && (
                   <button
                     onClick={() => setShowVaccines(!showVaccines)}
-                    title="Superpor curva de doses de vacina aplicadas no SUS"
+                    title={
+                      selectedUF
+                        ? `Superpor degraus de remessas anunciadas para ${selectedUF} (referência)`
+                        : 'Superpor degraus de doses adquiridas pelo Ministério da Saúde (referência)'
+                    }
                     className={`px-2 py-1 rounded border transition-colors flex items-center gap-1 ${
                       showVaccines 
                         ? 'bg-emerald-950/80 border-emerald-700 text-emerald-300' 
@@ -568,7 +575,7 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                     }`}
                   >
                     <Syringe className="w-3 h-3" />
-                    Doses Vacina
+                    {selectedUF ? `Doses ${selectedUF} (Ref.)` : 'Doses Adquiridas (Ref.)'}
                   </button>
                 )}
                 <button
@@ -864,13 +871,17 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                   formatter={(value) => <span style={{ color: '#cbd5e1', fontWeight: 500 }}>{value}</span>}
                 />
 
-                {/* Doses de Vacina Aplicadas Superpostas no Mesmo Gráfico em Degraus (apenas nível nacional) */}
+                {/* Doses Adquiridas / Distribuídas Anunciadas em Degraus (Referência) */}
                 {canShowVaccines && (
                   <Area 
                     yAxisId="doses"
                     type="stepAfter" 
-                    dataKey="dosesAcumuladas" 
-                    name="Doses Aplicadas no SUS (Eixo Direito)" 
+                    dataKey="dosesAdquiridasAcumuladas" 
+                    name={
+                      selectedUF
+                        ? `Doses Anunciadas ${selectedUF} — Ref. (Eixo Direito)`
+                        : 'Doses Adquiridas MS — Ref. (Eixo Direito)'
+                    }
                     stroke="#10b981" 
                     fill="#064e3b" 
                     fillOpacity={0.2} 
@@ -981,6 +992,31 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
 
           <div className="flex items-center justify-start md:justify-end text-slate-400 font-mono text-[11px]">
             Filtro ativo: {currentState ? `${currentState.nome} (${currentState.uf})` : 'Brasil Total (27 UFs)'}
+          </div>
+        </div>
+      )}
+
+      {/* Nota Metodológica sobre a Série de Vacinas (Escala de Referência por Degraus) */}
+      {displayMode === 'continua' && (
+        <div className="bg-emerald-950/20 border border-emerald-800/40 rounded-xl p-3 text-[11px] text-slate-300 flex items-start gap-2.5">
+          <Syringe className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
+          <div className="leading-relaxed">
+            <strong className="text-emerald-300">Nota sobre a série de vacinas (referência em degraus):</strong>{' '}
+            {selectedUF ? (
+              hasVaccineData ? (
+                <>
+                  Para <strong>{selectedUF}</strong>, a curva exibe apenas as <strong>remessas/distribuições anunciadas em comunicados oficiais</strong> para o estado (e não doses aplicadas, pois a RNDS não publica série semanal aberta).
+                </>
+              ) : (
+                <>
+                  Não há série estadual exibida para <strong>{selectedUF}</strong> porque não foram publicados repasses específicos com quantitativo oficial para esta UF (somente RJ, SP e DF possuem remessas individuais anunciadas).
+                </>
+              )
+            ) : (
+              <>
+                No nível nacional, os degraus representam as <strong>doses adquiridas/recebidas pelo Ministério da Saúde via OPAS</strong> (9.800 em out/2022, +26.000 em mar/2023, +25.000 em ago/2024 e +25.000 em nov–dez/2026; total 85.800), e <strong>não</strong> doses aplicadas (sem série semanal aberta na RNDS). Pela via intradérmica (0,1 mL), cada frasco pode render até 5 aplicações, exceto em PVHIV (0,5 mL SC, Nota Técnica nº 403/2026).
+              </>
+            )}
           </div>
         </div>
       )}

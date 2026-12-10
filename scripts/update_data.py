@@ -337,7 +337,9 @@ def fetch_powerbi_data():
     # Série semanal por UF (2022 a 2026 em lote por UF: Confirmado+Provável e Provável isolado)
     uf_weekly = {}
     uf_weekly_provaveis = {}
+    uf_weekly_suspeitos = {}
     yearly_provaveis = {}
+    yearly_suspeitos = {}
     target_ufs = sorted(uf_totals.keys()) if uf_totals else [
         "AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT",
         "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"
@@ -397,13 +399,32 @@ def fetch_powerbi_data():
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha ao coletar Prováveis nacionais: {e}")
 
+    # Coleta nacional de Suspeitos por ano/semana (em investigação aguardando laudo PCR)
+    try:
+        susp_queries = [_build_weekly_query([[{"Literal": {"Value": "'Suspeito'"}}]], y) for y in years]
+        susp_res = pbi_query({"version": "1.0.0", "queries": susp_queries, "cancelQueries": [], "modelId": 6220395})
+        yearly_suspeitos = {y: {w: 0 for w in range(1, 54)} for y in years}
+        for res_item in susp_res.get("results", []):
+            ph = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
+            rows, _ = decode_dsr_matrix(ph, 3)
+            for r in rows:
+                yr, w, cnt = r[0], r[1], r[2]
+                if isinstance(yr, int) and yr in yearly_suspeitos and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)):
+                    yearly_suspeitos[yr][w] = int(cnt)
+        print("  ✅ [PowerBI] Série semanal nacional de casos Suspeitos decodificada.")
+    except Exception as e:
+        print(f"  ⚠️ [PowerBI] Falha ao coletar Suspeitos nacionais: {e}")
+
     def _fetch_one_uf(uf):
         q_all = [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}], [{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
         q_prov = [_build_weekly_query([[{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
+        q_susp = [_build_weekly_query([[{"Literal": {"Value": "'Suspeito'"}}]], y, uf) for y in [2025, 2026]]
         res_all = pbi_query({"version": "1.0.0", "queries": q_all, "cancelQueries": [], "modelId": 6220395})
         res_prov = pbi_query({"version": "1.0.0", "queries": q_prov, "cancelQueries": [], "modelId": 6220395})
+        res_susp = pbi_query({"version": "1.0.0", "queries": q_susp, "cancelQueries": [], "modelId": 6220395})
         uf_map = {}
         uf_prov_map = {}
+        uf_susp_map = {}
         for res_item in res_all.get("results", []):
             ph = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
             rows, _ = decode_dsr_matrix(ph, 3)
@@ -419,19 +440,30 @@ def fetch_powerbi_data():
                 yr, w, cnt = r[0], r[1], r[2]
                 if isinstance(yr, int) and yr in years and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
                     uf_prov_map[f"{yr}-SE{w:02d}"] = int(cnt)
-        return uf, dict(sorted(uf_map.items())), dict(sorted(uf_prov_map.items()))
+
+        for res_item in res_susp.get("results", []):
+            ph_s = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
+            rows_s, _ = decode_dsr_matrix(ph_s, 3)
+            for r in rows_s:
+                yr, w, cnt = r[0], r[1], r[2]
+                if isinstance(yr, int) and yr in years and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
+                    uf_susp_map[f"{yr}-SE{w:02d}"] = int(cnt)
+        return uf, dict(sorted(uf_map.items())), dict(sorted(uf_prov_map.items())), dict(sorted(uf_susp_map.items()))
 
     try:
         from concurrent.futures import ThreadPoolExecutor, as_completed
         with ThreadPoolExecutor(max_workers=6) as pool:
             futures = {pool.submit(_fetch_one_uf, uf): uf for uf in target_ufs}
             for fut in as_completed(futures):
-                uf_code, uf_map, uf_prov_map = fut.result()
+                uf_code, uf_map, uf_prov_map, uf_susp_map = fut.result()
                 uf_weekly[uf_code] = uf_map
                 if uf_prov_map:
                     uf_weekly_provaveis[uf_code] = uf_prov_map
+                if uf_susp_map:
+                    uf_weekly_suspeitos[uf_code] = uf_susp_map
         uf_weekly = dict(sorted(uf_weekly.items()))
         uf_weekly_provaveis = dict(sorted(uf_weekly_provaveis.items()))
+        uf_weekly_suspeitos = dict(sorted(uf_weekly_suspeitos.items()))
         print(f"  ✅ [PowerBI] Série semanal real coletada para {len(uf_weekly)} UFs (com desagregação Confirmado/Provável).")
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha parcial ao coletar série semanal por UF: {e}")
@@ -439,10 +471,12 @@ def fetch_powerbi_data():
     return {
         "yearly_cases": yearly_cases,
         "yearly_provaveis": yearly_provaveis,
+        "yearly_suspeitos": yearly_suspeitos,
         "uf_totals": uf_totals,
         "uf_2026": uf_2026,
         "uf_weekly": uf_weekly,
         "uf_weekly_provaveis": uf_weekly_provaveis,
+        "uf_weekly_suspeitos": uf_weekly_suspeitos,
         "raw": raw_responses
     }
 
@@ -471,6 +505,7 @@ def update_time_series_files(pbi_data):
 
     yearly_cases = pbi_data.get("yearly_cases", {})
     yearly_provaveis = pbi_data.get("yearly_provaveis", {})
+    yearly_suspeitos = pbi_data.get("yearly_suspeitos", {})
     if not yearly_cases:
         print("⚠️ [Time Series] Sem dados anuais para atualizar time_series.ts.")
         return
@@ -527,6 +562,7 @@ def update_time_series_files(pbi_data):
         semana_str = f"{year}-SE{w:02d}"
         casos_novos = yearly_cases.get(year, {}).get(w, 0)
         casos_provaveis = yearly_provaveis.get(year, {}).get(w, 0)
+        casos_suspeitos = yearly_suspeitos.get(year, {}).get(w, 0)
         casos_confirmados = max(0, casos_novos - casos_provaveis)
         cumulative_cases += casos_novos
 
@@ -536,8 +572,9 @@ def update_time_series_files(pbi_data):
         cumulative_deaths += obitos_novos
 
         doses_novas = prev_point.get("dosesNovas", 0)
-        if year == 2026 and w >= 46 and doses_novas == 0:
-            doses_novas = 65 # Ritmo médio semanal de aplicação atual
+        # Sem fonte oficial semanal contínua (RNDS não aberta): não extrapolar ritmo semanal fixo
+        if year == 2026 and w >= 46 and doses_novas == 65:
+            doses_novas = 0
         cumulative_doses += doses_novas
 
         # Média móvel recente (últimas 3 semanas)
@@ -556,6 +593,7 @@ def update_time_series_files(pbi_data):
             "casosNovos": casos_novos,
             "casosConfirmados": casos_confirmados,
             "casosProvaveis": casos_provaveis,
+            "casosSuspeitos": casos_suspeitos,
             "casosAcumulados": cumulative_cases,
             "obitosNovos": obitos_novos,
             "obitosAcumulados": cumulative_deaths,
@@ -575,7 +613,6 @@ def update_time_series_files(pbi_data):
 
         if is_last_week:
             point["dadosTempoReal"] = {
-                "statusEstoqueVacinas": "esgotado",
                 "notaVigilancia": "Semana epidemiológica aberta em monitoramento contínuo. Sujeito à consolidação oficial pelo Ministério da Saúde."
             }
 
@@ -584,16 +621,19 @@ def update_time_series_files(pbi_data):
     # 4. Gravar src/data/time_series.ts
     uf_weekly = pbi_data.get("uf_weekly", {})
     uf_weekly_provaveis = pbi_data.get("uf_weekly_provaveis", {})
+    uf_weekly_suspeitos = pbi_data.get("uf_weekly_suspeitos", {})
     weekly_json = json.dumps(weekly_by_year, indent=2)
     series_json = json.dumps(new_series, indent=2)
     uf_weekly_json = json.dumps(uf_weekly, ensure_ascii=False, indent=2)
     uf_prov_json = json.dumps(uf_weekly_provaveis, ensure_ascii=False, indent=2)
+    uf_susp_json = json.dumps(uf_weekly_suspeitos, ensure_ascii=False, indent=2)
 
     new_ts_content = (
         f"{header}export const weeklyByYearData: WeeklyByYearPoint[] = {weekly_json};\n\n"
         f"export const epidemicTimeSeries: EpidemiologicalWeekData[] = {series_json};\n\n"
         f"export const ufWeeklyCases: Record<string, Record<string, number>> = {uf_weekly_json};\n\n"
-        f"export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {uf_prov_json};\n\n{footer}"
+        f"export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {uf_prov_json};\n\n"
+        f"export const ufWeeklySuspeitos: Record<string, Record<string, number>> = {uf_susp_json};\n\n{footer}"
     )
     with open(ts_path, "w", encoding="utf-8") as f:
         f.write(new_ts_content)
@@ -609,6 +649,7 @@ def update_time_series_files(pbi_data):
             "weeklyByYearData": weekly_by_year,
             "ufWeeklyCases": uf_weekly,
             "ufWeeklyProvaveis": uf_weekly_provaveis,
+            "ufWeeklySuspeitos": uf_weekly_suspeitos,
             "ultimaAtualizacao": datetime.now().isoformat(),
             "totalCasosConsolidados": cumulative_cases,
             "ultimaSemanaDisponivel": ordered_weeks[-1][0],
@@ -683,8 +724,8 @@ def update_epidemiology_files(pbi_data):
         "totalAno2026": total_2026,
         "totalObitos": 19,
         "taxaLetalidadeNacional": 0.12,
-        "totalDosesDistribuidas": 48500,
-        "totalDosesAplicadas": 41200,
+        "totalDosesDistribuidas": None,
+        "totalDosesAplicadas": None,
         "perfilDemografico": {
             "faixaEtariaPredominante": "30 a 39 anos (Média: 33a, Mediana: 32a)",
             "idadeMedia": 33,

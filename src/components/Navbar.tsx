@@ -6,7 +6,8 @@ import {
   Building2, 
   Rss, 
   ShieldCheck,
-  MessageSquare 
+  MessageSquare,
+  TrendingUp
 } from 'lucide-react';
 import { syncMetadata } from '../data/sync_status';
 
@@ -26,7 +27,8 @@ export const Navbar: FC<NavbarProps> = ({
     { id: 'vacinas', label: 'Marcos & Vacinas', icon: Syringe },
     { id: 'postos', label: 'Onde se Vacinar (Rede SUS)', icon: Building2 },
     { id: 'guia', label: 'Guia Clínico & FAQ', icon: HelpCircle },
-    { id: 'alertas', label: 'Alertas & Notícias', icon: Rss }
+    { id: 'alertas', label: 'Alertas & Notícias', icon: Rss },
+    { id: 'nowcasting', label: 'Nowcasting & Achados', icon: TrendingUp }
   ];
 
   return (

@@ -29,6 +29,10 @@ import {
 } from 'recharts';
 import { vaccineMilestones, vaccinePopulationsRelease } from '../data/vaccines';
 import type { VaccineMilestone } from '../data/vaccines';
+import { officialAlerts } from '../data/alerts';
+import type { OfficialAlert } from '../data/alerts';
+import { vaccinationSites } from '../data/vaccination_sites';
+import type { VaccinationSite } from '../data/vaccination_sites';
 import { vaccineProgressTimeData } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 
@@ -40,6 +44,8 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
   selectedUF
 }) => {
   const [filterTipo, setFilterTipo] = useState<string>('todos');
+  const [liveAlerts, setLiveAlerts] = useState<OfficialAlert[]>(officialAlerts);
+  const [liveSites, setLiveSites] = useState<VaccinationSite[]>(vaccinationSites);
   const [isMobile, setIsMobile] = useState<boolean>(
     typeof window !== 'undefined' ? window.innerWidth < 768 : false
   );
@@ -49,6 +55,45 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
     window.addEventListener('resize', handleResize);
     return () => window.removeEventListener('resize', handleResize);
   }, []);
+
+  useEffect(() => {
+    fetch('/data/alerts.json')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (Array.isArray(data) && data.length > 0) setLiveAlerts(data);
+      })
+      .catch(() => {});
+
+    fetch('/data/vaccination_sites.json')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (Array.isArray(data) && data.length > 0) setLiveSites(data);
+      })
+      .catch(() => {});
+  }, []);
+
+  const latestImmunizationAlert = (() => {
+    const immAlerts = liveAlerts.filter(
+      (a) =>
+        a.categoria === 'Imunização' ||
+        a.tipo === 'disponibilidade_vacina' ||
+        (a.tipo === 'alerta_urgente' && /vacin|dose|estoque|prep|2ª dose|segunda dose/i.test(`${a.titulo} ${a.resumo}`))
+    );
+    const scoped = selectedUF
+      ? immAlerts.filter((a) => a.ufRelacionada === selectedUF || a.ufRelacionada === 'Nacional')
+      : immAlerts;
+    return scoped[0] || immAlerts[0] || null;
+  })();
+
+  const stockSummary = (() => {
+    const scopedSites = selectedUF ? liveSites.filter((s) => s.uf === selectedUF) : liveSites;
+    return {
+      disponivel: scopedSites.filter((s) => s.statusEstoque === 'disponivel').length,
+      esgotado: scopedSites.filter((s) => s.statusEstoque === 'esgotado').length,
+      emAbastecimento: scopedSites.filter((s) => s.statusEstoque === 'em_abastecimento' || s.statusEstoque === 'previsto').length,
+      total: scopedSites.length
+    };
+  })();
 
   const filteredMilestones = vaccineMilestones.filter((m) => {
     const matchesTipo = filterTipo === 'todos' || m.tipo === filterTipo;
@@ -128,21 +173,60 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
         </p>
       </div>
 
-      {/* Alerta de Destaque: Liberação Recente para Usuários de PrEP no Rio de Janeiro e SP */}
-      <div className="bg-gradient-to-r from-emerald-950/80 via-slate-900 to-cyan-950/80 border border-emerald-500/40 rounded-xl p-4.5 space-y-2">
-        <div className="flex items-center gap-2">
-          <span className="px-2 py-0.5 rounded text-[10px] font-bold font-mono bg-emerald-500 text-slate-950">
-            LIBERAÇÃO RECENTE (17/11/2026)
-          </span>
-          <span className="text-xs font-semibold text-emerald-300 flex items-center gap-1">
-            <Sparkles className="w-3.5 h-3.5 text-emerald-400" />
-            Ampliação para Usuários de PrEP e Trabalhadores de Saúde no Rio de Janeiro
-          </span>
+      {/* Alerta de Destaque Dinâmico: Última Atualização Vacinal Capturada pelo Agente */}
+      {latestImmunizationAlert && (
+        <div
+          className={`rounded-xl p-4.5 space-y-2 border ${
+            latestImmunizationAlert.tipo === 'alerta_urgente'
+              ? 'bg-gradient-to-r from-rose-950/70 via-slate-900 to-amber-950/60 border-rose-500/40'
+              : 'bg-gradient-to-r from-emerald-950/80 via-slate-900 to-cyan-950/80 border-emerald-500/40'
+          }`}
+        >
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <span
+                className={`px-2 py-0.5 rounded text-[10px] font-bold font-mono ${
+                  latestImmunizationAlert.tipo === 'alerta_urgente'
+                    ? 'bg-rose-500 text-slate-950'
+                    : 'bg-emerald-500 text-slate-950'
+                }`}
+              >
+                {latestImmunizationAlert.tipo === 'alerta_urgente' ? 'ALERTA DE ESTOQUE' : 'ATUALIZAÇÃO VACINAL'} (
+                {latestImmunizationAlert.dataPublicacao.split('-').reverse().join('/')})
+              </span>
+              <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-950/80 text-slate-300 border border-slate-700">
+                {latestImmunizationAlert.ufRelacionada} • {latestImmunizationAlert.orgaoEmissor}
+              </span>
+              <span className="text-xs font-semibold text-emerald-300 flex items-center gap-1">
+                <Sparkles className="w-3.5 h-3.5 text-emerald-400 shrink-0" />
+                {latestImmunizationAlert.titulo}
+              </span>
+            </div>
+            {stockSummary.total > 0 && (
+              <div className="flex items-center gap-2 text-[10px] font-mono text-slate-300 bg-slate-950/70 px-2.5 py-1 rounded border border-slate-800">
+                <span className="text-emerald-400">{stockSummary.disponivel} disp.</span>
+                <span>•</span>
+                <span className="text-rose-400">{stockSummary.esgotado} esgot.</span>
+                <span>•</span>
+                <span className="text-amber-300">{stockSummary.emAbastecimento} abast.</span>
+              </div>
+            )}
+          </div>
+          <p className="text-xs text-slate-200 leading-relaxed">
+            {latestImmunizationAlert.resumo}
+          </p>
+          {latestImmunizationAlert.linkOficial && (
+            <a
+              href={latestImmunizationAlert.linkOficial}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex items-center gap-1 text-[11px] font-medium text-cyan-400 hover:text-cyan-300 transition-colors"
+            >
+              Ver comunicado original <ExternalLink className="w-3 h-3" />
+            </a>
+          )}
         </div>
-        <p className="text-xs text-slate-200 leading-relaxed">
-          A Prefeitura do Rio de Janeiro (SMS-Rio) iniciou a vacinação ampliada contra a Mpox para <strong>todos os usuários em Profilaxia Pré-Exposição (PrEP)</strong> com laudo ou receita médica válida de até 6 meses que nunca tenham se vacinado, além de <strong>trabalhadores expostos de saúde e laboratório</strong>. A aplicação ocorre em <strong>5 polos estratégicos</strong> (Super Centros de Vacinação Botafogo, Shopping Nova América e ParkShopping Campo Grande, CEVAA Álvaro Aguiar e CRIE/Fiocruz).
-        </p>
-      </div>
+      )}
 
       {/* Seção Estruturada: Cronograma de Liberação por População & Critérios de Elegibilidade */}
       <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4">

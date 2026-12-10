@@ -8,6 +8,7 @@ import { VaccinesMilestonesView } from './components/VaccinesMilestonesView';
 import { ClinicalGuideFAQView } from './components/ClinicalGuideFAQView';
 import { VaccinationSitesView } from './components/VaccinationSitesView';
 import { AlertsRSSView } from './components/AlertsRSSView';
+import { NowcastingFindingsView } from './components/NowcastingFindingsView';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<string>('painel');
@@ -86,6 +87,19 @@ export function App() {
           {activeTab === 'alertas' && (
             <AlertsRSSView
               selectedUF={selectedUF}
+            />
+          )}
+        </section>
+
+        <section
+          id="panel-nowcasting"
+          role="tabpanel"
+          aria-labelledby="tab-nowcasting"
+          hidden={activeTab !== 'nowcasting'}
+        >
+          {activeTab === 'nowcasting' && (
+            <NowcastingFindingsView
+              onNavigateToTab={setActiveTab}
             />
           )}
         </section>

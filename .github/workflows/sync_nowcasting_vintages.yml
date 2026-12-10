@@ -1,0 +1,56 @@
+name: Arquivamento Automático de Cortes Epidemiológicos (Nowcasting Vintages)
+
+on:
+  workflow_run:
+    workflows: ["Atualização Automática de Dados & Deploy MPOX Brasil"]
+    types: [completed]
+  schedule:
+    # Consolidação diária após janelas oficiais do PowerBI/SVSA (21:50 BRT e 04:50 BRT)
+    - cron: '50 0,7 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  archive-vintages:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main (histórico completo para reconstrução determinística)
+        uses: actions/checkout@v7
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Checkout rama dedicada nowcasting-vintages
+        uses: actions/checkout@v7
+        with:
+          ref: nowcasting-vintages
+          path: _nowcast_wt
+          persist-credentials: true
+
+      - name: Configurar Python 3.11
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+
+      - name: Instalar dependências leves de análise
+        run: pip install numpy pandas
+
+      - name: Sincronizar cortes e triângulos de Nowcasting Bayesiano
+        run: python scripts/archive_nowcasting_vintage.py --repo-root . --nowcast-dir _nowcast_wt
+
+      - name: Commit e Push somente se houver novo corte epidemiológico real
+        working-directory: _nowcast_wt
+        run: |
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "ℹ️ Nenhum novo corte epidemiológico detectado (hash canônico inalterado)."
+          else
+            git commit -m "data(nowcast): arquivamento automático de corte epidemiológico [skip ci]"
+            git push origin nowcasting-vintages
+          fi

@@ -16,8 +16,9 @@ import {
 } from 'lucide-react';
 import { nationalSummary } from '../data/epidemiology';
 import type { StateEpidemiology } from '../data/epidemiology';
-import { epidemicTimeSeries, ufWeeklyCases as defaultUfWeeklyCases, ufWeeklyProvaveis as defaultUfWeeklyProvaveis } from '../data/time_series';
+import { epidemicTimeSeries, ufWeeklyCases as defaultUfWeeklyCases, ufWeeklyProvaveis as defaultUfWeeklyProvaveis, ufWeeklySuspeitos as defaultUfWeeklySuspeitos } from '../data/time_series';
 import type { EpidemiologicalWeekData } from '../data/time_series';
+import { getEpidemiologicalWeekDateRange } from '../utils/date_converters';
 import { syncMetadata } from '../data/sync_status';
 import { KPICard } from './KPICard';
 import { EpidemicCurveChart } from './EpidemicCurveChart';
@@ -43,6 +44,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
   const [liveTimeSeries, setLiveTimeSeries] = useState<EpidemiologicalWeekData[]>(epidemicTimeSeries);
   const [liveUfWeeklyCases, setLiveUfWeeklyCases] = useState<Record<string, Record<string, number>>>(defaultUfWeeklyCases);
   const [liveUfWeeklyProvaveis, setLiveUfWeeklyProvaveis] = useState<Record<string, Record<string, number>>>(defaultUfWeeklyProvaveis);
+  const [liveUfWeeklySuspeitos, setLiveUfWeeklySuspeitos] = useState<Record<string, Record<string, number>>>(defaultUfWeeklySuspeitos);
   const [liveStates, setLiveStates] = useState<StateEpidemiology[]>(states);
 
   useEffect(() => {
@@ -57,6 +59,9 @@ export const DashboardView: FC<DashboardViewProps> = ({
         }
         if (data?.ufWeeklyProvaveis && typeof data.ufWeeklyProvaveis === 'object') {
           setLiveUfWeeklyProvaveis(data.ufWeeklyProvaveis);
+        }
+        if (data?.ufWeeklySuspeitos && typeof data.ufWeeklySuspeitos === 'object') {
+          setLiveUfWeeklySuspeitos(data.ufWeeklySuspeitos);
         }
       })
       .catch(() => {});
@@ -146,10 +151,8 @@ export const DashboardView: FC<DashboardViewProps> = ({
 
     const slice = liveTimeSeries.filter((d) => d.semana >= start && d.semana <= end);
     const casosNacionais = slice.reduce((acc, d) => acc + d.casosNovos, 0);
-    const dosesNacionais = slice.reduce((acc, d) => acc + d.dosesNovas, 0);
     const obitosNacionais = slice.reduce((acc, d) => acc + d.obitosNovos, 0);
     const provaveisNacionais = Math.round(casosNacionais * (458 / 15488));
-    const suspeitosNacionais = Math.round(casosNacionais * (619 / 15488));
 
     return {
       start,
@@ -158,9 +161,8 @@ export const DashboardView: FC<DashboardViewProps> = ({
       nome,
       casosNacionais: selectedPeriod === 'historico' ? nationalSummary.totalConfirmados : casosNacionais,
       provaveisNacionais: selectedPeriod === 'historico' ? nationalSummary.totalProvaveis : provaveisNacionais,
-      suspeitosNacionais: selectedPeriod === 'historico' ? nationalSummary.totalSuspeitos : suspeitosNacionais,
       obitosNacionais: selectedPeriod === 'historico' ? nationalSummary.totalObitos : obitosNacionais,
-      dosesNacionais: selectedPeriod === 'historico' ? nationalSummary.totalDosesAplicadas : dosesNacionais,
+      dosesNacionais: selectedPeriod === 'historico' ? nationalSummary.totalDosesAplicadas : null,
       periodScale: casosNacionais / 15488
     };
   }, [selectedPeriod, customStartWeek, customEndWeek, latestWeek, allWeeks, liveTimeSeries]);
@@ -194,16 +196,37 @@ export const DashboardView: FC<DashboardViewProps> = ({
         : (ufPeriodBreakdown ? ufPeriodBreakdown.provaveis : Math.round(periodConfig.provaveisNacionais * stateWeight)))
     : periodConfig.provaveisNacionais;
 
-  const totalSuspeitos = selectedUF
-    ? (selectedPeriod === 'historico' ? (currentState?.casosSuspeitos || 0) : Math.round(periodConfig.suspeitosNacionais * stateWeight))
-    : periodConfig.suspeitosNacionais;
+  // Mesma regra de consolidação oficial do semáforo (3s/5s): exclui semana em curso ou antes da terça-feira (+60h)
+  const suspeitosUltimas2Semanas = useMemo(() => {
+    const consolidated = liveTimeSeries.filter((d) => d.statusConsolidacao !== 'preliminar_em_curso');
+    let closedSeries = consolidated;
+    if (consolidated.length > 0) {
+      const last = consolidated[consolidated.length - 1];
+      const range = getEpidemiologicalWeekDateRange(last.ano, last.semanaNum);
+      const consolidationDate = new Date(range.endDate.getTime() + 60 * 3600000);
+      if (Date.now() <= consolidationDate.getTime()) {
+        closedSeries = consolidated.slice(0, -1);
+      }
+    }
+    const last2 = closedSeries.slice(-2);
+    const ufSuspMap = selectedUF ? (liveUfWeeklySuspeitos[selectedUF] || {}) : null;
+    const values = last2.map((d) => (ufSuspMap ? (ufSuspMap[d.semana] ?? 0) : (d.casosSuspeitos ?? 0)));
+    const total = values.reduce((acc, v) => acc + v, 0);
+    const periodoLabel =
+      last2.length === 2
+        ? `${formatWeekLabel(last2[0].semana)} e ${formatWeekLabel(last2[1].semana)}`
+        : last2.length === 1
+        ? formatWeekLabel(last2[0].semana)
+        : periodConfig.label;
+    return { total, periodoLabel, values };
+  }, [liveTimeSeries, selectedUF, liveUfWeeklySuspeitos, periodConfig.label]);
 
   const totalObitos = selectedUF
     ? (selectedPeriod === 'historico' ? (currentState?.obitos || 0) : (currentState?.uf === 'RJ' && selectedPeriod === 'ano2026' ? 1 : 0))
     : periodConfig.obitosNacionais;
 
   const dosesAplicadas = selectedUF
-    ? (selectedPeriod === 'historico' ? (currentState?.dosesAplicadas || 0) : Math.round(periodConfig.dosesNacionais * stateWeight))
+    ? (selectedPeriod === 'historico' ? (currentState?.dosesAplicadas ?? null) : null)
     : periodConfig.dosesNacionais;
 
   const taxaLetalidade = totalConfirmados > 0 ? (totalObitos / totalConfirmados) * 100 : 0;
@@ -407,13 +430,17 @@ export const DashboardView: FC<DashboardViewProps> = ({
         />
 
         <KPICard
-          titulo="Casos em Investigação"
-          valor={totalSuspeitos}
-          periodo={periodConfig.label}
-          subtexto={selectedUF ? `Fichas suspeitas sob triagem em ${currentState?.uf}` : 'Casos suspeitos aguardando laudo PCR no Sinan'}
+          titulo="Suspeitos em Investigação (2 Sem.)"
+          valor={suspeitosUltimas2Semanas.total}
+          periodo={suspeitosUltimas2Semanas.periodoLabel}
+          subtexto={
+            selectedUF
+              ? `Aguardando laudo/descarte PCR em ${currentState?.uf} • Não somados aos confirmados`
+              : 'Aguardando laudo/descarte PCR no Sinan • Não somados aos confirmados'
+          }
           icon={AlertTriangle}
           destaqueCor="amber"
-          badge={{ texto: 'Aguardando PCR', tipo: 'alerta' }}
+          badge={{ texto: 'Últ. 2 Sem. Consolidadas', tipo: 'alerta' }}
         />
 
         <KPICard
@@ -428,13 +455,46 @@ export const DashboardView: FC<DashboardViewProps> = ({
 
         <KPICard
           titulo="Doses Aplicadas no SUS"
-          valor={dosesAplicadas}
+          valor={dosesAplicadas ?? 'N/D'}
           periodo={periodConfig.label}
-          subtexto={selectedUF ? `Doses estimadas no SUS para ${currentState?.uf}` : 'Vacina MVA-BN aplicada no PNI'}
+          subtexto={
+            dosesAplicadas === null
+              ? 'Sem fonte oficial contínua publicada (RNDS não aberta)'
+              : selectedUF
+                ? `Doses estimadas no SUS para ${currentState?.uf}`
+                : 'Vacina MVA-BN aplicada no PNI'
+          }
           icon={Syringe}
           destaqueCor="emerald"
-          badge={{ texto: 'Imunização SUS', tipo: 'positivo' }}
+          badge={
+            dosesAplicadas === null
+              ? { texto: 'Dado não publicado', tipo: 'neutro' }
+              : { texto: 'Imunização SUS', tipo: 'positivo' }
+          }
         />
+      </div>
+
+      {/* Nota Metodológica: Reporte Tardio (SINAN) & Casos Suspeitos sem Baixa */}
+      <div className="bg-amber-950/20 border border-amber-500/30 rounded-xl p-4 flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs">
+        <div className="flex items-start gap-2.5 text-slate-300">
+          <AlertTriangle className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+          <div className="leading-relaxed">
+            <strong className="text-amber-300">Nota sobre Atraso de Notificação & Suspeitos sem Baixa:</strong>{' '}
+            As semanas recentes no SINAN apresentam subregistro temporário por reporte tardio (completitud média de{' '}
+            <strong className="text-slate-100">62,0%</strong> em <code className="text-cyan-300">d=1</code> e{' '}
+            <strong className="text-slate-100">87,6%</strong> em <code className="text-cyan-300">d=2</code>; consolidação em{' '}
+            <code className="text-cyan-300">d ≥ 3</code>). Além disso, notificações suspeitas frequentemente permanecem abertas sem baixa/descarte
+            oportuno ({nationalSummary.totalSuspeitos.toLocaleString('pt-BR')} suspeitos acumulados), razão pela qual não são somadas aos confirmados.
+          </div>
+        </div>
+        <button
+          type="button"
+          onClick={() => onNavigateToTab('nowcasting')}
+          className="px-3 py-1.5 rounded-lg text-[11px] font-semibold bg-amber-500/20 hover:bg-amber-500/30 text-amber-200 border border-amber-500/40 transition-colors shrink-0 cursor-pointer flex items-center gap-1 self-start sm:self-center"
+        >
+          <span>Ver achados de Nowcasting</span>
+          <ExternalLink className="w-3 h-3" />
+        </button>
       </div>
 
       {/* Gráfico 1: Curva Epidêmica com Doses Aplicadas Superpostas, Hitos e Notas */}

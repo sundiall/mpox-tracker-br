@@ -199,6 +199,7 @@ DIRETRIZES AGÉNTICAS DE AVALIAÇÃO:
 
 5. SEÇÃO DE ALERTAS & NOTÍCIAS OFICIAIS ('alertasNoticias'):
    - Identifique e sintetize todas as notícias relevantes e recentes sobre Mpox para a seção oficial de Alertas & Notícias da plataforma (tanto de vacinação quanto de vigilância epidemiológica, casos, cepas/variantes e surtos).
+   - O destaque vacinal da plataforma consome dinamicamente o alerta de 'Imunização' mais recente; portanto, registre SEMPRE mudanças de fase como: esgotamento/suspensão de doses ('alerta_urgente'), liberação ou ampliação em novos estados/municípios ('disponibilidade_vacina') e liberação de 2ª dose ('disponibilidade_vacina').
    - Para esgotamento ou suspensão de doses em postos, classifique como tipo 'alerta_urgente' e categoria 'Imunização'.
    - Para chegada de novos lotes, início de vacinação ou distribuição, classifique como tipo 'disponibilidade_vacina' e categoria 'Imunização'.
    - Para estudos, vigilância genômica, novas variantes/cepas ou notas técnicas, classifique como 'nota_tecnica' ou 'avanco_cientifico'.
