@@ -16,7 +16,7 @@ import {
 } from 'lucide-react';
 import { nationalSummary } from '../data/epidemiology';
 import type { StateEpidemiology } from '../data/epidemiology';
-import { epidemicTimeSeries, ufWeeklyCases as defaultUfWeeklyCases, ufWeeklyProvaveis as defaultUfWeeklyProvaveis, ufWeeklySuspeitos as defaultUfWeeklySuspeitos } from '../data/time_series';
+import { epidemicTimeSeries, ufWeeklyCases as defaultUfWeeklyCases, ufWeeklyProvaveis as defaultUfWeeklyProvaveis, ufWeeklySuspeitos as defaultUfWeeklySuspeitos, nationalAcquiredDosesSteps, ufAnnouncedDosesSteps } from '../data/time_series';
 import type { EpidemiologicalWeekData } from '../data/time_series';
 import { getEpidemiologicalWeekDateRange } from '../utils/date_converters';
 import { syncMetadata } from '../data/sync_status';
@@ -225,9 +225,17 @@ export const DashboardView: FC<DashboardViewProps> = ({
     ? (selectedPeriod === 'historico' ? (currentState?.obitos || 0) : (currentState?.uf === 'RJ' && selectedPeriod === 'ano2026' ? 1 : 0))
     : periodConfig.obitosNacionais;
 
-  const dosesAplicadas = selectedUF
-    ? (selectedPeriod === 'historico' ? (currentState?.dosesAplicadas ?? null) : null)
-    : periodConfig.dosesNacionais;
+  const vacinasAdquiridas = useMemo(() => {
+    const stepMap = selectedUF ? ufAnnouncedDosesSteps[selectedUF] : nationalAcquiredDosesSteps;
+    if (!stepMap) return null;
+    let total = 0;
+    for (const [semana, qty] of Object.entries(stepMap)) {
+      if (semana >= periodConfig.start && semana <= periodConfig.end) {
+        total += qty;
+      }
+    }
+    return total;
+  }, [selectedUF, periodConfig.start, periodConfig.end]);
 
   const taxaLetalidade = totalConfirmados > 0 ? (totalObitos / totalConfirmados) * 100 : 0;
 
@@ -454,22 +462,20 @@ export const DashboardView: FC<DashboardViewProps> = ({
         />
 
         <KPICard
-          titulo="Doses Aplicadas no SUS"
-          valor={dosesAplicadas ?? 'N/D'}
+          titulo={selectedUF ? `Remessas Anunciadas (${selectedUF})` : 'Vacinas Adquiridas (MS/OPAS)'}
+          valor={vacinasAdquiridas !== null ? vacinasAdquiridas : 'N/D'}
           periodo={periodConfig.label}
           subtexto={
-            dosesAplicadas === null
-              ? 'Sem fonte oficial contínua publicada (RNDS não aberta)'
-              : selectedUF
-                ? `Doses estimadas no SUS para ${currentState?.uf}`
-                : 'Vacina MVA-BN aplicada no PNI'
+            vacinasAdquiridas === null
+              ? `Sem repasse individual publicado para ${currentState?.uf}. Não há dado real de doses aplicadas (RNDS).`
+              : 'Sem dado real de doses aplicadas; após a NT nº 403/2026 (0,1 mL ID), 1 dose adquirida pode render até 5 aplicações.'
           }
           icon={Syringe}
           destaqueCor="emerald"
           badge={
-            dosesAplicadas === null
-              ? { texto: 'Dado não publicado', tipo: 'neutro' }
-              : { texto: 'Imunização SUS', tipo: 'positivo' }
+            vacinasAdquiridas === null
+              ? { texto: 'Sem repasse publicado', tipo: 'neutro' }
+              : { texto: 'Até 5x via ID (0,1 mL)', tipo: 'positivo' }
           }
         />
       </div>

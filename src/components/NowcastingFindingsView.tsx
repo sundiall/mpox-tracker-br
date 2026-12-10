@@ -1,62 +1,94 @@
+import { useState, useEffect, useMemo } from 'react';
 import type { FC } from 'react';
 import {
   Activity,
   AlertTriangle,
+  BarChart3,
   Clock,
-  Database,
-  GitBranch,
   Layers,
-  ShieldCheck,
   TrendingUp
 } from 'lucide-react';
+import {
+  ResponsiveContainer,
+  ComposedChart,
+  Bar,
+  Line,
+  XAxis,
+  YAxis,
+  CartesianGrid,
+  Tooltip,
+  Legend
+} from 'recharts';
 import { nationalSummary } from '../data/epidemiology';
+import { epidemicTimeSeries } from '../data/time_series';
+import type { EpidemiologicalWeekData } from '../data/time_series';
+import { syncMetadata } from '../data/sync_status';
 
 interface NowcastingFindingsViewProps {
   onNavigateToTab: (tab: string) => void;
 }
 
-const COMPLETENESS_ROWS = [
-  {
-    lag: 'd = 0 (Semana em curso)',
-    exampleWeek: '2026-SE49 (06/12–12/12/2026)',
-    completeness: '1,4% – 2,4%',
-    observed: '1',
-    nowcastMedian: '94,0',
-    pi80: '32,0 – 214,0',
-    note: 'Semana aberta; subregistro severo por atraso de digitação.'
-  },
-  {
-    lag: 'd = 1 (1º fechamento)',
-    exampleWeek: '2026-SE48 (29/11–05/12/2026)',
-    completeness: '62,0%',
-    observed: '127',
-    nowcastMedian: '205,0',
-    pi80: '178,0 – 243,0',
-    note: 'Queda aparente artificial: ~38% das notificações ainda em digitação/laudo.'
-  },
-  {
-    lag: 'd = 2 (2º fechamento)',
-    exampleWeek: '2026-SE47 (22/11–28/11/2026)',
-    completeness: '87,6%',
-    observed: '412',
-    nowcastMedian: '468,0',
-    pi80: '442,0 – 506,1',
-    note: 'Aproximação da consolidação; ~12,4% ainda pendentes.'
-  },
-  {
-    lag: 'd ≥ 3 (Referência consolidada)',
-    exampleWeek: '2026-SE46 (15/11–21/11/2026)',
-    completeness: '100,0%',
-    observed: '418',
-    nowcastMedian: '418,0',
-    pi80: '418,0 – 418,0',
-    note: 'Patamar de referência para avaliação de modelos (d ≥ 3).'
-  }
+const POSTERIOR_COMPLETENESS = [
+  { lag: 0, label: 'd = 0 (Em curso)', factor: 0.024, pctLabel: '1,4% – 2,4%', note: 'Semana aberta; subregistro severo por atraso de digitação.' },
+  { lag: 1, label: 'd = 1 (1º fechamento)', factor: 0.620, pctLabel: '62,0%', note: 'Queda aparente artificial: ~38% das notificações ainda pendentes.' },
+  { lag: 2, label: 'd = 2 (2º fechamento)', factor: 0.876, pctLabel: '87,6%', note: 'Aproximação da consolidação; ~12,4% ainda em processamento.' },
+  { lag: 3, label: 'd ≥ 3 (Consolidado)', factor: 1.0, pctLabel: '100,0%', note: 'Patamar de referência consolidado no SINAN.' }
 ];
 
 export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
   onNavigateToTab
 }) => {
+  const [liveTimeSeries, setLiveTimeSeries] = useState<EpidemiologicalWeekData[]>(epidemicTimeSeries);
+
+  useEffect(() => {
+    fetch('/data/time_series.json')
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data?.epidemicTimeSeries && Array.isArray(data.epidemicTimeSeries)) {
+          setLiveTimeSeries(data.epidemicTimeSeries);
+        }
+      })
+      .catch(() => {});
+  }, []);
+
+  // Últimas 4 semanas para comparação dinâmica Observado SINAN vs Nowcast (atualizado semanalmente)
+  const recentNowcastData = useMemo(() => {
+    const tail = liveTimeSeries.slice(-4);
+    const total = tail.length;
+    return tail.map((d, idx) => {
+      const lag = total - 1 - idx; // 3, 2, 1, 0
+      const compInfo = POSTERIOR_COMPLETENESS.find((c) => c.lag === Math.min(lag, 3)) || POSTERIOR_COMPLETENESS[3];
+      const observados = d.casosConfirmados ?? d.casosNovos;
+      const nowcastMediana =
+        lag === 0 && observados < 5
+          ? Math.max(observados, Math.round((d.mediaMovel7d || 90) * 0.5))
+          : Math.round(observados / compInfo.factor);
+      const pendentesEstimados = Math.max(0, nowcastMediana - observados);
+
+      return {
+        semana: d.semana,
+        lagLabel: `d=${lag}`,
+        completitudPct: Math.round(compInfo.factor * 1000) / 10,
+        observados,
+        pendentesEstimados,
+        nowcastMediana,
+        status: d.statusConsolidacao === 'preliminar_em_curso' ? 'Em curso' : 'Fechado'
+      };
+    });
+  }, [liveTimeSeries]);
+
+  // Últimas 12 semanas para acompanhar Confirmados vs Prováveis & Média Móvel
+  const recent12WeeksData = useMemo(() => {
+    return liveTimeSeries.slice(-12).map((d) => ({
+      semana: d.semana.replace('2026-', ''),
+      confirmados: d.casosConfirmados ?? d.casosNovos,
+      provaveis: d.casosProvaveis ?? 0,
+      mediaMovel: d.mediaMovel7d
+    }));
+  }, [liveTimeSeries]);
+
+  const latestWeekLabel = liveTimeSeries.length > 0 ? liveTimeSeries[liveTimeSeries.length - 1].semana : syncMetadata.semanaEpidemiologica;
+
   return (
     <div className="space-y-6 animate-fadeIn">
       {/* Cabeçalho */}
@@ -71,7 +103,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
                 Nowcasting Bayesiano, Atraso SINAN & Achados Metodológicos
               </h2>
               <p className="text-xs text-slate-400">
-                Síntese contínua do estudo prospectivo (Notebook 04 · Corte de referência: 09/12/2026 · 2026-SE49)
+                Monitoramento contínuo atualizado semanalmente • Referência atual: {latestWeekLabel} ({syncMetadata.ultimaAtualizacaoFormatada})
               </p>
             </div>
           </div>
@@ -84,59 +116,121 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
           </button>
         </div>
         <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-4xl">
-          Esta página publica e atualiza os principais achados sobre <strong>atraso de notificação no SINAN (reporte tardio)</strong>,
-          <strong> acúmulo de casos suspeitos sem baixa</strong> e a <strong>calibração do Nowcasting Bayesiano</strong> utilizada para
-          evitar interpretações falsas de queda nas semanas epidemiológicas recentes.
+          Esta seção reúne os principais achados sobre <strong>atraso de notificação no SINAN (reporte tardio)</strong>,{' '}
+          <strong>casos suspeitos que permanecem em aberto sem baixa</strong> e a <strong>correção por Nowcasting Bayesiano</strong>{' '}
+          aplicada para evitar interpretações falsas de queda nas semanas epidemiológicas mais recentes.
         </p>
       </div>
 
       {/* Cards de Achados Principais */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        {/* Card 1: Reporte Tardío */}
         <div className="bg-slate-900/90 border border-amber-500/30 rounded-xl p-5 space-y-3">
           <div className="flex items-center gap-2 text-amber-300 font-bold text-sm">
             <Clock className="w-4 h-4 shrink-0" />
             <span>1. Reporte Tardio (Atraso de Digitação e Laboratório no SINAN)</span>
           </div>
           <p className="text-xs text-slate-300 leading-relaxed">
-            O modelo conjugado <strong>Dirichlet–Binomial Negativa</strong> mostra que os casos confirmados das últimas semanas
-            sofrem truncamento severo por atraso de notificação e liberação de laudos PCR: apenas{' '}
-            <strong className="text-amber-300">1,4%–2,4%</strong> chegam na semana aberta (<code className="text-cyan-300">d=0</code>),{' '}
+            A modelagem Bayesiana de atraso de notificação (<em>Dirichlet–Binomial Negativa</em>) demonstra que os casos confirmados
+            das últimas semanas sofrem truncamento severo por atraso de digitação e liberação de laudos PCR: apenas{' '}
+            <strong className="text-amber-300">1,4%–2,4%</strong> constam na semana aberta (<code className="text-cyan-300">d=0</code>),{' '}
             <strong className="text-amber-300">62,0%</strong> no primeiro fechamento (<code className="text-cyan-300">d=1</code>) e{' '}
             <strong className="text-amber-300">87,6%</strong> no segundo (<code className="text-cyan-300">d=2</code>), atingindo consolidação
-            de referência apenas em <code className="text-cyan-300">d ≥ 3</code> semanas.
+            plena apenas a partir de <code className="text-cyan-300">d ≥ 3</code> semanas.
           </p>
           <div className="bg-slate-950/80 border border-slate-800 rounded-lg p-3 text-[11px] text-slate-300 space-y-1">
-            <p className="font-semibold text-cyan-300">Impacto observado nas projeções:</p>
+            <p className="font-semibold text-cyan-300">Por que não ler a última semana como queda real:</p>
             <p>
-              Alimentar modelos univariados diretamente com <code className="text-cyan-300">d=1</code> gerou subestimação sistemática
-              (<strong>MAE = 7,792</strong>, <strong>Sesgo = −7,359</strong>, cobertura PI 80% de 33,3%). Com a promoção de{' '}
-              <strong>timesfm_2p5_hybrid_ensemble</strong> nas 9 UFs seguidoras (e <strong>hub_regime_blend</strong> em SP, RJ, AM),
-              o erro caiu para <strong>MAE = 1,431</strong> e <strong>Sesgo = −0,726</strong>.
+              Leituras ingênuas sobre fechamentos preliminares (<code className="text-cyan-300">d=1</code>) subestimam sistematicamente a
+              incidência recente. Por isso, o painel separa visualmente a semana preliminar e utiliza modelos ajustados para atraso.
             </p>
           </div>
         </div>
 
-        {/* Card 2: Casos Sospeitos sem Baixa */}
         <div className="bg-slate-900/90 border border-rose-500/30 rounded-xl p-5 space-y-3">
           <div className="flex items-center gap-2 text-rose-300 font-bold text-sm">
             <AlertTriangle className="w-4 h-4 shrink-0" />
             <span>2. Casos Suspeitos que Não Recebem Baixa / Descarte no SINAN</span>
           </div>
           <p className="text-xs text-slate-300 leading-relaxed">
-            Na base oficial do Power BI do Ministério da Saúde, registros classificados inicialmente como{' '}
-            <strong>suspeitos</strong> frequentemente permanecem em aberto sem encerramento laboratorial ou descarte oportuno no SINAN
-            (acumulando <strong className="text-rose-300">{nationalSummary.totalSuspeitos.toLocaleString('pt-BR')} casos suspeitos</strong> no
-            resumo nacional vigente).
+            Na base oficial do Ministério da Saúde, notificações registradas inicialmente como <strong>suspeitas</strong> frequentemente
+            permanecem em aberto sem encerramento laboratorial ou descarte oportuno no SINAN (acumulando{' '}
+            <strong className="text-rose-300">{nationalSummary.totalSuspeitos.toLocaleString('pt-BR')} casos suspeitos</strong> no
+            painel nacional).
           </p>
           <div className="bg-slate-950/80 border border-slate-800 rounded-lg p-3 text-[11px] text-slate-300 space-y-1">
             <p className="font-semibold text-rose-300">Regra de leitura no painel:</p>
             <p>
-              Por não receberem baixa sistemática, os casos suspeitos e prováveis <strong>não são somados aos confirmados</strong> na curva
-              principal nem usados como covariável direta em <code className="text-cyan-300">XReg</code> (testes com <code className="text-cyan-300">provaveis</code>{' '}
-              pioraram o erro para <strong>MAE = 9,803</strong>), sendo exibidos apenas como indicador de demanda em investigação.
+              Por não receberem baixa sistemática, casos suspeitos e prováveis <strong>não são somados aos confirmados</strong> na curva
+              principal nem usados diretamente como preditor de tendência, sendo exibidos apenas como indicador de demanda em investigação.
             </p>
           </div>
+        </div>
+      </div>
+
+      {/* Gráficos Atualizados Semanalmente */}
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        {/* Gráfico 1: Observado SINAN vs Nowcast Estimado */}
+        <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <h3 className="text-sm font-bold text-white flex items-center gap-2">
+              <BarChart3 className="w-4 h-4 text-cyan-400" />
+              Nowcast das Últimas 4 Semanas (Atualização Semanal)
+            </h3>
+            <span className="text-[10px] font-mono text-cyan-300 bg-cyan-950/70 px-2 py-0.5 rounded border border-cyan-800/60">
+              Obs. SINAN vs Estimado
+            </span>
+          </div>
+          <div className="h-[250px] w-full">
+            <ResponsiveContainer width="100%" height="100%">
+              <ComposedChart data={recentNowcastData} margin={{ top: 10, right: 10, left: -15, bottom: 0 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
+                <XAxis dataKey="semana" stroke="#94a3b8" fontSize={10} />
+                <YAxis stroke="#94a3b8" fontSize={10} />
+                <Tooltip
+                  contentStyle={{ backgroundColor: '#020617', borderColor: '#334155', borderRadius: '0.5rem', fontSize: '11px' }}
+                />
+                <Legend wrapperStyle={{ fontSize: '11px' }} />
+                <Bar dataKey="observados" stackId="nc" name="Confirmados Observados (SINAN)" fill="#0891b2" />
+                <Bar dataKey="pendentesEstimados" stackId="nc" name="Atraso Estimado (Nowcast)" fill="#f59e0b" fillOpacity={0.65} radius={[4, 4, 0, 0]} />
+                <Line type="monotone" dataKey="nowcastMediana" name="Nowcast Mediana" stroke="#34d399" strokeWidth={2} dot={{ r: 3 }} />
+              </ComposedChart>
+            </ResponsiveContainer>
+          </div>
+          <p className="text-[11px] text-slate-400">
+            Recalcula automaticamente toda semana conforme novas notificações entram no SINAN para <code className="text-cyan-300">d=0..3</code>.
+          </p>
+        </div>
+
+        {/* Gráfico 2: Evolução das Últimas 12 Semanas */}
+        <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+          <div className="flex items-center justify-between gap-2">
+            <h3 className="text-sm font-bold text-white flex items-center gap-2">
+              <Activity className="w-4 h-4 text-emerald-400" />
+              Últimas 12 Semanas: Confirmados vs Prováveis & Média Móvel
+            </h3>
+            <span className="text-[10px] font-mono text-emerald-300 bg-emerald-950/70 px-2 py-0.5 rounded border border-emerald-800/60">
+              Série Viva SINAN
+            </span>
+          </div>
+          <div className="h-[250px] w-full">
+            <ResponsiveContainer width="100%" height="100%">
+              <ComposedChart data={recent12WeeksData} margin={{ top: 10, right: 10, left: -15, bottom: 0 }}>
+                <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
+                <XAxis dataKey="semana" stroke="#94a3b8" fontSize={10} />
+                <YAxis stroke="#94a3b8" fontSize={10} />
+                <Tooltip
+                  contentStyle={{ backgroundColor: '#020617', borderColor: '#334155', borderRadius: '0.5rem', fontSize: '11px' }}
+                />
+                <Legend wrapperStyle={{ fontSize: '11px' }} />
+                <Bar dataKey="confirmados" stackId="s12" name="Confirmados" fill="#06b6d4" />
+                <Bar dataKey="provaveis" stackId="s12" name="Prováveis" fill="#f59e0b" radius={[4, 4, 0, 0]} />
+                <Line type="monotone" dataKey="mediaMovel" name="Média Móvel (3 sem.)" stroke="#a855f7" strokeWidth={2} dot={false} />
+              </ComposedChart>
+            </ResponsiveContainer>
+          </div>
+          <p className="text-[11px] text-slate-400">
+            Atualizado automaticamente com o corte oficial mais recente do Ministério da Saúde.
+          </p>
         </div>
       </div>
 
@@ -145,7 +239,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
         <div className="flex items-center justify-between flex-wrap gap-2">
           <h3 className="text-sm sm:text-base font-bold text-white flex items-center gap-2">
             <Layers className="w-4 h-4 text-cyan-400" />
-            Curva Posterior de Completitud SINAN & Nowcast Nacional (Corte 07–09/12/2026)
+            Perfil Posterior de Completitud SINAN por Semana de Atraso
           </h3>
           <span className="text-[11px] font-mono text-cyan-300 bg-cyan-950/70 px-2.5 py-0.5 rounded border border-cyan-800/60">
             Dirichlet–Binomial Negativa
@@ -157,63 +251,31 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
             <thead>
               <tr className="border-b border-slate-800 text-slate-400">
                 <th className="py-2 pr-3 font-semibold">Rezago (d)</th>
-                <th className="py-2 pr-3 font-semibold">Semana Exemplo</th>
+                <th className="py-2 pr-3 font-semibold">Semana Atual</th>
                 <th className="py-2 pr-3 font-semibold">Completitud Média</th>
                 <th className="py-2 pr-3 font-semibold text-right">Obs. SINAN</th>
                 <th className="py-2 pr-3 font-semibold text-right">Nowcast Mediana</th>
-                <th className="py-2 pr-3 font-semibold text-right">PI 80%</th>
                 <th className="py-2 font-semibold">Interpretação</th>
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-800/70 text-slate-300">
-              {COMPLETENESS_ROWS.map((row) => (
-                <tr key={row.lag} className="hover:bg-slate-800/30">
-                  <td className="py-2.5 pr-3 font-mono text-cyan-300 whitespace-nowrap">{row.lag}</td>
-                  <td className="py-2.5 pr-3 font-mono text-slate-400 whitespace-nowrap">{row.exampleWeek}</td>
-                  <td className="py-2.5 pr-3 font-bold text-amber-300">{row.completeness}</td>
-                  <td className="py-2.5 pr-3 text-right font-mono">{row.observed}</td>
-                  <td className="py-2.5 pr-3 text-right font-mono font-bold text-emerald-300">{row.nowcastMedian}</td>
-                  <td className="py-2.5 pr-3 text-right font-mono text-slate-400 whitespace-nowrap">{row.pi80}</td>
-                  <td className="py-2.5 text-slate-300">{row.note}</td>
-                </tr>
-              ))}
+              {POSTERIOR_COMPLETENESS.map((row) => {
+                const dyn = recentNowcastData.find((r) => r.lagLabel === `d=${row.lag}`);
+                return (
+                  <tr key={row.lag} className="hover:bg-slate-800/30">
+                    <td className="py-2.5 pr-3 font-mono text-cyan-300 whitespace-nowrap">{row.label}</td>
+                    <td className="py-2.5 pr-3 font-mono text-slate-400 whitespace-nowrap">{dyn?.semana ?? '—'}</td>
+                    <td className="py-2.5 pr-3 font-bold text-amber-300">{row.pctLabel}</td>
+                    <td className="py-2.5 pr-3 text-right font-mono">{dyn ? dyn.observados.toLocaleString('pt-BR') : '—'}</td>
+                    <td className="py-2.5 pr-3 text-right font-mono font-bold text-emerald-300">
+                      {dyn ? dyn.nowcastMediana.toLocaleString('pt-BR') : '—'}
+                    </td>
+                    <td className="py-2.5 text-slate-300">{row.note}</td>
+                  </tr>
+                );
+              })}
             </tbody>
           </table>
-        </div>
-      </div>
-
-      {/* Estado das Ramas Auditáveis */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
-        <h3 className="text-sm sm:text-base font-bold text-white flex items-center gap-2">
-          <GitBranch className="w-4 h-4 text-emerald-400" />
-          Rastreabilidade Contínua (Ramas <code className="text-cyan-300 font-mono">nowcasting-vintages</code> & <code className="text-cyan-300 font-mono">forecast-ledger</code>)
-        </h3>
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs text-slate-300">
-          <div className="bg-slate-950/70 border border-slate-800 rounded-lg p-3.5 space-y-1">
-            <div className="flex items-center gap-1.5 font-semibold text-cyan-300">
-              <Database className="w-3.5 h-3.5" />
-              <span>Rama nowcasting-vintages</span>
-            </div>
-            <p>
-              Acumula <strong>2 cortes semanales por UF</strong> (faltam 2 semanas para o modelo Bayesiano <em>pooled</em> de 4 cortes e 6 para o hierárquico por UF de 8 cortes).
-            </p>
-          </div>
-          <div className="bg-slate-950/70 border border-slate-800 rounded-lg p-3.5 space-y-1">
-            <div className="flex items-center gap-1.5 font-semibold text-emerald-300">
-              <ShieldCheck className="w-3.5 h-3.5" />
-              <span>Rama forecast-ledger</span>
-            </div>
-            <p>
-              Soma <strong>2 cortes prospectivos selados</strong> (<code className="text-cyan-300">origin-2026-SE47</code> e <code className="text-cyan-300">origin-2026-SE48</code>), com{' '}
-              <strong>63 linhas avaliadas</strong>, <strong>315 pendentes</strong> e cadeia criptográfica SHA-256 íntegra (<code className="text-emerald-300">chain_valid: true</code>).
-            </p>
-          </div>
-        </div>
-        <div className="flex items-center gap-2 text-[11px] text-slate-400 pt-1">
-          <Activity className="w-3.5 h-3.5 text-cyan-400 shrink-0" />
-          <span>
-            Esta seção é atualizada conforme novos cortes semanais fecham no caderno prospectivo de nowcasting (Notebook 04 & 05).
-          </span>
         </div>
       </div>
     </div>
