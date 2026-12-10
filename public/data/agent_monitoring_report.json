@@ -1,86 +1,69 @@
 {
-  "timestamp": "2026-12-10T21:39:05.387227",
+  "timestamp": "2026-12-10T22:46:13.675674",
   "totalItensVarredura": 41,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de 25 mil doses de vacina contra mpox ao Brasil",
+        "titulo": "Recebimento de 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebe novo lote com 25 mil doses da vacina contra mpox para reforçar o estoque do SUS em meio ao aumento de casos no país."
-      },
-      {
-        "titulo": "Aumento dos casos confirmados de mpox no Brasil em 2026",
-        "dataEstimada": "2026-12",
-        "categoria": "vigilancia",
-        "descricao": "Casos confirmados de mpox no Brasil mais que dobram em 2026, atingindo 2.371 casos, motivando alertas e reforço de orientações por secretarias de saúde estaduais e municipais."
+        "descricao": "O Ministério da Saúde recebeu um lote de 25 mil doses da vacina contra mpox por meio dos Fundos Rotatórios da OPAS para reforçar os estoques do SUS em dezembro de 2026."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-25mil-doses-2026-12-10",
+        "id": "alert-br-recebimento-lote-opas-2026-12-10",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses da vacina contra a mpox para reforçar estoque do SUS",
+        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox por meio da OPAS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra a mpox para reforçar o estoque da rede pública de saúde (SUS), destinadas aos grupos prioritários em meio ao avanço dos casos no país em 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPX2tNUmtkdmg1NkNSajRRc09ySzZCYmJNekRLQ05wX2pEal93UXNtV0pvNzlIbi05SnZsY2pSUi1UalZOQTFBb1gzZGsxQ25wQVI1RmpfUy1fUTJNbWxHbTJoVWVVMGdyb0EyT1BIdS1IMFc0NFJnM0tSVWs3SlhnMWdWMXBsQ0hzMVQyVFhyYlJRRDh6ZkpYT1BkU3A4RWxaRjVVZk1NSS1Mb1dPRkZiQXdodGk4MllzYkxkVFNQWHozbjJwTVQ1Ul85WmZpWXJ6N2YxdEtNMHhzeEY3bGdBTEFHRHZTX1p0Y2NV?oc=5",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra mpox adquiridas via Fundos Rotatórios da OPAS para reforçar o estoque do SUS frente ao aumento de casos no país em 2026.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVXZQcnhkczJoQ29Ka2JWTzVsdmwxUG9KRHc5dzlMcUZLREFubTZWNXRIak5DTUJmV0swQTZGWFVBLWtNMm5IXy1ycmxPV2Y0UlYzdTZibDVJSXJLbzBJblNZUWxNN2ZzclhSVjZKazJnMktYbzFSbmpYMWlCQzQ4Q1FHc0dCOHREbHRDeFQ2RHRIRGxSaUdNSVFGWnJJVDBoVi1FSXo0Q2VpVGh1UVgyR25kT2xvdEY5bkFCVXN3aHM?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-brasil-casos-dobram-2026-12-09",
+        "id": "alert-br-casos-dobram-2026-12-09",
         "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Governo Federal",
+        "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de mpox no Brasil mais que dobram e chegam a 2.371 em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Balanço epidemiológico aponta que os casos confirmados de mpox no Brasil mais que dobraram em 2026, alcançando 2.371 registros, o que levou estados como Santa Catarina, São Paulo, Rio de Janeiro e Ceará a reforçarem alertas e orientações à população.",
+        "resumo": "Balanço divulgado em dezembro de 2026 aponta que os casos confirmados de mpox no Brasil mais que dobraram ao longo do ano, totalizando 2.371 registros e elevando o alerta sanitário.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
-        "categoria": "Vigilância"
+        "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-sc-alerta-mpox-2026-12-10",
+        "id": "alert-sc-aumento-casos-2026-12-10",
         "dataPublicacao": "2026-12-10",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "SES-SC",
         "ufRelacionada": "SC",
         "titulo": "Mpox avança no Brasil e Santa Catarina reforça alerta sanitário",
         "tipo": "alerta_urgente",
-        "resumo": "Diante do crescimento de casos de mpox em território nacional, a Secretaria de Saúde de Santa Catarina intensificou o monitoramento e emitiu novos alertas preventivos para a rede de saúde estadual.",
+        "resumo": "Diante do crescimento de diagnósticos em território nacional, a Secretaria de Saúde de Santa Catarina reforçou os alertas e orientações de vigilância para a rede pública estadual.",
         "linkOficial": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnRHckhGM1AtZzJYdDhOWC1qb3RHb0ZpRTRoU2c3LWNZZ1NZTGR0TE9icDZ2c2dYRjFwUjJya1NQejQxajg5UVo3cWw3MC1VZEllQzJFTjZJSHp5YTdsdXBtSHFhRDlqMkVwNzlXXzRuaE44Z3RVcjdXcm53OXNVWWRvRnc?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-campina-grande-vacinacao-2026-12-09",
-        "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Prefeitura de Campina Grande",
-        "ufRelacionada": "PB",
-        "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação contra mpox para grupos prioritários",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "A Prefeitura de Campina Grande divulgou orientações sobre a imunização contra a mpox, reforçando que a aplicação das doses permanece direcionada estritamente aos grupos prioritários definidos pelo Ministério da Saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-df-ritmo-contagio-2026-12-05",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Mpox: ritmo de contágio no DF desacelera, com cinco novos casos em uma semana",
-        "tipo": "nota_tecnica",
-        "resumo": "Boletim epidemiológico do Distrito Federal indica estabilização na curva de contágio da mpox, somando cinco novos casos em uma semana, enquanto a capital registra o total de aplicações de vacinas na rede pública em 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+        "id": "alert-ce-diagnostico-alerta-2026-11-20",
+        "dataPublicacao": "2026-11-20",
+        "orgaoEmissor": "SES-CE",
+        "ufRelacionada": "CE",
+        "titulo": "Aumento de casos no Ceará motiva alerta e orientações à população",
+        "tipo": "alerta_urgente",
+        "resumo": "Pacientes diagnosticados com mpox no Ceará relatam sintomas e reforçam a necessidade de prevenção e busca por atendimento diante da alta de casos no estado.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-poder360-nova-variante-2026-12-05",
+        "id": "alert-br-nova-variante-2026-12-05",
         "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "OMS / OPAS",
         "ufRelacionada": "Nacional",
-        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
-        "tipo": "alerta_urgente",
-        "resumo": "Autoridades de saúde pública monitoram a detecção de uma nova variante da mpox no Brasil, acendendo o alerta epidemiológico para os serviços de vigilância em todo o território nacional.",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta epidemiológico",
+        "tipo": "nota_tecnica",
+        "resumo": "Identificação de nova cepa da mpox em circulação no país mobiliza órgãos de saúde pública e laboratórios de referência para monitoramento genômico e contenção de surtos.",
         "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
         "categoria": "Vigilância"
       }

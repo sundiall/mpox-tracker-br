@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-recebimento-lote-opas-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil recebe 25 mil doses de vacina contra mpox por meio da OPAS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra mpox adquiridas via Fundos Rotatórios da OPAS para reforçar o estoque do SUS frente ao aumento de casos no país em 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVXZQcnhkczJoQ29Ka2JWTzVsdmwxUG9KRHc5dzlMcUZLREFubTZWNXRIak5DTUJmV0swQTZGWFVBLWtNMm5IXy1ycmxPV2Y0UlYzdTZibDVJSXJLbzBJblNZUWxNN2ZzclhSVjZKazJnMktYbzFSbmpYMWlCQzQ4Q1FHc0dCOHREbHRDeFQ2RHRIRGxSaUdNSVFGWnJJVDBoVi1FSXo0Q2VpVGh1UVgyR25kT2xvdEY5bkFCVXN3aHM?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ms-25mil-doses-2026-12-10",
     "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "Ministério da Saúde",
@@ -714,6 +725,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026, elevando o total para 634 casos confirmados. A Prefeitura liberou a aplicação da segunda dose da vacina.",
     "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-nacional-2026-12-05-nova-variante-da-mpox-chega-ao-bras",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "OMS / OPAS",
+    "ufRelacionada": "Nacional",
+    "titulo": "Nova variante da mpox chega ao Brasil e acende alerta epidemiológico",
+    "tipo": "nota_tecnica",
+    "resumo": "Identificação de nova cepa da mpox em circulação no país mobiliza órgãos de saúde pública e laboratórios de referência para monitoramento genômico e contenção de surtos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-df-2026-12-05-mpox-ritmo-de-cont-gio-no-df-desace",
@@ -2980,6 +3002,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Minas Gerais registra 42 casos de mpox em 2026 (queda em relação ao ano anterior) e mantém testagem gratuita disponível nas Unidades Básicas de Saúde (UBS).",
     "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ce-diagnostico-alerta-2026-11-20",
+    "dataPublicacao": "2026-11-20",
+    "orgaoEmissor": "SES-CE",
+    "ufRelacionada": "CE",
+    "titulo": "Aumento de casos no Ceará motiva alerta e orientações à população",
+    "tipo": "alerta_urgente",
+    "resumo": "Pacientes diagnosticados com mpox no Ceará relatam sintomas e reforçam a necessidade de prevenção e busca por atendimento diante da alta de casos no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-ceara-diagnostico-alerta-2026-11-20",
