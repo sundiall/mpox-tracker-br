@@ -62,9 +62,7 @@ export const KPICard: FC<KPICardProps> = ({
       </div>
 
       <div className="mt-3 pt-2.5 border-t border-slate-800/60 flex flex-col gap-2 text-xs">
-        {subtexto && (
-          <p className="text-slate-400 leading-snug">{subtexto}</p>
-        )}
+        <p className="text-slate-400 leading-snug min-h-[3.375rem]">{subtexto || '\u00A0'}</p>
         {badge && (
           <div className="flex items-center">
             <span className={`inline-flex items-center whitespace-nowrap px-2.5 py-0.5 rounded-full border text-[11px] font-medium ${badgeColorMap[badge.tipo]}`}>
