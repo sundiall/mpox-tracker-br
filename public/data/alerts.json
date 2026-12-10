@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-sc-aumento-casos-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "NSC Total",
+    "ufRelacionada": "SC",
+    "titulo": "MPOX volta a preocupar no Brasil: Santa Catarina registra aumento de casos",
+    "tipo": "alerta_urgente",
+    "resumo": "Santa Catarina registra alta nos registros de mpox, acompanhando a tendência nacional de avanço da doença e exigindo reforço nas orientações de vigilância e prevenção no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalFrdTdVOEpsSzZWTDFtY3N0ME8tOUI5a2M0SkYxZXdhcHRJS0xHN2cyaE5nc01pVkpvdnkxWUlVeFVrelNQYmRkeEFxSG9VNXZQbV96NmIxUUlOTlYyVXJ1NTNGRzkzV3dmdFlTSE1CUlVncGRPVGZQYWRVcnNMaGRTNGpqY2NycE5RSFRYOHRaNVVOa3Bubk5vRFh3NHNGQUZhM3FRTURyaEJtUFE?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-casos-dobram-2026-12-10",
     "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "Ministério da Saúde",
@@ -625,6 +636,17 @@
     "resumo": "A Secretaria Estadual de Saúde do Rio de Janeiro confirmou a segunda morte por mpox no estado em 2026, elevando o total para 634 casos confirmados. A Prefeitura liberou a aplicação da segunda dose da vacina.",
     "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/rio-de-janeiro-registra-segunda-morte-por-mpox",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-2026-12-05-mpox-ritmo-de-cont-gio-no-df-cai-ma",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: ritmo de contágio no DF cai, mas vacinação segue com baixa adesão",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Distrito Federal registrou desaceleração temporária no ritmo de novos casos, contabilizando cinco ocorrências em uma semana, enquanto o total de doses aplicadas no ano permanece em patamares baixos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSHptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-rio-segunda-dose-morte-2026-12-05",
