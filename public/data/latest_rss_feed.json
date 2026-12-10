@@ -1,5 +1,17 @@
 {
-  "ultimaAtualizacao": "2026-12-10T13:01:29.653485",
-  "totalItens": 0,
-  "itens": []
+  "ultimaAtualizacao": "2026-12-10T15:17:51.953174",
+  "totalItens": 1,
+  "itens": [
+    {
+      "id": "rss-1",
+      "dataPublicacao": "2026-12-10",
+      "orgaoEmissor": "Fiocruz",
+      "ufRelacionada": "Nacional",
+      "titulo": "Vacina contra esquistossomose avança para nova etapa de testes clínicos",
+      "tipo": "disponibilidade_vacina",
+      "resumo": "Vacina contra esquistossomose avança para nova etapa de testes clínicos\nrenata.moehlecke\nQui, 10/12/2026 - 09:52",
+      "linkOficial": "https://agencia.fiocruz.br/vacina-contra-esquistossomose-avanca-para-nova-etapa-de-testes-clinicos",
+      "categoria": "Imunização"
+    }
+  ]
 }

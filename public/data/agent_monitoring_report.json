@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-10T13:02:02.016739",
-  "totalItensVarredura": 41,
+  "timestamp": "2026-12-10T15:18:24.252301",
+  "totalItensVarredura": 40,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Avanço de Casos de Mpox no Brasil em 2026",
+        "titulo": "Casos de mpox no Brasil mais que dobram em 2026",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "Registrado aumento expressivo de mais de 100% nos casos confirmados de mpox no Brasil em 2026, com foco em campanhas de conscientização e reorganização da vacinação para grupos prioritários."
+        "descricao": "O Brasil registra um aumento expressivo nos casos confirmados de mpox em 2026, superando a marca de 2,3 mil diagnósticos e acendendo o alerta das autoridades sanitárias para a vigilância epidemiológica."
       }
     ],
     "alertasNoticias": [
@@ -19,7 +19,7 @@
         "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de Mpox no Brasil mais que dobram em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Cobertura jornalística aponta que os casos de mpox mais que dobraram no Brasil em 2026, acendendo o alerta das autoridades de saúde pública para a vigilância e prevenção da doença.",
+        "resumo": "Levantamento aponta que os casos confirmados de mpox no Brasil mais que dobraram em 2026, ultrapassando 2,3 mil ocorrências e registrando óbitos no país, o que motivou reforço nas orientações de saúde pública.",
         "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejJxY3BLUWhrQS1BLWlrZE9vX2t0X1dWeUJvZXZaSnBOVVgzUmlRX0dPRFNyNHlCcGtQQzFoLVdyYW5sME5iUzVlVk1BdVpXeXZRSG5qOE51bmZYMDNPUWc2V0pzNTBlZjZOejdRQVdCQTBSM1A4aVJDRnZoVXUyNmRELXNxTmtKQ0l0RmROTFFqMXZ5NjVSc0diSQ?oc=5",
         "categoria": "Epidemiologia"
       },
@@ -30,19 +30,30 @@
         "ufRelacionada": "PB",
         "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação contra mpox para grupos prioritários",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura orienta a população e reforça que a vacinação contra mpox permanece ativa e direcionada aos grupos prioritários estabelecidos pelo Ministério da Saúde.",
+        "resumo": "A Prefeitura de Campina Grande reforçou as orientações sobre a imunização contra mpox, mantendo a aplicação voltada estritamente para os grupos prioritários definidos pelo Ministério da Saúde.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-campo-grande-novas-doses-2026-12-07",
+        "id": "alert-campo-grande-doses-2026-12-07",
         "dataPublicacao": "2026-12-07",
         "orgaoEmissor": "Midiamax",
         "ufRelacionada": "MS",
         "titulo": "Com aumento dos casos de Mpox, Campo Grande receberá novas doses da vacina em dezembro",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Capital sul-matogrossense se prepara para receber novo lote de vacinas em dezembro para reforçar a imunização dos grupos de risco diante do avanço dos registros da doença.",
+        "resumo": "Diante do avanço dos registros de mpox, a capital de Mato Grosso do Sul se prepara para receber um novo lote de vacinas em dezembro para dar continuidade à proteção dos grupos de risco.",
         "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-rio-segunda-dose-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A Secretaria de Saúde do Rio de Janeiro iniciou a aplicação da segunda dose do imunizante contra mpox nos postos habilitados, após a confirmação de um segundo óbito decorrente da doença no estado.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
         "categoria": "Imunização"
       },
       {
@@ -50,22 +61,22 @@
         "dataPublicacao": "2026-12-05",
         "orgaoEmissor": "G1",
         "ufRelacionada": "DF",
-        "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana",
+        "titulo": "Mpox: ritmo de contágio no DF cai, com cinco casos em uma semana; capital aplicou 161 vacinas em 2026",
         "tipo": "nota_tecnica",
-        "resumo": "Boletim do Distrito Federal aponta desaceleração recente no ritmo de novos diagnósticos, enquanto a campanha local busca ampliar a cobertura vacinal do público elegível.",
+        "resumo": "Boletim epidemiológico do Distrito Federal mostra desaceleração temporária no ritmo de novos casos semanais e detalha o quantitativo de aplicações de imunizantes realizados ao longo do ano.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
-        "categoria": "Vigilância"
+        "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rj-segunda-dose-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "CNN Brasil",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura do Rio e autoridades estaduais liberam a aplicação da segunda dose da vacina e reforçam estoques após confirmação de óbitos pela doença na capital fluminense.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
-        "categoria": "Imunização"
+        "id": "alert-poder360-variante-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "Poder360",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta",
+        "tipo": "alerta_urgente",
+        "resumo": "A chegada de uma nova linhagem/variante da mpox ao território brasileiro eleva o nível de atenção dos órgãos de vigilância em saúde e laboratórios de referência para monitoramento genômico.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNbWVaM3RnaFVFMkNfQ3lORTJTOFcydGplVzVNSm80NzhwUDQ5Vk9JV3pTV1Facm1WRVJoMVF6THFnWnNBdFJEQzhkV01uR28wbGE1N3gzTW5tMnZZM0hId3NCZFZxZjVRMTNmNVpLTHltOFUtN1YtUWJNVW9LeVhTYXJxb0hBXzAwZ296OURHMFByMXozNGpBRjB3?oc=5",
+        "categoria": "Vigilância"
       }
     ]
   }
