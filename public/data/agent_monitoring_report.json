@@ -1,9 +1,78 @@
 {
-  "timestamp": "2026-12-10T02:21:00.212795",
-  "totalItensVarredura": 0,
+  "timestamp": "2026-12-10T06:15:51.257184",
+  "totalItensVarredura": 41,
   "analiseAgente": {
     "alteracoesEstoque": [],
-    "novosMarcos": [],
-    "alertasNoticias": []
+    "novosMarcos": [
+      {
+        "titulo": "Casos de Mpox dobram no Brasil em 2026",
+        "dataEstimada": "2026-12",
+        "categoria": "vigilancia",
+        "descricao": "O Ministério da Saúde e veículos de imprensa confirmaram que os casos de mpox mais que dobraram no Brasil em 2026, ultrapassando 2,3 mil confirmações e registrando duas mortes."
+      },
+      {
+        "titulo": "Distribuição de novos lotes de vacina em capitais",
+        "dataEstimada": "2026-12",
+        "categoria": "vacina",
+        "descricao": "Capitais como Rio de Janeiro, São Paulo e Campo Grande receberam novos lotes e ampliaram a vacinação para grupos prioritários e segunda dose."
+      }
+    ],
+    "alertasNoticias": [
+      {
+        "id": "alert-br-casos-dobram-2026-12-10",
+        "dataPublicacao": "2026-12-10",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos confirmados de Mpox no Brasil mais que dobram em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Dados oficiais indicam que os casos confirmados de mpox no Brasil avançaram significativamente em 2026, superando 2,3 mil ocorrências e acendendo o alerta epidemiológico em todo o país.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejJxY3BLUWhrQS1BLWlrZE9vX2t0X1dWeUJvZXZaSnBOVVgzUmlRX0dPRFNyNHlCcGtQQzFoLVdyYW5sME5iUzVlVk1BdVpXeXZRSG5qOE51bmZYMDNPUWc2V0pzNTBlZjZOejdRQVdCQTBSM1A4aVJDRnZoVXUyNmRELXNxTmtKQ0l0RmROTFFqMXZ5NjVSc0diSQ?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-campina-grande-vacinacao-2026-12-09",
+        "dataPublicacao": "2026-12-09",
+        "orgaoEmissor": "Prefeitura de Campina Grande",
+        "ufRelacionada": "PB",
+        "titulo": "Secretaria de Saúde de Campina Grande orienta sobre vacinação contra mpox para grupos prioritários",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A Prefeitura de Campina Grande reforçou as orientações sobre a imunização contra mpox, direcionada exclusivamente aos grupos prioritários estabelecidos pelo Ministério da Saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRmU1NVZacDg0S3VTREhQQUxtQWpySDJOTGlpSndTSXlLY0lQY216aGUtLWVCOWd2bXhLZHdJc0hQeWl4WDJUa1BNQXB3OEJmd3g4SHZxSHJ4dmhEYzktT3lENUNIU2N5MXRWdkI1UW05RGQ2SFZBZ1VidFJoa1VQZGUxQ2p2QlhaQ05WQ2Z2SWtOeTJpZndCb1I3X1MtRUtkeWw2VDRLUVVlQzhDVXlDUng5aGsxbEJJWXQ4MmFjZE94LXZuSHVhcjZkT3JXYjlrLWxmbzVVbzZhWFBON1E?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-rio-segunda-dose-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "SES-RJ",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A Secretaria de Estado de Saúde do Rio de Janeiro liberou a aplicação da segunda dose da vacina contra mpox nos postos de referência após o registro de um segundo óbito pela doença no estado.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-campo-grande-doses-2026-12-07",
+        "dataPublicacao": "2026-12-07",
+        "orgaoEmissor": "Prefeitura de Campo Grande",
+        "ufRelacionada": "MS",
+        "titulo": "Campo Grande receberá novas doses da vacina contra Mpox em dezembro",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Com o avanço dos casos de mpox, a prefeitura de Campo Grande confirmou o recebimento de um novo lote de vacinas para atender os munícipes elegíveis dentro dos critérios técnicos.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOXJjZ2xmYWFUaklybFcxNkczbFk4aWk1eXFxdGk0QkdiVllTam96UnBPYzh4NE9fdXVuVVF3dnE0SkZZVEtSQVhkakwtY0tHazBsQm9PcEZFcmRNdXBSYU1KMC1VX3FzMzZCWHJVWHQ1Y1FsTVBfNERNLXFwYTBMTGRDWlF0UDc3RHlERUtpRVN0NExBOUU3TkZyZzRJa0F0WTZpcUNMaXJOblRh?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-df-casos-alta-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "SES-DF",
+        "ufRelacionada": "DF",
+        "titulo": "Mpox: ritmo de contágio no DF oscila e capital aplica doses em públicos prioritários",
+        "tipo": "nota_tecnica",
+        "resumo": "Boletim epidemiológico do Distrito Federal detalha o avanço dos casos e o andamento da vacinação na rede pública local.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oQWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+        "categoria": "Vigilância"
+      }
+    ]
   }
 }
