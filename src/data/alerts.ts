@@ -639,6 +639,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-rio-segunda-dose-morte-2026-12-05",
+    "dataPublicacao": "2026-12-05",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio libera segunda dose da vacina contra Mpox após segunda morte registrada",
+    "tipo": "alerta_urgente",
+    "resumo": "Após a confirmação de um segundo óbito por mpox no Rio de Janeiro, as autoridades de saúde liberaram a aplicação da segunda dose da vacina para completar o esquema de imunização nos locais de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdmZ2VExCWnJCZjhINmNNZUJteTRFNjgyQl9hRHBwRW1kTjlJY2c5UDA0aDUzRlo2ZG1fb0JXR0NYc21MTUltUVhySi1Ld09fYUkzS2RaOW1jSXBEWnhOeFZ4ckVqSkpEd2U0UGFaa2djbDhsbUxiZzloX01zMENXMUtMaklFbjhEM3djZ1dqTThDZmVTdjFmM25SaEhZNmNmb2JQM3VzWnJKYVZGLV9IeDNpYl8?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-df-casos-alta-2026-12-05",
     "dataPublicacao": "2026-12-05",
     "orgaoEmissor": "SES-DF",
