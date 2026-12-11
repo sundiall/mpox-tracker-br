@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-petrolina-casos-mpox-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "PE",
+    "titulo": "Petrolina confirma quatro casos de mpox em meio à alta nacional de registros",
+    "tipo": "alerta_urgente",
+    "resumo": "O município de Petrolina confirmou quatro casos de mpox, acompanhando o cenário de alta nos registros da doença no país e a chegada de novas doses de imunizantes para reforçar a rede pública.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZk4yNzdHb2RjWnBLS0Y2Mm9mcGxHVmF2OGFEeV9pdUh2WllZTVpTZHJaWFVDS3p0d2pnQldVdlpKNGMzR0F6OXBTemkyX0hpSzdabXpZeVJTb2RYdFIwOFlwRC01Qk1kaUtLaHF1dnJkVWJHOHJ4ZlR0dUw5MTBVeTkzTVI5ZE9BVGMzQmdUaHJTUVdTdkt3Sm51U1Z5RGJKZ0ZtemdodnF1Y1NOaWstZkRJVzFjTk5WWU56NGdqU2hxYXluTEd6eTJPMmRnSDJrajItcGgzQnJGMGc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-pe-2026-12-11-petrolina-confirma-quatro-casos-de",
     "dataPublicacao": "2026-12-11",
     "orgaoEmissor": "Fonte Oficial",
