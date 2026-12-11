@@ -1,49 +1,38 @@
 {
-  "timestamp": "2026-12-11T00:34:42.203225",
-  "totalItensVarredura": 26,
+  "timestamp": "2026-12-11T00:50:12.652987",
+  "totalItensVarredura": 36,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Recebimento de 25 mil novas doses da vacina contra mpox pelo Ministério da Saúde",
+        "titulo": "Chegada de 25 mil doses da vacina contra mpox ao Brasil",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebeu 25 mil doses de vacinas contra mpox via Fundos Rotatórios da OPAS, permitindo ampliar a proteção e reforçar o estoque do SUS."
+        "descricao": "Ministério da Saúde recebeu 25 mil doses de vacinas contra mpox via OPAS, ampliando a capacidade de imunização no SUS por meio do fracionamento de doses."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-25mil-doses-2026-12-10",
-        "dataPublicacao": "2026-12-10",
+        "id": "alert-brasil-25mil-doses-2026-12-11",
+        "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
+        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar o SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio da OPAS. O lote permite ampliar a vacinação no SUS, mantendo o foco inicial nos grupos prioritários recomendados.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox por meio dos Fundos Rotatórios da OPAS. Com a aplicação fracionada (cada frasco permitindo até cinco aplicações), o lote tem o potencial de imunizar mais de 60 mil pessoas nos grupos prioritários.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-casos-brasil-2026-12-09",
+        "id": "alert-casos-dobram-brasil-2026-12-09",
         "dataPublicacao": "2026-12-09",
         "orgaoEmissor": "Fonte Oficial",
         "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de mpox no Brasil mais que dobram e chegam a 2.371 em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamento epidemiológico aponta que os casos confirmados de mpox no país mais que dobraram ao longo de 2026, acendendo o alerta para medidas de vigilância e prevenção.",
-        "linkOficial": "https://www.otempo.com.br/saude/2026/12/9/casos-confirmados-de-mpox-no-brasil-mais-que-dobram-e-chegam-a-2-371-em-2026",
+        "resumo": "Levantamento aponta que os casos confirmados de mpox no Brasil mais que duplicaram ao longo de 2026, totalizando 2.371 ocorrências e motivando reforço nas orientações de saúde pública e distribuição de vacinas.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
         "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-variante-brasil-2026-12-05",
-        "dataPublicacao": "2026-12-05",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "Nacional",
-        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
-        "tipo": "nota_tecnica",
-        "resumo": "Autoridades de saúde monitoram a introdução e circulação de uma nova variante da mpox no território brasileiro, intensificando as diretrizes de vigilância genômica.",
-        "linkOficial": "https://www.poder360.com.br/saude/nova-variante-da-mpox-chega-ao-brasil-e-acende-alerta/",
-        "categoria": "Vigilância"
       }
     ]
   }
