@@ -224,7 +224,9 @@ export const DashboardView: FC<DashboardViewProps> = ({
   const totalObitos = selectedUF
     ? (selectedPeriod === 'historico'
         ? (currentState?.obitos || 0)
-        : (currentState?.uf === 'RJ' && periodConfig.start <= '2026-SE46' && periodConfig.end >= '2026-SE46' ? 1 : 0))
+        : (currentState?.uf === 'RJ'
+            ? ['2026-SE36', '2026-SE46'].filter((w) => w >= periodConfig.start && w <= periodConfig.end).length
+            : 0))
     : periodConfig.obitosNacionais;
 
   const vacinasAdquiridas = useMemo(() => {

@@ -200,4 +200,7 @@ test('generalized invariant: epidemicTimeSeries arithmetic & DemographicBreakdow
   const idxSin = demoSrc.indexOf('Sintomas &amp; Topografia das Lesões');
   const idxSoc = demoSrc.indexOf('Perfil Sociodemográfico');
   assert.ok(idxImu !== -1 && idxSin !== -1 && idxSoc !== -1 && idxImu < idxSin && idxSin < idxSoc);
+
+  const dashSrc = fs.readFileSync(path.join(rootDir, 'src/components/DashboardView.tsx'), 'utf-8');
+  assert.equal(dashSrc.includes("'2026-SE36'") && dashSrc.includes("'2026-SE46'"), true);
 });
