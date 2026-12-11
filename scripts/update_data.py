@@ -492,6 +492,7 @@ def fetch_powerbi_data():
         "yearly_cases": yearly_cases,
         "yearly_provaveis": yearly_provaveis,
         "yearly_suspeitos": yearly_suspeitos,
+        "yearly_obitos": yearly_obitos,
         "uf_totals": uf_totals,
         "uf_2026": uf_2026,
         "uf_weekly": uf_weekly,
@@ -526,6 +527,7 @@ def update_time_series_files(pbi_data):
     yearly_cases = pbi_data.get("yearly_cases", {})
     yearly_provaveis = pbi_data.get("yearly_provaveis", {})
     yearly_suspeitos = pbi_data.get("yearly_suspeitos", {})
+    yearly_obitos = pbi_data.get("yearly_obitos", {})
     if not yearly_cases:
         print("⚠️ [Time Series] Sem dados anuais para atualizar time_series.ts.")
         return
