@@ -66,6 +66,8 @@ jobs:
         run: |
           npm ci
           node --experimental-strip-types scripts/export_json.js
+          npm test
+          python -m unittest discover -s tests
           npm run build
           npx playwright install chromium
           npm run qa:prepublish

@@ -37,3 +37,10 @@
 ## 5. Sincronización Dual de Datos
 - Mantener siempre sincronizados en tándem los archivos de producción en `public/data/` y los tipos/datos en `src/data/` (`alerts.json` <-> `alerts.ts`, `vaccination_sites.json` <-> `vaccination_sites.ts`).
 - `scripts/export_json.js` debe preservar y fusionar siempre los datos dinámicos generados por el agente sin sobreescribirlos ciegamente.
+
+---
+
+## 6. Activación Obligatoria de Skills y Tests de Regresión
+- **Lectura Previa de Skills:** Antes de ejecutar tareas de UI/E2E, análisis de datos o creación de skills, el agente DEBE leer el `SKILL.md` correspondiente (`global-ui-functional-tester`, `playwright-cli`, `ml-best-practices`, `skill-creator`).
+- **Tests de Regresión Obligatorios:** Todo bug reportado o cambio en lógica de datos/UI/pipelines DEBE incorporar un test de regresión en `tests/` (`tests/regression.test.mjs` o `tests/test_python_scripts.py`).
+- **Gate Local y CI:** Ejecutar `npm test` y `python -m unittest discover -s tests` antes de cualquier `git push` a `main`, además de la verificación visual con Playwright en producción (Regla 2).
