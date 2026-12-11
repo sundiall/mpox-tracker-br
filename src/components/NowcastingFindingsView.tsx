@@ -55,17 +55,35 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
   const recentNowcastData = useMemo(() => {
     const tail = liveTimeSeries.slice(-4);
     const total = tail.length;
-    return tail.map((d, idx) => {
+    const rows: Array<{
+      semana: string;
+      lagLabel: string;
+      completitudPct: number;
+      observados: number;
+      pendentesEstimados: number;
+      nowcastMediana: number;
+      status: string;
+    }> = [];
+
+    for (let idx = 0; idx < total; idx++) {
+      const d = tail[idx];
       const lag = total - 1 - idx; // 3, 2, 1, 0
       const compInfo = POSTERIOR_COMPLETENESS.find((c) => c.lag === Math.min(lag, 3)) || POSTERIOR_COMPLETENESS[3];
       const observados = d.casosConfirmados ?? d.casosNovos;
-      const nowcastMediana =
-        lag === 0 && observados < 5
-          ? Math.max(observados, Math.round((d.mediaMovel7d || 90) * 0.5))
-          : Math.round(observados / compInfo.factor);
-      const pendentesEstimados = Math.max(0, nowcastMediana - observados);
 
-      return {
+      let nowcastMediana: number;
+      if (lag === 0) {
+        // Para semana em curso (d=0), usar prior estabilizado pela tendência de d=1/d=2 e evitar explosão de 1/0.024
+        const prev1 = rows.length >= 1 ? rows[rows.length - 1].nowcastMediana : (d.mediaMovel7d || observados);
+        const prev2 = rows.length >= 2 ? rows[rows.length - 2].nowcastMediana : prev1;
+        const dampedRatio = prev2 > 0 ? Math.min(1.05, Math.max(0.7, prev1 / prev2)) : 0.85;
+        nowcastMediana = Math.max(observados, Math.round(prev1 * dampedRatio));
+      } else {
+        nowcastMediana = Math.round(observados / compInfo.factor);
+      }
+
+      const pendentesEstimados = Math.max(0, nowcastMediana - observados);
+      rows.push({
         semana: d.semana,
         lagLabel: `d=${lag}`,
         completitudPct: Math.round(compInfo.factor * 1000) / 10,
@@ -73,8 +91,9 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
         pendentesEstimados,
         nowcastMediana,
         status: d.statusConsolidacao === 'preliminar_em_curso' ? 'Em curso' : 'Fechado'
-      };
-    });
+      });
+    }
+    return rows;
   }, [liveTimeSeries]);
 
   // Últimas 12 semanas para acompanhar Confirmados vs Prováveis & Média Móvel
