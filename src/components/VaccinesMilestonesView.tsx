@@ -8,32 +8,18 @@ import {
   ExternalLink,
   Filter,
   CheckCircle2,
-  TrendingUp,
   Users,
   FileText,
   Clock,
   MapPin,
   Sparkles
 } from 'lucide-react';
-import { 
-  ResponsiveContainer, 
-  ComposedChart, 
-  Bar, 
-  Line, 
-  XAxis, 
-  YAxis, 
-  Tooltip, 
-  Legend, 
-  CartesianGrid,
-  ReferenceLine 
-} from 'recharts';
 import { vaccineMilestones, vaccinePopulationsRelease } from '../data/vaccines';
 import type { VaccineMilestone } from '../data/vaccines';
 import { officialAlerts } from '../data/alerts';
 import type { OfficialAlert } from '../data/alerts';
 import { vaccinationSites } from '../data/vaccination_sites';
 import type { VaccinationSite } from '../data/vaccination_sites';
-import { vaccineProgressTimeData } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 
 interface VaccinesMilestonesViewProps {
@@ -46,15 +32,6 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
   const [filterTipo, setFilterTipo] = useState<string>('todos');
   const [liveAlerts, setLiveAlerts] = useState<OfficialAlert[]>(officialAlerts);
   const [liveSites, setLiveSites] = useState<VaccinationSite[]>(vaccinationSites);
-  const [isMobile, setIsMobile] = useState<boolean>(
-    typeof window !== 'undefined' ? window.innerWidth < 768 : false
-  );
-
-  useEffect(() => {
-    const handleResize = () => setIsMobile(window.innerWidth < 768);
-    window.addEventListener('resize', handleResize);
-    return () => window.removeEventListener('resize', handleResize);
-  }, []);
 
   useEffect(() => {
     fetch('/data/alerts.json')
@@ -112,45 +89,6 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
       case 'estudo':
         return { label: 'Estudo / Efetividade', color: 'bg-cyan-500/15 text-cyan-300 border-cyan-500/30' };
     }
-  };
-
-  const customTooltip = ({ active, payload, label }: any) => {
-    if (active && payload && payload.length) {
-      const dataPoint = payload[0]?.payload;
-      return (
-        <div className="bg-slate-900 border border-slate-700 p-3 rounded-lg shadow-xl text-xs space-y-1.5 min-w-[220px]">
-          <div className="font-semibold text-slate-200 border-b border-slate-800 pb-1 flex items-center justify-between">
-            <span className="text-cyan-300">Mês: {label}</span>
-            <span className="text-[10px] text-slate-500 font-mono">{dataPoint?.mes}</span>
-          </div>
-          <p className="text-slate-300 flex justify-between">
-            <span>Doses Distribuídas:</span>
-            <strong className="text-white font-mono">{dataPoint?.dosesDistribuidasAcumuladas?.toLocaleString('pt-BR')}</strong>
-          </p>
-          <p className="text-emerald-400 flex justify-between">
-            <span>Doses Aplicadas SUS:</span>
-            <strong className="font-mono">{dataPoint?.dosesAplicadasAcumuladas?.toLocaleString('pt-BR')}</strong>
-          </p>
-          <div className="pt-1 border-t border-slate-800 text-[10px] text-slate-400 space-y-0.5">
-            <div className="flex justify-between">
-              <span>1ª Dose:</span>
-              <span className="text-slate-300 font-mono">{dataPoint?.primeiraDose?.toLocaleString('pt-BR')}</span>
-            </div>
-            <div className="flex justify-between">
-              <span>2ª Dose:</span>
-              <span className="text-slate-300 font-mono">{dataPoint?.segundaDose?.toLocaleString('pt-BR')}</span>
-            </div>
-          </div>
-          {dataPoint?.marco && (
-            <div className="mt-1 p-1.5 rounded bg-purple-950/80 border border-purple-800/80 text-[10px] text-purple-200 flex items-center gap-1">
-              <Syringe className="w-3 h-3 text-purple-400 shrink-0" />
-              <span><strong>Marco:</strong> {dataPoint.marco}</span>
-            </div>
-          )}
-        </div>
-      );
-    }
-    return null;
   };
 
   return (
@@ -324,71 +262,6 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
               </div>
             </div>
           ))}
-        </div>
-      </div>
-
-      {/* Gráfico Temporal de Evolução da Vacinação */}
-      <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4">
-        <div className="border-b border-slate-800/80 pb-3">
-          <h3 className="text-base font-bold text-white flex items-center gap-2">
-            <TrendingUp className="w-4 h-4 text-emerald-400" />
-            Evolução Temporal: Doses Distribuídas vs. Doses Aplicadas no Brasil
-          </h3>
-          <p className="text-xs text-slate-400 mt-0.5">
-            Progressão cumulativa de remessas enviadas aos estados e doses administradas pelo PNI
-          </p>
-        </div>
-
-        <div className="h-80 w-full">
-          <ResponsiveContainer width="100%" height="100%">
-            <ComposedChart data={vaccineProgressTimeData} margin={{ top: 25, right: isMobile ? 8 : 20, left: isMobile ? -16 : -5, bottom: 25 }}>
-              <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" vertical={false} />
-              <XAxis 
-                dataKey="periodoRotulo" 
-                stroke="#64748b" 
-                tickLine={false}
-                interval={isMobile ? 7 : 5}
-                height={isMobile ? 38 : 48}
-                tick={{ angle: -30, textAnchor: 'end', fontSize: isMobile ? 8 : 10, fill: '#64748b', dy: 4, dx: -3 }}
-              />
-              <YAxis stroke="#64748b" fontSize={isMobile ? 8 : 10} width={isMobile ? 28 : 45} tickLine={false} />
-              <Tooltip content={customTooltip} />
-              <Legend 
-                wrapperStyle={{ fontSize: '11px', paddingTop: '10px', color: '#cbd5e1' }}
-                formatter={(val) => <span style={{ color: '#cbd5e1', fontWeight: 500 }}>{val}</span>}
-              />
-              <Bar 
-                dataKey="dosesDistribuidasAcumuladas" 
-                name="Doses Distribuídas (Estoque Nacional)" 
-                fill="#334155" 
-                radius={[4, 4, 0, 0]} 
-              />
-              <Line 
-                type="monotone" 
-                dataKey="dosesAplicadasAcumuladas" 
-                name="Doses Aplicadas no SUS" 
-                stroke="#10b981" 
-                strokeWidth={3} 
-                dot={false} 
-              />
-              {/* Marcos Históricos de Imunização Posicionados na Escala Temporal Exata */}
-              {vaccineProgressTimeData.filter((d) => d.marco).map((m, idx) => (
-                <ReferenceLine
-                  key={m.mes}
-                  x={m.periodoRotulo}
-                  stroke={m.marcoCategoria === 'distribuicao' ? '#10b981' : m.marcoCategoria === 'aquisicao' ? '#38bdf8' : '#c084fc'}
-                  strokeDasharray="3 3"
-                  label={{
-                    value: m.marco,
-                    position: 'top',
-                    fill: '#cbd5e1',
-                    fontSize: 9,
-                    dy: idx % 2 === 0 ? -10 : -22
-                  }}
-                />
-              ))}
-            </ComposedChart>
-          </ResponsiveContainer>
         </div>
       </div>
 
