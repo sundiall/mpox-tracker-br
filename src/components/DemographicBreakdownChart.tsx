@@ -19,6 +19,7 @@ interface DemographicBreakdownChartProps {
   selectedUF: string | null;
   onSelectUF?: (uf: string | null) => void;
   periodTotalCases?: number;
+  periodTotalDeaths?: number;
   periodLabel?: string;
 }
 
@@ -28,18 +29,19 @@ const DONUT_COLORS_RACE = ['#38bdf8', '#fbbf24', '#f87171', '#a78bfa', '#34d399'
 const DONUT_COLORS_HIV = ['#6366f1', '#06b6d4', '#475569'];
 const DONUT_COLORS_SEV = ['#10b981', '#f59e0b', '#64748b', '#ef4444'];
 const DONUT_COLORS_COMP = ['#10b981', '#34d399', '#f43f5e', '#475569'];
-const DONUT_COLORS_DEATHS = ['#dc2626', '#7c3aed', '#334155'];
+const DONUT_COLORS_DEATHS = ['#dc2626', '#7c3aed', '#f59e0b', '#334155'];
 const DONUT_COLORS_HOSP_IMUNO = ['#dc2626', '#f59e0b', '#fbbf24', '#7c3aed', '#0891b2', '#64748b'];
 
 export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
   selectedUF,
   onSelectUF,
   periodTotalCases,
+  periodTotalDeaths,
   periodLabel
 }) => {
   const [activeTab, setActiveTab] = useState<'sociodemo' | 'sintomas_lesoes' | 'imunidade'>('sociodemo');
 
-  const rawBreakdown = getDemographicBreakdown(selectedUF);
+  const rawBreakdown = getDemographicBreakdown(selectedUF, periodTotalDeaths);
 
   const scale = periodTotalCases !== undefined ? (periodTotalCases / 15488) : 1;
   const activeBaseCasos = periodTotalCases !== undefined 
@@ -527,40 +529,51 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
             </div>
 
             {/* Donut 3: Óbitos por Mpox segundo Perfil Imunológico */}
-            <div className="p-3.5 bg-slate-950 rounded-xl border border-rose-900/50 flex flex-col items-center">
-              <span className="text-xs font-semibold text-rose-200 block mb-1 text-center">
-                Óbitos por Mpox segundo Perfil Imunológico (18/18 em Imunossuprimidos)
-              </span>
-              <div className="h-48 w-full">
-                <ResponsiveContainer width="100%" height="100%">
-                  <PieChart>
-                    <Tooltip content={customTooltip} />
-                    <Pie
-                      data={breakdown.deathsByImmuneProfile}
-                      dataKey="porcentagem"
-                      nameKey="categoria"
-                      cx="50%"
-                      cy="50%"
-                      innerRadius={48}
-                      outerRadius={70}
-                      paddingAngle={3}
-                    >
-                      {breakdown.deathsByImmuneProfile.map((_, idx) => (
-                        <Cell key={`cell-deaths-${idx}`} fill={DONUT_COLORS_DEATHS[idx % DONUT_COLORS_DEATHS.length]} />
-                      ))}
-                    </Pie>
-                  </PieChart>
-                </ResponsiveContainer>
-              </div>
-              <div className="flex flex-wrap items-center justify-center gap-3 text-[11px] font-mono pt-1">
-                <span className="text-rose-400 font-bold">PVHIV &lt;200 / Imuno: 94,4% (17)</span>
-                <span className="text-purple-400 font-bold">Não PVHIV Imuno: 5,6% (1)</span>
-                <span className="text-slate-400">Imunocompetentes: 0% (0)</span>
-              </div>
-              <p className="text-[10px] text-amber-300/90 text-center mt-1.5">
-                Limitante: baseado nos microdatos nominais do último corte OpenDataSUS (2022–31/08/2026).
-              </p>
-            </div>
+            {(() => {
+              const totalDeathsInChart = breakdown.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
+              const legendColors = ['text-rose-400 font-bold', 'text-purple-400 font-bold', 'text-amber-400 font-bold', 'text-slate-400'];
+              return (
+                <div className="p-3.5 bg-slate-950 rounded-xl border border-rose-900/50 flex flex-col items-center">
+                  <span className="text-xs font-semibold text-rose-200 block mb-1 text-center">
+                    Óbitos por Mpox segundo Perfil Imunológico ({totalDeathsInChart} no recorte • 18/18 microdados em imunossuprimidos)
+                  </span>
+                  <div className="h-48 w-full">
+                    <ResponsiveContainer width="100%" height="100%">
+                      <PieChart>
+                        <Tooltip content={customTooltip} />
+                        <Pie
+                          data={breakdown.deathsByImmuneProfile}
+                          dataKey="porcentagem"
+                          nameKey="categoria"
+                          cx="50%"
+                          cy="50%"
+                          innerRadius={48}
+                          outerRadius={70}
+                          paddingAngle={3}
+                        >
+                          {breakdown.deathsByImmuneProfile.map((entry, idx) => (
+                            <Cell
+                              key={`cell-deaths-${entry.categoria}`}
+                              fill={entry.categoria.includes('Pós-corte') ? '#f59e0b' : entry.categoria.includes('Imunocompetentes') ? '#334155' : DONUT_COLORS_DEATHS[idx % DONUT_COLORS_DEATHS.length]}
+                            />
+                          ))}
+                        </Pie>
+                      </PieChart>
+                    </ResponsiveContainer>
+                  </div>
+                  <div className="flex flex-wrap items-center justify-center gap-3 text-[11px] font-mono pt-1">
+                    {breakdown.deathsByImmuneProfile.map((entry, idx) => (
+                      <span key={entry.categoria} className={entry.categoria.includes('Pós-corte') ? 'text-amber-400 font-bold' : entry.categoria.includes('Imunocompetentes') ? 'text-slate-400' : legendColors[idx % legendColors.length]}>
+                        {entry.categoria}: {entry.porcentagem.toLocaleString('pt-BR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })}% ({entry.totalCasos})
+                      </span>
+                    ))}
+                  </div>
+                  <p className="text-[10px] text-amber-300/90 text-center mt-1.5">
+                    Limitante: perfil imunológico detalhado nos microdados nominais OpenDataSUS (2022–31/08/2026, n=18); óbitos posteriores ajustados dinamicamente pelo painel oficial.
+                  </p>
+                </div>
+              );
+            })()}
 
             {/* Donut 4: Hospitalizações por Perfil PVHIV / Imunossupressão */}
             <div className="p-3.5 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">

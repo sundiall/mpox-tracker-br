@@ -68,9 +68,13 @@ test('epidemiology_breakdown has sorted transmission routes, 18/18 deaths in imm
     );
   }
   const totalDeaths = bd.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
-  assert.equal(totalDeaths, 18);
+  assert.equal(totalDeaths, nationalSummary.totalObitos);
   const immunocompDeaths = bd.deathsByImmuneProfile.find((d) => d.categoria.includes('Imunocompetentes'));
   assert.equal(immunocompDeaths?.totalCasos, 0);
+  const bd2026 = getDemographicBreakdown(null, 2);
+  assert.equal(bd2026.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0), 2);
+  const bdFuture = getDemographicBreakdown(null, 21);
+  assert.equal(bdFuture.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0), 21);
 
   // All PVHIV categories must be contiguous in hospitalizationByImmuneProfile
   const pvhivIndices = bd.hospitalizationByImmuneProfile

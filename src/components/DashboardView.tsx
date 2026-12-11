@@ -517,6 +517,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
         selectedUF={selectedUF} 
         onSelectUF={onSelectUF} 
         periodTotalCases={totalConfirmados}
+        periodTotalDeaths={totalObitos}
         periodLabel={periodConfig.label}
       />
 

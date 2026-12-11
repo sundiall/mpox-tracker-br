@@ -45,9 +45,12 @@ export interface StateDemographicBreakdown {
  * Obtém a decomposição epidemiológica e demográfica ajustada por estado ou Brasil consolidado.
  * Calibrada diretamente com os microdados do Painel Mpox (CNIE / SVSA / MS).
  */
-export function getDemographicBreakdown(uf?: string | null): StateDemographicBreakdown {
+export function getDemographicBreakdown(uf?: string | null, totalDeathsOverride?: number): StateDemographicBreakdown {
   const state = uf ? statesData.find((s) => s.uf === uf) : null;
   const totalBaseCasos = state ? state.casosConfirmados : nationalSummary.totalConfirmados;
+  const effectiveDeaths = totalDeathsOverride !== undefined
+    ? totalDeathsOverride
+    : (state ? state.obitos : nationalSummary.totalObitos);
   const nomeTerritorio = state ? `${state.nome} (${state.uf})` : 'Brasil (Consolidado Nacional)';
 
   // 1. Sexo Biológico ao Nascimento (Oficial: 93% Masculino, 7% Feminino)
@@ -150,12 +153,36 @@ export function getDemographicBreakdown(uf?: string | null): StateDemographicBre
     { via: 'Transmissão vertical', porcentagem: 0.02, totalCasos: 1 }
   ];
 
-  // 11. Óbitos por Mpox segundo Perfil Imunológico (OpenDataSUS 2022–31/08/2026, n=18 óbitos confirmados)
-  const deathsByImmuneProfile: DemographicSlice[] = [
-    { categoria: 'PVHIV (<200 / Imunossuprimido)', porcentagem: 94.4, totalCasos: 17 },
-    { categoria: 'Não PVHIV (Imunossuprimido)', porcentagem: 5.6, totalCasos: 1 },
-    { categoria: 'PVHIV (≥200) & Imunocompetentes', porcentagem: 0.0, totalCasos: 0 }
-  ];
+  // 11. Óbitos por Mpox segundo Perfil Imunológico (Microdados OpenDataSUS n=18 + óbitos pós-corte ajustados dinamicamente)
+  const roundPct = (val: number, total: number) =>
+    total > 0 ? Math.round((val / total) * 1000) / 10 : 0;
+
+  let deathsByImmuneProfile: DemographicSlice[];
+  if (effectiveDeaths <= 0) {
+    deathsByImmuneProfile = [
+      { categoria: 'PVHIV (<200 / Imunossuprimido)', porcentagem: 0, totalCasos: 0 },
+      { categoria: 'Não PVHIV (Imunossuprimido)', porcentagem: 0, totalCasos: 0 },
+      { categoria: 'PVHIV (≥200) & Imunocompetentes', porcentagem: 0, totalCasos: 0 }
+    ];
+  } else if (effectiveDeaths >= 18) {
+    const postCutoff = effectiveDeaths - 18;
+    deathsByImmuneProfile = [
+      { categoria: 'PVHIV (<200 / Imunossuprimido)', porcentagem: roundPct(17, effectiveDeaths), totalCasos: 17 },
+      { categoria: 'Não PVHIV (Imunossuprimido)', porcentagem: roundPct(1, effectiveDeaths), totalCasos: 1 },
+      ...(postCutoff > 0
+        ? [{ categoria: 'Pós-corte OpenDataSUS (perfil pendente)', porcentagem: roundPct(postCutoff, effectiveDeaths), totalCasos: postCutoff }]
+        : []),
+      { categoria: 'PVHIV (≥200) & Imunocompetentes', porcentagem: 0.0, totalCasos: 0 }
+    ];
+  } else {
+    const pvhivLow = Math.round((effectiveDeaths * 17) / 18);
+    const nonPvhivImuno = Math.max(0, effectiveDeaths - pvhivLow);
+    deathsByImmuneProfile = [
+      { categoria: 'PVHIV (<200 / Imunossuprimido)', porcentagem: roundPct(pvhivLow, effectiveDeaths), totalCasos: pvhivLow },
+      { categoria: 'Não PVHIV (Imunossuprimido)', porcentagem: roundPct(nonPvhivImuno, effectiveDeaths), totalCasos: nonPvhivImuno },
+      { categoria: 'PVHIV (≥200) & Imunocompetentes', porcentagem: 0.0, totalCasos: 0 }
+    ];
+  }
 
   // 12. Hospitalizações por Perfil PVHIV/Imunossupressão (OpenDataSUS 2022–31/08/2026, n=824 internações)
   const hospitalizationByImmuneProfile: DemographicSlice[] = [
