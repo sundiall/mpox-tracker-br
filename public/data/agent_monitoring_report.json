@@ -1,49 +1,71 @@
 {
-  "timestamp": "2026-12-11T09:32:55.993720-03:00",
-  "totalItensVarredura": 36,
+  "timestamp": "2026-12-11T09:48:02.180313-03:00",
+  "totalItensVarredura": 35,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Recebimento de novo lote de 25 mil doses de vacina contra mpox via OPAS",
+        "titulo": "Recebimento de novo lote de 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS, permitindo ampliar o estoque do SUS e imunizar mais de 60 mil pessoas devido ao fracionamento."
+        "descricao": "Ministério da Saúde recebeu 25 mil doses de vacina contra mpox via OPAS, com potencial para imunizar mais de 60 mil pessoas pelo SUS."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-recebimento-lote-25mil-2026-12-10",
+        "id": "alert-br-recebimento-lote-vacinas-2026-12-10",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas via OPAS. Com o fracionamento em frascos que permitem até cinco aplicações, o lote tem potencial para imunizar mais de 60 mil pessoas no SUS.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. O frasco permite até cinco aplicações, viabilizando a imunização de mais de 60 mil pessoas no esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ms-confirmacao-casos-2026-12-11",
+        "id": "alert-ms-novos-casos-2026-12-11",
         "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Fonte Oficial",
         "ufRelacionada": "MS",
         "titulo": "Mato Grosso do Sul confirma 12 novos casos de Mpox em três dias",
         "tipo": "alerta_urgente",
-        "resumo": "Capital News relata a confirmação de 12 novos casos de mpox em Mato Grosso do Sul no intervalo de três dias, acendendo o alerta de vigilância epidemiológica na região.",
+        "resumo": "Secretaria de Saúde registra alta expressiva com confirmação de 12 novos casos de mpox em Mato Grosso do Sul no intervalo de três dias.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2RLcHExUk1vMHNMOHhZSDQ1VVlSdjBHUktHWUJWckVqVWFLcWlnU295NGVjTVdaUWMyQ1BUYnhROGIzeUp2dENNdFhUejdYdGJadkFKUUI3MXpjM3F6VGpPR3gyaTZTQVVCcXdsVWJ6dm83bXUtUEp1dFp6ajlUZzZvWVBRdkx4Z3FscnBJb3FYeWNWRE5CY3pQdmhJVWxEQy1SMjduVnpfaEJvclN2TklqVlRDcGR2a3NaTWItN0tneU50UVlhag?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-br-alta-casos-2026-12-09",
-        "dataPublicacao": "2026-12-09",
+        "id": "alert-pe-petrolina-casos-2026-12-11",
+        "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "Nacional",
-        "titulo": "Casos confirmados de mpox no Brasil mais que dobram e chegam a 2.371 em 2026",
+        "ufRelacionada": "PE",
+        "titulo": "Petrolina confirma quatro casos de mpox; Ministério da Saúde recebe doses",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamento divulgado por veículos de imprensa aponta que os casos confirmados de mpox no Brasil mais que dobraram em 2026, ultrapassando a marca de 2.300 registros em meio aos esforços de vacinação.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
+        "resumo": "Município de Petrolina confirma quatro casos de mpox em meio à alta nacional da doença e chegada de novas doses ao país.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZk4yNzdHb2RjWnBLS0Y2Mm9mcGxHVmF2OGFEeV9pdUh2WllZTVpTZHJaWFVDS3p0d2pnQldVdlpKNGMzR0F6OXBTemkyX0hpSzdabXpZeVJTb2RYdFIwOFlwRC01Qk1kaUtLaHF1dnJkVWJHOHJ4ZlR0dUw5MTBVeTkzTVI5ZE9BVGMzQmdUaHJTUVdTdkt3Sm51U1Z5RGJKZ0ZtemdodnF1Y1NOaWstZkRJVzFjTk5WWU56NGdqU2hxYXluTEd6eTJPMmRnSDJrajItcGgzQnJGMGc?oc=5",
         "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-rj-segunda-dose-2026-12-04",
+        "dataPublicacao": "2026-12-04",
+        "orgaoEmissor": "SMS-Rio",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio de Janeiro inicia aplicação da segunda dose da vacina contra Mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A prefeitura do Rio de Janeiro iniciou a aplicação da segunda dose da vacina contra mpox nos postos e centros de referência designados.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHhsUGFnXzZ3VEl3LXVxM1dsWm1PR3hOell0eTdzbDYtQThsWHNmZzY5VVBIaGxyTnE5TnJST0RRUWppN1EtcGpJUkdaWVFudmdLNFNkWE81SnQ0S2lBWlYzMFVEaDdqZ3pvQWkxcmJ5cHBaeEJDR1FMaTBFNU5IYXNUZFh4UGxlNGRiZm9uOEI2NVBoelFVclNCTmdLdENWclBF?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-usp-nova-variante-2026-11-30",
+        "dataPublicacao": "2026-11-30",
+        "orgaoEmissor": "Fiocruz",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da Mpox avança pelo mundo e chega ao Brasil",
+        "tipo": "nota_tecnica",
+        "resumo": "Estudos e boletins divulgados pela USP e instituições científicas alertam para a circulação de nova variante da mpox no Brasil, acendendo o alerta para monitoramento de casos graves.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
+        "categoria": "Vigilância"
       }
     ]
   }
