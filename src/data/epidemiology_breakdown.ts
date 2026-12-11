@@ -17,6 +17,12 @@ export interface LesionLocation {
   frequenciaPercentual: number;
 }
 
+export interface TransmissionRoute {
+  via: string;
+  porcentagem: number;
+  totalCasos: number;
+}
+
 export interface StateDemographicBreakdown {
   totalBaseCasos: number;
   nomeTerritorio: string;
@@ -30,6 +36,9 @@ export interface StateDemographicBreakdown {
   lesionLocation: LesionLocation[];
   immuneStatus: DemographicSlice[];
   severityMetrics: DemographicSlice[];
+  transmissionRoutes: TransmissionRoute[];
+  deathsByImmuneProfile: DemographicSlice[];
+  hospitalizationByImmuneProfile: DemographicSlice[];
 }
 
 /**
@@ -129,6 +138,35 @@ export function getDemographicBreakdown(uf?: string | null): StateDemographicBre
     { categoria: 'Admissão em UTI (Imunossupressão Severa)', porcentagem: 1.2, totalCasos: Math.round(totalBaseCasos * 0.012) }
   ];
 
+  // 10. Vias de Transmissão Notificadas (Microdados OpenDataSUS 2022–31/08/2026 entre vias conhecidas, n=6.313)
+  const transmissionRoutes: TransmissionRoute[] = [
+    { via: 'Transmissão sexual', porcentagem: 89.86, totalCasos: 5673 },
+    { via: 'Outra via informada', porcentagem: 6.23, totalCasos: 393 },
+    { via: 'Contato com material contaminado', porcentagem: 2.33, totalCasos: 147 },
+    { via: 'Associado ao cuidado de saúde', porcentagem: 1.28, totalCasos: 81 },
+    { via: 'Animal para o homem', porcentagem: 0.13, totalCasos: 8 },
+    { via: 'Exposição em laboratório', porcentagem: 0.10, totalCasos: 6 },
+    { via: 'Drogas IV / Transfusão', porcentagem: 0.06, totalCasos: 4 },
+    { via: 'Transmissão vertical', porcentagem: 0.02, totalCasos: 1 }
+  ];
+
+  // 11. Óbitos por Mpox segundo Perfil Imunológico (OpenDataSUS 2022–31/08/2026, n=18 óbitos confirmados)
+  const deathsByImmuneProfile: DemographicSlice[] = [
+    { categoria: 'PVHIV (<200 / Imunossuprimido)', porcentagem: 94.4, totalCasos: 17 },
+    { categoria: 'Não PVHIV (Imunossuprimido)', porcentagem: 5.6, totalCasos: 1 },
+    { categoria: 'PVHIV (≥200) & Imunocompetentes', porcentagem: 0.0, totalCasos: 0 }
+  ];
+
+  // 12. Hospitalizações por Perfil PVHIV/Imunossupressão (OpenDataSUS 2022–31/08/2026, n=824 internações)
+  const hospitalizationByImmuneProfile: DemographicSlice[] = [
+    { categoria: 'PVHIV (<200 / Imunossuprimido) • Taxa 7,66%', porcentagem: 27.4, totalCasos: 226 },
+    { categoria: 'PVHIV (≥200) • Taxa 6,58%', porcentagem: 12.3, totalCasos: 101 },
+    { categoria: 'PVHIV (CD4 Desconhecido) • Taxa 4,76%', porcentagem: 5.0, totalCasos: 41 },
+    { categoria: 'Não PVHIV (Imunossuprimido) • Taxa 17,00%', porcentagem: 2.1, totalCasos: 17 },
+    { categoria: 'Não PVHIV (Imunocompetente) • Taxa 4,74%', porcentagem: 34.1, totalCasos: 281 },
+    { categoria: 'HIV Desconhecido • Taxa 4,54%', porcentagem: 19.2, totalCasos: 158 }
+  ];
+
   return {
     totalBaseCasos,
     nomeTerritorio,
@@ -141,7 +179,10 @@ export function getDemographicBreakdown(uf?: string | null): StateDemographicBre
     symptomsPrevalence,
     lesionLocation,
     immuneStatus,
-    severityMetrics
+    severityMetrics,
+    transmissionRoutes,
+    deathsByImmuneProfile,
+    hospitalizationByImmuneProfile
   };
 }
 

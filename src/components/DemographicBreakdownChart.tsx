@@ -27,6 +27,9 @@ const DONUT_COLORS_AGE = ['#94a3b8', '#06b6d4', '#0284c7', '#3b82f6', '#6366f1',
 const DONUT_COLORS_RACE = ['#38bdf8', '#fbbf24', '#f87171', '#a78bfa', '#34d399', '#64748b'];
 const DONUT_COLORS_HIV = ['#6366f1', '#06b6d4', '#475569'];
 const DONUT_COLORS_SEV = ['#10b981', '#f59e0b', '#64748b', '#ef4444'];
+const DONUT_COLORS_COMP = ['#10b981', '#34d399', '#f43f5e', '#475569'];
+const DONUT_COLORS_DEATHS = ['#dc2626', '#7c3aed', '#334155'];
+const DONUT_COLORS_HOSP_IMUNO = ['#dc2626', '#f59e0b', '#fbbf24', '#7c3aed', '#0891b2', '#64748b'];
 
 export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
   selectedUF,
@@ -83,7 +86,9 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
         .sort((a, b) => b.prevalenciaPercentual - a.prevalenciaPercentual),
       lesionLocation: [...rawBreakdown.lesionLocation]
         .map(item => ({ ...item }))
-        .sort((a, b) => b.frequenciaPercentual - a.frequenciaPercentual)
+        .sort((a, b) => b.frequenciaPercentual - a.frequenciaPercentual),
+      transmissionRoutes: [...rawBreakdown.transmissionRoutes]
+        .sort((a, b) => b.porcentagem - a.porcentagem)
     };
   }, [rawBreakdown, scale, activeBaseCasos]);
 
@@ -93,7 +98,7 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
       return (
         <div className="bg-slate-900 border border-slate-700 p-2.5 rounded-lg shadow-xl text-xs space-y-1">
           <p className="font-semibold text-slate-200">
-            {data.categoria || data.sintoma || data.localizacao}
+            {data.categoria || data.sintoma || data.localizacao || data.via}
           </p>
           <p className="text-cyan-400 font-medium">
             Proporção: {data.porcentagem || data.prevalenciaPercentual || data.frequenciaPercentual}%
@@ -183,7 +188,7 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
       {/* ABA 1: PERFIL SOCIODEMOGRÁFICO CONSOLIDADO COM GRÁFICOS DONUT */}
       {activeTab === 'sociodemo' && (
         <div className="space-y-4">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
             {/* Donut 1: Sexo ao Nascimento */}
             <div className="p-3.5 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
               <span className="text-xs font-semibold text-slate-300 block mb-1">
@@ -289,6 +294,39 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
                 <span className="text-slate-400">Ignorado: 12,8%</span>
               </div>
             </div>
+
+            {/* Donut 4: Comportamento Sexual (HSH) */}
+            <div className="p-3.5 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
+              <span className="text-xs font-semibold text-slate-300 block mb-1">
+                Comportamento Sexual
+              </span>
+              <div className="h-44 w-full">
+                <ResponsiveContainer width="100%" height="100%">
+                  <PieChart>
+                    <Tooltip content={customTooltip} />
+                    <Pie
+                      data={breakdown.sexualBehaviorDistribution}
+                      dataKey="porcentagem"
+                      nameKey="categoria"
+                      cx="50%"
+                      cy="50%"
+                      innerRadius={45}
+                      outerRadius={65}
+                      paddingAngle={2}
+                    >
+                      {breakdown.sexualBehaviorDistribution.map((_, idx) => (
+                        <Cell key={`cell-comp-${idx}`} fill={DONUT_COLORS_COMP[idx % DONUT_COLORS_COMP.length]} />
+                      ))}
+                    </Pie>
+                  </PieChart>
+                </ResponsiveContainer>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-2 text-[11px] font-mono text-slate-300 pt-1">
+                <span className="text-emerald-300">HSH: 65%</span>
+                <span className="text-rose-300">Het.: 9%</span>
+                <span className="text-slate-400">Ign.: 26%</span>
+              </div>
+            </div>
           </div>
 
           {/* Destaques de Identidade de Gênero e Orientação */}
@@ -373,6 +411,41 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
               </p>
             </div>
           </div>
+
+          {/* Gráfico 3: Vias de Transmissão Notificadas (OpenDataSUS até 31/08/2026) */}
+          <div className="p-3.5 bg-slate-950 rounded-xl border border-slate-800 space-y-2">
+            <div className="border-b border-slate-800/80 pb-1.5 flex flex-wrap items-center justify-between gap-2">
+              <div>
+                <span className="font-bold text-white text-xs block">
+                  3. Vias de Transmissão Provável Notificadas (Entre Vias Conhecidas)
+                </span>
+                <span className="text-[11px] text-slate-400">
+                  Ordenado de maior para menor frequência entre fichas com via preenchida
+                </span>
+              </div>
+              <span className="text-[10px] font-mono text-amber-300 bg-amber-950/50 px-2 py-0.5 rounded border border-amber-800/50">
+                OpenDataSUS • Corte até 31/08/2026
+              </span>
+            </div>
+            <div className="h-64 w-full">
+              <ResponsiveContainer width="100%" height="100%">
+                <BarChart
+                  data={breakdown.transmissionRoutes}
+                  layout="vertical"
+                  margin={{ top: 5, right: 20, left: 90, bottom: 0 }}
+                >
+                  <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" horizontal={false} />
+                  <XAxis type="number" stroke="#64748b" fontSize={10} unit="%" domain={[0, 100]} />
+                  <YAxis type="category" dataKey="via" stroke="#94a3b8" fontSize={10} tickLine={false} width={175} />
+                  <Tooltip content={customTooltip} />
+                  <Bar dataKey="porcentagem" name="Frequência (%)" fill="#0284c7" radius={[0, 4, 4, 0]} />
+                </BarChart>
+              </ResponsiveContainer>
+            </div>
+            <p className="text-[10px] text-amber-300/90">
+              Nota: Dados nominais de via de transmissão limitados ao último corte público do OpenDataSUS/e-SUS Sinan (31/08/2026), não incluindo o repunte posterior a setembro/2026.
+            </p>
+          </div>
         </div>
       )}
 
@@ -450,6 +523,80 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
               </div>
               <p className="text-[10px] text-slate-500 text-center mt-1">
                 Internações e gravidade associadas a imunossupressão grave (CD4 &lt; 200 céls/mm³).
+              </p>
+            </div>
+
+            {/* Donut 3: Óbitos por Mpox segundo Perfil Imunológico */}
+            <div className="p-3.5 bg-slate-950 rounded-xl border border-rose-900/50 flex flex-col items-center">
+              <span className="text-xs font-semibold text-rose-200 block mb-1 text-center">
+                Óbitos por Mpox segundo Perfil Imunológico (18/18 em Imunossuprimidos)
+              </span>
+              <div className="h-48 w-full">
+                <ResponsiveContainer width="100%" height="100%">
+                  <PieChart>
+                    <Tooltip content={customTooltip} />
+                    <Pie
+                      data={breakdown.deathsByImmuneProfile}
+                      dataKey="porcentagem"
+                      nameKey="categoria"
+                      cx="50%"
+                      cy="50%"
+                      innerRadius={48}
+                      outerRadius={70}
+                      paddingAngle={3}
+                    >
+                      {breakdown.deathsByImmuneProfile.map((_, idx) => (
+                        <Cell key={`cell-deaths-${idx}`} fill={DONUT_COLORS_DEATHS[idx % DONUT_COLORS_DEATHS.length]} />
+                      ))}
+                    </Pie>
+                  </PieChart>
+                </ResponsiveContainer>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-3 text-[11px] font-mono pt-1">
+                <span className="text-rose-400 font-bold">PVHIV &lt;200 / Imuno: 94,4% (17)</span>
+                <span className="text-purple-400 font-bold">Não PVHIV Imuno: 5,6% (1)</span>
+                <span className="text-slate-400">Imunocompetentes: 0% (0)</span>
+              </div>
+              <p className="text-[10px] text-amber-300/90 text-center mt-1.5">
+                Limitante: baseado nos microdatos nominais do último corte OpenDataSUS (2022–31/08/2026).
+              </p>
+            </div>
+
+            {/* Donut 4: Hospitalizações por Perfil PVHIV / Imunossupressão */}
+            <div className="p-3.5 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
+              <span className="text-xs font-semibold text-slate-300 block mb-1 text-center">
+                Hospitalizações & Taxa de Internação por Perfil PVHIV / Imuno
+              </span>
+              <div className="h-48 w-full">
+                <ResponsiveContainer width="100%" height="100%">
+                  <PieChart>
+                    <Tooltip content={customTooltip} />
+                    <Pie
+                      data={breakdown.hospitalizationByImmuneProfile}
+                      dataKey="porcentagem"
+                      nameKey="categoria"
+                      cx="50%"
+                      cy="50%"
+                      innerRadius={48}
+                      outerRadius={70}
+                      paddingAngle={2}
+                    >
+                      {breakdown.hospitalizationByImmuneProfile.map((_, idx) => (
+                        <Cell key={`cell-hosp-imuno-${idx}`} fill={DONUT_COLORS_HOSP_IMUNO[idx % DONUT_COLORS_HOSP_IMUNO.length]} />
+                      ))}
+                    </Pie>
+                  </PieChart>
+                </ResponsiveContainer>
+              </div>
+              <div className="flex flex-wrap items-center justify-center gap-2 text-[10px] font-mono pt-1">
+                <span className="text-rose-400">PVHIV &lt;200/Imuno: 7,66%</span>
+                <span className="text-amber-400">PVHIV ≥200: 6,58%</span>
+                <span className="text-amber-200">PVHIV Desc.: 4,76%</span>
+                <span className="text-purple-400 font-bold">Não PVHIV Imuno: 17,0%</span>
+                <span className="text-cyan-400">Imunocomp.: 4,74%</span>
+              </div>
+              <p className="text-[10px] text-amber-300/90 text-center mt-1.5">
+                Limitante: distribuição calculada sobre o último corte OpenDataSUS (2022–31/08/2026).
               </p>
             </div>
           </div>
