@@ -8,6 +8,7 @@ import {
 } from 'lucide-react';
 import { officialAlerts } from '../data/alerts';
 import type { OfficialAlert } from '../data/alerts';
+import { formatDateBrasilia } from '../utils/date_converters';
 
 interface AlertsRSSViewProps {
   selectedUF: string | null;
@@ -127,11 +128,7 @@ export const AlertsRSSView: FC<AlertsRSSViewProps> = ({
             <div className="flex flex-wrap items-center justify-between gap-2">
               <div className="flex items-center gap-2">
                 <span className="font-semibold text-slate-300 font-mono">
-                  {new Date(alert.dataPublicacao).toLocaleDateString('pt-BR', {
-                    day: '2-digit',
-                    month: 'short',
-                    year: 'numeric'
-                  })}
+                  {formatDateBrasilia(alert.dataPublicacao, 'short')}
                 </span>
                 <span className={`px-2 py-0.5 rounded-full border text-[10px] font-medium ${getTipoStyle(alert.tipo)}`}>
                   {alert.categoria}

@@ -13,7 +13,7 @@ export interface OfficialAlert {
 export const officialAlerts: OfficialAlert[] = [
   {
     "id": "alert-br-recebimento-25mil-doses-2026-12-11",
-    "dataPublicacao": "2026-12-11",
+    "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "Ministério da Saúde",
     "ufRelacionada": "Nacional",
     "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para o SUS",
@@ -24,7 +24,7 @@ export const officialAlerts: OfficialAlert[] = [
   },
   {
     "id": "alert-brasil-25mil-doses-2026-12-11",
-    "dataPublicacao": "2026-12-11",
+    "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "Ministério da Saúde",
     "ufRelacionada": "Nacional",
     "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar o SUS",

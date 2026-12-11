@@ -12,7 +12,9 @@ import re
 import urllib.request
 import urllib.parse
 import xml.etree.ElementTree as ET
-from datetime import datetime
+from datetime import datetime, timezone, timedelta
+
+BRT_TZ = timezone(timedelta(hours=-3))
 
 try:
     from update_data import update_sync_status
@@ -112,12 +114,21 @@ def fetch_feed_items():
                     if is_mpox and is_relevant_topic:
                         if link not in seen_links:
                             seen_links.add(link)
+                            pub_brt = pub_date
+                            try:
+                                from email.utils import parsedate_to_datetime
+                                dt_parsed = parsedate_to_datetime(pub_date)
+                                if dt_parsed.tzinfo is None:
+                                    dt_parsed = dt_parsed.replace(tzinfo=timezone.utc)
+                                pub_brt = dt_parsed.astimezone(BRT_TZ).strftime("%Y-%m-%d %H:%M BRT")
+                            except Exception:
+                                pass
                             items.append({
                                 "fonte": feed["nome"],
                                 "titulo": title.strip(),
                                 "resumo": clean_desc[:300],
                                 "link": link.strip(),
-                                "data": pub_date
+                                "data": pub_brt
                             })
         except Exception as e:
             print(f"⚠️ Erro ao consultar feed '{feed['nome']}': {e}")
@@ -158,18 +169,26 @@ def analyze_with_gemini(items, api_key):
     def parse_item_date(it):
         raw = it.get("data", "")
         if not raw:
-            return datetime.min
+            return datetime.min.replace(tzinfo=BRT_TZ)
+        if "BRT" in raw:
+            try:
+                return datetime.strptime(raw.replace(" BRT", ""), "%Y-%m-%d %H:%M").replace(tzinfo=BRT_TZ)
+            except Exception:
+                pass
         try:
             from email.utils import parsedate_to_datetime
-            return parsedate_to_datetime(raw)
+            dt_p = parsedate_to_datetime(raw)
+            if dt_p.tzinfo is None:
+                dt_p = dt_p.replace(tzinfo=timezone.utc)
+            return dt_p.astimezone(BRT_TZ)
         except Exception:
-            return datetime.min
+            return datetime.min.replace(tzinfo=BRT_TZ)
 
     selected_items = sorted(prioritized_items + other_items, key=parse_item_date, reverse=True)[:60]
 
     prompt = f"""
 Você é o Agente Autônomo de Vigilância Epidemiológica da plataforma oficial MPOX Brasil (https://mpox-tracker-br.web.app).
-Analise com rigor factual as seguintes notícias, comunicados e matérias sobre mpox coletadas em tempo real ({datetime.now().strftime('%d/%m/%Y')}):
+Analise com rigor factual as seguintes notícias, comunicados e matérias sobre mpox coletadas em tempo real ({datetime.now(BRT_TZ).strftime('%d/%m/%Y %H:%M')} Brasília):
 
 NOTÍCIAS COLETADAS:
 {json.dumps(selected_items, ensure_ascii=False, indent=2)}
@@ -205,7 +224,7 @@ DIRETRIZES AGÉNTICAS DE AVALIAÇÃO:
    - Para estudos, vigilância genômica, novas variantes/cepas ou notas técnicas, classifique como 'nota_tecnica' ou 'avanco_cientifico'.
    - Para aumento expressivo de casos, surtos em estados/municípios ou alertas sanitários, classifique como tipo 'alerta_urgente' ou 'nota_tecnica' e categoria 'Vigilância' ou 'Epidemiologia'.
    - O 'orgaoEmissor' deve ser o órgão oficial ou veículo jornalístico (ex: 'SMS-Rio', 'SES-SP', 'SES-DF', 'Ministério da Saúde', 'Fiocruz', 'EBC / Agência Brasil', 'CNN Brasil', 'G1', 'Jornal da USP').
-   - A 'dataPublicacao' deve ser a data real da notícia em 'YYYY-MM-DD'.
+   - A 'dataPublicacao' deve ser a data real da notícia no fuso horário de Brasília (UTC-3) em 'YYYY-MM-DD' (nunca use a data UTC do dia seguinte).
    - O 'id' deve ser um slug único sem espaços (ex: 'alert-rj-suspensao-2026-11-24', 'alert-sp-inicio-vacinacao-2026-11-24', 'alert-br-alta-casos-2026-11-29').
 
 Estrutura JSON esperada:
@@ -303,7 +322,7 @@ def update_sites_and_alerts_from_report(analise, output_dir):
             return
 
         updated = False
-        today_str = datetime.now().strftime("%Y-%m-%d")
+        today_str = datetime.now(BRT_TZ).strftime("%Y-%m-%d")
         processed_site_ids = set()
 
         valid_statuses = {"disponivel", "esgotado", "em_abastecimento", "previsto"}
@@ -417,7 +436,7 @@ def update_alerts_from_report(analise, output_dir):
 
         clean_alert = {
             "id": slug,
-            "dataPublicacao": na.get("dataPublicacao", datetime.now().strftime("%Y-%m-%d")),
+            "dataPublicacao": na.get("dataPublicacao", datetime.now(BRT_TZ).strftime("%Y-%m-%d")),
             "orgaoEmissor": na.get("orgaoEmissor", "Ministério da Saúde"),
             "ufRelacionada": na.get("ufRelacionada", "Nacional"),
             "titulo": title,
@@ -491,7 +510,7 @@ def main():
 
     with open(report_file, "w", encoding="utf-8") as f:
         json.dump({
-            "timestamp": datetime.now().isoformat(),
+            "timestamp": datetime.now(BRT_TZ).isoformat(),
             "totalItensVarredura": len(items),
             "analiseAgente": analise
         }, f, ensure_ascii=False, indent=2)
@@ -520,7 +539,7 @@ def main():
         len(analise.get("novosMarcos", [])) > 0
     )
 
-    now_iso = datetime.now().isoformat()
+    now_iso = datetime.now(BRT_TZ).isoformat()
     state["ultimaChecagem"] = now_iso
 
     if tem_novidades:

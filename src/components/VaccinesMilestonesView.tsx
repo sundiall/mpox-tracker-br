@@ -21,6 +21,7 @@ import type { OfficialAlert } from '../data/alerts';
 import { vaccinationSites } from '../data/vaccination_sites';
 import type { VaccinationSite } from '../data/vaccination_sites';
 import { syncMetadata } from '../data/sync_status';
+import { formatDateBrasilia } from '../utils/date_converters';
 
 interface VaccinesMilestonesViewProps {
   selectedUF: string | null;
@@ -130,7 +131,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
                 }`}
               >
                 {latestImmunizationAlert.tipo === 'alerta_urgente' ? 'ALERTA DE ESTOQUE' : 'ATUALIZAÇÃO VACINAL'} (
-                {latestImmunizationAlert.dataPublicacao.split('-').reverse().join('/')})
+                {formatDateBrasilia(latestImmunizationAlert.dataPublicacao, 'numeric')})
               </span>
               <span className="px-2 py-0.5 rounded text-[10px] font-mono bg-slate-950/80 text-slate-300 border border-slate-700">
                 {latestImmunizationAlert.ufRelacionada} • {latestImmunizationAlert.orgaoEmissor}

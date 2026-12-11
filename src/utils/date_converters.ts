@@ -83,3 +83,31 @@ export function formatWeekToCommonDate(semanaStr: string, format: 'mes_ano' | 'i
   }
   return rotuloMesAno;
 }
+
+/**
+ * Formata uma data ou timestamp ISO no fuso oficial de Brasília (America/Sao_Paulo, DD/MM/AAAA).
+ * Evita deslocamento de fuso quando recebe strings YYYY-MM-DD puras.
+ */
+export function formatDateBrasilia(dateStr: string, style: 'numeric' | 'short' = 'numeric'): string {
+  if (!dateStr) return '';
+  const trimmed = dateStr.trim();
+  const normalized = /^\d{4}-\d{2}-\d{2}$/.test(trimmed) ? `${trimmed}T12:00:00-03:00` : trimmed;
+  const parsed = new Date(normalized);
+  if (Number.isNaN(parsed.getTime())) {
+    return trimmed.split('-').reverse().join('/');
+  }
+  if (style === 'short') {
+    return parsed.toLocaleDateString('pt-BR', {
+      timeZone: 'America/Sao_Paulo',
+      day: '2-digit',
+      month: 'short',
+      year: 'numeric'
+    });
+  }
+  return parsed.toLocaleDateString('pt-BR', {
+    timeZone: 'America/Sao_Paulo',
+    day: '2-digit',
+    month: '2-digit',
+    year: 'numeric'
+  });
+}
