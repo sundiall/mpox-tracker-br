@@ -12,7 +12,7 @@ import {
   ufAnnouncedDosesSteps,
   ufWeeklySuspeitos
 } from '../src/data/time_series.ts';
-import { nationalSummary } from '../src/data/epidemiology.ts';
+import { nationalSummary, statesData } from '../src/data/epidemiology.ts';
 import { vaccineMilestones } from '../src/data/vaccines.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
 import { formatDateBrasilia } from '../src/utils/date_converters.ts';
@@ -163,4 +163,41 @@ test('vaccineMilestones uses specific news URLs (not generic painel-mpox) and Va
   assert.equal(vacSrc.includes('b.data.localeCompare(a.data)'), true);
   assert.equal(vacSrc.includes('.slice(0, 4)'), true);
   assert.equal(vacSrc.includes('showAllMilestones'), true);
+});
+
+test('generalized invariant: getDemographicBreakdown is consistent across all UFs and arbitrary death counts', () => {
+  const targets = [null, ...statesData.map((s) => s.uf)];
+  for (const uf of targets) {
+    const bd = getDemographicBreakdown(uf);
+    const sexSum = bd.sexDistribution.reduce((acc, d) => acc + d.totalCasos, 0);
+    assert.ok(Math.abs(sexSum - bd.totalBaseCasos) <= 1, `sexDistribution sum mismatch for ${uf ?? 'BR'}`);
+
+    const expectedDeaths = uf ? (statesData.find((s) => s.uf === uf)?.obitos ?? 0) : nationalSummary.totalObitos;
+    const deathsSum = bd.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
+    assert.equal(deathsSum, expectedDeaths, `deathsByImmuneProfile sum mismatch for ${uf ?? 'BR'}`);
+  }
+
+  for (const count of [0, 1, 2, 10, 18, 20, 25]) {
+    const bd = getDemographicBreakdown(null, count);
+    const sum = bd.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
+    assert.equal(sum, count, `deathsByImmuneProfile must dynamically sum to ${count}`);
+  }
+});
+
+test('generalized invariant: epidemicTimeSeries arithmetic & DemographicBreakdownChart scaling/tab layout', () => {
+  let runningDeaths = 0;
+  for (const pt of epidemicTimeSeries) {
+    assert.equal((pt.casosConfirmados ?? 0) + (pt.casosProvaveis ?? 0), pt.casosNovos, `Mismatch at ${pt.semana}`);
+    runningDeaths += pt.obitosNovos;
+    assert.equal(pt.obitosAcumulados, runningDeaths, `obitosAcumulados mismatch at ${pt.semana}`);
+  }
+
+  const demoSrc = fs.readFileSync(path.join(rootDir, 'src/components/DemographicBreakdownChart.tsx'), 'utf-8');
+  assert.equal(demoSrc.includes('/ 15488'), false);
+  assert.equal(demoSrc.includes("useState<'imunidade' | 'sintomas_lesoes' | 'sociodemo'>('imunidade')"), true);
+  assert.equal(demoSrc.includes('flex-col gap-1'), true);
+  const idxImu = demoSrc.indexOf('Gravidade &amp; Condição Imunológica');
+  const idxSin = demoSrc.indexOf('Sintomas &amp; Topografia das Lesões');
+  const idxSoc = demoSrc.indexOf('Perfil Sociodemográfico');
+  assert.ok(idxImu !== -1 && idxSin !== -1 && idxSoc !== -1 && idxImu < idxSin && idxSin < idxSoc);
 });

@@ -39,14 +39,16 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
   periodTotalDeaths,
   periodLabel
 }) => {
-  const [activeTab, setActiveTab] = useState<'sociodemo' | 'sintomas_lesoes' | 'imunidade'>('sociodemo');
+  const [activeTab, setActiveTab] = useState<'imunidade' | 'sintomas_lesoes' | 'sociodemo'>('imunidade');
 
   const rawBreakdown = getDemographicBreakdown(selectedUF, periodTotalDeaths);
 
-  const scale = periodTotalCases !== undefined ? (periodTotalCases / 15488) : 1;
-  const activeBaseCasos = periodTotalCases !== undefined 
-    ? (selectedUF ? Math.round(periodTotalCases * (rawBreakdown.totalBaseCasos / 15488)) : periodTotalCases)
+  const activeBaseCasos = periodTotalCases !== undefined
+    ? periodTotalCases
     : rawBreakdown.totalBaseCasos;
+  const scale = periodTotalCases !== undefined && rawBreakdown.totalBaseCasos > 0
+    ? periodTotalCases / rawBreakdown.totalBaseCasos
+    : 1;
 
   const breakdown = useMemo(() => {
     return {
@@ -147,42 +149,42 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
           </p>
         </div>
 
-        {/* 3 Abas Consolidadas Conforme Demanda */}
-        <div className="flex flex-wrap gap-1 bg-slate-950 p-1 rounded-lg border border-slate-800 text-xs self-start sm:self-auto">
-          <button
-            onClick={() => setActiveTab('sociodemo')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
-              activeTab === 'sociodemo'
-                ? 'bg-cyan-600 text-white font-medium'
-                : 'text-slate-400 hover:text-slate-200'
-            }`}
-          >
-            <Users className="w-3.5 h-3.5" />
-            Perfil Sociodemográfico
-          </button>
-
-          <button
-            onClick={() => setActiveTab('sintomas_lesoes')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
-              activeTab === 'sintomas_lesoes'
-                ? 'bg-cyan-600 text-white font-medium'
-                : 'text-slate-400 hover:text-slate-200'
-            }`}
-          >
-            <Stethoscope className="w-3.5 h-3.5" />
-            Sintomas & Topografia das Lesões
-          </button>
-
+        {/* 3 Abas em 3 Renglones Separados: Gravidade como Foco */}
+        <div className="flex flex-col gap-1 bg-slate-950 p-1.5 rounded-lg border border-slate-800 text-xs self-start sm:self-auto shrink-0">
           <button
             onClick={() => setActiveTab('imunidade')}
-            className={`flex items-center gap-1.5 px-3 py-1.5 rounded-md transition-colors ${
+            className={`w-full flex items-center justify-start gap-2 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
               activeTab === 'imunidade'
                 ? 'bg-cyan-600 text-white font-medium'
                 : 'text-slate-400 hover:text-slate-200'
             }`}
           >
-            <ShieldPlus className="w-3.5 h-3.5" />
-            Condição Imunológica & Gravidade
+            <ShieldPlus className="w-3.5 h-3.5 shrink-0" />
+            Gravidade &amp; Condição Imunológica
+          </button>
+
+          <button
+            onClick={() => setActiveTab('sintomas_lesoes')}
+            className={`w-full flex items-center justify-start gap-2 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
+              activeTab === 'sintomas_lesoes'
+                ? 'bg-cyan-600 text-white font-medium'
+                : 'text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Stethoscope className="w-3.5 h-3.5 shrink-0" />
+            Sintomas &amp; Topografia das Lesões
+          </button>
+
+          <button
+            onClick={() => setActiveTab('sociodemo')}
+            className={`w-full flex items-center justify-start gap-2 px-3 py-1.5 rounded-md transition-colors whitespace-nowrap ${
+              activeTab === 'sociodemo'
+                ? 'bg-cyan-600 text-white font-medium'
+                : 'text-slate-400 hover:text-slate-200'
+            }`}
+          >
+            <Users className="w-3.5 h-3.5 shrink-0" />
+            Perfil Sociodemográfico
           </button>
         </div>
       </div>
