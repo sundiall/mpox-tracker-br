@@ -1,49 +1,38 @@
 {
-  "timestamp": "2026-12-11T15:44:36.350779-03:00",
-  "totalItensVarredura": 32,
+  "timestamp": "2026-12-11T17:45:21.670774-03:00",
+  "totalItensVarredura": 34,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de novo lote de 25 mil doses da vacina contra mpox ao Brasil",
-        "dataEstimada": "2026-12-10",
+        "titulo": "Recebimento de novo lote de 25 mil doses de vacina contra mpox",
+        "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox via Fundos Rotatórios da OPAS, com potencial de imunizar mais de 60 mil pessoas pelo SUS através de esquema de duas doses."
+        "descricao": "Ministério da Saúde recebeu 25 mil doses da vacina contra mpox via OPAS, com potencial para imunizar mais de 60 mil pessoas pelo SUS."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-recebe-25mil-doses-2026-12-10",
-        "dataPublicacao": "2026-12-10",
+        "id": "alert-br-recebimento-lote-25mil-2026-12-11",
+        "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
+        "titulo": "Brasil recebe mais 25 mil doses de vacina contra a mpox para reforçar estoque do SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas via OPAS. Cada frasco permite até cinco aplicações, viabilizando a imunização de mais de 60 mil pessoas pelo SUS considerando o esquema de duas doses.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. Como cada frasco permite até cinco aplicações, o lote tem capacidade para imunizar mais de 60 mil pessoas considerando o esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-casos-novembro-2026-12-11",
+        "id": "alert-br-alta-casos-2026-12-11",
         "dataPublicacao": "2026-12-11",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "SP",
-        "titulo": "Casos de mpox com início dos sintomas em novembro mais que triplicam na capital paulista",
-        "tipo": "alerta_urgente",
-        "resumo": "Levantamento aponta que os casos de mpox com início de sintomas em novembro mais que triplicaram na capital paulista, intensificando a busca por atendimento e vacinação na rede de saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeWpnLS0taFVkcVJDSktYWEdfbFMtT1E4Wi1IaTA3UFhsT3RnaUk5blEzV29uWmRuMUhiNFlmS05mRl9Ud1JRWEhHSDRHNHlyQ3hiQ0hfWU50bDZNYUVqRGhIdUw0X0g4SHFXQXBUbFNCUW1lYnA2MkFhMUROSmdDRDV4WHp6OWZMVjZoWjE0Ml80UFdxenNrTmZUWGJYaFRTWnFLLVRXdXZhWDE3dnlkNU55V1FuQVcyUUp6NGltRE5VZlk1Z2VXTFBLcmIyeW9pdzA5RjBnSjBwQXljSURaenVnT0hmTHdLdEZWRVB0SG1QQVXSAfgBQVVfeXFMT3FOSlBITFlDbkpJYi1mYzcwbjlIenVNVzBnT1hUSVU1QXB6eVZkNHJvOWtzNHBrUzZZUGRpZXdfbm1UVVZnUjlhUkRXMHAwcVY4QzgyTllSSVROcl9yZ3RfempIdW9obzN3VmYxYmpTbTJOSG1HX1NJUjYxY3AxUWtCSXZ2VGt0OFJpTFdMdDVwNWk3bmJ5UXdUTWoxekFYdUVqUU9HQ1dPc0NFVUUxR0FNNURnTTB4X2ZUMmZGVFBFeVYyWUUwU3VKWmVkOW54WjJTRWJSWlNRNXJ6WkVkcF82MFkyQXlaQmwwTDlJeU5VWFV4ck5NYzg?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-folha-casos-dobram-2026-12-09",
-        "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Folha de S.Paulo",
+        "orgaoEmissor": "Fonte Oficial",
         "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Dados epidemiológicos consolidados mostram que os casos confirmados de mpox no Brasil mais que dobraram ao longo do ano de 2026, acendendo o alerta nas redes de vigilância em saúde.",
+        "resumo": "Balanço epidemiológico de 2026 aponta alta expressiva nos casos de mpox em todo o país, com São Paulo e Rio de Janeiro liderando as estatísticas e totalizando mais de 2,4 mil casos confirmados no período.",
         "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
-        "categoria": "Vigilância"
+        "categoria": "Epidemiologia"
       }
     ]
   }

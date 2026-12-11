@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-recebimento-lote-25mil-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil recebe mais 25 mil doses de vacina contra a mpox para reforçar estoque do SUS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. Como cada frasco permite até cinco aplicações, o lote tem capacidade para imunizar mais de 60 mil pessoas considerando o esquema de duas doses.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-sp-casos-novembro-2026-12-11",
     "dataPublicacao": "2026-12-11",
     "orgaoEmissor": "Fonte Oficial",
