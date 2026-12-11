@@ -1,0 +1,98 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+import {
+  getEpidemicCurve,
+  hasStateAnnouncedDoses,
+  nationalAcquiredDosesSteps,
+  ufAnnouncedDosesSteps,
+  ufWeeklySuspeitos
+} from '../src/data/time_series.ts';
+import { nationalSummary } from '../src/data/epidemiology.ts';
+import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
+import { formatDateBrasilia } from '../src/utils/date_converters.ts';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const rootDir = path.resolve(__dirname, '..');
+
+test('epidemiology nationalSummary does not hardcode unverified applied/distributed doses', () => {
+  assert.equal(nationalSummary.totalDosesDistribuidas, null);
+  assert.equal(nationalSummary.totalDosesAplicadas, null);
+});
+
+test('time_series exports ufWeeklySuspeitos and stepped acquired/announced doses', () => {
+  assert.equal(typeof ufWeeklySuspeitos, 'object');
+  const totalNational = Object.values(nationalAcquiredDosesSteps).reduce((a, b) => a + b, 0);
+  assert.equal(totalNational, 85800);
+
+  const natCurve = getEpidemicCurve(null);
+  assert.equal(natCurve[natCurve.length - 1].dosesAdquiridasAcumuladas, 85800);
+
+  assert.equal(hasStateAnnouncedDoses('RJ'), true);
+  assert.equal(hasStateAnnouncedDoses('SP'), true);
+  assert.equal(hasStateAnnouncedDoses('DF'), true);
+  assert.equal(hasStateAnnouncedDoses('MG'), false);
+
+  const rjCurve = getEpidemicCurve('RJ');
+  assert.equal(rjCurve[rjCurve.length - 1].dosesAdquiridasAcumuladas, 3000);
+  assert.equal(Object.keys(ufAnnouncedDosesSteps).length, 3);
+
+  const mgCurve = getEpidemicCurve('MG');
+  assert.equal(mgCurve[mgCurve.length - 1].dosesAdquiridasAcumuladas, undefined);
+});
+
+test('VaccinesMilestonesView has no hardcoded 17/11/2026 banner or synthetic progress chart', () => {
+  const src = fs.readFileSync(path.join(rootDir, 'src/components/VaccinesMilestonesView.tsx'), 'utf-8');
+  assert.equal(src.includes('LIBERAÇÃO RECENTE (17/11/2026)'), false);
+  assert.equal(src.includes('vaccineProgressTimeData'), false);
+  assert.equal(src.includes('Evolução Temporal: Doses Distribuídas vs. Doses Aplicadas'), false);
+});
+
+test('KPICard enforces 3-line subtext spacing and single-line pills', () => {
+  const src = fs.readFileSync(path.join(rootDir, 'src/components/KPICard.tsx'), 'utf-8');
+  assert.equal(src.includes('min-h-[3.375rem]'), true);
+  assert.equal(src.includes('whitespace-nowrap'), true);
+});
+
+test('epidemiology_breakdown has sorted transmission routes, 18/18 deaths in immunosuppressed, and contiguous PVHIV', () => {
+  const bd = getDemographicBreakdown(null);
+  for (let i = 1; i < bd.transmissionRoutes.length; i++) {
+    assert.ok(
+      bd.transmissionRoutes[i - 1].porcentagem >= bd.transmissionRoutes[i].porcentagem,
+      'transmissionRoutes must be sorted descending'
+    );
+  }
+  const totalDeaths = bd.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
+  assert.equal(totalDeaths, 18);
+  const immunocompDeaths = bd.deathsByImmuneProfile.find((d) => d.categoria.includes('Imunocompetentes'));
+  assert.equal(immunocompDeaths?.totalCasos, 0);
+
+  // All PVHIV categories must be contiguous in hospitalizationByImmuneProfile
+  const pvhivIndices = bd.hospitalizationByImmuneProfile
+    .map((d, idx) => (d.categoria.startsWith('PVHIV') ? idx : -1))
+    .filter((idx) => idx !== -1);
+  assert.deepEqual(pvhivIndices, [0, 1, 2]);
+});
+
+test('NowcastingFindingsView removes internal refs and stabilizes d=0 nowcast', () => {
+  const src = fs.readFileSync(path.join(rootDir, 'src/components/NowcastingFindingsView.tsx'), 'utf-8');
+  assert.equal(src.includes('Notebook 04'), false);
+  assert.equal(src.includes('nowcasting-vintages'), false);
+  assert.equal(src.includes('forecast-ledger'), false);
+  assert.equal(src.includes('lag === 0'), true);
+});
+
+test('formatDateBrasilia enforces America/Sao_Paulo (UTC-3) without off-by-one day shift', () => {
+  assert.equal(formatDateBrasilia('2026-12-10', 'numeric'), '10/12/2026');
+  // 2026-12-10T22:44:00Z is 19:44 in Brasília (still 10/12/2026)
+  assert.equal(formatDateBrasilia('2026-12-10T22:44:00Z', 'numeric'), '10/12/2026');
+  // 2026-12-11T01:30:00Z is 22:30 on 10/12/2026 in Brasília
+  assert.equal(formatDateBrasilia('2026-12-11T01:30:00Z', 'numeric'), '10/12/2026');
+
+  const alertsJson = JSON.parse(fs.readFileSync(path.join(rootDir, 'public/data/alerts.json'), 'utf-8'));
+  const futureShifted = alertsJson.filter((a) => a.dataPublicacao === '2026-12-11');
+  assert.equal(futureShifted.length, 0);
+});

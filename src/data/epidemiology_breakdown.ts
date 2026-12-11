@@ -1,4 +1,4 @@
-import { statesData, nationalSummary } from './epidemiology';
+import { statesData, nationalSummary } from './epidemiology.ts';
 
 export interface DemographicSlice {
   categoria: string;
