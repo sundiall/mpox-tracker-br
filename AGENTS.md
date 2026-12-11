@@ -11,7 +11,8 @@
 
 ---
 
-## 2. Verificación Visual Obligatoria con Playwright (Snapshots en Chat)
+## 2. Verificación Visual Obligatoria con Playwright en Producción (Snapshots en Chat)
+- **Siempre en Producción:** Playwright DEBE correrse siempre directamente contra producción (`https://mpox-tracker-br.web.app/?nocache=${Date.now()}`) tras el despliegue de GitHub Actions, nunca sustituyéndolo por `localhost` / `vite preview` como verificación final.
 - **Evidencia Visual Obligatoria:** Siempre que se mencione o use Playwright para validar el estado de la UI o de producción (`https://mpox-tracker-br.web.app/`), se DEBE capturar una captura de pantalla real (`page.screenshot`) y adjuntarla directamente en el mensaje de respuesta mediante markdown: `![Prueba](file:///path/to/snapshot.png)`.
 - **Prohibido Afirmar sin Mostrar:** Nunca emitir respuestas en prosa afirmando que la web "ya fue verificada" sin incluir la imagen real capturada.
 - **Bypass de Caché CDN:** Siempre cargar las URLs de verificación con parámetro de cache-busting (ej. `?nocache=${Date.now()}`).
