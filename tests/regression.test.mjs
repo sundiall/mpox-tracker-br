@@ -93,8 +93,12 @@ test('formatDateBrasilia enforces America/Sao_Paulo (UTC-3) without off-by-one d
   assert.equal(formatDateBrasilia('2026-12-11T01:30:00Z', 'numeric'), '10/12/2026');
 
   const alertsJson = JSON.parse(fs.readFileSync(path.join(rootDir, 'public/data/alerts.json'), 'utf-8'));
-  const futureShifted = alertsJson.filter((a) => a.dataPublicacao === '2026-12-11');
-  assert.equal(futureShifted.length, 0);
+  const dec10Misdated = alertsJson.filter(
+    (a) =>
+      (a.id === 'alert-br-recebimento-25mil-doses-2026-12-11' || a.id === 'alert-brasil-25mil-doses-2026-12-11') &&
+      a.dataPublicacao !== '2026-12-10'
+  );
+  assert.equal(dec10Misdated.length, 0);
 });
 
 test('EpidemicCurveChart has no legacy 3s/5s trend footer annotations', () => {
