@@ -1,38 +1,71 @@
 {
-  "timestamp": "2026-12-11T00:50:12.652987",
-  "totalItensVarredura": 36,
+  "timestamp": "2026-12-11T00:52:05.692560",
+  "totalItensVarredura": 37,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de 25 mil doses da vacina contra mpox ao Brasil",
+        "titulo": "Recebimento de novo lote de 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebeu 25 mil doses de vacinas contra mpox via OPAS, ampliando a capacidade de imunização no SUS por meio do fracionamento de doses."
+        "descricao": "O Ministério da Saúde recebeu 25 mil doses de vacina contra a mpox via OPAS, permitindo ampliar a imunização no SUS com potencial para mais de 60 mil pessoas."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-brasil-25mil-doses-2026-12-11",
+        "id": "alert-br-recebimento-25mil-doses-2026-12-11",
         "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar o SUS",
+        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para o SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox por meio dos Fundos Rotatórios da OPAS. Com a aplicação fracionada (cada frasco permitindo até cinco aplicações), o lote tem o potencial de imunizar mais de 60 mil pessoas nos grupos prioritários.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses de vacinas contra mpox viabilizadas pelos Fundos Rotatórios da OPAS. Com frascos que permitem múltiplas aplicações, o lote tem potencial para imunizar mais de 60 mil pessoas no SUS.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-casos-dobram-brasil-2026-12-09",
+        "id": "alert-br-casos-dobram-2026-12-09",
         "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Casos confirmados de mpox no Brasil mais que dobram e chegam a 2.371 em 2026",
+        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026 e chegam a 2.371",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamento aponta que os casos confirmados de mpox no Brasil mais que duplicaram ao longo de 2026, totalizando 2.371 ocorrências e motivando reforço nas orientações de saúde pública e distribuição de vacinas.",
+        "resumo": "Dados divulgados pelo Ministério da Saúde apontam que os casos confirmados de mpox mais que dobraram no Brasil em 2026, atingindo a marca de 2.371 ocorrências, o que motivou reforço na vigilância e na distribuição de vacinas.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
         "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-sc-aumento-casos-2026-12-10",
+        "dataPublicacao": "2026-12-10",
+        "orgaoEmissor": "SES-SC",
+        "ufRelacionada": "SC",
+        "titulo": "Santa Catarina registra aumento nos casos de mpox e reforça monitoramento",
+        "tipo": "alerta_urgente",
+        "resumo": "Secretaria de Estado da Saúde de Santa Catarina reporta avanço nos registros da doença no estado, acendendo alerta para as autoridades sanitárias locais.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOalFrdTdVOEpsSzZWTDFtY3N0ME8tOUI5a2M0SkYxZXdhcHRJS0xHN2cyaE5nc01pVkpvdnkxWUlVeFVrelNQYmRkeEFxSG9VNXZQbV96NmIxUUlOTlYyVXJ1NTNGRzkzV3dmdFlTSE1CUlVncGRPVGZQYWRVcnNMaGRTNGpqY2NycE5RSFRYOHRaNVVOa3Bubk5vRFh3NHNGQUZhM3FRTURyaEJtUFE?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-sp-praia-grande-orientacoes-2026-12-06",
+        "dataPublicacao": "2026-12-06",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "SP",
+        "titulo": "Praia Grande divulga orientações após aumento de casos de mpox",
+        "tipo": "nota_tecnica",
+        "resumo": "Prefeitura de Praia Grande (SP) emite diretrizes e orientações à população frente ao crescimento de diagnósticos da doença no litoral paulista.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYl80VC1lYzhab0hMOFNGOFU5T2ZXNTBiYW1wdnZMeWhXdHlHbGpyX0pleEF6a3JIcUFoMk0ybnpQdzJkMENsR0ctaFIyblZTSGpuRkJYbC1XbUhlTGtiV1dxLUhqQ3lTckpMMTJ5azNDTW03M0VPU0VybjNlRkQwNGFUa3FRdURjazI5aEUwX2lnVGpMbmg5MDhsbmxFcy04ZzJBWS15NlgxbFJvRUMtb3dCTmx2OXZTdXNBTHJKbGYxcWd6bTV6UFV4WXpDbUZqVGgxblNDVXItU1XSAeoBQVVfeXFMT0Z2a3JEaXZKWHdmUUM0RlgtTlU0c045UmI5cTFZUFhPeUtPYnNDaHRaTjQ2ZmQ1SnBBWmphc3hxV2NKMmhFVFVQcWF3ai1yQVpfWmVFRVFSWnNUTldlaWx4Vl96M2FUdzJMekw0bnhhYUZRYTF0RkFHak1sY2lyeFBwZ0stanpfeFB3MmU5aWR6X01qS2JiaVBVTERzSXlRcW5xRzljcklnZTBuc0FjRjhaUkZVaDNCekEydHJUQjRrU2lpSTdyeUdWODZrWVJHTWl0dVI0Rldfa3h1dG9CaWlHbnR6akFURzRR?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-df-ritmo-contagio-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "SES-DF",
+        "ufRelacionada": "DF",
+        "titulo": "Mpox: ritmo de contágio no DF cai, mas vacinação permanece baixa",
+        "tipo": "nota_tecnica",
+        "resumo": "Boletim do Distrito Federal aponta desaceleração no número de novos casos semanais, mas destaca que apenas 161 doses da vacina foram aplicadas ao longo de 2026 na capital federal.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPLTVGNm1GN1hKanlsOE5UNmFZOFJHZG1tdGZQXzNHYlE3TERSdHF1NXBybmx6cEhWM3dxNUx1SExBRmprQWU2MTl6WUtkLTR2c2lwdnhqbmN3ZkZndWU5MzBEN0JQLTZGNHdRbXUtRzBuUS01YmZ3T3hLTWl4VVNuX29kYlNBV1VJSllwdmcwYzFBVXllWjhqU1pNRWMtaVpaSV9UREpTNDJNZkJiMG9zSnc2RkdSdFpfTWJncV9yYUJOSFptVGoyOXZlVmM1RGhHaDFEY3pId256aFlkOXlxVjRCQUZEVnU4TjZJV29MVzc5R2h2cUQ5dWRjNNIBigJBVV95cUxPTGV4NDhIbldOaVpGb1RZdHdud1h4RXM5QnJsWG5MeTNHMmhaSXo2a255NUJYbWZKQ3ZZUUktZXFQOHRUZFd4ZE1WMHBvOTdrUlJnbEl6Tk9uYkhKZE00VWw2YUxuQlA2MFhCTjBuaHB1U2lDRGRtb2hWTE5DWmNNWlZORDhFOVF1S0pTUk5wNjRaRG9FVGh6cDBDckNLME5oWWZJQmRMakZBX2F3MURndjhOcUFVZDB0ajlDeHpIUlo0MjFMNmtBb2ozbFlCSGl3ZDBmb05XZ3VsZ2dERzBmMDFCNHl0NXhDY01KYkxxVG15YjhPclBBcHBCNUZhbVAtanVYT3lpck1udw?oc=5",
+        "categoria": "Vigilância"
       }
     ]
   }
