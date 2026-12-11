@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-sc-2026-12-10-mpox-avan-a-no-brasil-e-sc-refor-a",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "SES-SC",
+    "ufRelacionada": "SC",
+    "titulo": "Mpox avança no Brasil e SC reforça alerta epidemiológico",
+    "tipo": "alerta_urgente",
+    "resumo": "Com o avanço dos casos de mpox em território nacional, a Secretaria de Estado da Saúde de Santa Catarina reforçou os alertas de vigilância e orientação à rede de saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMnRHckhGM1AtZzJYdDhOWC1qb3RHb0ZpRTRoU2c3LWNZZ1NZTGR0TE9icDZ2c2dYRjFwUjJya1NQejQxajg5UVo3cWw3MC1VZEllQzJFTjZJSHp5YTdsdXBtSHFhRDlqMkVwNzlXXzRuaE44Z3RVcjdXcm53OXNVWWRvRnc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-br-recebimento-25mil-doses-2026-12-11",
     "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "Ministério da Saúde",
