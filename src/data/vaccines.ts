@@ -145,7 +145,8 @@ export const vaccineMilestones: VaccineMilestone[] = [
     publicoAlvo: 'Usuários de PrEP (com laudo/receita até 6 meses), PVHA com CD4 < 200 e profissionais expostos',
     estadosEnvolvidos: ['RJ', 'SP'],
     detalhes: 'A Prefeitura do Rio de Janeiro (SMS-Rio) liberou a vacinação contra Mpox para usuários em uso de PrEP. Em 18/11/2026, as doses disponibilizadas nos Super Centros Cariocas e postos do Rio esgotaram-se rapidamente devido à intensa procura, aguardando novo lote de reposição do Ministério da Saúde.',
-    fonteOficial: 'Secretaria Municipal de Saúde do Rio de Janeiro (SMS-Rio) / SES-RJ',
+    fonteOficial: 'Prefeitura do Rio de Janeiro (SMS-Rio)',
+    urlFonte: 'https://prefeitura.rio/saude/rio-amplia-vacinacao-contra-mpox/',
     status: 'concluido'
   },
   {
@@ -157,8 +158,8 @@ export const vaccineMilestones: VaccineMilestone[] = [
     publicoAlvo: 'Usuários de PrEP, PVHA com imunocomprometimento grave e expansão anunciada para todas as PVHA (BH)',
     estadosEnvolvidos: ['RJ', 'MG', 'SP'],
     detalhes: 'O Ministério da Saúde enviou 1.000 frascos adicionais ao município do Rio de Janeiro (retomando a imunização nos 3 Super Centros Cariocas) e 1.000 doses a São Paulo. Em Belo Horizonte, a Prefeitura anunciou a vacinação imediata em 5 unidades de referência e a expansão geral para todas as pessoas vivendo com HIV a partir de 30/11.',
-    fonteOficial: 'Ministério da Saúde, SMS-Rio, PBH e SES-SP (Painel Mpox)',
-    urlFonte: 'https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox',
+    fonteOficial: 'Correio Braziliense / Ministério da Saúde, SMS-Rio e PBH',
+    urlFonte: 'https://www.correiobraziliense.com.br/brasil/2026/11/7540667-governo-envia-mil-frascos-de-vacina-contra-mpox-ao-rio-de-janeiro.html',
     status: 'em_andamento'
   }
 ];

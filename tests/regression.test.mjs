@@ -13,6 +13,7 @@ import {
   ufWeeklySuspeitos
 } from '../src/data/time_series.ts';
 import { nationalSummary } from '../src/data/epidemiology.ts';
+import { vaccineMilestones } from '../src/data/vaccines.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
 import { formatDateBrasilia } from '../src/utils/date_converters.ts';
 
@@ -146,4 +147,16 @@ test('time_series has 2 deaths in 2026 and 20 total deaths, and DashboardView su
   assert.equal(dashSrc.includes('458 / 15488'), false);
   assert.equal(dashSrc.includes('d.casosConfirmados'), true);
   assert.equal(dashSrc.includes('d.casosProvaveis'), true);
+});
+
+test('vaccineMilestones uses specific news URLs (not generic painel-mpox) and VaccinesMilestonesView sorts newest-first with 4-item limit', () => {
+  const m9 = vaccineMilestones.find((m) => m.id === 'milestone-9');
+  const m8 = vaccineMilestones.find((m) => m.id === 'milestone-8');
+  assert.ok(m9?.urlFonte && !m9.urlFonte.includes('painel-mpox'));
+  assert.ok(m8?.urlFonte && m8.urlFonte.includes('prefeitura.rio'));
+
+  const vacSrc = fs.readFileSync(path.join(rootDir, 'src/components/VaccinesMilestonesView.tsx'), 'utf-8');
+  assert.equal(vacSrc.includes('b.data.localeCompare(a.data)'), true);
+  assert.equal(vacSrc.includes('.slice(0, 4)'), true);
+  assert.equal(vacSrc.includes('showAllMilestones'), true);
 });

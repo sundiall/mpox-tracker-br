@@ -39,6 +39,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
   selectedUF
 }) => {
   const [filterTipo, setFilterTipo] = useState<string>('todos');
+  const [showAllMilestones, setShowAllMilestones] = useState<boolean>(false);
   const [liveAlerts, setLiveAlerts] = useState<OfficialAlert[]>(officialAlerts);
   const [liveSites, setLiveSites] = useState<VaccinationSite[]>(vaccinationSites);
 
@@ -94,11 +95,15 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
     { name: 'Déficit Estimado (PVHIV TARV + PrEP)', value: deficitFrascos, color: '#334155' }
   ];
 
-  const filteredMilestones = vaccineMilestones.filter((m) => {
-    const matchesTipo = filterTipo === 'todos' || m.tipo === filterTipo;
-    const matchesUF = !selectedUF || m.estadosEnvolvidos.includes('Nacional') || m.estadosEnvolvidos.includes(selectedUF);
-    return matchesTipo && matchesUF;
-  });
+  const filteredMilestones = vaccineMilestones
+    .filter((m) => {
+      const matchesTipo = filterTipo === 'todos' || m.tipo === filterTipo;
+      const matchesUF = !selectedUF || m.estadosEnvolvidos.includes('Nacional') || m.estadosEnvolvidos.includes(selectedUF);
+      return matchesTipo && matchesUF;
+    })
+    .sort((a, b) => b.data.localeCompare(a.data));
+
+  const visibleMilestones = showAllMilestones ? filteredMilestones : filteredMilestones.slice(0, 4);
 
   const getTipoBadge = (tipo: VaccineMilestone['tipo']) => {
     switch (tipo) {
@@ -526,7 +531,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
 
       {/* Linha do Tempo de Marcos (Milestones) */}
       <div className="relative pl-6 sm:pl-8 border-l-2 border-slate-800 space-y-5">
-        {filteredMilestones.map((milestone, index) => {
+        {visibleMilestones.map((milestone, index) => {
           const badge = getTipoBadge(milestone.tipo);
 
           return (
@@ -596,7 +601,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
                   </div>
                 </div>
 
-                {index === filteredMilestones.length - 1 && (
+                {index === 0 && (
                   <div className="mt-3 pt-2.5 border-t border-slate-800/80 flex flex-wrap items-center justify-between gap-2 text-xs">
                     <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-emerald-950/80 border border-emerald-500/40 text-emerald-300 font-semibold text-[11px]">
                       <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -613,6 +618,20 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
           );
         })}
       </div>
+
+      {filteredMilestones.length > 4 && (
+        <div className="flex justify-center pt-1">
+          <button
+            type="button"
+            onClick={() => setShowAllMilestones((prev) => !prev)}
+            className="text-xs font-medium text-cyan-400 hover:text-cyan-300 underline underline-offset-4 cursor-pointer transition-colors"
+          >
+            {showAllMilestones
+              ? 'Ocultar marcos anteriores'
+              : `Ver marcos anteriores (+${filteredMilestones.length - 4} registros históricos)`}
+          </button>
+        </div>
+      )}
     </div>
   );
 };
