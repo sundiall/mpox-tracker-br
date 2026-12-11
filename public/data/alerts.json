@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-nacional-2026-12-11-brasil-recebe-25-mil-doses-de-vacin",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para ampliar reserva do SUS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. Com frascos que permitem até cinco aplicações, o lote tem o potencial de imunizar mais de 60 mil pessoas na rede pública.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-recebimento-lote-25mil-2026-12-11",
     "dataPublicacao": "2026-12-11",
     "orgaoEmissor": "Ministério da Saúde",
