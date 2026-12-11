@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-11T04:08:12.003747-03:00",
-  "totalItensVarredura": 33,
+  "timestamp": "2026-12-11T08:07:42.178752-03:00",
+  "totalItensVarredura": 35,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
@@ -8,63 +8,41 @@
         "titulo": "Chegada de lote com 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebe 25 mil doses da vacina contra mpox via Fundos Rotatórios da OPAS, permitindo ampliar a vacinação no SUS."
+        "descricao": "Ministério da Saúde recebeu 25 mil doses de vacinas contra mpox via OPAS para reforçar o estoque do SUS, com frascos permitindo até cinco aplicações."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-25mil-doses-2026-12-10",
+        "id": "alert-br-recebimento-25mil-doses-2026-12-10",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para o SUS",
+        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. Com a possibilidade de fracionamento para até cinco aplicações por frasco, o lote tem potencial para atender mais de 60 mil pessoas no esquema de duas doses.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox para o SUS por meio dos Fundos Rotatórios da OPAS. Cada frasco permite até 5 aplicações, potencializando a vacinação de mais de 60 mil pessoas com esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-folha-casos-dobram-2026-12-09",
-        "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Folha de S.Paulo",
-        "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
+        "id": "alert-br-alta-casos-2026-12-09",
+        "dataPublicacao": "2026-12-09",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamento aponta que os casos confirmados de mpox no Brasil mais que dobraram ao longo de 2026, acendendo o alerta para as autoridades sanitárias e a necessidade de ampliação da vigilância e da imunização.",
+        "resumo": "Balanços epidemiológicos divulgados em dezembro de 2026 apontam que os casos de mpox no Brasil mais que dobraram em comparação ao ano anterior, superando 2.600 casos confirmados e acendendo o alerta para a vigilância em saúde.",
         "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rj-segunda-morte-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "VEJA RIO",
-        "ufRelacionada": "RJ",
-        "titulo": "Segunda morte por mpox é registrada no Rio de Janeiro",
-        "tipo": "alerta_urgente",
-        "resumo": "Secretaria registra a segunda morte por mpox no estado do Rio de Janeiro, em um cenário onde a vacinação enfrentava interrupções temporárias por insuficiência de doses antes do novo envio federal.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LS01IRkpxS09GcFVoVExSQWhLcGtIUkt2c3lCTkM0TVJ0RHFNS0cxUUVoZ0R2bVpxcVFiZU9ORENDeC1HckpqZGdKbnpDQ0V5azFrNDY1NV9wbzBHblVLT0tQa2t2bFFMXzlV?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-usp-nova-variante-2026-11-30",
+        "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
+        "id": "alert-br-nova-variante-2026-11-30",
         "dataPublicacao": "2026-11-30",
-        "orgaoEmissor": "Jornal da USP",
+        "orgaoEmissor": "Fiocruz",
         "ufRelacionada": "Nacional",
-        "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta",
         "tipo": "nota_tecnica",
-        "resumo": "Especialistas da USP alertam sobre a circulação de nova variante da mpox no país, associada a quadros clínicos mais graves e exigindo maior rigor na vigilância genômica e assistencial.",
+        "resumo": "Especialistas da USP e órgãos de saúde alertam para a circulação de nova variante da mpox no país, aumentando a preocupação com quadros clínicos mais graves e a necessidade de reforço na vigilância genômica.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
-        "categoria": "Pesquisa e Ensaios"
-      },
-      {
-        "id": "alert-ce-diagnostico-2026-11-20",
-        "dataPublicacao": "2026-11-20",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "CE",
-        "titulo": "Crescimento de casos de mpox no Ceará mobiliza alertas sanitários",
-        "tipo": "alerta_urgente",
-        "resumo": "Paciente diagnosticado com mpox no Ceará grava vídeo de alerta em meio ao aumento de notificações da doença no estado, reforçando a busca por atendimento e testagem rápida.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
         "categoria": "Vigilância"
       }
     ]
