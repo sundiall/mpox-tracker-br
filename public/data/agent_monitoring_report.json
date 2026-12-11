@@ -1,48 +1,48 @@
 {
-  "timestamp": "2026-12-11T08:07:42.178752-03:00",
-  "totalItensVarredura": 35,
+  "timestamp": "2026-12-11T09:20:51.212823-03:00",
+  "totalItensVarredura": 36,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote com 25 mil doses de vacina contra mpox",
+        "titulo": "Chegada de 25 mil doses da vacina contra mpox ao Brasil",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebeu 25 mil doses de vacinas contra mpox via OPAS para reforçar o estoque do SUS, com frascos permitindo até cinco aplicações."
+        "descricao": "O Ministério da Saúde recebeu um novo lote com 25 mil doses de vacinas contra mpox via Fundos Rotatórios da OPAS, permitindo a imunização de mais de 60 mil pessoas considerando o esquema de duas doses."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-recebimento-25mil-doses-2026-12-10",
-        "dataPublicacao": "2026-12-10",
+        "id": "alert-ms-lote-vacina-2026-12-11",
+        "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox para o SUS por meio dos Fundos Rotatórios da OPAS. Cada frasco permite até 5 aplicações, potencializando a vacinação de mais de 60 mil pessoas com esquema de duas doses.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra mpox via OPAS para fortalecer o SUS. Cada frasco permite até 5 aplicações, potencializando a vacinação de mais de 60 mil pessoas com esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
-        "id": "alert-br-alta-casos-2026-12-09",
-        "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
+        "id": "alert-ms-casos-ms-2026-12-11",
+        "dataPublicacao": "2026-12-11",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "MS",
+        "titulo": "Mato Grosso do Sul confirma 12 novos casos de Mpox em três dias",
         "tipo": "alerta_urgente",
-        "resumo": "Balanços epidemiológicos divulgados em dezembro de 2026 apontam que os casos de mpox no Brasil mais que dobraram em comparação ao ano anterior, superando 2.600 casos confirmados e acendendo o alerta para a vigilância em saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
+        "resumo": "O estado de Mato Grosso do Sul registrou uma alta expressiva com a confirmação de 12 novos casos de mpox em um intervalo de três dias.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2RLcHExUk1vMHNMOHhZSDQ1VVlSdjBHUktHWUJWckVqVWFLcWlnU295NGVjTVdaUWMyQ1BUYnhROGIzeUp2dENNdFhUejdYdGJadkFKUUI3MXpjM3F6VGpPR3gyaTZTQVVCcXdsVWJ6dm83bXUtUEp1dFp6ajlUZzZvWVBRdkx4Z3FscnBJb3FYeWNWRE5CY3pQdmhJVWxEQy1SMjduVnpfaEJvclN2TklqVlRDcGR2a3NaTWItN0tneU50UVlhag?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
-        "id": "alert-br-nova-variante-2026-11-30",
-        "dataPublicacao": "2026-11-30",
-        "orgaoEmissor": "Fiocruz",
+        "id": "alert-folha-casos-brasil-2026-12-09",
+        "dataPublicacao": "2026-12-09",
+        "orgaoEmissor": "Fonte Oficial",
         "ufRelacionada": "Nacional",
-        "tipo": "nota_tecnica",
-        "resumo": "Especialistas da USP e órgãos de saúde alertam para a circulação de nova variante da mpox no país, aumentando a preocupação com quadros clínicos mais graves e a necessidade de reforço na vigilância genômica.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
+        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Levantamento aponta que os casos confirmados de mpox no Brasil mais que dobraram ao longo de 2026, acendendo o alerta para os serviços de saúde pública em diversos estados.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
         "categoria": "Vigilância"
       }
     ]

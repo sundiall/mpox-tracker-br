@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-ms-casos-ms-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MS",
+    "titulo": "Mato Grosso do Sul confirma 12 novos casos de Mpox em três dias",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado de Mato Grosso do Sul registrou uma alta expressiva com a confirmação de 12 novos casos de mpox em um intervalo de três dias.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2RLcHExUk1vMHNMOHhZSDQ1VVlSdjBHUktHWUJWckVqVWFLcWlnU295NGVjTVdaUWMyQ1BUYnhROGIzeUp2dENNdFhUejdYdGJadkFKUUI3MXpjM3F6VGpPR3gyaTZTQVVCcXdsVWJ6dm83bXUtUEp1dFp6ajlUZzZvWVBRdkx4Z3FscnBJb3FYeWNWRE5CY3pQdmhJVWxEQy1SMjduVnpfaEJvclN2TklqVlRDcGR2a3NaTWItN0tneU50UVlhag?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-sc-2026-12-10-mpox-avan-a-no-brasil-e-sc-refor-a",
     "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "SES-SC",
