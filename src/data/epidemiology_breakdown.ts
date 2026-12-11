@@ -93,12 +93,12 @@ export function getDemographicBreakdown(uf?: string | null): StateDemographicBre
     { categoria: 'Ignorado / Sem informação', porcentagem: 12.8, totalCasos: Math.round(totalBaseCasos * 0.128) }
   ];
 
-  // 5. Comportamento e Práticas Sexuais (Painel Oficial: Relações c/ homens 58%, c/ mulheres 9%, c/ ambos 7%, Ignorado 25%)
+  // 5. Comportamento Sexual (HSH estritamente masculino: 54,4% só homens + 7,0% ambos = 61,4%; Heterossexual incl. mulheres c/ homens: 12,7%; Ignorado: 25,9%)
   const sexualBehaviorDistribution: DemographicSlice[] = [
-    { categoria: 'Relações sexuais exclusivas com homens', porcentagem: 58.0, totalCasos: Math.round(totalBaseCasos * 0.58) },
-    { categoria: 'Relações sexuais com homens e mulheres', porcentagem: 7.0, totalCasos: Math.round(totalBaseCasos * 0.07) },
-    { categoria: 'Relações sexuais com mulheres', porcentagem: 9.0, totalCasos: Math.round(totalBaseCasos * 0.09) },
-    { categoria: 'Ignorado / Não informado na ficha Sinan', porcentagem: 26.0, totalCasos: Math.round(totalBaseCasos * 0.26) }
+    { categoria: 'HSH — Homens que fazem sexo só com homens', porcentagem: 54.4, totalCasos: Math.round(totalBaseCasos * 0.544) },
+    { categoria: 'HSH — Homens que fazem sexo com homens e mulheres', porcentagem: 7.0, totalCasos: Math.round(totalBaseCasos * 0.07) },
+    { categoria: 'Heterossexual (homens c/ mulheres + mulheres c/ homens)', porcentagem: 12.7, totalCasos: Math.round(totalBaseCasos * 0.127) },
+    { categoria: 'Ignorado / Outros / Não informado na ficha Sinan', porcentagem: 25.9, totalCasos: Math.round(totalBaseCasos * 0.259) }
   ];
 
   // 6. Prevalência dos Principais Sinais e Sintomas Clínicos

@@ -322,9 +322,9 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
                 </ResponsiveContainer>
               </div>
               <div className="flex flex-wrap items-center justify-center gap-2 text-[11px] font-mono text-slate-300 pt-1">
-                <span className="text-emerald-300">HSH: 65%</span>
-                <span className="text-rose-300">Het.: 9%</span>
-                <span className="text-slate-400">Ign.: 26%</span>
+                <span className="text-emerald-300">HSH: 61,4%</span>
+                <span className="text-rose-300">Het.: 12,7%</span>
+                <span className="text-slate-400">Ign.: 25,9%</span>
               </div>
             </div>
           </div>
@@ -340,7 +340,7 @@ export const DemographicBreakdownChart: FC<DemographicBreakdownChartProps> = ({
             <div className="p-3 bg-slate-950 rounded-xl border border-slate-800 space-y-1">
               <span className="font-bold text-slate-200">Comportamento & Práticas Sexuais</span>
               <p className="text-slate-400 text-[11px]">
-                Relações sexuais com homens (<strong className="text-cyan-300">58%</strong> exclusivo + <strong className="text-cyan-400">7%</strong> com ambos = 65%), relações heterossexuais (<strong className="text-emerald-300">9%</strong>), sem informação na ficha (<strong className="text-slate-400">26%</strong>).
+                HSH estritamente masculino (<strong className="text-cyan-300">54,4%</strong> exclusivo + <strong className="text-cyan-400">7,0%</strong> ambos = 61,4%), relações heterossexuais incluindo mulheres com homens (<strong className="text-emerald-300">12,7%</strong>), sem informação/outros (<strong className="text-slate-400">25,9%</strong>).
               </p>
             </div>
           </div>

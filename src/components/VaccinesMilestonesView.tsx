@@ -14,12 +14,20 @@ import {
   MapPin,
   Sparkles
 } from 'lucide-react';
+import { 
+  ResponsiveContainer, 
+  PieChart, 
+  Pie, 
+  Cell, 
+  Tooltip 
+} from 'recharts';
 import { vaccineMilestones, vaccinePopulationsRelease } from '../data/vaccines';
 import type { VaccineMilestone } from '../data/vaccines';
 import { officialAlerts } from '../data/alerts';
 import type { OfficialAlert } from '../data/alerts';
 import { vaccinationSites } from '../data/vaccination_sites';
 import type { VaccinationSite } from '../data/vaccination_sites';
+import { nationalAcquiredDosesSteps } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 import { formatDateBrasilia } from '../utils/date_converters';
 
@@ -72,6 +80,19 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
       total: scopedSites.length
     };
   })();
+
+  // Fonte única compartilhada com o painel principal (nationalAcquiredDosesSteps)
+  const totalAdquiridas = Object.values(nationalAcquiredDosesSteps).reduce((acc, val) => acc + val, 0);
+  const demandaPvhivTarvFrascos = 827000 * 2; // 827 mil PVHIV em TARV * 2 doses (0,5 mL SC obrigatório pela NT 403/2026)
+  const demandaPrepFrascosMin = Math.ceil((166159 * 2) / 5); // 166.159 usuários PrEP * 2 doses / 5 (0,1 mL ID teórico)
+  const demandaMinimaFrascos = demandaPvhivTarvFrascos + demandaPrepFrascosMin; // 1.720.464 frascos
+  const deficitFrascos = Math.max(0, demandaMinimaFrascos - totalAdquiridas);
+  const coberturaPct = demandaMinimaFrascos > 0 ? (totalAdquiridas / demandaMinimaFrascos) * 100 : 0;
+
+  const coveragePieData = [
+    { name: 'Vacinas Adquiridas (MS/OPAS)', value: totalAdquiridas, color: '#10b981' },
+    { name: 'Déficit Estimado (PVHIV TARV + PrEP)', value: deficitFrascos, color: '#334155' }
+  ];
 
   const filteredMilestones = vaccineMilestones.filter((m) => {
     const matchesTipo = filterTipo === 'todos' || m.tipo === filterTipo;
@@ -263,6 +284,129 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
               </div>
             </div>
           ))}
+        </div>
+      </div>
+
+      {/* Cálculo de Referência: Demanda dos Grupos Prioritários vs. Vacinas Adquiridas */}
+      <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4">
+        <div className="border-b border-slate-800/80 pb-3 flex flex-wrap items-center justify-between gap-2">
+          <div>
+            <h3 className="text-base font-bold text-white flex items-center gap-2">
+              <Syringe className="w-4 h-4 text-emerald-400" />
+              Cálculo de Referência: Necessidade para Grupos de Risco vs. Vacinas Adquiridas
+            </h3>
+            <p className="text-xs text-slate-400 mt-0.5">
+              Estimativa em frascos padrão (0,5 mL · esquema 2 doses) considerando as regras da Nota Técnica Conjunta nº 403/2026
+            </p>
+          </div>
+          <span className="text-[11px] font-mono text-emerald-300 bg-emerald-950/70 px-2.5 py-1 rounded border border-emerald-800/60">
+            Cobertura do Estoque Adquirido: {coberturaPct.toFixed(1)}%
+          </span>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-center">
+          {/* Pie Chart sincronizado com nationalAcquiredDosesSteps */}
+          <div className="lg:col-span-5 p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
+            <span className="text-xs font-semibold text-slate-200 mb-1 text-center">
+              Avanço das Aquisições ({totalAdquiridas.toLocaleString('pt-BR')} frascos) vs. Demanda Mínima
+            </span>
+            <div className="h-52 w-full">
+              <ResponsiveContainer width="100%" height="100%">
+                <PieChart>
+                  <Tooltip
+                    formatter={(val: any) => `${Number(val).toLocaleString('pt-BR')} frascos`}
+                    contentStyle={{ backgroundColor: '#020617', borderColor: '#334155', borderRadius: '0.5rem', fontSize: '11px' }}
+                  />
+                  <Pie
+                    data={coveragePieData}
+                    dataKey="value"
+                    nameKey="name"
+                    cx="50%"
+                    cy="50%"
+                    innerRadius={48}
+                    outerRadius={74}
+                    paddingAngle={2}
+                  >
+                    {coveragePieData.map((entry, idx) => (
+                      <Cell key={`cov-${idx}`} fill={entry.color} />
+                    ))}
+                  </Pie>
+                </PieChart>
+              </ResponsiveContainer>
+            </div>
+            <div className="flex flex-wrap items-center justify-center gap-3 text-[11px] font-mono pt-1">
+              <span className="flex items-center gap-1.5 text-emerald-300 font-bold">
+                <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
+                Adquiridas: {totalAdquiridas.toLocaleString('pt-BR')} ({coberturaPct.toFixed(1)}%)
+              </span>
+              <span className="flex items-center gap-1.5 text-slate-400">
+                <span className="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
+                Déficit: {deficitFrascos.toLocaleString('pt-BR')} ({(100 - coberturaPct).toFixed(1)}%)
+              </span>
+            </div>
+          </div>
+
+          {/* Tabela de Referência e Fontes Oficiais */}
+          <div className="lg:col-span-7 space-y-3 text-xs">
+            <div className="overflow-x-auto bg-slate-950 rounded-xl border border-slate-800 p-3">
+              <table className="w-full text-left border-collapse text-xs">
+                <thead>
+                  <tr className="border-b border-slate-800 text-slate-400">
+                    <th className="py-2 pr-3 font-semibold">Grupo Prioritário</th>
+                    <th className="py-2 pr-3 font-semibold text-right">População Ref.</th>
+                    <th className="py-2 pr-3 font-semibold">Via (NT 403/2026)</th>
+                    <th className="py-2 font-semibold text-right">Frascos (2 doses)</th>
+                  </tr>
+                </thead>
+                <tbody className="divide-y divide-slate-800/70 text-slate-300">
+                  <tr>
+                    <td className="py-2 pr-3 font-medium text-white">PVHIV em TARV (SUS)</td>
+                    <td className="py-2 pr-3 text-right font-mono">827.000</td>
+                    <td className="py-2 pr-3 text-amber-300">0,5 mL SC (1:1 obrigatório)</td>
+                    <td className="py-2 text-right font-mono font-bold">1.654.000</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 pr-3 text-slate-400 italic">PVHIV total estimado (Brasil)</td>
+                    <td className="py-2 pr-3 text-right font-mono text-slate-400">1.100.000</td>
+                    <td className="py-2 pr-3 text-slate-400">0,5 mL SC (1:1)</td>
+                    <td className="py-2 text-right font-mono text-slate-400">2.200.000</td>
+                  </tr>
+                  <tr>
+                    <td className="py-2 pr-3 font-medium text-white">Usuários ativos PrEP (out/2026)</td>
+                    <td className="py-2 pr-3 text-right font-mono">166.159</td>
+                    <td className="py-2 pr-3 text-emerald-300">0,1 mL ID (até 5:1)</td>
+                    <td className="py-2 text-right font-mono font-bold">66.464 – 83.080</td>
+                  </tr>
+                  <tr className="bg-slate-900/60 font-bold text-white">
+                    <td className="py-2 pr-3">Demanda mínima (PVHIV TARV + PrEP)</td>
+                    <td className="py-2 pr-3 text-right font-mono">993.159</td>
+                    <td className="py-2 pr-3 text-cyan-300">Mista (SC + ID)</td>
+                    <td className="py-2 text-right font-mono text-cyan-300">1.720.464 – 1.737.080</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div className="flex flex-wrap items-center gap-3 text-[11px] text-slate-400">
+              <strong className="text-slate-300">Fontes oficiais:</strong>
+              <a
+                href="https://www.gov.br/aids/pt-br"
+                target="_blank"
+                rel="noreferrer"
+                className="text-cyan-400 hover:underline inline-flex items-center gap-1"
+              >
+                DATHI / Ministério da Saúde (PVHIV, TARV & Painel PrEP) <ExternalLink className="w-3 h-3" />
+              </a>
+              <a
+                href="https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf"
+                target="_blank"
+                rel="noreferrer"
+                className="text-cyan-400 hover:underline inline-flex items-center gap-1"
+              >
+                Nota Técnica nº 403/2026-DPNI/SVSA/MS <ExternalLink className="w-3 h-3" />
+              </a>
+            </div>
+          </div>
         </div>
       </div>
 

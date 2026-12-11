@@ -110,3 +110,21 @@ test('DashboardView uses 3-week closed window for Suspeitos and epidemiology has
   assert.equal(src.includes('slice(-3)'), true);
   assert.equal(nationalSummary.totalObitos, 20);
 });
+
+test('sexualBehaviorDistribution classifies women with men as Heterossexual (12.7%), separate from HSH (61.4%)', () => {
+  const bd = getDemographicBreakdown(null);
+  const hshSum = bd.sexualBehaviorDistribution
+    .filter((d) => d.categoria.startsWith('HSH'))
+    .reduce((acc, d) => acc + d.porcentagem, 0);
+  const het = bd.sexualBehaviorDistribution.find((d) => d.categoria.startsWith('Heterossexual'));
+  assert.equal(Math.round(hshSum * 10) / 10, 61.4);
+  assert.equal(het?.porcentagem, 12.7);
+});
+
+test('VaccinesMilestonesView shares nationalAcquiredDosesSteps with main page and renders coverage pie chart', () => {
+  const vacSrc = fs.readFileSync(path.join(rootDir, 'src/components/VaccinesMilestonesView.tsx'), 'utf-8');
+  const dashSrc = fs.readFileSync(path.join(rootDir, 'src/components/DashboardView.tsx'), 'utf-8');
+  assert.equal(vacSrc.includes('nationalAcquiredDosesSteps'), true);
+  assert.equal(dashSrc.includes('nationalAcquiredDosesSteps'), true);
+  assert.equal(vacSrc.includes('Cálculo de Referência: Necessidade para Grupos de Risco'), true);
+});
