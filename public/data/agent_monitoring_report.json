@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-11T00:56:05.522091",
-  "totalItensVarredura": 36,
+  "timestamp": "2026-12-10T21:59:07.639138-03:00",
+  "totalItensVarredura": 37,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Recebimento de 25 mil doses da vacina contra mpox pelo Ministério da Saúde",
+        "titulo": "Recebimento de novo lote de 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu 25 mil doses da vacina contra mpox via Fundos Rotatórios da OPAS. Com frascos de múltiplas aplicações, o lote tem potencial para imunizar mais de 60 mil pessoas no SUS."
+        "descricao": "O Ministério da Saúde recebeu 25 mil doses da vacina contra mpox via Fundos Rotatórios da OPAS, permitindo ampliar a imunização no SUS."
       }
     ],
     "alertasNoticias": [
@@ -19,31 +19,31 @@
         "ufRelacionada": "Nacional",
         "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para o SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra a mpox, adquirido por meio da OPAS. O fracionamento em múltiplas doses permite ampliar a imunização no SUS para mais de 60 mil pessoas nos grupos prioritários.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra mpox por meio dos Fundos Rotatórios da OPAS. O quantitativo reforça o estoque do SUS, permitindo otimizar o fracionamento e vacinar grupos prioritários.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-br-aumento-casos-2371-2026-12-09",
+        "id": "alert-br-alta-casos-2026-12-09",
         "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de mpox no Brasil mais que dobram e chegam a 2.371 em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamento epidemiológico aponta que os casos confirmados de mpox no Brasil mais que dobraram ao longo de 2026, alcançando a marca de 2.371 diagnósticos e intensificando a necessidade de vigilância e expansão da vacinação.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
+        "resumo": "Balanço epidemiológico divulgado em dezembro de 2026 aponta que os casos confirmados de mpox no Brasil mais que dobraram ao longo do ano, alcançando 2.371 ocorrências, acendendo o alerta para as redes de saúde.",
+        "linkOficial": "https://www.otempo.com.br/saude/2026/12/9/casos-confirmados-de-mpox-no-brasil-mais-que-dobram-e-chegam-a-2-371-em-2026",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rj-segunda-dose-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "SMS-Rio",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro inicia aplicação da segunda dose da vacina contra mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "A Secretaria Municipal de Saúde do Rio iniciou a aplicação do esquema de segunda dose para os grupos elegíveis nos centros de referência e super centros cariocas de vacinação.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHhsUGFnXzZ3VEl3LXVxM1dsWm1PR3hOell0eTdzbDYtQThsWHNmZzY5VVBIaGxyTnE5TnJST0RRUWppN1EtcGpJUkdaWVFudmdLNFNkWE81SnQ0S2lBWlYzMFVEaDdqZ3pvQWkxcmJ5cHBaeEJDR1FMaTBFNU5IYXNUZFh4UGxlNGRiZm9uOEI2NVBoelFVclNCTmdLdENWclBF?oc=5",
-        "categoria": "Imunização"
+        "id": "alert-br-nova-variante-2026-12-05",
+        "dataPublicacao": "2026-12-05",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da mpox chega ao Brasil e acende alerta sanitário",
+        "tipo": "nota_tecnica",
+        "resumo": "Autoridades de saúde monitoram a chegada de uma nova variante da mpox ao território brasileiro, intensificando a vigilância genômica e as orientações de prevenção nas unidades de referência.",
+        "linkOficial": "https://www.poder360.com.br",
+        "categoria": "Vigilância"
       }
     ]
   }
