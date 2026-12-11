@@ -1,49 +1,49 @@
 {
-  "timestamp": "2026-12-11T13:59:31.247537-03:00",
-  "totalItensVarredura": 36,
+  "timestamp": "2026-12-11T15:44:36.350779-03:00",
+  "totalItensVarredura": 32,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de 25 mil doses da vacina contra mpox ao Brasil",
-        "dataEstimada": "2026-12",
+        "titulo": "Chegada de novo lote de 25 mil doses da vacina contra mpox ao Brasil",
+        "dataEstimada": "2026-12-10",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebeu um novo lote com 25 mil doses de vacinas contra mpox via Fundos Rotatórios da OPAS, com potencial para imunizar mais de 60 mil pessoas."
+        "descricao": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox via Fundos Rotatórios da OPAS, com potencial de imunizar mais de 60 mil pessoas pelo SUS através de esquema de duas doses."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-recebe-25mil-doses-mpox-2026-12-11",
-        "dataPublicacao": "2026-12-11",
+        "id": "alert-br-recebe-25mil-doses-2026-12-10",
+        "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu um lote de 25 mil doses da vacina contra a mpox para distribuição no SUS, via OPAS. O frasco permite até cinco aplicações, com potencial de imunizar mais de 60 mil pessoas.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas via OPAS. Cada frasco permite até cinco aplicações, viabilizando a imunização de mais de 60 mil pessoas pelo SUS considerando o esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-casos-novembro-triplicam-2026-12-11",
+        "id": "alert-sp-casos-novembro-2026-12-11",
         "dataPublicacao": "2026-12-11",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "G1",
         "ufRelacionada": "SP",
         "titulo": "Casos de mpox com início dos sintomas em novembro mais que triplicam na capital paulista",
         "tipo": "alerta_urgente",
-        "resumo": "Aumento expressivo nos casos de mpox na capital paulista com início dos sintomas em novembro, acendendo alerta para busca de atendimento e vacinação.",
+        "resumo": "Levantamento aponta que os casos de mpox com início de sintomas em novembro mais que triplicaram na capital paulista, intensificando a busca por atendimento e vacinação na rede de saúde.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeWpnLS0taFVkcVJDSktYWEdfbFMtT1E4Wi1IaTA3UFhsT3RnaUk5blEzV29uWmRuMUhiNFlmS05mRl9Ud1JRWEhHSDRHNHlyQ3hiQ0hfWU50bDZNYUVqRGhIdUw0X0g4SHFXQXBUbFNCUW1lYnA2MkFhMUROSmdDRDV4WHp6OWZMVjZoWjE0Ml80UFdxenNrTmZUWGJYaFRTWnFLLVRXdXZhWDE3dnlkNU55V1FuQVcyUUp6NGltRE5VZlk1Z2VXTFBLcmIyeW9pdzA5RjBnSjBwQXljSURaenVnT0hmTHdLdEZWRVB0SG1QQVXSAfgBQVVfeXFMT3FOSlBITFlDbkpJYi1mYzcwbjlIenVNVzBnT1hUSVU1QXB6eVZkNHJvOWtzNHBrUzZZUGRpZXdfbm1UVVZnUjlhUkRXMHAwcVY4QzgyTllSSVROcl9yZ3RfempIdW9obzN3VmYxYmpTbTJOSG1HX1NJUjYxY3AxUWtCSXZ2VGt0OFJpTFdMdDVwNWk3bmJ5UXdUTWoxekFYdUVqUU9HQ1dPc0NFVUUxR0FNNURnTTB4X2ZUMmZGVFBFeVYyWUUwU3VKWmVkOW54WjJTRWJSWlNRNXJ6WkVkcF82MFkyQXlaQmwwTDlJeU5VWFV4ck5NYzg?oc=5",
-        "categoria": "Vigilância"
+        "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rj-segunda-dose-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio começa a aplicar segunda dose da vacina contra Mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Início da aplicação da segunda dose da vacina contra mpox na rede de referência do Rio de Janeiro.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOWHhsUGFnXzZ3VEl3LXVxM1dsWm1PR3hOell0eTdzbDYtQThsWHNmZzY5VVBIaGxyTnE5TnJST0RRUWppN1EtcGpJUkdaWVFudmdLNFNkWE81SnQ0S2lBWlYzMFVEaDdqZ3pvQWkxcmJ5cHBaeEJDR1FMaTBFNU5IYXNUZFh4UGxlNGRiZm9uOEI2NVBoelFVclNCTmdLdENWclBF?oc=5",
-        "categoria": "Imunização"
+        "id": "alert-folha-casos-dobram-2026-12-09",
+        "dataPublicacao": "2026-12-09",
+        "orgaoEmissor": "Folha de S.Paulo",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Dados epidemiológicos consolidados mostram que os casos confirmados de mpox no Brasil mais que dobraram ao longo do ano de 2026, acendendo o alerta nas redes de vigilância em saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
+        "categoria": "Vigilância"
       }
     ]
   }
