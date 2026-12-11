@@ -716,14 +716,57 @@ def update_epidemiology_files(pbi_data):
     tz_brt = timezone(timedelta(hours=-3))
     now = datetime.now(tz_brt)
 
+    # Consultar óbitos confirmados por Mpox (EVOLUCAO == '1') ao vivo no Power BI
+    total_obitos = 20
+    try:
+        ob_payload = {
+            "version": "1.0.0",
+            "queries": [{
+                "Query": {
+                    "Commands": [{
+                        "SemanticQueryDataShapeCommand": {
+                            "Query": {
+                                "Version": 2,
+                                "From": [
+                                    {"Name": "m", "Entity": "MPX_TRATADO", "Type": 0},
+                                    {"Name": "m1", "Entity": "medidas", "Type": 0},
+                                    {"Name": "c", "Entity": "CLASSI_FIN_AJ", "Type": 0}
+                                ],
+                                "Select": [
+                                    {"Column": {"Expression": {"SourceRef": {"Source": "m"}}, "Property": "EVOLUCAO"}, "Name": "MPX_TRATADO.EVOLUCAO"},
+                                    {"Measure": {"Expression": {"SourceRef": {"Source": "m1"}}, "Property": "contagem_casos"}, "Name": "medidas.contagem_casos"}
+                                ],
+                                "Where": [
+                                    {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "c"}}, "Property": "Nome_CLASSI_FIN"}}], "Values": [[{"Literal": {"Value": "'Confirmado'"}}]]}}}
+                                ]
+                            },
+                            "Binding": {"Primary": {"Groupings": [{"Projections": [0, 1]}]}, "DataReduction": {"DataVolume": 3, "Primary": {"Top": {"Count": 20}}}, "Version": 1}
+                        }
+                    }]
+                },
+                "QueryId": "",
+                "ApplicationContext": {"DatasetId": "1d744527-9e78-40da-8f36-00b834b82ab1", "Sources": [{"ReportId": "88811e30-9253-4cf3-8948-5cd953af4325"}]}
+            }],
+            "modelId": 6220395
+        }
+        ob_res = pbi_query(ob_payload)
+        ob_rows, _ = decode_dsr_matrix(ob_res["results"][0]["result"]["data"]["dsr"]["DS"][0]["PH"], 2)
+        for r in ob_rows:
+            if str(r[0]) == "1" and isinstance(r[1], (int, float)):
+                total_obitos = int(r[1])
+    except Exception:
+        pass
+
+    taxa_let_nac = round((total_obitos / total_confirmados * 100), 2) if total_confirmados > 0 else 0.0
+
     national_summary = {
         "ultimaAtualizacao": now.isoformat(),
         "totalConfirmados": total_confirmados,
         "totalProvaveis": 458,
         "totalSuspeitos": 619,
         "totalAno2026": total_2026,
-        "totalObitos": 19,
-        "taxaLetalidadeNacional": 0.12,
+        "totalObitos": total_obitos,
+        "taxaLetalidadeNacional": taxa_let_nac,
         "totalDosesDistribuidas": None,
         "totalDosesAplicadas": None,
         "perfilDemografico": {

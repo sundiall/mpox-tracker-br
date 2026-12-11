@@ -973,26 +973,10 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
         </div>
       </div>
 
-      {/* Rodapé Informativo das Tendências (Posicionado Acima dos Hitos) */}
+      {/* Filtro Ativo (Posicionado Acima dos Hitos) */}
       {displayMode === 'continua' && (
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 pt-1 text-xs">
-          <div className="flex items-center gap-2 text-slate-300">
-            <TrendingUp className="w-4 h-4 text-rose-400 shrink-0" />
-            <span>
-              <strong>Tendência 3 semanas:</strong> Trajetória linear recente calculada por regressão de mínimos quadrados.
-            </span>
-          </div>
-
-          <div className="flex items-center gap-2 text-slate-300">
-            <Sparkles className="w-4 h-4 text-sky-400 shrink-0" />
-            <span>
-              <strong>Tendência 5 semanas:</strong> Suavização ampliada para absorver atrasos de notificação no Sinan.
-            </span>
-          </div>
-
-          <div className="flex items-center justify-start md:justify-end text-slate-400 font-mono text-[11px]">
-            Filtro ativo: {currentState ? `${currentState.nome} (${currentState.uf})` : 'Brasil Total (27 UFs)'}
-          </div>
+        <div className="flex items-center justify-end pt-1 text-slate-400 font-mono text-[11px]">
+          Filtro ativo: {currentState ? `${currentState.nome} (${currentState.uf})` : 'Brasil Total (27 UFs)'}
         </div>
       )}
 

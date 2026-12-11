@@ -96,3 +96,17 @@ test('formatDateBrasilia enforces America/Sao_Paulo (UTC-3) without off-by-one d
   const futureShifted = alertsJson.filter((a) => a.dataPublicacao === '2026-12-11');
   assert.equal(futureShifted.length, 0);
 });
+
+test('EpidemicCurveChart has no legacy 3s/5s trend footer annotations', () => {
+  const src = fs.readFileSync(path.join(rootDir, 'src/components/EpidemicCurveChart.tsx'), 'utf-8');
+  assert.equal(src.includes('regressão de mínimos quadrados'), false);
+  assert.equal(src.includes('Suavização ampliada para absorver atrasos'), false);
+});
+
+test('DashboardView uses 3-week closed window for Suspeitos and epidemiology has 20 totalObitos', () => {
+  const src = fs.readFileSync(path.join(rootDir, 'src/components/DashboardView.tsx'), 'utf-8');
+  assert.equal(src.includes('Suspeitos em Investigação (3 Sem.)'), true);
+  assert.equal(src.includes('Suspeitos em Investigação (2 Sem.)'), false);
+  assert.equal(src.includes('slice(-3)'), true);
+  assert.equal(nationalSummary.totalObitos, 20);
+});

@@ -193,8 +193,8 @@ export const DashboardView: FC<DashboardViewProps> = ({
         : (ufPeriodBreakdown ? ufPeriodBreakdown.provaveis : Math.round(periodConfig.provaveisNacionais * stateWeight)))
     : periodConfig.provaveisNacionais;
 
-  // Mesma regra de consolidação oficial do semáforo (3s/5s): exclui semana em curso ou antes da terça-feira (+60h)
-  const suspeitosUltimas2Semanas = useMemo(() => {
+  // Mesma regra de consolidação oficial do semáforo: exclui semana em curso ou antes da terça-feira (+60h) e usa janela de 3 semanas fechadas
+  const suspeitosUltimas3Semanas = useMemo(() => {
     const consolidated = liveTimeSeries.filter((d) => d.statusConsolidacao !== 'preliminar_em_curso');
     let closedSeries = consolidated;
     if (consolidated.length > 0) {
@@ -205,15 +205,15 @@ export const DashboardView: FC<DashboardViewProps> = ({
         closedSeries = consolidated.slice(0, -1);
       }
     }
-    const last2 = closedSeries.slice(-2);
+    const last3 = closedSeries.slice(-3);
     const ufSuspMap = selectedUF ? (liveUfWeeklySuspeitos[selectedUF] || {}) : null;
-    const values = last2.map((d) => (ufSuspMap ? (ufSuspMap[d.semana] ?? 0) : (d.casosSuspeitos ?? 0)));
+    const values = last3.map((d) => (ufSuspMap ? (ufSuspMap[d.semana] ?? 0) : (d.casosSuspeitos ?? 0)));
     const total = values.reduce((acc, v) => acc + v, 0);
     const periodoLabel =
-      last2.length === 2
-        ? `${formatWeekLabel(last2[0].semana)} e ${formatWeekLabel(last2[1].semana)}`
-        : last2.length === 1
-        ? formatWeekLabel(last2[0].semana)
+      last3.length >= 2
+        ? `${formatWeekLabel(last3[0].semana)} a ${formatWeekLabel(last3[last3.length - 1].semana)}`
+        : last3.length === 1
+        ? formatWeekLabel(last3[0].semana)
         : periodConfig.label;
     return { total, periodoLabel, values };
   }, [liveTimeSeries, selectedUF, liveUfWeeklySuspeitos, periodConfig.label]);
@@ -423,9 +423,9 @@ export const DashboardView: FC<DashboardViewProps> = ({
         />
 
         <KPICard
-          titulo="Suspeitos em Investigação (2 Sem.)"
-          valor={suspeitosUltimas2Semanas.total}
-          periodo={suspeitosUltimas2Semanas.periodoLabel}
+          titulo="Suspeitos em Investigação (3 Sem.)"
+          valor={suspeitosUltimas3Semanas.total}
+          periodo={suspeitosUltimas3Semanas.periodoLabel}
           subtexto={
             selectedUF
               ? `Aguardando laudo/descarte PCR em ${currentState?.uf} • Não somados aos confirmados`
@@ -433,7 +433,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
           }
           icon={AlertTriangle}
           destaqueCor="amber"
-          badge={{ texto: `${selectedUF ? currentState?.uf : 'Brasil'} • Últ. 2 Sem.`, tipo: 'alerta' }}
+          badge={{ texto: `${selectedUF ? currentState?.uf : 'Brasil'} • Últ. 3 Sem.`, tipo: 'alerta' }}
         />
 
         <KPICard
