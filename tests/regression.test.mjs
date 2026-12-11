@@ -5,6 +5,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import {
+  epidemicTimeSeries,
   getEpidemicCurve,
   hasStateAnnouncedDoses,
   nationalAcquiredDosesSteps,
@@ -131,4 +132,18 @@ test('VaccinesMilestonesView shares nationalAcquiredDosesSteps with main page an
   assert.equal(vacSrc.includes('nationalAcquiredDosesSteps'), true);
   assert.equal(dashSrc.includes('nationalAcquiredDosesSteps'), true);
   assert.equal(vacSrc.includes('Cálculo de Referência: Necessidade para Grupos de Risco'), true);
+});
+
+test('time_series has 2 deaths in 2026 and 20 total deaths, and DashboardView sums confirmados/provaveis directly', () => {
+  const deaths2026 = epidemicTimeSeries
+    .filter((d) => d.ano === 2026)
+    .reduce((acc, d) => acc + d.obitosNovos, 0);
+  const deathsTotal = epidemicTimeSeries.reduce((acc, d) => acc + d.obitosNovos, 0);
+  assert.equal(deaths2026, 2);
+  assert.equal(deathsTotal, 20);
+
+  const dashSrc = fs.readFileSync(path.join(rootDir, 'src/components/DashboardView.tsx'), 'utf-8');
+  assert.equal(dashSrc.includes('458 / 15488'), false);
+  assert.equal(dashSrc.includes('d.casosConfirmados'), true);
+  assert.equal(dashSrc.includes('d.casosProvaveis'), true);
 });

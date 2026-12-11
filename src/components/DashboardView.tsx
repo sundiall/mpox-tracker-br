@@ -147,9 +147,12 @@ export const DashboardView: FC<DashboardViewProps> = ({
     }
 
     const slice = liveTimeSeries.filter((d) => d.semana >= start && d.semana <= end);
-    const casosNacionais = slice.reduce((acc, d) => acc + d.casosNovos, 0);
+    const casosNacionais = slice.reduce(
+      (acc, d) => acc + (d.casosConfirmados ?? Math.max(0, d.casosNovos - (d.casosProvaveis ?? 0))),
+      0
+    );
     const obitosNacionais = slice.reduce((acc, d) => acc + d.obitosNovos, 0);
-    const provaveisNacionais = Math.round(casosNacionais * (458 / 15488));
+    const provaveisNacionais = slice.reduce((acc, d) => acc + (d.casosProvaveis ?? 0), 0);
 
     return {
       start,
@@ -160,7 +163,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
       provaveisNacionais: selectedPeriod === 'historico' ? nationalSummary.totalProvaveis : provaveisNacionais,
       obitosNacionais: selectedPeriod === 'historico' ? nationalSummary.totalObitos : obitosNacionais,
       dosesNacionais: selectedPeriod === 'historico' ? nationalSummary.totalDosesAplicadas : null,
-      periodScale: casosNacionais / 15488
+      periodScale: casosNacionais / (nationalSummary.totalConfirmados || 15488)
     };
   }, [selectedPeriod, customStartWeek, customEndWeek, latestWeek, allWeeks, liveTimeSeries]);
 

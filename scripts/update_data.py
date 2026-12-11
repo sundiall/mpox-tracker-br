@@ -340,16 +340,19 @@ def fetch_powerbi_data():
     uf_weekly_suspeitos = {}
     yearly_provaveis = {}
     yearly_suspeitos = {}
+    yearly_obitos = {}
     target_ufs = sorted(uf_totals.keys()) if uf_totals else [
         "AC", "AL", "AM", "AP", "BA", "CE", "DF", "ES", "GO", "MA", "MG", "MS", "MT",
         "PA", "PB", "PE", "PI", "PR", "RJ", "RN", "RO", "RR", "RS", "SC", "SE", "SP", "TO"
     ]
 
-    def _build_weekly_query(classi_values, year, uf=None):
+    def _build_weekly_query(classi_values, year, uf=None, extra_where=None):
         where_clauses = [
             {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "c"}}, "Property": "Nome_CLASSI_FIN"}}], "Values": classi_values}}},
             {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "n"}}, "Property": "NU_ANO"}}], "Values": [[{"Literal": {"Value": f"{year}L"}}]]}}},
         ]
+        if extra_where:
+            where_clauses.extend(extra_where)
         from_tables = [
             {"Name": "m", "Entity": "MPX_TRATADO", "Type": 0},
             {"Name": "n", "Entity": "NU_ANO", "Type": 0},
@@ -414,6 +417,23 @@ def fetch_powerbi_data():
         print("  ✅ [PowerBI] Série semanal nacional de casos Suspeitos decodificada.")
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha ao coletar Suspeitos nacionais: {e}")
+
+    # Coleta nacional de Óbitos confirmados por ano/semana (EVOLUCAO == '1')
+    try:
+        ob_where = [{"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "m"}}, "Property": "EVOLUCAO"}}], "Values": [[{"Literal": {"Value": "'1'"}}]]}}}]
+        ob_queries = [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}]], y, extra_where=ob_where) for y in years]
+        ob_res = pbi_query({"version": "1.0.0", "queries": ob_queries, "cancelQueries": [], "modelId": 6220395})
+        yearly_obitos = {y: {w: 0 for w in range(1, 54)} for y in years}
+        for res_item in ob_res.get("results", []):
+            ph = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
+            rows, _ = decode_dsr_matrix(ph, 3)
+            for r in rows:
+                yr, w, cnt = r[0], r[1], r[2]
+                if isinstance(yr, int) and yr in yearly_obitos and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)):
+                    yearly_obitos[yr][w] = int(cnt)
+        print("  ✅ [PowerBI] Série semanal nacional de Óbitos confirmados decodificada.")
+    except Exception as e:
+        print(f"  ⚠️ [PowerBI] Falha ao coletar Óbitos nacionais: {e}")
 
     def _fetch_one_uf(uf):
         q_all = [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}], [{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
@@ -566,9 +586,9 @@ def update_time_series_files(pbi_data):
         casos_confirmados = max(0, casos_novos - casos_provaveis)
         cumulative_cases += casos_novos
 
-        # Preservar dados de óbitos e vacinas
+        # Preservar dados de óbitos (sobrescrito quando PowerBI retorna EVOLUCAO == '1') e vacinas
         prev_point = existing_map.get(semana_str, {})
-        obitos_novos = prev_point.get("obitosNovos", 0)
+        obitos_novos = yearly_obitos[year].get(w, 0) if yearly_obitos else prev_point.get("obitosNovos", 0)
         cumulative_deaths += obitos_novos
 
         doses_novas = prev_point.get("dosesNovas", 0)

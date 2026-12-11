@@ -19,6 +19,8 @@ class TestPythonPipelines(unittest.TestCase):
         self.assertNotIn('"totalDosesAplicadas": 41200', src)
         self.assertNotIn('"totalObitos": 19', src)
         self.assertIn('"EVOLUCAO"', src)
+        self.assertIn("yearly_obitos", src)
+        self.assertIn("ob_queries", src)
 
     def test_agentic_monitor_converts_utc_pubdate_to_brasilia(self):
         # 2026-12-10 19:44 BRT == 2026-12-10 22:44 GMT
