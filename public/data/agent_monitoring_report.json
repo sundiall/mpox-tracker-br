@@ -1,71 +1,49 @@
 {
-  "timestamp": "2026-12-11T10:18:26.830839-03:00",
-  "totalItensVarredura": 36,
+  "timestamp": "2026-12-11T12:08:57.731798-03:00",
+  "totalItensVarredura": 38,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de novo lote nacional com 25 mil doses de vacina contra mpox (OPAS/Ministério da Saúde)",
+        "titulo": "Chegada de novo lote de 25 mil doses de vacina contra mpox ao Brasil",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu um novo lote de 25 mil doses da vacina contra mpox via Fundos Rotatórios da OPAS, com potencial para imunizar mais de 60 mil pessoas devido ao fracionamento por frasco para até cinco aplicações."
+        "descricao": "Ministério da Saúde recebe 25 mil doses de vacinas contra mpox via Fundos Rotatórios da OPAS, com potencial para imunizar mais de 60 mil pessoas no SUS."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-lote-25mil-doses-2026-12-10",
+        "id": "alert-br-recebe-25mil-doses-2026-12-10",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra mpox adquiridas por meio dos Fundos Rotatórios da OPAS. O esquema prevê duas doses com intervalo e cada frasco permite até cinco aplicações, viabilizando a imunização de mais de 60 mil pessoas nos grupos prioritários do SUS.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio da OPAS. Com frascos de múltiplas aplicações, o lote tem capacidade para vacinar mais de 60 mil pessoas no esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-petrolina-casos-mpox-2026-12-11",
+        "id": "alert-sp-casos-novembro-2026-12-11",
         "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "PE",
-        "titulo": "Petrolina confirma quatro casos de mpox em meio à alta nacional de registros",
+        "ufRelacionada": "SP",
+        "titulo": "Casos de mpox com início dos sintomas em novembro mais que triplicam na capital paulista",
         "tipo": "alerta_urgente",
-        "resumo": "O município de Petrolina confirmou quatro casos de mpox, acompanhando o cenário de alta nos registros da doença no país e a chegada de novas doses de imunizantes para reforçar a rede pública.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZk4yNzdHb2RjWnBLS0Y2Mm9mcGxHVmF2OGFEeV9pdUh2WllZTVpTZHJaWFVDS3p0d2pnQldVdlpKNGMzR0F6OXBTemkyX0hpSzdabXpZeVJTb2RYdFIwOFlwRC01Qk1kaUtLaHF1dnJkVWJHOHJ4ZlR0dUw5MTBVeTkzTVI5ZE9BVGMzQmdUaHJTUVdTdkt3Sm51U1Z5RGJKZ0ZtemdodnF1Y1NOaWstZkRJVzFjTk5WWU56NGdqU2hxYXluTEd6eTJPMmRnSDJrajItcGgzQnJGMGc?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-folha-sp-alta-casos-2026-12-09",
-        "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Folha de S.Paulo",
-        "ufRelacionada": "Nacional",
-        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
-        "tipo": "alerta_urgente",
-        "resumo": "Levantamento aponta que os casos confirmados de mpox no Brasil mais do que dobraram ao longo de 2026, acendendo o sinal de alerta para os serviços de vigilância epidemiológica e saúde pública em diversos estados.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
+        "resumo": "Levantamento aponta que os casos de mpox com início de sintomas em novembro mais que triplicaram na capital paulista, acendendo o alerta para a necessidade de busca por atendimento e vacinação nos centros de referência.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeWpnLS0taFVkcVJDSktYWEdfbFMtT1E4Wi1IaTA3UFhsT3RnaUk5blEzV29uWmRuMUhiNFlmS05mRl9Ud1JRWEhHSDRHNHlyQ3hiQ0hfWU50bDZNYUVqRGhIdUw0X0g4SHFXQXBUbFNCUW1lYnA2MkFhMUROSmdDRDV4WHp6OWZMVjZoWjE0Ml80UFdxenNrTmZUWGJYaFRTWnFLLVRXdXZhWDE3dnlkNU55V1FuQVcyUUp6NGltRE5VZlk1Z2VXTFBLcmIyeW9pdzA5RjBnSjBwQXljSURaenVnT0hmTHdLdEZWRVB0SG1QQVXSAfgBQVVfeXFMT3FOSlBITFlDbkpJYi1mYzcwbjlIenVNVzBnT1hUSVU1QXB6eVZkNHJvOWtzNHBrUzZZUGRpZXdfbm1UVVZnUjlhUkRXMHAwcVY4QzgyTllSSVROcl9yZ3RfempIdW9obzN3VmYxYmpTbTJOSG1HX1NJUjYxY3AxUWtCSXZ2VGt0OFJpTFdMdDVwNWk3bmj5UXdUTWoxekFYdUVqUU9HQ1dPc0NFVUUxR0FNNURnTTB4X2ZUMmZGVFBFeVYyWUUwU3VKWmVkOW54WjJTRWJSWlNRNXJ6WkVkcF82MFkyQXlaQmwwTDlJeU5VWFV4ck5NYzg?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-df-casos-mpox-2026-12-03",
-        "dataPublicacao": "2026-12-03",
-        "orgaoEmissor": "SES-DF",
-        "ufRelacionada": "DF",
-        "titulo": "Distrito Federal registra 96 casos de mpox em 2026 com alta expressiva",
-        "tipo": "alerta_urgente",
-        "resumo": "O Distrito Federal contabiliza 96 casos de mpox em 2026, representando uma alta de 35,2% em relação ao boletim anterior, acompanhando a tendência de avanço da doença no país.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNdVN2eGJxT0tUYU1JNDlSU2RNTngyZDZjTEtjam9iQWdxUWtXdUVKVGhRYWR3bHN2ZzZ4MWRPZV9sZHowd3ZTcEdNSUZCWEZEVkdlTWVPcHl2UkZFZmxtU0ZUY3FuakQtV09JWGM5eV91RVM5S29kNTE5eVdwUjU4R3Bra1FrYlJJd3NST1ZsM1RWeWRFaUk2Z21ZX3BQUGh4X3NsYnFua0R4RWJwZi1ySUxkV3M4b1JmVFdtY3RpdGNwek5UQkRZUlQweGhqMmR4RDk2ZXkyQkVyb2dV?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-usp-nova-variante-2026-11-30",
-        "dataPublicacao": "2026-11-30",
-        "orgaoEmissor": "Jornal da USP",
-        "ufRelacionada": "Nacional",
-        "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
+        "id": "alert-pe-petrolina-casos-2026-12-11",
+        "dataPublicacao": "2026-12-11",
+        "orgaoEmissor": "CBN Recife",
+        "ufRelacionada": "PE",
+        "titulo": "Petrolina confirma quatro casos de mpox; com alta no país, Ministério da Saúde recebe doses da vacina",
         "tipo": "nota_tecnica",
-        "resumo": "Pesquisadores da USP destacam a chegada e circulação de nova variante da mpox no Brasil, reforçando a necessidade de monitoramento genômico contínuo e atenção médica para quadros clínicos de maior gravidade.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
-        "categoria": "Pesquisa e Ensaios"
+        "resumo": "O município de Petrolina confirmou quatro casos de mpox. A alta de registros no país coincide com a chegada de novo lote de vacinas pelo Ministério da Saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZk4yNzdHb2RjWnBLS0Y2Mm9mcGxHVmF2OGFEeV9pdUh2WllZTVpTZHJaWFVDS3p0d2pnQldVdlpKNGMzR0F6OXBTemkyX0hpSzdabXpZeVJTb2RYdFIwOFlwRC01Qk1kaUtLaHF1dnJkVWJHOHJ4ZlR0dUw5MTBVeTkzTVI5ZE9BVGMzQmdUaHJTUVdTdkt3Sm51U1Z5RGJKZ0ZtemdodnF1Y1NOaWstZkRJVzFjTk5WWU56NGdqU2hxYXluTEd6eTJPMmRnSDJrajItcGgzQnJGMGc?oc=5",
+        "categoria": "Epidemiologia"
       }
     ]
   }

@@ -1,9 +1,20 @@
 {
-  "ultimaAtualizacao": "2026-12-11T13:17:49.334063",
-  "totalItens": 1,
+  "ultimaAtualizacao": "2026-12-11T15:08:24.080443",
+  "totalItens": 2,
   "itens": [
     {
       "id": "rss-1",
+      "dataPublicacao": "2026-12-11",
+      "orgaoEmissor": "Fiocruz",
+      "ufRelacionada": "Nacional",
+      "titulo": "Covid-19:  MS e Fiocruz mantêm alerta para aumento de casos, reforça medidas de prevenção e importância da vacinação dos grupos recomendados",
+      "tipo": "disponibilidade_vacina",
+      "resumo": "Covid-19:  MS e Fiocruz mantêm alerta para aumento de casos, reforça medidas de prevenção e importância da vacinação dos grupos recomendados\nrenata.moehlecke\nSex, 11/12/2026 - 10:51",
+      "linkOficial": "https://agencia.fiocruz.br/covid-19-ms-e-fiocruz-mantem-alerta-para-aumento-de-casos-reforca-medidas-de-prevencao-e",
+      "categoria": "Imunização"
+    },
+    {
+      "id": "rss-2",
       "dataPublicacao": "2026-12-11",
       "orgaoEmissor": "Fiocruz",
       "ufRelacionada": "Nacional",

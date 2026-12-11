@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-sp-casos-novembro-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "SP",
+    "titulo": "Casos de mpox com início dos sintomas em novembro mais que triplicam na capital paulista",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamento aponta que os casos de mpox com início de sintomas em novembro mais que triplicaram na capital paulista, acendendo o alerta para a necessidade de busca por atendimento e vacinação nos centros de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeWpnLS0taFVkcVJDSktYWEdfbFMtT1E4Wi1IaTA3UFhsT3RnaUk5blEzV29uWmRuMUhiNFlmS05mRl9Ud1JRWEhHSDRHNHlyQ3hiQ0hfWU50bDZNYUVqRGhIdUw0X0g4SHFXQXBUbFNCUW1lYnA2MkFhMUROSmdDRDV4WHp6OWZMVjZoWjE0Ml80UFdxenNrTmZUWGJYaFRTWnFLLVRXdXZhWDE3dnlkNU55V1FuQVcyUUp6NGltRE5VZlk1Z2VXTFBLcmIyeW9pdzA5RjBnSjBwQXljSURaenVnT0hmTHdLdEZWRVB0SG1QQVXSAfgBQVVfeXFMT3FOSlBITFlDbkpJYi1mYzcwbjlIenVNVzBnT1hUSVU1QXB6eVZkNHJvOWtzNHBrUzZZUGRpZXdfbm1UVVZnUjlhUkRXMHAwcVY4QzgyTllSSVROcl9yZ3RfempIdW9obzN3VmYxYmpTbTJOSG1HX1NJUjYxY3AxUWtCSXZ2VGt0OFJpTFdMdDVwNWk3bmj5UXdUTWoxekFYdUVqUU9HQ1dPc0NFVUUxR0FNNURnTTB4X2ZUMmZGVFBFeVYyWUUwU3VKWmVkOW54WjJTRWJSWlNRNXJ6WkVkcF82MFkyQXlaQmwwTDlJeU5VWFV4ck5NYzg?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-pe-2026-12-11-petrolina-confirma-quatro-casos-de",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "CBN Recife",
+    "ufRelacionada": "PE",
+    "titulo": "Petrolina confirma quatro casos de mpox; com alta no país, Ministério da Saúde recebe doses da vacina",
+    "tipo": "nota_tecnica",
+    "resumo": "O município de Petrolina confirmou quatro casos de mpox. A alta de registros no país coincide com a chegada de novo lote de vacinas pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOZk4yNzdHb2RjWnBLS0Y2Mm9mcGxHVmF2OGFEeV9pdUh2WllZTVpTZHJaWFVDS3p0d2pnQldVdlpKNGMzR0F6OXBTemkyX0hpSzdabXpZeVJTb2RYdFIwOFlwRC01Qk1kaUtLaHF1dnJkVWJHOHJ4ZlR0dUw5MTBVeTkzTVI5ZE9BVGMzQmdUaHJTUVdTdkt3Sm51U1Z5RGJKZ0ZtemdodnF1Y1NOaWstZkRJVzFjTk5WWU56NGdqU2hxYXluTEd6eTJPMmRnSDJrajItcGgzQnJGMGc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-petrolina-casos-mpox-2026-12-11",
     "dataPublicacao": "2026-12-11",
     "orgaoEmissor": "Fonte Oficial",
