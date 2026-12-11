@@ -1178,6 +1178,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rj-2026-12-04-segunda-morte-por-mpox-registrada-n",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "VEJA RIO",
+    "ufRelacionada": "RJ",
+    "titulo": "Segunda morte por mpox é registrada no Rio de Janeiro",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria registra a segunda morte por mpox no estado do Rio de Janeiro, em um cenário onde a vacinação enfrentava interrupções temporárias por insuficiência de doses antes do novo envio federal.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LS01IRkpxS09GcFVoVExSQWhLcGtIUkt2c3lCTkM0TVJ0RHFNS0cxUUVoZ0R2bVpxcVFiZU9ORENDeC1HckpqZGdKbnpDQ0V5azFrNDY1NV9wbzBHblVLT0tQa2t2bFFMXzlV?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rio-segunda-morte-2026",
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "CNN Brasil",
@@ -2245,6 +2256,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Imunização"
   },
   {
+    "id": "alert-nacional-2026-11-30-nova-variante-da-mpox-avan-a-pelo-m",
+    "dataPublicacao": "2026-11-30",
+    "orgaoEmissor": "Jornal da USP",
+    "ufRelacionada": "Nacional",
+    "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta",
+    "tipo": "nota_tecnica",
+    "resumo": "Especialistas da USP alertam sobre a circulação de nova variante da mpox no país, associada a quadros clínicos mais graves e exigindo maior rigor na vigilância genômica e assistencial.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
+    "categoria": "Pesquisa e Ensaios"
+  },
+  {
     "id": "alert-mg-montes-claros-2026-11-30",
     "dataPublicacao": "2026-11-30",
     "orgaoEmissor": "G1",
@@ -3100,6 +3122,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Minas Gerais registra 42 casos de mpox em 2026 (queda em relação ao ano anterior) e mantém testagem gratuita disponível nas Unidades Básicas de Saúde (UBS).",
     "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ce-diagnostico-2026-11-20",
+    "dataPublicacao": "2026-11-20",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "CE",
+    "titulo": "Crescimento de casos de mpox no Ceará mobiliza alertas sanitários",
+    "tipo": "alerta_urgente",
+    "resumo": "Paciente diagnosticado com mpox no Ceará grava vídeo de alerta em meio ao aumento de notificações da doença no estado, reforçando a busca por atendimento e testagem rápida.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
     "categoria": "Vigilância"
   },
   {
