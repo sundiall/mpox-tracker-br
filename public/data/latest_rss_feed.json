@@ -1,27 +1,16 @@
 {
-  "ultimaAtualizacao": "2026-12-11T15:08:24.080443",
-  "totalItens": 2,
+  "ultimaAtualizacao": "2026-12-11T16:58:54.482896",
+  "totalItens": 1,
   "itens": [
     {
       "id": "rss-1",
       "dataPublicacao": "2026-12-11",
       "orgaoEmissor": "Fiocruz",
       "ufRelacionada": "Nacional",
-      "titulo": "Covid-19:  MS e Fiocruz mantêm alerta para aumento de casos, reforça medidas de prevenção e importância da vacinação dos grupos recomendados",
+      "titulo": "Covid-19:  MS e Fiocruz mantêm alerta para aumento de casos, reforçam medidas de prevenção e importância da vacinação dos grupos recomendados",
       "tipo": "disponibilidade_vacina",
-      "resumo": "Covid-19:  MS e Fiocruz mantêm alerta para aumento de casos, reforça medidas de prevenção e importância da vacinação dos grupos recomendados\nrenata.moehlecke\nSex, 11/12/2026 - 10:51",
-      "linkOficial": "https://agencia.fiocruz.br/covid-19-ms-e-fiocruz-mantem-alerta-para-aumento-de-casos-reforca-medidas-de-prevencao-e",
-      "categoria": "Imunização"
-    },
-    {
-      "id": "rss-2",
-      "dataPublicacao": "2026-12-11",
-      "orgaoEmissor": "Fiocruz",
-      "ufRelacionada": "Nacional",
-      "titulo": "Vacina contra esquistossomose avança para nova etapa de testes clínicos",
-      "tipo": "disponibilidade_vacina",
-      "resumo": "Vacina contra esquistossomose avança para nova etapa de testes clínicos\nrenata.moehlecke\nQui, 10/12/2026 - 09:52",
-      "linkOficial": "https://agencia.fiocruz.br/vacina-contra-esquistossomose-avanca-para-nova-etapa-de-testes-clinicos",
+      "resumo": "Covid-19:  MS e Fiocruz mantêm alerta para aumento de casos, reforçam medidas de prevenção e importância da vacinação dos grupos recomendados\nrenata.moehlecke\nSex, 11/12/2026 - 10:51",
+      "linkOficial": "https://agencia.fiocruz.br/covid-19-ms-e-fiocruz-mantem-alerta-para-aumento-de-casos-reforcam-medidas-de-prevencao-e",
       "categoria": "Imunização"
     }
   ]
