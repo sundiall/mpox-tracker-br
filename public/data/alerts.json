@@ -1344,6 +1344,17 @@
   {
     "id": "alert-rj-2026-12-04-segunda-morte-por-mpox-registrada-n",
     "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Segunda morte por mpox é registrada no Rio. Vacina estava indisponível",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Estado de Saúde do Rio de Janeiro registrou o segundo óbito por mpox no estado, em um contexto onde a vacinação encontrava-se temporariamente sob restrições de estoque até a chegada do novo lote nacional.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LS01IRkpxS09GcFVoVExSQWhLcGtIUkt2c3lCTkM0TVJ0RHFNS0cxUUVoZ0R2bVpxcVFiZU9ORENDeC1HckpqZGdKbnpDQ0V5azFrNDY1NV9wbzBHblVLT0tQa2t2bFFMXzlV?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-12-04-segunda-morte-por-mpox-registrada-n",
+    "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "VEJA RIO",
     "ufRelacionada": "RJ",
     "titulo": "Segunda morte por mpox é registrada no Rio de Janeiro",
