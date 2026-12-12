@@ -3334,6 +3334,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-ce-2026-11-20-cearense-diagnosticado-com-mpox-e-g",
+    "dataPublicacao": "2026-11-20",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "CE",
+    "titulo": "Cearense é diagnosticado com mpox e grava vídeo para alertar sobre doença",
+    "tipo": "alerta_urgente",
+    "resumo": "Relatos de pacientes diagnosticados no Ceará evidenciam o aumento de notificações no estado e reforçam a necessidade de conscientização pública.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ce-diagnostico-2026-11-20",
     "dataPublicacao": "2026-11-20",
     "orgaoEmissor": "G1",
@@ -3717,6 +3728,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Mpox chega a 44 casos no Distrito Federal e registra alta de 91% em uma semana  Portal do Zacarias",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3U1VTNZZ1hkdDBEb3pTNHQwV1hhRVpkakFaMXFqdUlLajlldllOQjRHX0htaENFVmFHZGpkcnc3YmVYMXZRV1NTWDdiam1HNXNTMFJ3N3hkdjFWRWxHSXJMYURZb1ZTeUc5cHROeUJEN0Z1VlZpTGFqV3pLOWZQT1lWOC16emluSmphLXkyZFBtZEF6T0ZWdk1Bam1CY3o4Q1ZKcVhLQWJLbU9mUU5PY1czZEJ5TkRtOHJiMmllMTRGUQ?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ro-criterio-vacinacao-2026-11-12",
+    "dataPublicacao": "2026-11-12",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "RO",
+    "titulo": "Rondônia fica fora da primeira etapa de distribuição de vacinas do SUS",
+    "tipo": "nota_tecnica",
+    "resumo": "Apesar de figurar entre os cinco estados com mais registros de mpox (11 casos confirmados), Rondônia não atinge inicialmente os critérios epidemiológicos de priorização estipulados pelo Ministério da Saúde para o recebimento das doses nesta fase.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2VHFUQXlXNmJBcmp1TVhFS1o3WnhFT2lfeHR1VU9ybGxnNGZQZjZDMS14cGxNallPTkhRWjAzdGRaeF9CMXNmMktDRzdQT3NGU1E?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-nacional-2026-11-12-brasil-ultrapassa-mil-casos-de-mpox-em-2",
