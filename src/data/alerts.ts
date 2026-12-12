@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-recebimento-25mil-doses-2026-12-12",
+    "dataPublicacao": "2026-12-12",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde recebe lote com 25 mil doses de vacina contra mpox para o SUS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu um novo lote com 25.000 doses de vacina contra a mpox, adquirido via Fundos Rotatórios da OPAS, com potencial para imunizar mais de 60 mil pessoas pelo SUS considerando o esquema de duas doses.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-piaui-casos-mpox-2026-12-12",
+    "dataPublicacao": "2026-12-12",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí registra casos positivos de Mpox e investiga suspeitos",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde do Piauí confirma 10 casos positivos de mpox no estado e mantém 34 casos em investigação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSkpBX0JIbzdBZF96bjZBRzAxLUQtSkwyRmpQNW5ORkNnUDM0VUVycW5zX3FwZFZadnh0amoxQ190OVphOFYxSVMweGpFaHBjdWliWVFrWG9Lb2hHV2NscHVneEhXWGR1LTcySXZaWS1Bd2NGZ1BjWXJBNGdjWG9JMDh4Y3lURXM2QTI4aVM2aDVxWkZVZVFra2U2QXVoVXFJazJqeHZJNm55VlRWdGxr?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-fortaleza-mutirao-fds-2026-12-11",
     "dataPublicacao": "2026-12-11",
     "orgaoEmissor": "Prefeitura de Fortaleza",
