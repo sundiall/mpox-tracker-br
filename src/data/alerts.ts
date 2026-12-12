@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-25mil-doses-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil recebe mais 25 mil doses de vacina contra a mpox pelo SUS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu 25 mil doses de vacina contra mpox, adquiridas via Fundos Rotatórios da OPAS, permitindo ampliar a imunização no SUS com frascos que rendem até cinco aplicações.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-fortaleza-mutirao-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Prefeitura de Fortaleza",
+    "ufRelacionada": "CE",
+    "titulo": "Postos de saúde de Fortaleza funcionam no fim de semana com testagem e vacinação para Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura de Fortaleza disponibilizou postos de saúde para funcionamento no fim de semana (12 e 13/12) com foco em testagem, vacinação e entrega de medicamentos para mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzdxVTEtMmk3THJtdUFKUFAyc0pqQWhPTnY3Q3phblRxcTJQNlRsSkR6TkoxelZUb09zbGhYeUlWQXZXVlFoT0cwd1FKMU43WDEwMVdHNXMzMnpkYm1HVTBZZkptN2kya2hsWFN1TEhVSkFYUDBFY3dZZHJJTnN0QWxLams5NnllY0c5WktGNGZ5VndqV3RrNnU3VWp1MXYwV0dIWU1DY09VVFdFYjgtZTZXQXZVS01nc2FpcVZabDBvdVBRc1dRUk9CSFFtRFVpdWNRdmxKVWFuSi1td3JpWndrcTRNS0xzdmd1UWlGcVg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-nacional-2026-12-11-brasil-recebe-25-mil-doses-de-vacin",
     "dataPublicacao": "2026-12-11",
     "orgaoEmissor": "Ministério da Saúde",
