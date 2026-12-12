@@ -1,49 +1,38 @@
 {
-  "timestamp": "2026-12-12T12:35:48.968362-03:00",
-  "totalItensVarredura": 35,
+  "timestamp": "2026-12-12T14:32:31.485552-03:00",
+  "totalItensVarredura": 36,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Recebimento de Novo Lote de Vacinas contra Mpox",
+        "titulo": "Recebimento de 25 mil doses da vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebe 25 mil doses da vacina contra mpox via OPAS, permitindo ampliar o estoque do SUS."
+        "descricao": "Ministério da Saúde recebeu um novo lote de 25 mil doses de vacina contra mpox via Fundos Rotatórios da OPAS, com potencial para vacinar mais de 60 mil pessoas."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-recebimento-25mil-doses-2026-12-12",
+        "id": "alert-br-recebimento-25mil-doses-2026-12-12",
         "dataPublicacao": "2026-12-12",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe lote com 25 mil doses de vacina contra mpox para o SUS",
+        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu um novo lote com 25.000 doses de vacina contra a mpox, adquirido via Fundos Rotatórios da OPAS, com potencial para imunizar mais de 60 mil pessoas pelo SUS considerando o esquema de duas doses.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio da OPAS. O lote amplia a reserva do SUS e possui potencial para imunizar mais de 60 mil pessoas, mantendo a recomendação para os grupos prioritários.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-piaui-casos-mpox-2026-12-12",
-        "dataPublicacao": "2026-12-12",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "PI",
-        "titulo": "Piauí registra casos positivos de Mpox e investiga suspeitos",
-        "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde do Piauí confirma 10 casos positivos de mpox no estado e mantém 34 casos em investigação.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSkpBX0JIbzdBZF96bjZBRzAxLUQtSkwyRmpQNW5ORkNnUDM0VUVycW5zX3FwZFZadnh0amoxQ190OVphOFYxSVMweGpFaHBjdWliWVFrWG9Lb2hHV2NscHVneEhXWGR1LTcySXZaWS1Bd2NGZ1BjWXJBNGdjWG9JMDh4Y3lURXM2QTI4aVM2aDVxWkZVZVFra2U2QXVoVXFJazJqeHZJNm55VlRWdGxr?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-brasil-alta-casos-2026-12-09",
+        "id": "alert-br-alta-casos-2026-12-09",
         "dataPublicacao": "2026-12-09",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de Mpox no Brasil mais que dobram em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Balanços epidemiológicos divulgados em dezembro de 2026 apontam que o número de casos confirmados de mpox no Brasil mais que dobrou em comparação ao ano anterior, motivando o reforço na distribuição de imunizantes.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejJxY3BLUWhrQS1BLWlrZE9vX2t0X1dWeUJvZXZaSnBOVVgzUmlRX0dPRFNyNHlCcGtQQzFoLVdyYW5sME5iUzVlVk1BdVpXeXZRSG5qOE51bmZYMDNPUWc2V0pzNTBlZjZOejdRQVdCQTBSM1A4aVJDRnZoVXUyNmRELXNxTmtKQ0l0RmROTFFqMXZ5NjVSc0diSQ?oc=5",
-        "categoria": "Epidemiologia"
+        "resumo": "Balanços epidemiológicos divulgados em dezembro de 2026 apontam que os casos confirmados de mpox no Brasil mais que dobraram em comparação ao ano anterior, acendendo o alerta para a vigilância em saúde e a necessidade de ampliação da imunização.",
+        "linkOficial": "https://www1.folha.uol.com.br/equilibrioesaude/",
+        "categoria": "Vigilância"
       }
     ]
   }
