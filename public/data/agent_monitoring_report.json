@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-11T19:37:08.604714-03:00",
-  "totalItensVarredura": 34,
+  "timestamp": "2026-12-11T21:25:48.457972-03:00",
+  "totalItensVarredura": 33,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Recebimento de 25 mil doses de vacina contra mpox",
+        "titulo": "Recebimento de novo lote de 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebeu novo lote de 25 mil doses via OPAS, com potencial para imunizar mais de 60 mil pessoas pelo SUS."
+        "descricao": "Ministério da Saúde recebeu 25 mil novas doses da vacina contra mpox via Fundos Rotatórios da OPAS, com potencial para imunizar mais de 60 mil pessoas através do SUS."
       }
     ],
     "alertasNoticias": [
@@ -17,33 +17,33 @@
         "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para ampliar reserva do SUS",
+        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. Com frascos que permitem até cinco aplicações, o lote tem o potencial de imunizar mais de 60 mil pessoas na rede pública.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox por meio da OPAS. Com frascos de múltiplas aplicações, o lote tem o potencial de imunizar mais de 60 mil pessoas no SUS, seguindo o esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-aumento-casos-novembro-2026-12-11",
+        "id": "alert-ce-fortaleza-mutirao-2026-12-11",
         "dataPublicacao": "2026-12-11",
         "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "SP",
-        "titulo": "Casos de mpox com início dos sintomas em novembro mais que triplicam na capital paulista",
-        "tipo": "alerta_urgente",
-        "resumo": "Levantamento aponta triplicação nos casos com início de sintomas em novembro na capital de São Paulo, acendendo alerta para a busca de atendimento e vacinação nos postos de referência.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNeWpnLS0taFVkcVJDSktYWEdfbFMtT1E4Wi1IaTA3UFhsT3RnaUk5blEzV29uWmRuMUhiNFlmS05mRl9Ud1JRWEhHSDRHNHlyQ3hiQ0hfWU50bDZNYUVqRGhIdUw0X0g4SHFXQXBUbFNCUW1lYnA2MkFhMUROSmdDRDV4WHp6OWZMVjZoWjE0Ml80UFdxenNrTmZUWGJYaFRTWnFLLVRXdXZhWDE3dnlkNU55V1FuQVcyUUp6NGltRE5VZlk1Z2VXTFBLcmIyeW9pdzA5RjBnSjBwQXljSURaenVnT0hmTHdLdEZWRVB0SG1QQVXSAfgBQVVfeXFMT3FOSlBITFlDbkpJYi1mYzcwbjlIenVNVzBnT1hUSVU1QXB6eVZkNHJvOWtzNHBrUzZZUGRpZXdfbm1UVVZnUjlhUkRXMHAwcVY4QzgyTllSSVROcl9yZ3RfempIdW9obzN3VmYxYmpTbTJOSG1HX1NJUjYxY3AxUWtCSXZ2VGt0OFJpTFdMdDVwNWk3bmJ5UXdUTWoxekFYdUVqUU9HQ1dPc0NFVUUxR0FNNURnTTB4X2ZUMmZGVFBFeVYyWUUwU3VKWmVkOW54WjJTRWJSWlNRNXJ6WkVkcF82MFkyQXlaQmwwTDlJeU5VWFV4ck5NYzg?oc=5",
-        "categoria": "Epidemiologia"
+        "ufRelacionada": "CE",
+        "titulo": "Postos de saúde funcionam no fim de semana com testagem, vacinação e entrega de medicamentos para Mpox em Fortaleza",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Prefeitura de Fortaleza mobiliza postos de saúde no sábado e domingo (12 e 13/12) para serviços essenciais voltados à mpox, incluindo testagem, vacinação e entrega de medicamentos.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzdxVTEtMmk3THJtdUFKUFAyc0pqQWhPTnY3Q3phblRxcTJQNlRsSkR6TkoxelZUb09zbGhYeUlWQXZXVlFoT0cwd1FKMU43WDEwMVdHNXMzMnpkYm1HVTBZZkptN2kya2hsWFN1TEhVSkFYUDBFY3dZZHJJTnN0QWxLams5NnllY0c5WktGNGZ5VndqV3RrNnU3VWp1MXYwV0dIWU1DY09VVFdFYjgtZTZXQXZVS01nc2FpcVZabDBvdVBRc1dRUk9CSFFtRFVpdWNRdmxKVWFuSi1td3JpWndrcTRNS0xzdmd1UWlGcVg?oc=5",
+        "categoria": "Imunização"
       },
       {
-        "id": "alert-usp-nova-variante-2026-11-30",
-        "dataPublicacao": "2026-11-30",
-        "orgaoEmissor": "Fiocruz",
+        "id": "alert-br-alta-casos-2026-12-11",
+        "dataPublicacao": "2026-12-11",
+        "orgaoEmissor": "Fonte Oficial",
         "ufRelacionada": "Nacional",
-        "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
-        "tipo": "nota_tecnica",
-        "resumo": "Estudos divulgados pelo Jornal da USP destacam a circulação de nova variante da mpox no país, reforçando a vigilância genômica e a atenção para quadros clínicos de maior gravidade.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
-        "categoria": "Vigilância"
+        "titulo": "Mpox: Brasil registra mais que o dobro de casos em 2026 e chega a 2.466 confirmações",
+        "tipo": "alerta_urgente",
+        "resumo": "Dados epidemiológicos de 2026 apontam que o número de casos confirmados de mpox no Brasil mais que dobrou em relação ao ano anterior, totalizando 2.466 casos, com liderança de São Paulo e Rio de Janeiro.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Dbjh2bFgtSTJEbS1UOXZ2NEVaTFljZ3FrMUViMEFSWmxMS0VnLWQwU0hGSHc1dkd5RTVRSTNsQ0RHV25jMVZvLXhEamFUSGdtX2tLejJIcE14cE92Z0RsQzd3?oc=5",
+        "categoria": "Epidemiologia"
       }
     ]
   }
