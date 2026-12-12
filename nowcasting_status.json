@@ -1,5 +1,5 @@
 {
-  "latest_uf_vintage_as_of_utc": "2026-12-07T19:59:15Z",
+  "latest_uf_vintage_as_of_utc": "2026-12-11T20:45:50Z",
   "uf_weekly_periods_collected": 2,
   "min_periods_for_pooled_nowcast": 4,
   "recommended_periods_for_hierarchical_nowcast": 8,
@@ -9,14 +9,14 @@
   "ready_for_primary_timesfm_input": false,
   "dirichlet_alpha_posterior": [
     0.8,
-    33.933,
-    14.333,
-    6.933
+    44.0,
+    18.667,
+    7.867
   ],
   "estimated_cumulative_completeness_by_lag_week": {
-    "d=0": 0.014,
-    "d=1": 0.62,
-    "d=2": 0.876,
+    "d=0": 0.011,
+    "d=1": 0.627,
+    "d=2": 0.889,
     "d=3": 1.0
   },
   "national_cohort_transitions_used": 6

@@ -1,19 +1,19 @@
 {
   "schema_version": "1.1.0",
-  "national_distinct_vintages": 7,
-  "uf_panel_distinct_vintages": 7,
+  "national_distinct_vintages": 10,
+  "uf_panel_distinct_vintages": 10,
   "uf_distinct_epi_weeks": 2,
   "latest_uf_vintage": {
-    "vintage_id": "uf_vintage_2026-12-07_cf9081f",
-    "file": "vintages/uf_panel/vintage_uf_20261207T195915Z_cf9081f.csv",
-    "as_of_utc": "2026-12-07T19:59:15Z",
-    "as_of_date": "2026-12-07",
+    "vintage_id": "uf_vintage_2026-12-11_76ff806",
+    "file": "vintages/uf_panel/vintage_uf_20261211T204550Z_76ff806.csv",
+    "as_of_utc": "2026-12-11T20:45:50Z",
+    "as_of_date": "2026-12-11",
     "as_of_epi_week": "2026-SE49",
-    "source_main_commit": "cf9081fba8b74e4b7d1d631d1c7a29284eac404f",
-    "time_series_blob_sha256": "46d24cb4ba636e54ec2fa35c24a3a16e6228b02e5242f59568091d6fc8ad2c5f",
-    "canonical_panel_sha256": "331ba535f8b33fcdd36b2d4771e1de32a782fb92d22a270eaab53426af066ed8",
-    "total_confirmados_27ufs": 16825,
-    "total_provaveis_27ufs": 485,
+    "source_main_commit": "76ff8063103df30bea1f86f68be28692ea4a3d3d",
+    "time_series_blob_sha256": "15b843e069698518b285e6227421316e822057d7d514faedae7b45c60d32bcea",
+    "canonical_panel_sha256": "97cee2df8825ad5f1a0d76c0311ca27680295ab5ea7cf8d7a85d152f6b466113",
+    "total_confirmados_27ufs": 17144,
+    "total_provaveis_27ufs": 505,
     "max_consolidated_week": "2026-SE48"
   },
   "uf_vintages": [
@@ -106,6 +106,45 @@
       "canonical_panel_sha256": "331ba535f8b33fcdd36b2d4771e1de32a782fb92d22a270eaab53426af066ed8",
       "total_confirmados_27ufs": 16825,
       "total_provaveis_27ufs": 485,
+      "max_consolidated_week": "2026-SE48"
+    },
+    {
+      "vintage_id": "uf_vintage_2026-12-09_6d7ba34",
+      "file": "vintages/uf_panel/vintage_uf_20261209T193617Z_6d7ba34.csv",
+      "as_of_utc": "2026-12-09T19:36:17Z",
+      "as_of_date": "2026-12-09",
+      "as_of_epi_week": "2026-SE49",
+      "source_main_commit": "6d7ba3452940efb213bec3b7948d33ff9b42a71f",
+      "time_series_blob_sha256": "749f0c2130d1c7bdd6e7e845f42c69e4871657ffd1fc78d5ed11dc639e4d6d1c",
+      "canonical_panel_sha256": "66ea23d585ce9d681883c6078df555f2a7622c3336f4097b9c2357b78b1894be",
+      "total_confirmados_27ufs": 16919,
+      "total_provaveis_27ufs": 497,
+      "max_consolidated_week": "2026-SE48"
+    },
+    {
+      "vintage_id": "uf_vintage_2026-12-10_fb99f1d",
+      "file": "vintages/uf_panel/vintage_uf_20261210T205022Z_fb99f1d.csv",
+      "as_of_utc": "2026-12-10T20:50:22Z",
+      "as_of_date": "2026-12-10",
+      "as_of_epi_week": "2026-SE49",
+      "source_main_commit": "fb99f1daff0a78d97a5e3d63048aa2a1b12c49a3",
+      "time_series_blob_sha256": "45a114e3da52bc4bf6b9d266432924881a68769a0c7c84bcb9a6d78f7e561ba3",
+      "canonical_panel_sha256": "c07f0d3bb0f006fbc4a120747c3bda42c23c65526a622014441a818a09376701",
+      "total_confirmados_27ufs": 17057,
+      "total_provaveis_27ufs": 500,
+      "max_consolidated_week": "2026-SE48"
+    },
+    {
+      "vintage_id": "uf_vintage_2026-12-11_76ff806",
+      "file": "vintages/uf_panel/vintage_uf_20261211T204550Z_76ff806.csv",
+      "as_of_utc": "2026-12-11T20:45:50Z",
+      "as_of_date": "2026-12-11",
+      "as_of_epi_week": "2026-SE49",
+      "source_main_commit": "76ff8063103df30bea1f86f68be28692ea4a3d3d",
+      "time_series_blob_sha256": "15b843e069698518b285e6227421316e822057d7d514faedae7b45c60d32bcea",
+      "canonical_panel_sha256": "97cee2df8825ad5f1a0d76c0311ca27680295ab5ea7cf8d7a85d152f6b466113",
+      "total_confirmados_27ufs": 17144,
+      "total_provaveis_27ufs": 505,
       "max_consolidated_week": "2026-SE48"
     }
   ]
