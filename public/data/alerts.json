@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-ce-2026-12-11-postos-de-sa-de-funcionam-no-fim-de",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Prefeitura de Fortaleza",
+    "ufRelacionada": "CE",
+    "titulo": "Postos de saúde funcionam no fim de semana com testagem, vacinação e medicamentos para Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura de Fortaleza escalou postos de saúde para funcionamento no fim de semana (12 e 13/12) oferecendo testagem, vacinação e entrega de medicamentos para o enfrentamento da mpox na capital cearense.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzdxVTEtMmk3THJtdUFKUFAyc0pqQWhPTnY3Q3phblRxcTJQNlRsSkR6TkoxelZUb09zbGhYeUlWQXZXVlFoT0cwd1FKMU43WDEwMVdHNXMzMnpkYm1HVTBZZkptN2kya2hsWFN1TEhVSkFYUDBFY3dZZHJJTnN0QWxLams5NnllY0c5WktGNGZ5VndqV3RrNnU3VWp1MXYwV0dIWU1DY09VVFdFYjgtZTZXQXZVS01nc2FpcVZabDBvdVBRc1dRUk9CSFFtRFVpdWNRdmxKVWFuSi1td3JpWndrcTRNS0xzdmd1UWlGcVg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-balanco-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "VEJA",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Brasil tem mais que o dobro de casos em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados epidemiológicos consolidados em dezembro de 2026 apontam que o Brasil registra mais que o dobro de casos confirmados de mpox em comparação ao ano anterior, com São Paulo e Rio de Janeiro concentrando a maior parte das ocorrências.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQenM2VEsybFBxX2lFbHZWMjhGQTZCVDgtc09xZkpnQ3lSR3RDY2tUdk9yVVN6Y3o4cjEzODFvNk1OVWFlVXVRRThPUVBDMDUwMjVHeVdvYXNEWDdLNzRFLWZTVGlZbTJwcFN2bzJ6d3g4T3dzRVdHdEdyWVNTd0cwdG1HMnUxclIzRXBNRTRuVjRuT3p0QVptNnN2OVR3WC1IeklWcnExMFNSeExBcTJVcTc1dFc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ms-25mil-doses-2026-12-11",
     "dataPublicacao": "2026-12-11",
     "orgaoEmissor": "Agência Brasil",
