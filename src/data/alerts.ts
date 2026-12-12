@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-fortaleza-mutirao-fds-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Prefeitura de Fortaleza",
+    "ufRelacionada": "CE",
+    "titulo": "Postos de saúde funcionam no fim de semana com testagem, vacinação e entrega de medicamentos para Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Postos de saúde em Fortaleza funcionam em regime especial de fim de semana (12 e 13/12) oferecendo testagem, vacinação e entrega de medicamentos para Mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNTzdxVTEtMmk3THJtdUFKUFAyc0pqQWhPTnY3Q3phblRxcTJQNlRsSkR6TkoxelZUb09zbGhYeUlWQXZXVlFoT0cwd1FKMU43WDEwMVdHNXMzMnpkYm1HVTBZZkptN2kya2hsWFN1TEhVSkFYUDBFY3dZZHJJTnN0QWxLams5NnllY0c5WktGNGZ5VndqV3RrNnU3VWp1MXYwV0dIWU1DY09VVFdFYjgtZTZXQXZVS01nc2FpcVZabDBvdVBRc1dRUk9CSFFtRFVpdWNRdmxKVWFuSi1td3JpWndrcTRNS0xzdmd1UWlGcVg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ce-2026-12-11-postos-de-sa-de-funcionam-no-fim-de",
     "dataPublicacao": "2026-12-11",
     "orgaoEmissor": "Prefeitura de Fortaleza",
