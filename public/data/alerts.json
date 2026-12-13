@@ -1368,6 +1368,17 @@
     "dataPublicacao": "2026-12-04",
     "orgaoEmissor": "SES-RJ",
     "ufRelacionada": "RJ",
+    "titulo": "Segunda morte por mpox é registrada no Rio",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde do Rio de Janeiro registra o segundo óbito decorrente de complicações por mpox no estado, reforçando a gravidade dos casos recentes.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LS01IRkpxS09GcFVoVExSQWhLcGtIUkt2c3lCTkM0TVJ0RHFNS0cxUUVoZ0R2bVpxcVFiZU9ORENDeC1HckpqZGdKbnpDQ0V5azFrNDY1NV9wbzBHblVLT0tQa2t2bFFMXzlV?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rj-2026-12-04-segunda-morte-por-mpox-registrada-n",
+    "dataPublicacao": "2026-12-04",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
     "titulo": "Segunda morte por mpox é registrada no Rio. Vacina estava indisponível",
     "tipo": "alerta_urgente",
     "resumo": "Secretaria de Estado de Saúde do Rio de Janeiro registrou o segundo óbito por mpox no estado, em um contexto onde a vacinação encontrava-se temporariamente sob restrições de estoque até a chegada do novo lote nacional.",
@@ -2769,6 +2780,17 @@
     "tipo": "nota_tecnica",
     "resumo": "Mpox: Piauí tem 8 casos suspeitos e 4 confirmados; 832 doses de vacina já foram aplicadas  G1",
     "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUWoyb1RJTDMzNGxSSnItanhKWmxiRVlkV29oLS1pZFRJRUZXUm1Ic1hReWI2NlgzSFhXRjlSeUJWUFhtS05TQmtIU3RuSDVNd3o5VldUQlNjeXJ2dGk4bi05cmpPV2hsd1M1RUg4RE1TaDMyekFPSzlONHcxamFoaWZEOVE0bTAtYWdmc2FnenNnWmdZYXgtMtIBpwFBVV95cUxOdXl0OE1TMVVUYUpCT0cxbVRCODM4eTFhVDZfWFdsMHVBSVNaTXQyc0VPU2R2YTRlYVp6UkVBLU5aUmRpZjg2bDBlOVNJVnJocTNNMGI1RnBxX3AxUGhtd3kwUFZOVFJBUDhWNERlemxMWTBZTWRWSkVnSWJ6R25mQ2Y1Rm9rT2E5aktJb1NvbVVPd25xbDJsTHVkcnN1RlpOUVQ1LU5Scw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-df-alta-casos-2026-11-27",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "DF recebe doses de vacina contra mpox com aumento de casos",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Distrito Federal recebe lote de vacinas para imunização de grupos prioritários em meio ao crescimento expressivo de notificações no território.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
     "categoria": "Imunização"
   },
   {
