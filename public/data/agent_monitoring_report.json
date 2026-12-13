@@ -1,58 +1,58 @@
 {
-  "timestamp": "2026-12-13T13:33:37.496140-03:00",
+  "timestamp": "2026-12-13T15:21:02.803803-03:00",
   "totalItensVarredura": 39,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de 25 mil doses de vacina contra mpox ao SUS",
+        "titulo": "Chegada de lote com 25 mil doses de vacina contra mpox ao SUS",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebe lote de 25 mil doses de vacina contra mpox via OPAS para reforçar o estoque do SUS, destinando aos grupos prioritários."
+        "descricao": "O Ministério da Saúde recebeu 25 mil doses de vacina contra a mpox via OPAS para reforçar o estoque do SUS, com frascos que permitem até cinco aplicações por unidade."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-recebe-25mil-doses-2026-12-10",
-        "dataPublicacao": "2026-12-10",
+        "id": "brasil-recebe-25-mil-doses-vacina-mpox-dez-2026",
+        "dataPublicacao": "2026-12-13",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
+        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox para o Sistema Único de Saúde (SUS) por meio dos Fundos Rotatórios da OPAS. O esquema vacinal prevê duas doses, sendo que cada frasco permite até cinco aplicações, com potencial para imunizar mais de 60 mil pessoas dos grupos prioritários.",
+        "resumo": "O Ministério da Saúde recebeu novo lote de 25 mil doses da vacina contra a mpox por meio dos Fundos Rotatórios da OPAS. A imunização é destinada a grupos prioritários definidos pelo SUS, com frascos multipessoas.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-casos-dobram-2026-12-09",
+        "id": "casos-mpox-brasil-dobram-2026",
         "dataPublicacao": "2026-12-09",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
+        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026 e chegam a 2.371",
         "tipo": "alerta_urgente",
-        "resumo": "Dados divulgados em dezembro de 2026 apontam que os casos confirmados de mpox no Brasil mais que dobraram ao longo do ano, acendendo o alerta nas secretarias estaduais e municipais de saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejJxY3BLUWhrQS1BLWlrZE9vX2t0X1dWeUJvZXZaSnBOVVgzUmlRX0dPRFNyNHlCcGtQQzFoLVdyYW5sME5iUzVlVk1BdVpXeXZRSG5qOE51bmZYMDNPUWc2V0pzNTBlZjZOejdRQVdCQTBSM1A4aVJDRnZoVXUyNmRELXNxTmtKQ0l0RmROTFFqMXZ5NjVSc0diSQ?oc=5",
-        "categoria": "Epidemiologia"
+        "resumo": "Dados epidemiológicos apontam que os casos confirmados de mpox no Brasil mais do que dobraram ao longo de 2026, totalizando 2.371 registros e elevando o alerta sanitário e de vigilância em diversos estados.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWZkRlMtS1R2bkIxTUdReFdJTnNhSlpIWkVHb1VVUlNtYktMMGZqMEI2MEhwVngyMmFncV90NHZzem9yVzZhLW5mWTJvYjB0Qk1DUzNtN2llRXc4Z0pwZ3lrZzdiRkQ5QnV1cjNMMlZmY1Vqck1EUUVGd1EwY1BKc3d6QmpzbXM2cXNkNVRIUWpwRFBpUlNfem5uQkMzYmdFYVBTYlVjX2sybndCUjZ2T3dHeWRoM3ZqSmpYa21UWlBZdHo3dktvWDhR?oc=5",
+        "categoria": "Vigilância"
       },
       {
-        "id": "alert-sc-reforca-alerta-2026-12-10",
+        "id": "santa-catarina-reforca-alerta-mpox-dez-2026",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "SES-SC",
         "ufRelacionada": "SC",
         "titulo": "Com o aumento de casos no país, Santa Catarina reforça alerta para Mpox",
-        "tipo": "nota_tecnica",
-        "resumo": "A Secretaria de Saúde de Santa Catarina emitiu alerta epidemiológico diante do crescimento de registros de mpox em território nacional.",
+        "tipo": "alerta_urgente",
+        "resumo": "Secretaria de Estado da Saúde de Santa Catarina emitiu alerta epidemiológico devido ao avanço de casos de mpox no cenário nacional, orientando redes de saúde locais para pronta resposta e vigilância.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGUxdkYtWjhoN3BDYTk2ZlFwbmdMSzZHSmUxYng0cVVOX0pHOG5BZVVsOE9xZ0Jic0VQM0luVm1ORTdDb0NLSnk5d3A0UmJCQU5kZU41YUsxN2RrR1hoRFpZSVFEU2VUWjUya0hycF9tVUxySEVhbTFnTHA3amhHVmVBSmN0emlMYUFLdUoyaVhIY0RBVkRUTHNqNDA5NTRkdTlQSGRSbGxPOHozOXBUVlNsbFI1aDJJcllkbDdqU3ZlVnFNMGJ0ak84ZzhIcy02ZFFYNlJGVk5MVk1rZ2I3bEJTR0FuWTNpTmJpajFJVQ?oc=5",
-        "categoria": "Vigilância"
+        "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-usp-nova-variante-2026-11-30",
+        "id": "jornal-usp-nova-variante-mpox-nov-2026",
         "dataPublicacao": "2026-11-30",
-        "orgaoEmissor": "Jornal da USP",
+        "orgaoEmissor": "Fiocruz",
         "ufRelacionada": "Nacional",
         "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
         "tipo": "nota_tecnica",
-        "resumo": "Pesquisadores da USP alertam sobre a circulação da nova variante da mpox no Brasil e os riscos associados ao agravamento clínico de pacientes.",
+        "resumo": "Especialistas da USP e Fiocruz alertam sobre a circulação de nova linhagem/variante de mpox no país, exigindo monitoramento genômico contínuo e atenção a quadros clínicos de maior gravidade.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
         "categoria": "Pesquisa e Ensaios"
       }
