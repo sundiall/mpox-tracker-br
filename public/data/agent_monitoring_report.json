@@ -1,27 +1,38 @@
 {
-  "timestamp": "2026-12-12T21:33:43.007579-03:00",
+  "timestamp": "2026-12-13T09:33:32.291629-03:00",
   "totalItensVarredura": 38,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de 25 mil doses da vacina contra mpox ao SUS",
+        "titulo": "Recebimento de novo lote de 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu um novo lote com 25 mil doses de vacina contra mpox via OPAS, ampliando a capacidade de imunização no país para grupos prioritários."
+        "descricao": "O Ministério da Saúde recebeu um lote de 25 mil doses de vacinas contra mpox via Fundos Rotatórios da OPAS, permitindo ampliar os estoques do SUS para os grupos prioritários."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-recebimento-25mil-doses-2026-12-12",
-        "dataPublicacao": "2026-12-12",
+        "id": "alert-br-recebimento-25mil-doses-2026-12-10",
+        "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
+        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu um novo lote com 25 mil doses de vacinas contra a mpox, adquiridas por meio do Fundo Rotatório da OPAS. O imunizante é destinado a grupos prioritários definidos pelo SUS.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox para o SUS. Com frascos de múltiplas aplicações e esquema de duas doses, o lote tem potencial para vacinar mais de 60 mil pessoas dos grupos prioritários.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
+      },
+      {
+        "id": "alert-sc-aumento-casos-alerta-2026-12-10",
+        "dataPublicacao": "2026-12-10",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "SC",
+        "titulo": "Com o aumento de casos no país, Santa Catarina reforça alerta para Mpox",
+        "tipo": "alerta_urgente",
+        "resumo": "Secretaria de Saúde de Santa Catarina reforça medidas de vigilância e alerta epidemiológico devido ao avanço nos registros de mpox em âmbito nacional.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGUxdkYtWjhoN3BDYTk2ZlFwbmdMSzZHSmUxYng0cVVOX0pHOG5BZVVsOE9xZ0Jic0VQM0luVm1ORTdDb0NLSnk5d3A0UmJCQU5kZU41YUsxN2RrR1hoRFpZSVFEU2VUWjUya0hycF9tVUxySEVhbTFnTHA3amhHVmVBSmN0emlMYUFLdUoyaVhIY0RBVkRUTHNqNDA5NTRkdTlQSGRSbGxPOHozOXBUVlNsbFI1aDJJcllkbDdqU3ZlVnFNMGJ0ak84ZzhIcy02ZFFYNlJGVk5MVk1rZ2I3bEJTR0FuWTNpTmJpajFJVQ",
+        "categoria": "Vigilância"
       },
       {
         "id": "alert-br-casos-dobram-2026-12-09",
@@ -30,41 +41,30 @@
         "ufRelacionada": "Nacional",
         "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Levantamento aponta que o número de casos confirmados de mpox no Brasil mais que dobrou ao longo de 2026, acendendo o alerta para a vigilância epidemiológica e a necessidade de reforço na vacinação.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejJxY3BLUWhrQS1BLWlrZE9vX2t0X1dWeUJvZXZaSnBOVVgzUmlRX0dPRFNyNHlCcGtQQzFoLVdyYW5sME5iUzVlVk1BdVpXeXZRSG5qOE51bmZYMDNPUWc2V0pzNTBlZjZOejdRQVdCQTBSM1A4aVJDRnZoVXUyNmRELXNxTmtKQ0l0RmROTFFqMXZ5NjVSc0diSQ?oc=5",
+        "resumo": "Levantamentos e dados epidemiológicos apontam que os casos confirmados de mpox no Brasil em 2026 já superam em mais do dobro os registros do ano anterior.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rj-segunda-morte-2026-12-04",
-        "dataPublicacao": "2026-12-04",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Segunda morte por mpox é registrada no Rio",
-        "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde do Rio de Janeiro registra o segundo óbito decorrente de complicações por mpox no estado, reforçando a gravidade dos casos recentes.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1LS01IRkpxS09GcFVoVExSQWhLcGtIUkt2c3lCTkM0TVJ0RHFNS0cxUUVoZ0R2bVpxcVFiZU9ORENDeC1HckpqZGdKbnpDQ0V5azFrNDY1NV9wbzBHblVLT0tQa2t2bFFMXzlV?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-sp-nova-variante-usp-2026-11-30",
+        "id": "alert-usp-nova-variante-2026-11-30",
         "dataPublicacao": "2026-11-30",
-        "orgaoEmissor": "Fiocruz",
-        "ufRelacionada": "SP",
+        "orgaoEmissor": "Jornal da USP",
+        "ufRelacionada": "Nacional",
         "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
         "tipo": "nota_tecnica",
-        "resumo": "Especialistas da USP e órgãos de saúde alertam para a circulação de nova variante da mpox no país, com potencial para casos mais graves e necessidade de atenção na vigilância genômica.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
+        "resumo": "Especialistas da USP analisam a circulação de nova cepa/variante de mpox, destacando os riscos de formas mais graves da doença e a importância da vigilância genômica.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw",
         "categoria": "Pesquisa e Ensaios"
       },
       {
-        "id": "alert-df-alta-casos-2026-11-27",
+        "id": "alert-df-aumento-casos-nov-2026-11-27",
         "dataPublicacao": "2026-11-27",
         "orgaoEmissor": "SES-DF",
         "ufRelacionada": "DF",
-        "titulo": "DF recebe doses de vacina contra mpox com aumento de casos",
+        "titulo": "DF recebe 250 doses de vacina contra mpox; número de casos chega a 78",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Distrito Federal recebe lote de vacinas para imunização de grupos prioritários em meio ao crescimento expressivo de notificações no território.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
+        "resumo": "Distrito Federal recebeu um quantitativo de 250 doses para atendimento de grupos específicos, enquanto o total de casos confirmados na capital atingiu 78 ocorrências.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R",
         "categoria": "Imunização"
       }
     ]

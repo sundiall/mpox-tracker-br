@@ -210,6 +210,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-sc-aumento-casos-alerta-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "SC",
+    "titulo": "Com o aumento de casos no país, Santa Catarina reforça alerta para Mpox",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde de Santa Catarina reforça medidas de vigilância e alerta epidemiológico devido ao avanço nos registros de mpox em âmbito nacional.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGUxdkYtWjhoN3BDYTk2ZlFwbmdMSzZHSmUxYng0cVVOX0pHOG5BZVVsOE9xZ0Jic0VQM0luVm1ORTdDb0NLSnk5d3A0UmJCQU5kZU41YUsxN2RrR1hoRFpZSVFEU2VUWjUya0hycF9tVUxySEVhbTFnTHA3amhHVmVBSmN0emlMYUFLdUoyaVhIY0RBVkRUTHNqNDA5NTRkdTlQSGRSbGxPOHozOXBUVlNsbFI1aDJJcllkbDdqU3ZlVnFNMGJ0ak84ZzhIcy02ZFFYNlJGVk5MVk1rZ2I3bEJTR0FuWTNpTmJpajFJVQ",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-sc-2026-12-10-mpox-avan-a-no-brasil-e-sc-refor-a",
     "dataPublicacao": "2026-12-10",
     "orgaoEmissor": "SES-SC",
