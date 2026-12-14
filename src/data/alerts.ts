@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-terceira-morte-casos-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio registra terceira morte por Mpox e ultrapassa 800 casos confirmados em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro registrou a terceira morte por mpox em 2026 e ultrapassou a marca de 800 casos confirmados da doença, acendendo o alerta para a vigilância epidemiológica e casos graves na região.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNdE9VVzNDYXlneXNhZkctWEJjRndlaHBwTlRTdWtqeHh6RkpNZEMxMVF3OUlqblRBRHhXY3VLNjRtbHkycEVmSWMyMXZDMjFPLTNpMmRUUWZzSjRjOTJGR2xHWVo3eFlRTV9Qb2lyeE9waXp0UXRuVC1EVTRzaTcteTBtdGZTOVBoa2pXWk05Sl93Vk5Ud01lVjYyRDFaRG9oM1U1cjZSLTJpWmNSVHhfQnRLS3dra3M?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-brasil-novo-lote-vacina-2026-12-14",
     "dataPublicacao": "2026-12-14",
     "orgaoEmissor": "Ministério da Saúde",
@@ -252,6 +263,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "O estado de Mato Grosso do Sul registrou uma alta expressiva com a confirmação de 12 novos casos de mpox em um intervalo de três dias.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2RLcHExUk1vMHNMOHhZSDQ1VVlSdjBHUktHWUJWckVqVWFLcWlnU295NGVjTVdaUWMyQ1BUYnhROGIzeUp2dENNdFhUejdYdGJadkFKUUI3MXpjM3F6VGpPR3gyaTZTQVVCcXdsVWJ6dm83bXUtUEp1dFp6ajlUZzZvWVBRdkx4Z3FscnBJb3FYeWNWRE5CY3pQdmhJVWxEQy1SMjduVnpfaEJvclN2TklqVlRDcGR2a3NaTWItN0tneU50UVlhag?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-sc-2026-12-10-com-aumento-de-casos-no-pa-s-santa",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Portal SES/SC",
+    "ufRelacionada": "SC",
+    "titulo": "Com aumento de casos no país, Santa Catarina reforça alerta para Mpox",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Saúde de Santa Catarina reforçou as diretrizes de alerta e vigilância epidemiológica para a mpox frente ao cenário de aumento expressivo de casos confirmados em território nacional ao longo de 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGUxdkYtWjhoN3BDYTk2ZlFwbmdMSzZHSmUxYng0cVVOX0pHOG5BZVVsOE9xZ0Jic0VQM0luVm1ORTdDb0NLSnk5d3A0UmJCQU5kZU41YUsxN2RrR1hoRFpZSVFEU2VUWjUya0hycF9tVUxySEVhbTFnTHA3amhHVmVBSmN0emlMYUFLdUoyaVhIY0RBVkRUTHNqNDA5NTRkdTlQSGRSbGxPOHozOXBUVlNsbFI1aDJJcllkbDdqU3ZlVnFNMGJ0ak84ZzhIcy02ZFFYNlJGVk5MVk1rZ2I3bEJTR0FuWTNpTmJpajFJVQ?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-br-recebe-25mil-doses-2026-12-10",
@@ -2861,6 +2883,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Imunização"
   },
   {
+    "id": "alert-df-recebimento-2026-11-27",
+    "dataPublicacao": "2026-11-27",
+    "orgaoEmissor": "SES-DF",
+    "ufRelacionada": "DF",
+    "titulo": "DF recebe 250 doses de vacina contra mpox em meio à alta de casos",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Distrito Federal recebeu um lote inicial de 250 doses de vacina contra mpox para atendimento de grupos de risco estritamente selecionados, enquanto o número total de casos confirmados na capital federal atingiu 78 registros.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-df-alta-casos-2026-11-27",
     "dataPublicacao": "2026-11-27",
     "orgaoEmissor": "SES-DF",
@@ -3422,6 +3455,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-ce-caso-gravado-2026-11-20",
+    "dataPublicacao": "2026-11-20",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "CE",
+    "titulo": "Paciente cearense diagnosticado com mpox relata sintomas e reforça alerta estadual",
+    "tipo": "alerta_urgente",
+    "resumo": "Em meio ao crescimento de diagnósticos no Ceará, pacientes diagnosticados compartilham relatos públicos para alertar a população sobre os sintomas e a importância do diagnóstico precoce nos serviços de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ce-2026-11-20-cearense-diagnosticado-com-mpox-e-g",
     "dataPublicacao": "2026-11-20",
     "orgaoEmissor": "Fonte Oficial",
@@ -3816,6 +3860,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Mpox chega a 44 casos no Distrito Federal e registra alta de 91% em uma semana  Portal do Zacarias",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3U1VTNZZ1hkdDBEb3pTNHQwV1hhRVpkakFaMXFqdUlLajlldllOQjRHX0htaENFVmFHZGpkcnc3YmVYMXZRV1NTWDdiam1HNXNTMFJ3N3hkdjFWRWxHSXJMYURZb1ZTeUc5cHROeUJEN0Z1VlZpTGFqV3pLOWZQT1lWOC16emluSmphLXkyZFBtZEF6T0ZWdk1Bam1CY3o4Q1ZKcVhLQWJLbU9mUU5PY1czZEJ5TkRtOHJiMmllMTRGUQ?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ro-2026-11-12-rond-nia-fica-fora-da-primeira-etap",
+    "dataPublicacao": "2026-11-12",
+    "orgaoEmissor": "SESAU-RO",
+    "ufRelacionada": "RO",
+    "titulo": "Rondônia fica fora da primeira etapa de distribuição de vacinas do Ministério da Saúde",
+    "tipo": "nota_tecnica",
+    "resumo": "Apesar de figurar entre os estados com maior número absoluto de casos de mpox (11 confirmações), Rondônia não foi incluída na primeira fase de distribuição emergencial de imunizantes por não atingir os critérios populacionais e epidemiológicos definidos pela pasta federal.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2VHFUQXlXNmJBcmp1TVhFS1o3WnhFT2lfeHR1VU9ybGxnNGZQZjZDMS14cGxNallPTkhRWjAzdGRaeF9CMXNmMktDRzdQT3NGU1E?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-ro-2026-11-12-rond-nia-fica-fora-da-primeira-etap",
