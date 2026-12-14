@@ -1,49 +1,115 @@
 {
-  "timestamp": "2026-12-13T20:28:32.569989-03:00",
-  "totalItensVarredura": 38,
+  "timestamp": "2026-12-13T21:29:47.853805-03:00",
+  "totalItensVarredura": 39,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote com 25 mil doses de vacina contra mpox",
+        "titulo": "Recebimento de 25 mil doses de vacina contra mpox pelo Ministério da Saúde via OPAS",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu um novo lote de 25 mil doses da vacina contra a mpox via OPAS, com potencial para imunizar mais de 60 mil pessoas pelo SUS nos grupos prioritários."
+        "descricao": "O Ministério da Saúde recebeu um lote de 25 mil doses da vacina contra a mpox adquirido pelo Fundo Rotatório da OPAS para reforçar o estoque estratégico do SUS, mantendo a imunização focada em grupos prioritários."
       }
     ],
     "alertasNoticias": [
+      {
+        "id": "alert-rj-morte-casos-2026-12-13",
+        "dataPublicacao": "2026-12-13",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "RJ",
+        "titulo": "RJ registra 3ª morte por mpox em 2026 e já soma 769 casos",
+        "tipo": "alerta_urgente",
+        "resumo": "O estado do Rio de Janeiro registrou a terceira morte por mpox em 2026, atingindo um total de 769 casos confirmados, conforme divulgado em boletim recente.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOREI2eG5hMDFpV1NhQ3psRDZ2Q0pBVGlCWFlmVFVNcEplQ1hpVXBLRTVyU2NtUUpTZWdqV0puOWtscjdha3loZHdaQnFsNDB4SkVuTG5OUXB6ajU1RnU4elByVzJsSDUwWGVVNXliZ2dkTmF1alJ2aGQzZmxFYjMwWW9UaHVvV2Rhdi1QYzMzZlJDalc4U3NlazZaUkR4SC1t?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-ms-lote-vacinacao-2026-12-11",
+        "dataPublicacao": "2026-12-11",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "MS",
+        "titulo": "Ministério da Saúde recebe 25 mil doses da vacina contra mpox em meio a casos em MS",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Novo lote de 25 mil doses chegou ao Brasil para reforçar os estoques do SUS, com foco na estratégia de imunização para grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUFHbXB1ZzFjczhmakZMTC1TcHY0OTZEWk1iYlpMaU9hcFVSQVUtemxQS1JVQjgta19VVHdSQW85NDhpem5vMXdFXzJLRkJFSUpKdDduRVpNOHAzekJPNkpwLXU4NWZRdlNsenNQTDBoOXdnTmZreDFUMEVfZWFEdExBN0dnQ2pCdDNCRHVHek5DbWpocEdFMG5tX1B2ZktpLUlOU1lQWTVJSER6YXRFSkFYUU9GbHlsaHJz?oc=5",
+        "categoria": "Imunização"
+      },
       {
         "id": "alert-br-recebimento-25mil-doses-2026-12-10",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
+        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu um lote de 25 mil doses da vacina contra a mpox, adquirido via Fundos Rotatórios da OPAS. O esquema vacinal em duas doses, com frascos que permitem até cinco aplicações, amplia a reserva técnica do SUS para os grupos prioritários.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas via Fundo Rotatório da OPAS. Com frascos de múltiplas aplicações, a remessa tem potencial para vacinar mais de 60 mil pessoas seguindo o esquema de duas doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-br-alta-casos-2026-12-09",
-        "dataPublicacao": "2026-12-09",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "Nacional",
-        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
-        "tipo": "alerta_urgente",
-        "resumo": "Dados epidemiológicos apontam que os casos confirmados de mpox no Brasil mais do que dobraram ao longo de 2026, acendendo o alerta para as autoridades de saúde pública e reforçando a necessidade de ampliação da vigilância e proteção dos grupos de risco.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-sc-reforco-alerta-2026-12-10",
+        "id": "alert-sc-alerta-mpox-2026-12-10",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "SES-SC",
         "ufRelacionada": "SC",
         "titulo": "Com o aumento de casos no país, Santa Catarina reforça alerta para Mpox",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Estado da Saúde de Santa Catarina intensificou as diretrizes de monitoramento e vigilância epidemiológica frente ao avanço de registros de mpox no território nacional.",
+        "resumo": "Secretaria de Estado da Saúde de Santa Catarina reforça as diretrizes de vigilância e alerta epidemiológico diante do avanço de casos de mpox no cenário nacional.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGUxdkYtWjhoN3BDYTk2ZlFwbmdMSzZHSmUxYng0cVVOX0pHOG5BZVVsOE9xZ0Jic0VQM0luVm1ORTdDb0NLSnk5d3A0UmJCQU5kZU41YUsxN2RrR1hoRFpZSVFEU2VUWjUya0hycF9tVUxySEVhbTFnTHA3amhHVmVBSmN0emlMYUFLdUoyaVhIY0RBVkRUTHNqNDA5NTRkdTlQSGRSbGxPOHozOXBUVlNsbFI1aDJJcllkbDdqU3ZlVnFNMGJ0ak84ZzhIcy02ZFFYNlJGVk5MVk1rZ2I3bEJTR0FuWTNpTmJpajFJVQ?oc=5",
         "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-br-casos-dobram-2026-12-09",
+        "dataPublicacao": "2026-12-09",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Dados epidemiológicos divulgados em dezembro de 2026 apontam que o número de casos confirmados de mpox no Brasil mais que dobrou em comparação ao ano anterior.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORHhJaktDNm00Sjdqd252ZVlnTTl4NU4xTVV4WTY0LUZPQnhsUmRMalAwbS1nd2t6ZUNPNW8zYXk4OXprUF9lRHQySTFkYVNUUXZXQmYtVTk0eUkxOXo3b2JHX0JnTEJ5UElOZnVPXzZxVmVocUxkV0Q3SDlHcFN6Qld5b0lPcVpUdmRsQTVheGtxeXlMbDZaZFdiTFhVdHpQeXN2SEZ5STI3SGctMVBrZjA5ZHBpN2NnSU5tRQ?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-usp-variante-avanco-2026-11-30",
+        "dataPublicacao": "2026-11-30",
+        "orgaoEmissor": "Fiocruz",
+        "ufRelacionada": "Nacional",
+        "titulo": "Nova variante da Mpox avança pelo mundo, chega ao Brasil e acende alerta para casos graves",
+        "tipo": "nota_tecnica",
+        "resumo": "Especialistas da USP e redes de saúde alertam para a circulação de nova variante da mpox no Brasil, com foco em monitoramento genômico e prevenção de formas graves.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeGZXMDJ5QkNkU3ZVVzNPckRmcG16WHg2bk4zTVF2d3daRXg0RmtlSVZpeUVYd2NKMU4xSEw4OWdBbXh2WGtaU1laY1ZBUS1oazBwOGp6WGxla0JBMURMWjNaUlBHWkpXZm9ac2xoRGR4OGJpak83U2wxR0xPbTQzZjFxeVh0MHNOc1J6WGh4bDJIYmNpUmJEdmhBdUlFcnlkdTBDeVB4UTNNZ2ZnSE83T1dOeGZwTHBlUnZ6X3Eyek93Zw?oc=5",
+        "categoria": "Pesquisa e Ensaios"
+      },
+      {
+        "id": "alert-df-recebe-lote-2026-11-27",
+        "dataPublicacao": "2026-11-27",
+        "orgaoEmissor": "SES-DF",
+        "ufRelacionada": "DF",
+        "titulo": "DF recebe 250 doses de vacina contra mpox; número de casos chega a 78",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Distrito Federal recebeu lote emergencial de 250 doses para imunização de grupos prioritários frente ao aumento de notificações locais.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZjJsSmQycGtNM0RhQ1ZVeFFsVWtQM0h4RUlfQTZhZnhqckxXVk5VaDB2MlRKeHFpcVVwT0hRaWs0dm5wd2JqU2tYdTBiazMxMHRWRDdidXREM1Q1bkZMbUhITE10dDZWZU5HRk9nOWVYRF9YYl81ZXc4djdXQTNLdVlSN0tVTXZUcUgwaFdkbmJ5bTUxODNhNzkwZlB2QTkxcURvSW1kUk9FYURaOXZWV21R?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-ce-relato-caso-2026-11-20",
+        "dataPublicacao": "2026-11-20",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "CE",
+        "titulo": "Cearense é diagnosticado com mpox e grava vídeo para alertar sobre doença",
+        "tipo": "alerta_urgente",
+        "resumo": "Paciente diagnosticado no Ceará compartilha relato em vídeo para alertar a população sobre os sintomas e a importância do diagnóstico precoce em meio à alta de casos no estado.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-ro-criterio-vacinacao-2026-11-12",
+        "dataPublicacao": "2026-11-12",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "RO",
+        "titulo": "Rondônia fica fora da primeira etapa de distribuição de vacinas apesar de alta incidência",
+        "tipo": "nota_tecnica",
+        "resumo": "Embora o estado ocupe posição de destaque no ranking de casos de mpox, critérios epidemiológicos do Ministério da Saúde mantiveram Rondônia fora da primeira fase de distribuição das doses.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2VHFUQXlXNmJBcmp1TVhFS1o3WnhFT2lfeHR1VU9ybGxnNGZQZjZDMS14cGxNallPTkhRWjAzdGRaeF9CMXNmMktDRzdQT3NGU1E?oc=5",
+        "categoria": "Imunização"
       }
     ]
   }

@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-morte-casos-2026-12-13",
+    "dataPublicacao": "2026-12-13",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "RJ",
+    "titulo": "RJ registra 3ª morte por mpox em 2026 e já soma 769 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Rio de Janeiro registrou a terceira morte por mpox em 2026, atingindo um total de 769 casos confirmados, conforme divulgado em boletim recente.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOREI2eG5hMDFpV1NhQ3psRDZ2Q0pBVGlCWFlmVFVNcEplQ1hpVXBLRTVyU2NtUUpTZWdqV0puOWtscjdha3loZHdaQnFsNDB4SkVuTG5OUXB6ajU1RnU4elByVzJsSDUwWGVVNXliZ2dkTmF1alJ2aGQzZmxFYjMwWW9UaHVvV2Rhdi1QYzMzZlJDalc4U3NlazZaUkR4SC1t?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ms-recebimento-25mil-doses-2026-12-12",
     "dataPublicacao": "2026-12-12",
     "orgaoEmissor": "Ministério da Saúde",
@@ -32,6 +43,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Secretaria de Saúde do Piauí confirma 10 casos positivos de mpox no estado e mantém 34 casos em investigação.",
     "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSkpBX0JIbzdBZF96bjZBRzAxLUQtSkwyRmpQNW5ORkNnUDM0VUVycW5zX3FwZFZadnh0amoxQ190OVphOFYxSVMweGpFaHBjdWliWVFrWG9Lb2hHV2NscHVneEhXWGR1LTcySXZaWS1Bd2NGZ1BjWXJBNGdjWG9JMDh4Y3lURXM2QTI4aVM2aDVxWkZVZVFra2U2QXVoVXFJazJqeHZJNm55VlRWdGxr?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ms-lote-vacinacao-2026-12-11",
+    "dataPublicacao": "2026-12-11",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "MS",
+    "titulo": "Ministério da Saúde recebe 25 mil doses da vacina contra mpox em meio a casos em MS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Novo lote de 25 mil doses chegou ao Brasil para reforçar os estoques do SUS, com foco na estratégia de imunização para grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPbUFHbXB1ZzFjczhmakZMTC1TcHY0OTZEWk1iYlpMaU9hcFVSQVUtemxQS1JVQjgta19VVHdSQW85NDhpem5vMXdFXzJLRkJFSUpKdDduRVpNOHAzekJPNkpwLXU4NWZRdlNsenNQTDBoOXdnTmZreDFUMEVfZWFEdExBN0dnQ2pCdDNCRHVHek5DbWpocEdFMG5tX1B2ZktpLUlOU1lQWTVJSER6YXRFSkFYUU9GbHlsaHJz?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-fortaleza-mutirao-fds-2026-12-11",
@@ -3772,6 +3794,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Mpox chega a 44 casos no Distrito Federal e registra alta de 91% em uma semana  Portal do Zacarias",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3U1VTNZZ1hkdDBEb3pTNHQwV1hhRVpkakFaMXFqdUlLajlldllOQjRHX0htaENFVmFHZGpkcnc3YmVYMXZRV1NTWDdiam1HNXNTMFJ3N3hkdjFWRWxHSXJMYURZb1ZTeUc5cHROeUJEN0Z1VlZpTGFqV3pLOWZQT1lWOC16emluSmphLXkyZFBtZEF6T0ZWdk1Bam1CY3o4Q1ZKcVhLQWJLbU9mUU5PY1czZEJ5TkRtOHJiMmllMTRGUQ?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ro-2026-11-12-rond-nia-fica-fora-da-primeira-etap",
+    "dataPublicacao": "2026-11-12",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "RO",
+    "titulo": "Rondônia fica fora da primeira etapa de distribuição de vacinas apesar de alta incidência",
+    "tipo": "nota_tecnica",
+    "resumo": "Embora o estado ocupe posição de destaque no ranking de casos de mpox, critérios epidemiológicos do Ministério da Saúde mantiveram Rondônia fora da primeira fase de distribuição das doses.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2VHFUQXlXNmJBcmp1TVhFS1o3WnhFT2lfeHR1VU9ybGxnNGZQZjZDMS14cGxNallPTkhRWjAzdGRaeF9CMXNmMktDRzdQT3NGU1E?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-ro-criterio-vacinacao-2026-11-12",
