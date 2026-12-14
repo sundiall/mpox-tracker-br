@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-morte-mage-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Prefeitura de Magé confirma morte por mpox e estado do Rio soma 801 casos em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "A Prefeitura de Magé confirmou óbito de morador por mpox, elevando o total de mortes investigadas/confirmadas no estado do Rio de Janeiro, que já soma mais de 800 casos no ano de 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQU00wbFpaVE8zUGJfd3VpbnY2R3ZDYnliVzB4TllVNDBUQ2ZyR0NGMU95cmZTUmE1VFpEdmwxYTlra0x5ck95WXBqd2dIcGhwTnVhVHFhUWc4Z0RvQlNFMmtMNlhXWFgtOHQyVWRtTTNidEo3UjhXbHg0RWlBMEdJWTNDSjRfVDRSak9tZTJ0X0gtWEM2TUxCYVI3V0xfNzJUNGc3LTFxc3h4NnZDSUFF?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-terceira-morte-casos-2026-12-14",
     "dataPublicacao": "2026-12-14",
     "orgaoEmissor": "Fonte Oficial",
@@ -263,6 +274,28 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "O estado de Mato Grosso do Sul registrou uma alta expressiva com a confirmação de 12 novos casos de mpox em um intervalo de três dias.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2RLcHExUk1vMHNMOHhZSDQ1VVlSdjBHUktHWUJWckVqVWFLcWlnU295NGVjTVdaUWMyQ1BUYnhROGIzeUp2dENNdFhUejdYdGJadkFKUUI3MXpjM3F6VGpPR3gyaTZTQVVCcXdsVWJ6dm83bXUtUEp1dFp6ajlUZzZvWVBRdkx4Z3FscnBJb3FYeWNWRE5CY3pQdmhJVWxEQy1SMjduVnpfaEJvclN2TklqVlRDcGR2a3NaTWItN0tneU50UVlhag?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-lote-vacinas-opas-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde recebe 25 mil doses da vacina contra mpox via OPAS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu 25 mil doses de vacinas contra a mpox para reforçar o estoque do SUS. O esquema prevê frascos multipessoas para ampliação da imunização em grupos prioritários.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sc-2026-12-10-santa-catarina-refor-a-alerta-para",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "SES-SC",
+    "ufRelacionada": "SC",
+    "titulo": "Santa Catarina reforça alerta para mpox diante do aumento de casos no país",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Estado da Saúde de Santa Catarina intensificou as diretrizes de vigilância e alerta para casos de mpox em virtude da alta nacional de registros em 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGUxdkYtWjhoN3BDYTk2ZlFwbmdMSzZHSmUxYng0cVVOX0pHOG5BZVVsOE9xZ0Jic0VQM0luVm1ORTdDb0NLSnk5d3A0UmJCQU5kZU41YUsxN2RrR1hoRFpZSVFEU2VUWjUya0hycF9tVUxySEVhbTFnTHA3amhHVmVBSmN0emlMYUFLdUoyaVhIY0RBVkRUTHNqNDA5NTRkdTlQSGRSbGxPOHozOXBUVlNsbFI1aDJJcllkbDdqU3ZlVnFNMGJ0ak84ZzhIcy02ZFFYNlJGVk5MVk1rZ2I3bEJTR0FuWTNpTmJpajFJVQ?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-sc-2026-12-10-com-aumento-de-casos-no-pa-s-santa",
@@ -3455,6 +3488,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-ce-caso-mpox-2026-11-20",
+    "dataPublicacao": "2026-11-20",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "CE",
+    "titulo": "Crescimento de registros de mpox no Ceará acende alerta sanitário estadual",
+    "tipo": "alerta_urgente",
+    "resumo": "Paciente diagnosticado com mpox no Ceará relata sintomas e reforça a necessidade de prevenção e busca ativa diante do aumento de casos no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ce-caso-gravado-2026-11-20",
     "dataPublicacao": "2026-11-20",
     "orgaoEmissor": "G1",
@@ -3859,6 +3903,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Mpox chega a 44 casos no Distrito Federal e registra alta de 91% em uma semana  Portal do Zacarias",
     "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3U1VTNZZ1hkdDBEb3pTNHQwV1hhRVpkakFaMXFqdUlLajlldllOQjRHX0htaENFVmFHZGpkcnc3YmVYMXZRV1NTWDdiam1HNXNTMFJ3N3hkdjFWRWxHSXJMYURZb1ZTeUc5cHROeUJEN0Z1VlZpTGFqV3pLOWZQT1lWOC16emluSmphLXkyZFBtZEF6T0ZWdk1Bam1CY3o4Q1ZKcVhLQWJLbU9mUU5PY1czZEJ5TkRtOHJiMmllMTRGUQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ro-distribuicao-vacinas-2026-11-12",
+    "dataPublicacao": "2026-11-12",
+    "orgaoEmissor": "SESAU-RO",
+    "ufRelacionada": "RO",
+    "titulo": "Rondônia cobra inclusão em lotes emergenciais de vacinas contra mpox",
+    "tipo": "nota_tecnica",
+    "resumo": "Apesar de figurar entre os cinco estados com mais registros de mpox no Brasil (11 casos confirmados), Rondônia ficou de fora da primeira etapa de distribuição de vacinas do Ministério da Saúde por critérios populacionais e epidemiológicos da pasta.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA2VHFUQXlXNmJBcmp1TVhFS1o3WnhFT2lfeHR1VU9ybGxnNGZQZjZDMS14cGxNallPTkhRWjAzdGRaeF9CMXNmMktDRzdQT3NGU1E?oc=5",
     "categoria": "Vigilância"
   },
   {
