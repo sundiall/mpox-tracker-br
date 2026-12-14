@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-brasil-novo-lote-vacina-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil recebe novo lote de vacinas contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Brasil recebeu um novo lote de vacinas contra a mpox para reforçar os estoques do Sistema Único de Saúde (SUS), destinado a grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOOU4zTzVIQ2dwRzgzeURLTHB6WTVsS3hUZUhrMmEyT0s4eGQxaVFsTjBqSmRNV3RuOTVfeFRFRU5kOXF6ZUdlWF9XVVdGYWpPbDBwRXlBWjBYUy13TEVOdUw3QnF1djdEY21XdzIxQ1llVlRUa0RIOE4xN2VnUU9ZdmlCU3Z3elllekxwcm5idkFMQQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-mage-rj-obito-2026-12-13",
     "dataPublicacao": "2026-12-13",
     "orgaoEmissor": "Folha de S.Paulo",
