@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-rj-obito-casos-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "RJ registra 769 casos e investiga terceira morte por mpox em 2026 após óbito em Magé",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Estado de Saúde do Rio de Janeiro investiga a terceira morte por mpox no estado em 2026, confirmada em Magé, elevando para 769 o total de casos acumulados no território fluminense neste ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9helE5NXNrNXM5V2QtZjN6eEV2c2t4Z2ZWUmhFWkEyMFc2NUJpVmxENmlBaFU1R0l3M013N0lRcDgyQV9nTFRrOGlTT0xnTzFSYXc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-al-notificacoes-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "AL",
+    "titulo": "Alagoas registra 15 notificações de suspeita de Mpox em 2026 com 14 descartes",
+    "tipo": "nota_tecnica",
+    "resumo": "O estado de Alagoas contabilizou 15 notificações de suspeita de mpox ao longo de 2026, tendo 14 casos descartados após investigação laboratorial e vigilância epidemiológica.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdG9NUWFQRnN2Y0RqX0FkQXJhSkxsVW1YNDNqRDFGa0lCZ2FwcU5PZHFOSFhEVmxrMlFwTDlYQ05iaHJRRnl3SmltN3MtRVBzbW1LcDNMdGs3bGpqUmxLZWhqNWR6dWNaSzBiMC15QV9JSERaYWRlUEFhNzhvS1FWSUItVWdiYUxSbUVGTU1LUi1tbDhRb3M4T2tnMURZUlFnb2w3OHJsVUdfMm1DMFlqNHgwUUFLLW9teDEzZUdOdXNqQdIBvAFBVV95cUxPRmFVcnhuRVl1Y2JjdHJwYW1PSzd3bF9wRjA1S3d2LUoxdjFmdlVXMjd5dkpGNjRRV0pqOGwtc1N5YnFleGxQU01NaUdYS29NcldsanJZcUZMaVlMamJzWkQ3S05oYUlsQjVfTFduQkJ6a3BPc1pmT3kxNk9ockFpeDlmc3liOEszQzZEdmpyenZ3UFZIVDdtcUdoUElkUUNmeUVNd0FYdEk5cWkxbHpYM1pTN3cwQWRmcUJCQQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-rj-morte-mage-2026-12-14",
     "dataPublicacao": "2026-12-14",
     "orgaoEmissor": "SES-RJ",
