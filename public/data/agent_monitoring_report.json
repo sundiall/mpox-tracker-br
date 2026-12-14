@@ -1,60 +1,71 @@
 {
-  "timestamp": "2026-12-14T17:48:06.153492-03:00",
-  "totalItensVarredura": 38,
+  "timestamp": "2026-12-14T19:44:48.572899-03:00",
+  "totalItensVarredura": 39,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Recebimento de novo lote de 25 mil doses da vacina contra mpox pelo Ministério da Saúde",
+        "titulo": "Chegada de 25 mil doses de vacina contra mpox ao Brasil",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu 25 mil doses de vacina contra a mpox via Fundos Rotatórios da OPAS para reforçar o estoque do SUS, com potencial para imunizar mais de 60 mil pessoas através do esquema fracionado/duas doses."
+        "descricao": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox via OPAS para reforçar o estoque do SUS, com potencial para mais de 60 mil aplicações."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-recebimento-doses-2026-12-10",
-        "dataPublicacao": "2026-12-10",
+        "id": "alert-br-recebe-25mil-doses-2026-12-14",
+        "dataPublicacao": "2026-12-14",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar estoque do SUS",
+        "titulo": "Brasil recebe 25 mil doses da vacina contra a mpox para o SUS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra a mpox por meio dos Fundos Rotatórios da OPAS. Cada frasco permite até cinco aplicações, viabilizando a imunização de mais de 60 mil pessoas para os grupos prioritários definidos pelo SUS.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+        "resumo": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra a mpox por meio dos Fundos Rotatórios da OPAS para reforçar os estoques do SUS e atender aos grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTRTT09ERFloLWkxWnZuUUM3WHlkZi13bnRVdGdPTVgyVl8xOG9jSEtpRFFqaHBmbU5IYTN0aHZ4cV9hZGp0eWp1YU9kSkp0NDJycThOWk81MXh0SzJuZ2ZLS1FOZm40MGk3N2RISUdwYnh3TmZLZEE5cENYNWRXXw?oc=5",
         "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rj-obito-casos-2026-12-14",
-        "dataPublicacao": "2026-12-14",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "RJ registra 769 casos e investiga terceira morte por mpox em 2026 após óbito em Magé",
-        "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Estado de Saúde do Rio de Janeiro investiga a terceira morte por mpox no estado em 2026, confirmada em Magé, elevando para 769 o total de casos acumulados no território fluminense neste ano.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9helE5NXNrNXM5V2QtZjN6eEV2c2t4Z2ZWUmhFWkEyMFc2NUJpVmxENmlBaFU1R0l3M013N0lRcDgyQV9nTFRrOGlTT0xnTzFSYXc?oc=5",
-        "categoria": "Epidemiologia"
       },
       {
         "id": "alert-al-notificacoes-2026-12-14",
         "dataPublicacao": "2026-12-14",
         "orgaoEmissor": "Fonte Oficial",
         "ufRelacionada": "AL",
-        "titulo": "Alagoas registra 15 notificações de suspeita de Mpox em 2026 com 14 descartes",
+        "titulo": "Alagoas registra 15 notificações de suspeita de Mpox em 2026",
         "tipo": "nota_tecnica",
-        "resumo": "O estado de Alagoas contabilizou 15 notificações de suspeita de mpox ao longo de 2026, tendo 14 casos descartados após investigação laboratorial e vigilância epidemiológica.",
+        "resumo": "Dados da vigilância epidemiológica mostram que Alagoas registrou 15 notificações de suspeita de mpox em 2026, com 14 casos descartados até o momento.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdG9NUWFQRnN2Y0RqX0FkQXJhSkxsVW1YNDNqRDFGa0lCZ2FwcU5PZHFOSFhEVmxrMlFwTDlYQ05iaHJRRnl3SmltN3MtRVBzbW1LcDNMdGs3bGpqUmxLZWhqNWR6dWNaSzBiMC15QV9JSERaYWRlUEFhNzhvS1FWSUItVWdiYUxSbUVGTU1LUi1tbDhRb3M4T2tnMURZUlFnb2w3OHJsVUdfMm1DMFlqNHgwUUFLLW9teDEzZUdOdXNqQdIBvAFBVV95cUxPRmFVcnhuRVl1Y2JjdHJwYW1PSzd3bF9wRjA1S3d2LUoxdjFmdlVXMjd5dkpGNjRRV0pqOGwtc1N5YnFleGxQU01NaUdYS29NcldsanJZcUZMaVlMamJzWkQ3S05oYUlsQjVfTFduQkJ6a3BPc1pmT3kxNk9ockFpeDlmc3liOEszQzZEdmpyenZ3UFZIVDdtcUdoUElkUUNmeUVNd0FYdEk5cWkxbHpYM1pTN3cwQWRmcUJCQQ?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-sc-alerta-2026-12-10",
-        "dataPublicacao": "2026-12-10",
-        "orgaoEmissor": "SES-SC",
-        "ufRelacionada": "SC",
-        "titulo": "Santa Catarina reforça alerta para mpox diante do aumento de casos no país",
+        "id": "alert-ma-aumento-casos-2026-12-14",
+        "dataPublicacao": "2026-12-14",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "MA",
+        "titulo": "Casos confirmados de Mpox passam de 9 para 42 em menos de um mês no Maranhão",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Estado da Saúde de Santa Catarina reforçou as diretrizes de vigilância e alerta para a mpox em decorrência da tendência de alta e duplicação de casos confirmados em âmbito nacional em 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSGUxdkYtWjhoN3BDYTk2ZlFwbmdMSzZHSmUxYng0cVVOX0pHOG5BZVVsOE9xZ0Jic0VQM0luVm1ORTdDb0NLSnk5d3A0UmJCQU5kZU41YUsxN2RrR1hoRFpZSVFEU2VUWjUya0hycF9tVUxySEVhbTFnTHA3amhHVmVBSmN0emlMYUFLdUoyaVhIY0RBVkRUTHNqNDA5NTRkdTlQSGRSbGxPOHozOXBUVlNsbFI1aDJJcllkbDdqU3ZlVnFNMGJ0ak84ZzhIcy02ZFFYNlJGVk5MVk1rZ2I3bEJTR0FuWTNpTmJpajFJVQ?oc=5",
-        "categoria": "Vigilância"
+        "resumo": "O estado do Maranhão registrou um salto expressivo nos casos confirmados de mpox, passando de 9 para 42 em menos de um mês, acendendo o alerta para os serviços de vigilância locais.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVHlmcUlyX3Z5bGwtcW1NY2pCa01ZU3BOdFlLR2YydmZyaEpLc3lpZXlQM0NFS1VIOVNfbGdNWmFtWnEwRUkzUnV5WW1XT0Z5Q0tvUkctOEVWOHFySzNBUlBTQU5VRTBJb1NoM29zU0xsUXFyeUZmRXY1SWI4aHVwcjh6Sk9ZMUwtSWVsZFVDNjhuRGZ1VHJYUDJ1RUg2aERlaz1ZZkVEWVVnTjZleTRIN2ZUcktJcnZKLVM2Sy1sV2RQTFh3eWx5ZzE5YUNXRWfSAd4BQVVfeXFMTkpDZFFSbmVZdEduSzVvVHRsX25lYmdVWDgzdlp1TjcwSWVrS210aUlKZWRveFozbkc5OVRFODZRWGRBSk54MzhtN1IwaDZDenNmR3hiVDNNSTBjQ2FGVXA3ZEx3QnBOQWoySFI0bnNJQndMdzZIMEo4cXdpMTNVMTNMREtQLW5Xbm9sbEVsWUtCVkcwR2p4QU9FOEdPU0JSRmd5Qm1fSmtrVmRKaTFYUllvV2UxTEIwUV9pRVVqWjI1RkJNc2pka3RubXNXSGMzTFQyM1liREtrQ2VHRWl3?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-rj-terceira-morte-2026-12-14",
+        "dataPublicacao": "2026-12-14",
+        "orgaoEmissor": "SES-RJ",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio de Janeiro confirma terceira morte por mpox e soma quase 800 casos",
+        "tipo": "alerta_urgente",
+        "resumo": "A Secretaria de Saúde do Rio de Janeiro confirmou a terceira morte decorrente da mpox no estado, que já acumula cerca de 800 casos confirmados em 2026.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRThhTjc1Z1NlTGV6Uld5ajdkYVhGbkJaMEI1cF9fb2luRDEyaXcweTZLTk9iM3hvTUtQTVhYTW1mZlhOaGRUZmtGX0pRaWNGOTUxNWVjTU82QmhSd0VHdWRDZnNCb3pBTjRpekZzZFNzVDAyUjVmTHYwRTQ3R01sX3NCc1pSMUQyMDB5aFItWlItRXZWSFhCeUljLWdlcF9uNXVpSVozVkVvMmYxUmlXVkFtUFhqbm1VVkZmOUpMVzdpcG0wVDVn?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-br-casos-dobram-2026-12-09",
+        "dataPublicacao": "2026-12-09",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos confirmados de mpox no Brasil mais que dobram em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Balanços oficiais apontam que o número de casos confirmados de mpox no Brasil mais do que dobrou ao longo de 2026, impulsionando ações coordenadas de vacinação e vigilância epidemiológica.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQejJxY3BLUWhrQS1BLWlrZE9vX2t0X1dWeUJvZXZaSnBOVVgzUmlRX0dPRFNyNHlCcGtQQzFoLVdyYW5sME5iUzVlVk1BdVpXeXZRSG5qOE51bmZYMDNPUWc2V0pzNTBlZjZOejdRQVdCQTBSM1A4aVJDRnZoVXUyNmRELXNxTmtKQ0l0RmROTFFqMXZ5NjVSc0diSQ?oc=5",
+        "categoria": "Epidemiologia"
       }
     ]
   }

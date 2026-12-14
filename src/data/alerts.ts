@@ -12,6 +12,50 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-recebe-25mil-doses-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil recebe 25 mil doses da vacina contra a mpox para o SUS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra a mpox por meio dos Fundos Rotatórios da OPAS para reforçar os estoques do SUS e atender aos grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVTRTT09ERFloLWkxWnZuUUM3WHlkZi13bnRVdGdPTVgyVl8xOG9jSEtpRFFqaHBmbU5IYTN0aHZ4cV9hZGp0eWp1YU9kSkp0NDJycThOWk81MXh0SzJuZ2ZLS1FOZm40MGk3N2RISUdwYnh3TmZLZEE5cENYNWRXXw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-al-2026-12-14-alagoas-registra-15-notifica-es-de",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "AL",
+    "titulo": "Alagoas registra 15 notificações de suspeita de Mpox em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Dados da vigilância epidemiológica mostram que Alagoas registrou 15 notificações de suspeita de mpox em 2026, com 14 casos descartados até o momento.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdG9NUWFQRnN2Y0RqX0FkQXJhSkxsVW1YNDNqRDFGa0lCZ2FwcU5PZHFOSFhEVmxrMlFwTDlYQ05iaHJRRnl3SmltN3MtRVBzbW1LcDNMdGs3bGpqUmxLZWhqNWR6dWNaSzBiMC15QV9JSERaYWRlUEFhNzhvS1FWSUItVWdiYUxSbUVGTU1LUi1tbDhRb3M4T2tnMURZUlFnb2w3OHJsVUdfMm1DMFlqNHgwUUFLLW9teDEzZUdOdXNqQdIBvAFBVV95cUxPRmFVcnhuRVl1Y2JjdHJwYW1PSzd3bF9wRjA1S3d2LUoxdjFmdlVXMjd5dkpGNjRRV0pqOGwtc1N5YnFleGxQU01NaUdYS29NcldsanJZcUZMaVlMamJzWkQ3S05oYUlsQjVfTFduQkJ6a3BPc1pmT3kxNk9ockFpeDlmc3liOEszQzZEdmpyenZ3UFZIVDdtcUdoUElkUUNmeUVNd0FYdEk5cWkxbHpYM1pTN3cwQWRmcUJCQQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ma-aumento-casos-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "MA",
+    "titulo": "Casos confirmados de Mpox passam de 9 para 42 em menos de um mês no Maranhão",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Maranhão registrou um salto expressivo nos casos confirmados de mpox, passando de 9 para 42 em menos de um mês, acendendo o alerta para os serviços de vigilância locais.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVHlmcUlyX3Z5bGwtcW1NY2pCa01ZU3BOdFlLR2YydmZyaEpLc3lpZXlQM0NFS1VIOVNfbGdNWmFtWnEwRUkzUnV5WW1XT0Z5Q0tvUkctOEVWOHFySzNBUlBTQU5VRTBJb1NoM29zU0xsUXFyeUZmRXY1SWI4aHVwcjh6Sk9ZMUwtSWVsZFVDNjhuRGZ1VHJYUDJ1RUg2aERlaz1ZZkVEWVVnTjZleTRIN2ZUcktJcnZKLVM2Sy1sV2RQTFh3eWx5ZzE5YUNXRWfSAd4BQVVfeXFMTkpDZFFSbmVZdEduSzVvVHRsX25lYmdVWDgzdlp1TjcwSWVrS210aUlKZWRveFozbkc5OVRFODZRWGRBSk54MzhtN1IwaDZDenNmR3hiVDNNSTBjQ2FGVXA3ZEx3QnBOQWoySFI0bnNJQndMdzZIMEo4cXdpMTNVMTNMREtQLW5Xbm9sbEVsWUtCVkcwR2p4QU9FOEdPU0JSRmd5Qm1fSmtrVmRKaTFYUllvV2UxTEIwUV9pRVVqWjI1RkJNc2pka3RubXNXSGMzTFQyM1liREtrQ2VHRWl3?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-rj-terceira-morte-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio de Janeiro confirma terceira morte por mpox e soma quase 800 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Saúde do Rio de Janeiro confirmou a terceira morte decorrente da mpox no estado, que já acumula cerca de 800 casos confirmados em 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRThhTjc1Z1NlTGV6Uld5ajdkYVhGbkJaMEI1cF9fb2luRDEyaXcweTZLTk9iM3hvTUtQTVhYTW1mZlhOaGRUZmtGX0pRaWNGOTUxNWVjTU82QmhSd0VHdWRDZnNCb3pBTjRpekZzZFNzVDAyUjVmTHYwRTQ3R01sX3NCc1pSMUQyMDB5aFItWlItRXZWSFhCeUljLWdlcF9uNXVpSVozVkVvMmYxUmlXVkFtUFhqbm1VVkZmOUpMVzdpcG0wVDVn?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-obito-casos-2026-12-14",
     "dataPublicacao": "2026-12-14",
     "orgaoEmissor": "SES-RJ",
