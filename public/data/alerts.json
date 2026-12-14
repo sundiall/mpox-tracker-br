@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-mage-rj-obito-2026-12-13",
+    "dataPublicacao": "2026-12-13",
+    "orgaoEmissor": "Folha de S.Paulo",
+    "ufRelacionada": "RJ",
+    "titulo": "Prefeitura de Magé (RJ) confirma morte por mpox e total de óbitos sobe para três no estado",
+    "tipo": "alerta_urgente",
+    "resumo": "A Prefeitura de Magé confirmou óbito decorrente de mpox, elevando para três o total de mortes registradas no estado do Rio de Janeiro em 2026, que já acumula 769 casos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbWlQeDBHSE91b2tJMks2RVg4VzF4Y1NOUFRjd09UYkhGNjdmRVM3UDVFNjkxeE5IMWY5cy11bXVyNktJc3lHanhHQTl2NG9EeGZCTTQwUUdRWGhrc2JYOTV0MXBVS3hpdUdqbHk3ZFZldUstWmdBNlNjVE9TeXQ4V2RiS1U3Ym82bmVOUVNuTEhHVTJnVk1SeWcwYm5wYi1mM2pCSEVHaUtDa2t0SW5lSVgtMENzRjZkVzFFUW9LLVdGQXZQaGtKQl9kaWlzcUgwYzNqazJ2SG8yQWlWUXFaS1MtZw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rj-morte-casos-2026-12-13",
     "dataPublicacao": "2026-12-13",
     "orgaoEmissor": "Fonte Oficial",
