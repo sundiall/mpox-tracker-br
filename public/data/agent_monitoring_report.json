@@ -1,49 +1,60 @@
 {
-  "timestamp": "2026-12-15T19:07:25.123817-03:00",
-  "totalItensVarredura": 40,
+  "timestamp": "2026-12-15T20:45:05.857690-03:00",
+  "totalItensVarredura": 43,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Recebimento de novo lote com 25 mil doses de vacina contra mpox via OPAS",
+        "titulo": "Chegada de novo lote com 25 mil doses de vacina contra mpox ao Brasil",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu 25 mil doses de vacina contra a mpox através dos Fundos Rotatórios da OPAS, com potencial para aplicação em mais de 60 mil pessoas considerando fracionamento e esquema de duas doses."
+        "descricao": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra mpox via OPAS para reforçar o estoque do SUS, com potencial para imunizar mais de 60 mil pessoas."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-recebimento-lote-25mil-2026-12-10",
-        "dataPublicacao": "2026-12-10",
+        "id": "alert-br-casos-3mil-2026-12-15",
+        "dataPublicacao": "2026-12-15",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar o SUS",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox por meio da OPAS. O estoque visa reforçar a imunização do SUS voltada para os grupos prioritários definidos pelo governo federal.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
-        "categoria": "Imunização"
+        "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Painel epidemiológico do Ministério da Saúde aponta que o Brasil alcançou 2.932 casos confirmados de mpox em 2026, com 97 prováveis e mais de 2.500 em investigação, além de mortes confirmadas no período.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+        "categoria": "Epidemiologia"
       },
       {
         "id": "alert-sp-primeira-morte-2026-12-15",
         "dataPublicacao": "2026-12-15",
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
-        "titulo": "São Paulo confirma primeira morte por mpox em 2026 e soma 897 casos",
+        "titulo": "São Paulo confirma primeira morte por Mpox em 2026 e soma quase 900 casos",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026, referente a um paciente de 30 anos com histórico de viagem internacional. O estado registra 897 casos confirmados.",
+        "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026, referente a um paciente internado no Instituto de Infectologia Emílio Ribas. O estado acumula centenas de casos confirmados.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
-        "categoria": "Epidemiologia"
+        "categoria": "Vigilância"
       },
       {
-        "id": "alert-pi-casos-mpox-2026-12-15",
+        "id": "alert-mg-morte-diretor-2026-12-15",
         "dataPublicacao": "2026-12-15",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "PI",
-        "titulo": "Piauí registra 12 casos confirmados de mpox e 44 suspeitos",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "MG",
+        "titulo": "Família confirma morte de cineasta mineiro Caio Vieira por reação imunológica rara associada à mpox",
         "tipo": "nota_tecnica",
-        "resumo": "Dados divulgados pelo Ministério da Saúde apontam que o Piauí contabiliza 12 casos confirmados de mpox e outros 44 sob investigação em 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXJNOFZXNDRTZDR1cEUteVVtbTBZZTRfNURuajRLNHlZZEphZ05kNV84MjZHMkVHMXpPanNnRUdHRXVGS3pqbDMxcnNFZXYzV3BVM0Jnc01ONWhpUmotMmRTVVBDcGpBTW92dEJtZTQxaUdPaWNnMEdPVmJUOS1UdUtWdXo2YzNoWnZncFRPa1E2bm5CTTUxLUVpRW8zTkpiZlBIdG9oS2xHS05sbHVUWUEwUmNDYXRXRXRfRVBsd2ljX3M?oc=5",
+        "resumo": "Nota divulgada pela família esclarece que o diretor e cineasta mineiro Caio Vieira, de 30 anos, faleceu em decorrência de uma reação rara do sistema imunológico desencadeada por infecção por mpox.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBFdkR4RWxCeGVCTUY2bVoxRTVXcTFOQ1RxckswWW1kTUlraW1EOUJITzFqWENJVVcxVTJFVVJYcVVIY0hCYzZVb1VoRTZvNmxJa0E?oc=5",
         "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-br-recebe-lote-vacinas-2026-12-10",
+        "dataPublicacao": "2026-12-10",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Ministério da Saúde recebe 25 mil doses da vacina contra mpox para reforçar o SUS",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra mpox obtidas por meio dos Fundos Rotatórios da OPAS, destinadas à imunização de grupos prioritários pelo SUS.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+        "categoria": "Imunização"
       }
     ]
   }
