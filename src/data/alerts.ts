@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-sp-primeira-morte-2026",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo confirma primeira morte por Mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado de São Paulo registrou sua primeira morte por mpox em 2026, envolvendo um paciente do sexo masculino internado no Instituto de Infectologia Emílio Ribas com histórico de viagem ao exterior.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-vacinas-opas-2026-12-15",
     "dataPublicacao": "2026-12-15",
     "orgaoEmissor": "Ministério da Saúde",
@@ -3584,6 +3595,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "nota_tecnica",
     "resumo": "Minas Gerais registra 42 casos de mpox em 2026 (queda em relação ao ano anterior) e mantém testagem gratuita disponível nas Unidades Básicas de Saúde (UBS).",
     "linkOficial": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VUlhoakxCcHNnang4M0U5TkU2VFdleVcxNHBWenBjcUc2bWZMdWdNZklxcjBwOXIzWFhFZVJUVHBVeE1vX2VRRUllR2xwR1dxcGVuZHlteUNWZU8yeVhnUGp4SkdrcVVvRVNrMw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ce-aumento-casos-nov-2026",
+    "dataPublicacao": "2026-11-20",
+    "orgaoEmissor": "SES-CE",
+    "ufRelacionada": "CE",
+    "titulo": "Ceará registra aumento de casos de mpox e alerta população",
+    "tipo": "nota_tecnica",
+    "resumo": "Casos de mpox no Ceará motivaram alertas de autoridades sanitárias e relatos públicos de pacientes diagnosticados no estado para conscientização sobre os sintomas e prevenção.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ",
     "categoria": "Vigilância"
   },
   {

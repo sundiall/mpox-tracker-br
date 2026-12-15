@@ -1,55 +1,55 @@
 {
-  "timestamp": "2026-12-15T11:18:47.246671-03:00",
-  "totalItensVarredura": 39,
+  "timestamp": "2026-12-15T13:01:28.671861-03:00",
+  "totalItensVarredura": 20,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de 25 mil doses de vacina contra mpox ao SUS",
+        "titulo": "Recebimento de 25 mil doses de vacina contra mpox pelo Ministério da Saúde",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu um lote com 25 mil doses da vacina contra mpox por meio dos Fundos Rotatórios da OPAS para reforçar o estoque do SUS, com potencial para imunizar mais de 60 mil pessoas."
+        "descricao": "O Ministério da Saúde recebeu um novo lote com 25 mil doses de vacinas contra a mpox via OPAS para reforçar os estoques do SUS e ampliar a imunização de grupos prioritários."
       },
       {
-        "titulo": "Primeira morte por mpox em São Paulo em 2026",
+        "titulo": "Confirmação do primeiro óbito por mpox em São Paulo em 2026",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "São Paulo confirmou a primeira morte por mpox no estado em 2026, somando 897 casos confirmados até a data."
+        "descricao": "Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado no ano de 2026, reforçando os alertas de vigilância epidemiológica."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-vacinas-opas-2026-12-15",
+        "id": "alert-br-recebimento-doses-dez-2026",
         "dataPublicacao": "2026-12-15",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "SUS recebe 25 mil doses de vacina contra a mpox para imunizar grupos prioritários",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox para reforçar os estoques do SUS através da OPAS. O imunizante é destinado a grupos prioritários conforme diretrizes do Programa Nacional de Imunizações.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. O imunizante reforça o estoque do SUS, permitindo potencial ampliação da vacinação para os grupos elegíveis.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-primeira-morte-2026-12-15",
+        "id": "alert-sp-primeira-morte-2026",
         "dataPublicacao": "2026-12-15",
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
-        "titulo": "São Paulo confirma primeira morte por Mpox em 2026 e chega a 897 casos",
+        "titulo": "São Paulo confirma primeira morte por Mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026. A vítima era um homem de 30 anos com histórico de viagem ao exterior. O estado acumula 897 casos confirmados.",
+        "resumo": "O estado de São Paulo registrou sua primeira morte por mpox em 2026, envolvendo um paciente do sexo masculino internado no Instituto de Infectologia Emílio Ribas com histórico de viagem ao exterior.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rj-terceira-morte-2026-12-14",
-        "dataPublicacao": "2026-12-14",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio de Janeiro confirma terceira morte por mpox e soma quase 800 casos",
-        "tipo": "alerta_urgente",
-        "resumo": "O estado do Rio de Janeiro confirmou a terceira morte por mpox no ano de 2026, com o total de casos se aproximando de 800 ocorrências registradas.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRThhTjc1Z1NlTGV6Uld5ajdkYVhGbkJaMEI1cF9fb2luRDEyaXcweTZLTk9iM3hvTUtQTVhYTW1mZlhOaGRUZmtGX0pRaWNGOTUxNWVjTU82QmhSd0VHdWRDZnNCb3pBTjRpekZzZFNzVDAyUjVmTHYwRTQ3R01sX3NCc1pSMUQyMDB5aFItWlItRXZWSFhCeUljLWdlcF9uNXVpSVozVkVvMmYxUmlXVkFtUFhqbm1VVkZmOUpMVzdpcG0wVDVn",
-        "categoria": "Epidemiologia"
+        "id": "alert-ce-aumento-casos-nov-2026",
+        "dataPublicacao": "2026-11-20",
+        "orgaoEmissor": "SES-CE",
+        "ufRelacionada": "CE",
+        "titulo": "Ceará registra aumento de casos de mpox e alerta população",
+        "tipo": "nota_tecnica",
+        "resumo": "Casos de mpox no Ceará motivaram alertas de autoridades sanitárias e relatos públicos de pacientes diagnosticados no estado para conscientização sobre os sintomas e prevenção.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ",
+        "categoria": "Vigilância"
       }
     ]
   }
