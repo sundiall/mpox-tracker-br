@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-sp-primeira-morte-2026-12-14",
+    "dataPublicacao": "2026-12-14",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo confirma primeira morte por Mpox em 2026; estado tem 897 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026, referente a um paciente de 30 anos. O estado já registra 897 casos confirmados da doença no ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaXlnRS1UY1I0dVY1eU9TV1B6bUhPdWJXUEV6WG1uWEZIdnc0T205OUtmMHY2YXRmOUxDdFE5ZHJGNXZuMS1DaFM1SF9ZVHlYQ19HTHAtZ0xORHYzanRDdHZYempidG1PMHJtZ1pZWVRIUkZnZWN0WnZFbHpTbG56OTNITnZ1d0lTV2tzbFVWb0hKOHBoZ2RqcHE4bEF6UUt6dmFOempTZ2d6eUtuVkNxeWZnUkU4a3JxQWtmSkxRMVhDdjhzR0ZzODZn0gHYAUFVX3lxTE1INGpJZ0IxVnVJSmJaYnRrZ296b0dPUUFWZWdvNy1IZm9OT2VQYk5uQW8xMjNuc0FuU0N5R2hGNUo2dHZtbFZnSkxiOUtUNTAzc0pPQmlQb3I2amFIbERtNkh3MnpHdVFDaGotb0M3SEIwRUdIdm5GOUQ5SmFpSTZHa09WZXlyOE13VnJhM2M2VHFfcElTN3VuWlZmakJyeWlJcWJOREpyWElBTnhZOVExOE45SlNVOG00aF9LM1F2R0g2amQ5OUM2LTBySmFHOVlHQXZuaUFVbA?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-recebe-25mil-doses-2026-12-14",
     "dataPublicacao": "2026-12-14",
     "orgaoEmissor": "Ministério da Saúde",
