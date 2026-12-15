@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-sp-2026-12-15-s-o-paulo-confirma-primeira-morte-p",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo confirma primeira morte por mpox em 2026 e soma 897 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026, referente a um paciente de 30 anos com histórico de viagem internacional. O estado registra 897 casos confirmados.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-pi-casos-mpox-2026-12-15",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí registra 12 casos confirmados de mpox e 44 suspeitos",
+    "tipo": "nota_tecnica",
+    "resumo": "Dados divulgados pelo Ministério da Saúde apontam que o Piauí contabiliza 12 casos confirmados de mpox e outros 44 sob investigação em 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOQXJNOFZXNDRTZDR1cEUteVVtbTBZZTRfNURuajRLNHlZZEphZ05kNV84MjZHMkVHMXpPanNnRUdHRXVGS3pqbDMxcnNFZXYzV3BVM0Jnc01ONWhpUmotMmRTVVBDcGpBTW92dEJtZTQxaUdPaWNnMEdPVmJUOS1UdUtWdXo2YzNoWnZncFRPa1E2bm5CTTUxLUVpRW8zTkpiZlBIdG9oS2xHS05sbHVUWUEwUmNDYXRXRXRfRVBsd2ljX3M?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-sp-primeira-morte-2026",
     "dataPublicacao": "2026-12-15",
     "orgaoEmissor": "SES-SP",
@@ -372,6 +394,17 @@
     "resumo": "O estado de Mato Grosso do Sul registrou uma alta expressiva com a confirmação de 12 novos casos de mpox em um intervalo de três dias.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPb2RLcHExUk1vMHNMOHhZSDQ1VVlSdjBHUktHWUJWckVqVWFLcWlnU295NGVjTVdaUWMyQ1BUYnhROGIzeUp2dENNdFhUejdYdGJadkFKUUI3MXpjM3F6VGpPR3gyaTZTQVVCcXdsVWJ6dm83bXUtUEp1dFp6ajlUZzZvWVBRdkx4Z3FscnBJb3FYeWNWRE5CY3pQdmhJVWxEQy1SMjduVnpfaEJvclN2TklqVlRDcGR2a3NaTWItN0tneU50UVlhag?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-recebimento-lote-25mil-2026-12-10",
+    "dataPublicacao": "2026-12-10",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox para reforçar o SUS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox por meio da OPAS. O estoque visa reforçar a imunização do SUS voltada para os grupos prioritários definidos pelo governo federal.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-br-lote-vacinas-opas-2026-12-10",
