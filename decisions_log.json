@@ -1,0 +1,133 @@
+[
+  {
+    "origin_week": "2026-SE47",
+    "issued_at_utc": "2026-12-03T15:39:22Z",
+    "target_weeks": [
+      "2026-SE48",
+      "2026-SE49",
+      "2026-SE50"
+    ],
+    "evaluation_status": "evaluado_parcial",
+    "evaluated_target_weeks": [
+      "2026-SE48",
+      "2026-SE49"
+    ],
+    "metrics_summary_h1": {
+      "naive_persistent": {
+        "n_obs": 12,
+        "MAE": 8.667,
+        "RMSE": 14.445,
+        "Sesgo_Medio": -5.667,
+        "Cobertura_PI80_pct": null
+      },
+      "timesfm_2p5_hybrid_ensemble": {
+        "n_obs": 9,
+        "MAE": 10.615,
+        "RMSE": 15.308,
+        "Sesgo_Medio": -10.615,
+        "Cobertura_PI80_pct": 11.111
+      },
+      "timesfm_2p5_univariate": {
+        "n_obs": 12,
+        "MAE": 23.457,
+        "RMSE": 36.409,
+        "Sesgo_Medio": -23.026,
+        "Cobertura_PI80_pct": 8.333
+      },
+      "timesfm_2p5_univariate_sens_prevweek": {
+        "n_obs": 12,
+        "MAE": 23.077,
+        "RMSE": 35.475,
+        "Sesgo_Medio": -22.579,
+        "Cobertura_PI80_pct": 8.333
+      },
+      "timesfm_2p5_xreg_sprj_cascadelag13": {
+        "n_obs": 9,
+        "MAE": 7.072,
+        "RMSE": 8.46,
+        "Sesgo_Medio": -6.933,
+        "Cobertura_PI80_pct": 22.222
+      },
+      "timesfm_2p5_xreg_sprj_obslag34": {
+        "n_obs": 9,
+        "MAE": 7.246,
+        "RMSE": 8.883,
+        "Sesgo_Medio": -7.064,
+        "Cobertura_PI80_pct": 0.0
+      }
+    },
+    "decisiones": [
+      "Primer corte prospectivo sellado en ledger criptográfico SHA-256 (origin=2026-SE47).",
+      "Asignación de modelo primario por UF: `timesfm_2p5_univariate` para SP/RJ/CE y `timesfm_2p5_hybrid_ensemble` para el resto de UFs monitoreadas."
+    ],
+    "conclusiones": [
+      "En h=1 (2026-SE48), `timesfm_2p5_hybrid_ensemble` logró MAE=1.431 y Cobertura PI80=66.7% en las 9 UFs no-epicentro.",
+      "`timesfm_2p5_univariate` mostró fuerte subestimación (Sesgo_Medio=-7.359, MAE=7.792), concentrada en SP (pred=10.9 vs real=54) y CE (pred=0.1 vs real=20), por rezago de notificación reciente en la semana de origen.",
+      "Actualización automática (2026-SE48, 2026-SE49): menor MAE h=1 = `timesfm_2p5_xreg_sprj_cascadelag13` (7.072)."
+    ]
+  },
+  {
+    "origin_week": "2026-SE48",
+    "issued_at_utc": "2026-12-09T17:17:09Z",
+    "target_weeks": [
+      "2026-SE49",
+      "2026-SE50",
+      "2026-SE51"
+    ],
+    "evaluation_status": "evaluado_parcial",
+    "evaluated_target_weeks": [
+      "2026-SE49"
+    ],
+    "metrics_summary_h1": {
+      "naive_persistent": {
+        "n_obs": 12,
+        "MAE": 6.333,
+        "RMSE": 9.0,
+        "Sesgo_Medio": -6.0,
+        "Cobertura_PI80_pct": null
+      },
+      "timesfm_2p5_hybrid_ensemble": {
+        "n_obs": 9,
+        "MAE": 7.495,
+        "RMSE": 11.119,
+        "Sesgo_Medio": -7.428,
+        "Cobertura_PI80_pct": 22.222
+      },
+      "timesfm_2p5_univariate": {
+        "n_obs": 12,
+        "MAE": 13.263,
+        "RMSE": 20.928,
+        "Sesgo_Medio": -12.999,
+        "Cobertura_PI80_pct": 16.667
+      },
+      "timesfm_2p5_univariate_sens_prevweek": {
+        "n_obs": 12,
+        "MAE": 13.716,
+        "RMSE": 21.673,
+        "Sesgo_Medio": -13.285,
+        "Cobertura_PI80_pct": 16.667
+      },
+      "timesfm_2p5_xreg_sprj_cascadelag13": {
+        "n_obs": 9,
+        "MAE": 6.102,
+        "RMSE": 8.672,
+        "Sesgo_Medio": -5.649,
+        "Cobertura_PI80_pct": 22.222
+      },
+      "timesfm_2p5_xreg_sprj_obslag34": {
+        "n_obs": 9,
+        "MAE": 5.663,
+        "RMSE": 8.035,
+        "Sesgo_Medio": -4.853,
+        "Cobertura_PI80_pct": 22.222
+      }
+    },
+    "decisiones": [
+      "Segundo corte sellado (origin=2026-SE48, asof-2026-12-07) tras consolidación oficial MS.",
+      "Se mantiene arquitectura híbrida + xreg congelado (`ridge=100.0` cascade, `ridge=25.0` obslag34) y monitoreo de madurez de nowcasting (2 cortes UF acumulados; mínimo operativo pooled=4)."
+    ],
+    "conclusiones": [
+      "Actualización automática (2026-SE49): menor MAE h=1 = `timesfm_2p5_xreg_sprj_obslag34` (5.663)."
+    ]
+  }
+]
