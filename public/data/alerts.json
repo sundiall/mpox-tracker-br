@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-br-vacinas-opas-2026-12-15",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "SUS recebe 25 mil doses de vacina contra a mpox para imunizar grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox para reforçar os estoques do SUS através da OPAS. O imunizante é destinado a grupos prioritários conforme diretrizes do Programa Nacional de Imunizações.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-primeira-morte-2026-12-15",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo confirma primeira morte por Mpox em 2026 e chega a 897 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026. A vítima era um homem de 30 anos com histórico de viagem ao exterior. O estado acumula 897 casos confirmados.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-sp-primeira-morte-2026-12-14",
     "dataPublicacao": "2026-12-14",
     "orgaoEmissor": "SES-SP",
