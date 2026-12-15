@@ -12,8 +12,17 @@ import {
   ExternalLink 
 } from 'lucide-react';
 import { nationalSummary } from '../data/epidemiology';
-import type { StateEpidemiology } from '../data/epidemiology';
-import { epidemicTimeSeries, ufWeeklyCases as defaultUfWeeklyCases, ufWeeklyProvaveis as defaultUfWeeklyProvaveis, ufWeeklySuspeitos as defaultUfWeeklySuspeitos, nationalAcquiredDosesSteps, ufAnnouncedDosesSteps } from '../data/time_series';
+import type { NationalSummary, StateEpidemiology } from '../data/epidemiology';
+import {
+  epidemicTimeSeries,
+  ufWeeklyCases as defaultUfWeeklyCases,
+  ufWeeklyProvaveis as defaultUfWeeklyProvaveis,
+  ufWeeklySuspeitos as defaultUfWeeklySuspeitos,
+  ufWeeklyObitos as defaultUfWeeklyObitos,
+  nationalAcquiredDosesSteps,
+  ufAnnouncedDosesSteps,
+  getStatePeriodDeaths
+} from '../data/time_series';
 import type { EpidemiologicalWeekData } from '../data/time_series';
 import { getEpidemiologicalWeekDateRange } from '../utils/date_converters';
 import { syncMetadata } from '../data/sync_status';
@@ -42,6 +51,8 @@ export const DashboardView: FC<DashboardViewProps> = ({
   const [liveUfWeeklyCases, setLiveUfWeeklyCases] = useState<Record<string, Record<string, number>>>(defaultUfWeeklyCases);
   const [liveUfWeeklyProvaveis, setLiveUfWeeklyProvaveis] = useState<Record<string, Record<string, number>>>(defaultUfWeeklyProvaveis);
   const [liveUfWeeklySuspeitos, setLiveUfWeeklySuspeitos] = useState<Record<string, Record<string, number>>>(defaultUfWeeklySuspeitos);
+  const [liveUfWeeklyObitos, setLiveUfWeeklyObitos] = useState<Record<string, Record<string, number>>>(defaultUfWeeklyObitos);
+  const [liveNationalSummary, setLiveNationalSummary] = useState<NationalSummary>(nationalSummary);
   const [liveStates, setLiveStates] = useState<StateEpidemiology[]>(states);
 
   useEffect(() => {
@@ -60,12 +71,18 @@ export const DashboardView: FC<DashboardViewProps> = ({
         if (data?.ufWeeklySuspeitos && typeof data.ufWeeklySuspeitos === 'object') {
           setLiveUfWeeklySuspeitos(data.ufWeeklySuspeitos);
         }
+        if (data?.ufWeeklyObitos && typeof data.ufWeeklyObitos === 'object') {
+          setLiveUfWeeklyObitos(data.ufWeeklyObitos);
+        }
       })
       .catch(() => {});
 
     fetch(`/data/epidemiology.json?t=${Date.now()}`)
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
+        if (data?.nationalSummary && typeof data.nationalSummary === 'object') {
+          setLiveNationalSummary(data.nationalSummary);
+        }
         if (data?.statesData && Array.isArray(data.statesData) && data.statesData.length > 0) {
           setLiveStates(data.statesData);
         }
@@ -74,9 +91,10 @@ export const DashboardView: FC<DashboardViewProps> = ({
   }, []);
 
   const allWeeks = useMemo(() => liveTimeSeries.map((d) => d.semana), [liveTimeSeries]);
-  const latestWeek = useMemo(() => {
-    return allWeeks.length > 0 ? allWeeks[allWeeks.length - 1] : '2026-SE48';
-  }, [allWeeks]);
+  const firstWeek = useMemo(() => (allWeeks.length > 0 ? allWeeks[0] : ''), [allWeeks]);
+  const latestWeek = useMemo(() => (allWeeks.length > 0 ? allWeeks[allWeeks.length - 1] : ''), [allWeeks]);
+  const firstYear = firstWeek ? firstWeek.slice(0, 4) : '';
+  const latestYear = latestWeek ? latestWeek.slice(0, 4) : '';
 
   const formatWeekLabel = (w: string) => {
     const m = w.match(/^(\d{4})-SE(\d{1,2})$/);
@@ -86,9 +104,11 @@ export const DashboardView: FC<DashboardViewProps> = ({
 
   const [inspectingState, setInspectingState] = useState<StateEpidemiology | null>(null);
   const [selectedPeriod, setSelectedPeriod] = useState<TemporalPeriod>('historico');
-  const [customStartWeek, setCustomStartWeek] = useState<string>('2022-SE22');
+  const [customStartWeekOverride, setCustomStartWeekOverride] = useState<string | null>(null);
   const [customEndWeekOverride, setCustomEndWeekOverride] = useState<string | null>(null);
+  const customStartWeek = customStartWeekOverride ?? firstWeek;
   const customEndWeek = customEndWeekOverride ?? latestWeek;
+  const setCustomStartWeek = (w: string) => setCustomStartWeekOverride(w);
   const setCustomEndWeek = (w: string) => setCustomEndWeekOverride(w);
 
   // Estados em ordem alfabética estrita para o seletor superior
@@ -97,26 +117,30 @@ export const DashboardView: FC<DashboardViewProps> = ({
   }, [liveStates]);
 
   const currentState = selectedUF ? liveStates.find((s) => s.uf === selectedUF) : null;
-  const stateWeight = (selectedUF && currentState) ? (currentState.casosConfirmados / nationalSummary.totalConfirmados) : 1.0;
+  const stateWeight = (selectedUF && currentState && liveNationalSummary.totalConfirmados > 0)
+    ? (currentState.casosConfirmados / liveNationalSummary.totalConfirmados)
+    : 1.0;
 
   // Definição unificada do intervalo temporal compartilhado por todas as tarjetas e gráficos
   const periodConfig = useMemo(() => {
-    let start = '2022-SE22';
+    let start = firstWeek;
     let end = latestWeek;
     let nome = 'Série Histórica Completa';
-    let label = `SE 22/2022 a ${formatWeekLabel(latestWeek)}`;
+    let label = `${formatWeekLabel(firstWeek)} a ${formatWeekLabel(latestWeek)}`;
 
     switch (selectedPeriod) {
-      case 'ano2026':
-        start = '2026-SE01';
+      case 'ano2026': {
+        const yearStart = allWeeks.find((w) => w.startsWith(`${latestYear}-`)) || `${latestYear}-SE01`;
+        start = yearStart;
         end = latestWeek;
-        nome = 'Ano Corrente 2026';
-        label = `SE 01/2026 a ${formatWeekLabel(latestWeek)}`;
+        nome = `Ano Corrente ${latestYear}`;
+        label = `SE 01/${latestYear} a ${formatWeekLabel(latestWeek)}`;
         break;
+      }
       case 'ultimas12s': {
         const idx = allWeeks.indexOf(latestWeek);
         const startIdx = Math.max(0, idx - 11);
-        start = allWeeks[startIdx] || '2026-SE35';
+        start = allWeeks[startIdx] || firstWeek;
         end = latestWeek;
         nome = 'Últimas 12 Semanas';
         label = `${formatWeekLabel(start)} a ${formatWeekLabel(end)}`;
@@ -125,7 +149,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
       case 'ultimas5s': {
         const idx = allWeeks.indexOf(latestWeek);
         const startIdx = Math.max(0, idx - 4);
-        start = allWeeks[startIdx] || '2026-SE44';
+        start = allWeeks[startIdx] || firstWeek;
         end = latestWeek;
         nome = 'Últimas 5 Semanas';
         label = `${formatWeekLabel(start)} a ${formatWeekLabel(end)}`;
@@ -139,10 +163,10 @@ export const DashboardView: FC<DashboardViewProps> = ({
         break;
       case 'historico':
       default:
-        start = '2022-SE22';
+        start = firstWeek;
         end = latestWeek;
         nome = 'Série Histórica Completa';
-        label = `SE 22/2022 a ${formatWeekLabel(latestWeek)}`;
+        label = `${formatWeekLabel(firstWeek)} a ${formatWeekLabel(latestWeek)}`;
         break;
     }
 
@@ -159,13 +183,13 @@ export const DashboardView: FC<DashboardViewProps> = ({
       end,
       label,
       nome,
-      casosNacionais: selectedPeriod === 'historico' ? nationalSummary.totalConfirmados : casosNacionais,
-      provaveisNacionais: selectedPeriod === 'historico' ? nationalSummary.totalProvaveis : provaveisNacionais,
-      obitosNacionais: selectedPeriod === 'historico' ? nationalSummary.totalObitos : obitosNacionais,
-      dosesNacionais: selectedPeriod === 'historico' ? nationalSummary.totalDosesAplicadas : null,
-      periodScale: casosNacionais / (nationalSummary.totalConfirmados || 15488)
+      casosNacionais: selectedPeriod === 'historico' ? liveNationalSummary.totalConfirmados : casosNacionais,
+      provaveisNacionais: selectedPeriod === 'historico' ? liveNationalSummary.totalProvaveis : provaveisNacionais,
+      obitosNacionais: selectedPeriod === 'historico' ? liveNationalSummary.totalObitos : obitosNacionais,
+      dosesNacionais: selectedPeriod === 'historico' ? liveNationalSummary.totalDosesAplicadas : null,
+      periodScale: liveNationalSummary.totalConfirmados > 0 ? casosNacionais / liveNationalSummary.totalConfirmados : 1
     };
-  }, [selectedPeriod, customStartWeek, customEndWeek, latestWeek, allWeeks, liveTimeSeries]);
+  }, [selectedPeriod, customStartWeek, customEndWeek, firstWeek, latestWeek, latestYear, allWeeks, liveTimeSeries, liveNationalSummary]);
 
   // Métricas dinamicamente calculadas para o período e território ativos
   const ufPeriodBreakdown = useMemo(() => {
@@ -224,9 +248,7 @@ export const DashboardView: FC<DashboardViewProps> = ({
   const totalObitos = selectedUF
     ? (selectedPeriod === 'historico'
         ? (currentState?.obitos || 0)
-        : (currentState?.uf === 'RJ'
-            ? ['2026-SE36', '2026-SE46'].filter((w) => w >= periodConfig.start && w <= periodConfig.end).length
-            : 0))
+        : getStatePeriodDeaths(selectedUF, periodConfig.start, periodConfig.end, liveUfWeeklyObitos))
     : periodConfig.obitosNacionais;
 
   const vacinasAdquiridas = useMemo(() => {
@@ -348,8 +370,8 @@ export const DashboardView: FC<DashboardViewProps> = ({
             </span>
             <div className="flex flex-wrap gap-1 bg-slate-950 p-1 rounded-lg border border-slate-800">
               {[
-                { id: 'historico', label: 'Série Histórica (2022–2026)' },
-                { id: 'ano2026', label: `Ano 2026 (SE 01–${latestWeek.replace('2026-SE', '')})` },
+                { id: 'historico', label: `Série Histórica (${firstYear}–${latestYear})` },
+                { id: 'ano2026', label: `Ano ${latestYear} (SE 01–${latestWeek.replace(`${latestYear}-SE`, '')})` },
                 { id: 'ultimas12s', label: 'Últimas 12 Semanas' },
                 { id: 'ultimas5s', label: 'Últimas 5 Semanas' },
                 { id: 'personalizado', label: 'Personalizado' }

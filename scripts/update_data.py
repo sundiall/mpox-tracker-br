@@ -99,14 +99,17 @@ def pbi_query(query_payload):
         return json.loads(resp.read().decode("utf-8"))
 
 def decode_dsr_matrix(ph, num_cols):
-    dm0 = ph[0].get("DM0", [{}])
+    if not ph:
+        return [], 0
+    dm0 = ph[0].get("DM0", [])
     exp_total = dm0[0].get("A0", 0) if dm0 else 0
-    dm1 = ph[1].get("DM1", []) if len(ph) > 1 else []
+    # Consultas de agrupamento simples (ex. Top/EVOLUCAO) retornam linhas em PH[0]["DM0"] sem PH[1]["DM1"]
+    rows_source = ph[1].get("DM1", []) if len(ph) > 1 else [item for item in dm0 if "C" in item or "R" in item]
 
     prev_row = [None] * num_cols
     decoded_rows = []
 
-    for item in dm1:
+    for item in rows_source:
         c = list(item.get("C", []))
         r = item.get("R", 0)
         c_idx = 0
@@ -418,9 +421,9 @@ def fetch_powerbi_data():
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha ao coletar Suspeitos nacionais: {e}")
 
-    # Coleta nacional de Óbitos confirmados por ano/semana (EVOLUCAO == '1')
+    # Coleta nacional e por UF de Óbitos confirmados (EVOLUCAO == '1')
+    ob_where = [{"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "m"}}, "Property": "EVOLUCAO"}}], "Values": [[{"Literal": {"Value": "'1'"}}]]}}}]
     try:
-        ob_where = [{"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "m"}}, "Property": "EVOLUCAO"}}], "Values": [[{"Literal": {"Value": "'1'"}}]]}}}]
         ob_queries = [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}]], y, extra_where=ob_where) for y in years]
         ob_res = pbi_query({"version": "1.0.0", "queries": ob_queries, "cancelQueries": [], "modelId": 6220395})
         yearly_obitos = {y: {w: 0 for w in range(1, 54)} for y in years}
@@ -435,56 +438,79 @@ def fetch_powerbi_data():
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha ao coletar Óbitos nacionais: {e}")
 
-    def _fetch_one_uf(uf):
-        q_all = [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}], [{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
-        q_prov = [_build_weekly_query([[{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
-        q_susp = [_build_weekly_query([[{"Literal": {"Value": "'Suspeito'"}}]], y, uf) for y in [2025, 2026]]
-        res_all = pbi_query({"version": "1.0.0", "queries": q_all, "cancelQueries": [], "modelId": 6220395})
-        res_prov = pbi_query({"version": "1.0.0", "queries": q_prov, "cancelQueries": [], "modelId": 6220395})
-        res_susp = pbi_query({"version": "1.0.0", "queries": q_susp, "cancelQueries": [], "modelId": 6220395})
-        uf_map = {}
-        uf_prov_map = {}
-        uf_susp_map = {}
-        for res_item in res_all.get("results", []):
+    uf_obitos = {}
+    uf_weekly_obitos = {}
+    try:
+        uf_ob_payload = {
+            "version": "1.0.0",
+            "queries": [{
+                "Query": {"Commands": [{"SemanticQueryDataShapeCommand": {
+                    "Query": {
+                        "Version": 2,
+                        "From": [{"Name": "i", "Entity": "IBGE", "Type": 0}, {"Name": "m", "Entity": "MPX_TRATADO", "Type": 0}, {"Name": "m1", "Entity": "medidas", "Type": 0}, {"Name": "c", "Entity": "CLASSI_FIN_AJ", "Type": 0}],
+                        "Select": [{"Column": {"Expression": {"SourceRef": {"Source": "i"}}, "Property": "UF_SIGLA"}, "Name": "IBGE.UF_SIGLA"}, {"Measure": {"Expression": {"SourceRef": {"Source": "m1"}}, "Property": "contagem_casos"}, "Name": "medidas.contagem_casos"}],
+                        "Where": [{"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "c"}}, "Property": "Nome_CLASSI_FIN"}}], "Values": [[{"Literal": {"Value": "'Confirmado'"}}]]}}}, ob_where[0]]
+                    },
+                    "Binding": {"Primary": {"Groupings": [{"Projections": [0, 1]}]}},
+                    "DataReduction": {"DataVolume": 3, "Primary": {"Window": {"Count": 100}}},
+                    "Version": 1
+                }}]},
+                "QueryId": "UF_OBITOS",
+                "ApplicationContext": {"DatasetId": "1d744527-9e78-40da-8f36-00b834b82ab1", "Sources": [{"ReportId": "88811e30-9253-4cf3-8948-5cd953af4325"}]}
+            }],
+            "modelId": 6220395
+        }
+        uf_ob_res = pbi_query(uf_ob_payload)
+        uf_ob_rows, _ = decode_dsr_matrix(uf_ob_res["results"][0]["result"]["data"]["dsr"]["DS"][0]["PH"], 2)
+        for r in uf_ob_rows:
+            if isinstance(r[0], str) and len(r[0]) == 2 and isinstance(r[1], (int, float)):
+                uf_obitos[r[0]] = int(r[1])
+        print(f"  ✅ [PowerBI] Distribuição de óbitos por UF coletada ({sum(uf_obitos.values())} óbitos).")
+    except Exception as e:
+        print(f"  ⚠️ [PowerBI] Falha ao coletar óbitos por UF: {e}")
+
+    def _decode_uf_series(res_obj):
+        out_map = {}
+        for res_item in res_obj.get("results", []):
             ph = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
             rows, _ = decode_dsr_matrix(ph, 3)
             for r in rows:
                 yr, w, cnt = r[0], r[1], r[2]
                 if isinstance(yr, int) and yr in years and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
-                    uf_map[f"{yr}-SE{w:02d}"] = int(cnt)
+                    out_map[f"{yr}-SE{w:02d}"] = int(cnt)
+        return dict(sorted(out_map.items()))
 
-        for res_item in res_prov.get("results", []):
-            ph_p = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
-            rows_p, _ = decode_dsr_matrix(ph_p, 3)
-            for r in rows_p:
-                yr, w, cnt = r[0], r[1], r[2]
-                if isinstance(yr, int) and yr in years and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
-                    uf_prov_map[f"{yr}-SE{w:02d}"] = int(cnt)
-
-        for res_item in res_susp.get("results", []):
-            ph_s = res_item["result"]["data"]["dsr"]["DS"][0]["PH"]
-            rows_s, _ = decode_dsr_matrix(ph_s, 3)
-            for r in rows_s:
-                yr, w, cnt = r[0], r[1], r[2]
-                if isinstance(yr, int) and yr in years and isinstance(w, int) and 1 <= w <= 53 and isinstance(cnt, (int, float)) and int(cnt) > 0:
-                    uf_susp_map[f"{yr}-SE{w:02d}"] = int(cnt)
-        return uf, dict(sorted(uf_map.items())), dict(sorted(uf_prov_map.items())), dict(sorted(uf_susp_map.items()))
+    def _fetch_one_uf(uf):
+        q_all = [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}], [{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
+        q_prov = [_build_weekly_query([[{"Literal": {"Value": "'Provável'"}}]], y, uf) for y in years]
+        q_susp = [_build_weekly_query([[{"Literal": {"Value": "'Suspeito'"}}]], y, uf) for y in [2025, 2026]]
+        uf_map = _decode_uf_series(pbi_query({"version": "1.0.0", "queries": q_all, "cancelQueries": [], "modelId": 6220395}))
+        uf_prov_map = _decode_uf_series(pbi_query({"version": "1.0.0", "queries": q_prov, "cancelQueries": [], "modelId": 6220395}))
+        uf_susp_map = _decode_uf_series(pbi_query({"version": "1.0.0", "queries": q_susp, "cancelQueries": [], "modelId": 6220395}))
+        uf_ob_map = {}
+        if uf_obitos.get(uf, 0) > 0:
+            q_ob = [_build_weekly_query([[{"Literal": {"Value": "'Confirmado'"}}]], y, uf, extra_where=ob_where) for y in years]
+            uf_ob_map = _decode_uf_series(pbi_query({"version": "1.0.0", "queries": q_ob, "cancelQueries": [], "modelId": 6220395}))
+        return uf, uf_map, uf_prov_map, uf_susp_map, uf_ob_map
 
     try:
         from concurrent.futures import ThreadPoolExecutor, as_completed
         with ThreadPoolExecutor(max_workers=6) as pool:
             futures = {pool.submit(_fetch_one_uf, uf): uf for uf in target_ufs}
             for fut in as_completed(futures):
-                uf_code, uf_map, uf_prov_map, uf_susp_map = fut.result()
+                uf_code, uf_map, uf_prov_map, uf_susp_map, uf_ob_map = fut.result()
                 uf_weekly[uf_code] = uf_map
                 if uf_prov_map:
                     uf_weekly_provaveis[uf_code] = uf_prov_map
                 if uf_susp_map:
                     uf_weekly_suspeitos[uf_code] = uf_susp_map
+                if uf_ob_map:
+                    uf_weekly_obitos[uf_code] = uf_ob_map
         uf_weekly = dict(sorted(uf_weekly.items()))
         uf_weekly_provaveis = dict(sorted(uf_weekly_provaveis.items()))
         uf_weekly_suspeitos = dict(sorted(uf_weekly_suspeitos.items()))
-        print(f"  ✅ [PowerBI] Série semanal real coletada para {len(uf_weekly)} UFs (com desagregação Confirmado/Provável).")
+        uf_weekly_obitos = dict(sorted(uf_weekly_obitos.items()))
+        print(f"  ✅ [PowerBI] Série semanal real coletada para {len(uf_weekly)} UFs (Confirmado/Provável/Suspeito/Óbitos).")
     except Exception as e:
         print(f"  ⚠️ [PowerBI] Falha parcial ao coletar série semanal por UF: {e}")
 
@@ -495,9 +521,11 @@ def fetch_powerbi_data():
         "yearly_obitos": yearly_obitos,
         "uf_totals": uf_totals,
         "uf_2026": uf_2026,
+        "uf_obitos": uf_obitos,
         "uf_weekly": uf_weekly,
         "uf_weekly_provaveis": uf_weekly_provaveis,
         "uf_weekly_suspeitos": uf_weekly_suspeitos,
+        "uf_weekly_obitos": uf_weekly_obitos,
         "raw": raw_responses
     }
 
@@ -644,18 +672,21 @@ def update_time_series_files(pbi_data):
     uf_weekly = pbi_data.get("uf_weekly", {})
     uf_weekly_provaveis = pbi_data.get("uf_weekly_provaveis", {})
     uf_weekly_suspeitos = pbi_data.get("uf_weekly_suspeitos", {})
+    uf_weekly_obitos = pbi_data.get("uf_weekly_obitos", {})
     weekly_json = json.dumps(weekly_by_year, indent=2)
     series_json = json.dumps(new_series, indent=2)
     uf_weekly_json = json.dumps(uf_weekly, ensure_ascii=False, indent=2)
     uf_prov_json = json.dumps(uf_weekly_provaveis, ensure_ascii=False, indent=2)
     uf_susp_json = json.dumps(uf_weekly_suspeitos, ensure_ascii=False, indent=2)
+    uf_obitos_json = json.dumps(uf_weekly_obitos, ensure_ascii=False, indent=2)
 
     new_ts_content = (
         f"{header}export const weeklyByYearData: WeeklyByYearPoint[] = {weekly_json};\n\n"
         f"export const epidemicTimeSeries: EpidemiologicalWeekData[] = {series_json};\n\n"
         f"export const ufWeeklyCases: Record<string, Record<string, number>> = {uf_weekly_json};\n\n"
         f"export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {uf_prov_json};\n\n"
-        f"export const ufWeeklySuspeitos: Record<string, Record<string, number>> = {uf_susp_json};\n\n{footer}"
+        f"export const ufWeeklySuspeitos: Record<string, Record<string, number>> = {uf_susp_json};\n\n"
+        f"export const ufWeeklyObitos: Record<string, Record<string, number>> = {uf_obitos_json};\n\n{footer}"
     )
     with open(ts_path, "w", encoding="utf-8") as f:
         f.write(new_ts_content)
@@ -672,6 +703,7 @@ def update_time_series_files(pbi_data):
             "ufWeeklyCases": uf_weekly,
             "ufWeeklyProvaveis": uf_weekly_provaveis,
             "ufWeeklySuspeitos": uf_weekly_suspeitos,
+            "ufWeeklyObitos": uf_weekly_obitos,
             "ultimaAtualizacao": datetime.now().isoformat(),
             "totalCasosConsolidados": cumulative_cases,
             "ultimaSemanaDisponivel": ordered_weeks[-1][0],
@@ -711,12 +743,16 @@ def update_epidemiology_files(pbi_data):
     if not isinstance(existing_states, list) or not existing_states:
         raise RuntimeError("❌ [Update Data] Lista 'statesData' vazia ou inválida em src/data/epidemiology.ts.")
 
+    uf_obitos = pbi_data.get("uf_obitos", {})
+    uf_weekly_provaveis = pbi_data.get("uf_weekly_provaveis", {})
+
     updated_states = []
     for st in existing_states:
         uf = st.get("uf")
         casos_total = uf_totals.get(uf, st.get("casosConfirmados", 0))
         casos_26 = uf_2026.get(uf, st.get("casosAno2026", 0))
-        obitos = st.get("obitos", 0)
+        casos_prov = sum(uf_weekly_provaveis.get(uf, {}).values()) if uf_weekly_provaveis else st.get("casosProvaveis", 0)
+        obitos = uf_obitos.get(uf, 0) if uf_obitos else st.get("obitos", 0)
         taxa_let = round((obitos / casos_total * 100), 2) if casos_total > 0 else 0.0
 
         # Determinar tendência baseada em 2026
@@ -729,7 +765,9 @@ def update_epidemiology_files(pbi_data):
         updated_st = {
             **st,
             "casosConfirmados": casos_total,
+            "casosProvaveis": casos_prov,
             "casosAno2026": casos_26,
+            "obitos": obitos,
             "taxaLetalidade": taxa_let,
             "tendencia": tend
         }
@@ -739,7 +777,7 @@ def update_epidemiology_files(pbi_data):
     now = datetime.now(tz_brt)
 
     # Consultar óbitos confirmados por Mpox (EVOLUCAO == '1') ao vivo no Power BI
-    total_obitos = 20
+    total_obitos = None
     try:
         ob_payload = {
             "version": "1.0.0",
@@ -762,7 +800,7 @@ def update_epidemiology_files(pbi_data):
                                     {"Condition": {"In": {"Expressions": [{"Column": {"Expression": {"SourceRef": {"Source": "c"}}, "Property": "Nome_CLASSI_FIN"}}], "Values": [[{"Literal": {"Value": "'Confirmado'"}}]]}}}
                                 ]
                             },
-                            "Binding": {"Primary": {"Groupings": [{"Projections": [0, 1]}]}, "DataReduction": {"DataVolume": 3, "Primary": {"Top": {"Count": 20}}}, "Version": 1}
+                            "Binding": {"Primary": {"Groupings": [{"Projections": [0, 1]}]}, "DataReduction": {"DataVolume": 3, "Primary": {"Window": {"Count": 100}}}, "Version": 1}
                         }
                     }]
                 },
@@ -776,16 +814,36 @@ def update_epidemiology_files(pbi_data):
         for r in ob_rows:
             if str(r[0]) == "1" and isinstance(r[1], (int, float)):
                 total_obitos = int(r[1])
-    except Exception:
-        pass
+    except Exception as e:
+        print(f"  ⚠️ [Epidemiologia] Falha na consulta direta de EVOLUCAO: {e}")
+
+    if total_obitos is None:
+        yearly_obitos = pbi_data.get("yearly_obitos", {})
+        if yearly_obitos:
+            total_obitos = sum(sum(w.values()) for w in yearly_obitos.values())
+        else:
+            prev_match = re.search(r'"totalObitos"\s*:\s*(\d+)', existing_ts[:idx_states])
+            if prev_match:
+                total_obitos = int(prev_match.group(1))
+            else:
+                raise RuntimeError("❌ [Update Data] Não foi possível determinar totalObitos de PowerBI nem do snapshot anterior.")
 
     taxa_let_nac = round((total_obitos / total_confirmados * 100), 2) if total_confirmados > 0 else 0.0
+
+    def _prev_summary_int(field_name):
+        m = re.search(rf'"{field_name}"\s*:\s*(\d+)', existing_ts[:idx_states])
+        return int(m.group(1)) if m else 0
+
+    yearly_provaveis = pbi_data.get("yearly_provaveis", {})
+    yearly_suspeitos = pbi_data.get("yearly_suspeitos", {})
+    total_provaveis = sum(sum(w.values()) for w in yearly_provaveis.values()) if yearly_provaveis else _prev_summary_int("totalProvaveis")
+    total_suspeitos = sum(sum(w.values()) for w in yearly_suspeitos.values()) if yearly_suspeitos else _prev_summary_int("totalSuspeitos")
 
     national_summary = {
         "ultimaAtualizacao": now.isoformat(),
         "totalConfirmados": total_confirmados,
-        "totalProvaveis": 458,
-        "totalSuspeitos": 619,
+        "totalProvaveis": total_provaveis,
+        "totalSuspeitos": total_suspeitos,
         "totalAno2026": total_2026,
         "totalObitos": total_obitos,
         "taxaLetalidadeNacional": taxa_let_nac,

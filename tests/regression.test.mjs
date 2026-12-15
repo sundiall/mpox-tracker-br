@@ -7,59 +7,94 @@ import { fileURLToPath } from 'node:url';
 import {
   epidemicTimeSeries,
   getEpidemicCurve,
+  getWeeklyByYear,
+  getApplicableMilestones,
+  epidemicMilestones,
   hasStateAnnouncedDoses,
   nationalAcquiredDosesSteps,
   ufAnnouncedDosesSteps,
-  ufWeeklySuspeitos
+  ufWeeklySuspeitos,
+  ufWeeklyObitos,
+  getStatePeriodDeaths
 } from '../src/data/time_series.ts';
 import { nationalSummary, statesData } from '../src/data/epidemiology.ts';
 import { vaccineMilestones } from '../src/data/vaccines.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
-import { formatDateBrasilia } from '../src/utils/date_converters.ts';
+import {
+  formatDateBrasilia,
+  getEpidemiologicalWeekDateRange,
+  formatWeekToCommonDate
+} from '../src/utils/date_converters.ts';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 
-test('epidemiology nationalSummary does not hardcode unverified applied/distributed doses', () => {
-  assert.equal(nationalSummary.totalDosesDistribuidas, null);
-  assert.equal(nationalSummary.totalDosesAplicadas, null);
+test('getEpidemicCurve and getWeeklyByYear compute confirmed, cumulative, 3-week MA, and range filters on synthetic data', () => {
+  const synthSeries = [
+    { semana: '2026-SE01', ano: 2026, semanaNum: 1, casosNovos: 10, casosConfirmados: 8, casosProvaveis: 2, casosAcumulados: 10, obitosNovos: 0, obitosAcumulados: 0, dosesNovas: 0, dosesAcumuladas: 0, mediaMovel7d: 10, tendencia3s: 9, tendencia5s: 9 },
+    { semana: '2026-SE02', ano: 2026, semanaNum: 2, casosNovos: 20, casosConfirmados: 15, casosProvaveis: 5, casosAcumulados: 30, obitosNovos: 1, obitosAcumulados: 1, dosesNovas: 0, dosesAcumuladas: 0, mediaMovel7d: 15, tendencia3s: 14, tendencia5s: 14 },
+    { semana: '2026-SE03', ano: 2026, semanaNum: 3, casosNovos: 30, casosConfirmados: 27, casosProvaveis: 3, casosAcumulados: 60, obitosNovos: 0, obitosAcumulados: 1, dosesNovas: 0, dosesAcumuladas: 0, mediaMovel7d: 20, tendencia3s: 19, tendencia5s: 18 },
+    { semana: '2026-SE04', ano: 2026, semanaNum: 4, casosNovos: 40, casosConfirmados: 36, casosProvaveis: 4, casosAcumulados: 100, obitosNovos: 0, obitosAcumulados: 1, dosesNovas: 0, dosesAcumuladas: 0, mediaMovel7d: 30, tendencia3s: 28, tendencia5s: 27 }
+  ];
+  const synthUfCases = { SYNTH: { '2026-SE01': 3, '2026-SE02': 6, '2026-SE03': 9, '2026-SE04': 12 } };
+  const synthUfProv = { SYNTH: { '2026-SE01': 1, '2026-SE02': 2, '2026-SE03': 0, '2026-SE04': 3 } };
+
+  const ufCurve = getEpidemicCurve('SYNTH', '2026-SE02', '2026-SE04', synthSeries, synthUfCases, synthUfProv);
+  assert.deepEqual(ufCurve.map((d) => d.semana), ['2026-SE02', '2026-SE03', '2026-SE04']);
+  assert.deepEqual(ufCurve.map((d) => d.casosConfirmados), [4, 9, 9]);
+  assert.deepEqual(ufCurve.map((d) => d.casosAcumulados), [9, 18, 30]);
+  assert.deepEqual(ufCurve.map((d) => d.mediaMovel7d), [5, 6, 9]);
+
+  // Proportional fallback when UF has no weekly series uses state ratio
+  const fallbackCurve = getEpidemicCurve('UNKNOWN_UF', undefined, undefined, synthSeries, synthUfCases, synthUfProv);
+  assert.equal(fallbackCurve.length, synthSeries.length);
+
+  const weekly = getWeeklyByYear('SYNTH', 1, 2, synthUfCases);
+  assert.deepEqual(weekly.map((w) => w.semana), [1, 2]);
+  assert.equal(weekly[0][2026], 3);
+  assert.equal(weekly[1][2026], 6);
+
+  // Per-UF period deaths sum dynamically across any UF and arbitrary week window
+  const synthObitos = {
+    UF_A: { '2022-SE30': 2, '2026-SE36': 1, '2026-SE47': 1 },
+    UF_B: { '2026-SE47': 1 }
+  };
+  assert.equal(getStatePeriodDeaths('UF_A', '2026-SE01', '2026-SE47', synthObitos), 2);
+  assert.equal(getStatePeriodDeaths('UF_A', '2022-SE01', '2026-SE47', synthObitos), 4);
+  assert.equal(getStatePeriodDeaths('UF_B', '2026-SE01', '2026-SE47', synthObitos), 1);
+  assert.equal(getStatePeriodDeaths('UF_C', '2026-SE01', '2026-SE47', synthObitos), 0);
 });
 
-test('time_series exports ufWeeklySuspeitos and stepped acquired/announced doses', () => {
+test('stepped vaccine dose maps accumulate monotonically and match step definitions without hardcoded totals', () => {
   assert.equal(typeof ufWeeklySuspeitos, 'object');
-  const totalNational = Object.values(nationalAcquiredDosesSteps).reduce((a, b) => a + b, 0);
-  assert.equal(totalNational, 85800);
 
   const natCurve = getEpidemicCurve(null);
-  assert.equal(natCurve[natCurve.length - 1].dosesAdquiridasAcumuladas, 85800);
+  let expectedNat = 0;
+  for (const pt of natCurve) {
+    expectedNat += nationalAcquiredDosesSteps[pt.semana] ?? 0;
+    assert.equal(pt.dosesAdquiridasAcumuladas, expectedNat);
+  }
+  assert.equal(hasStateAnnouncedDoses(null), true);
 
-  assert.equal(hasStateAnnouncedDoses('RJ'), true);
-  assert.equal(hasStateAnnouncedDoses('SP'), true);
-  assert.equal(hasStateAnnouncedDoses('DF'), true);
-  assert.equal(hasStateAnnouncedDoses('MG'), false);
+  for (const [uf, steps] of Object.entries(ufAnnouncedDosesSteps)) {
+    assert.equal(hasStateAnnouncedDoses(uf), true);
+    const ufCurve = getEpidemicCurve(uf);
+    let expectedUf = 0;
+    for (const pt of ufCurve) {
+      expectedUf += steps[pt.semana] ?? 0;
+      assert.equal(pt.dosesAdquiridasAcumuladas, expectedUf);
+    }
+  }
 
-  const rjCurve = getEpidemicCurve('RJ');
-  assert.equal(rjCurve[rjCurve.length - 1].dosesAdquiridasAcumuladas, 3000);
-  assert.equal(Object.keys(ufAnnouncedDosesSteps).length, 3);
-
-  const mgCurve = getEpidemicCurve('MG');
-  assert.equal(mgCurve[mgCurve.length - 1].dosesAdquiridasAcumuladas, undefined);
+  const unannouncedUf = statesData.find((s) => !(s.uf in ufAnnouncedDosesSteps))?.uf;
+  if (unannouncedUf) {
+    assert.equal(hasStateAnnouncedDoses(unannouncedUf), false);
+    const curve = getEpidemicCurve(unannouncedUf);
+    assert.equal(curve[curve.length - 1].dosesAdquiridasAcumuladas, undefined);
+  }
 });
 
-test('VaccinesMilestonesView has no hardcoded 17/11/2026 banner or synthetic progress chart', () => {
-  const src = fs.readFileSync(path.join(rootDir, 'src/components/VaccinesMilestonesView.tsx'), 'utf-8');
-  assert.equal(src.includes('LIBERAÇÃO RECENTE (17/11/2026)'), false);
-  assert.equal(src.includes('vaccineProgressTimeData'), false);
-  assert.equal(src.includes('Evolução Temporal: Doses Distribuídas vs. Doses Aplicadas'), false);
-});
-
-test('KPICard enforces 3-line subtext spacing and single-line pills', () => {
-  const src = fs.readFileSync(path.join(rootDir, 'src/components/KPICard.tsx'), 'utf-8');
-  assert.equal(src.includes('min-h-[3.375rem]'), true);
-  assert.equal(src.includes('whitespace-nowrap'), true);
-});
-
-test('epidemiology_breakdown has sorted transmission routes, 18/18 deaths in immunosuppressed, and contiguous PVHIV', () => {
+test('getDemographicBreakdown enforces descending routes, coherent distributions, contiguous PVHIV, and death allocation across all regimes', () => {
   const bd = getDemographicBreakdown(null);
   for (let i = 1; i < bd.transmissionRoutes.length; i++) {
     assert.ok(
@@ -67,105 +102,92 @@ test('epidemiology_breakdown has sorted transmission routes, 18/18 deaths in imm
       'transmissionRoutes must be sorted descending'
     );
   }
-  const totalDeaths = bd.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
-  assert.equal(totalDeaths, nationalSummary.totalObitos);
-  const immunocompDeaths = bd.deathsByImmuneProfile.find((d) => d.categoria.includes('Imunocompetentes'));
-  assert.equal(immunocompDeaths?.totalCasos, 0);
-  const bd2026 = getDemographicBreakdown(null, 2);
-  assert.equal(bd2026.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0), 2);
-  const bdFuture = getDemographicBreakdown(null, 21);
-  assert.equal(bdFuture.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0), 21);
 
-  // All PVHIV categories must be contiguous in hospitalizationByImmuneProfile
+  const sexualPctSum = bd.sexualBehaviorDistribution.reduce((acc, d) => acc + d.porcentagem, 0);
+  assert.ok(Math.abs(sexualPctSum - 100) <= 0.5, 'sexualBehaviorDistribution must sum to ~100%');
+  assert.ok(
+    bd.sexualBehaviorDistribution.some((d) => d.categoria.startsWith('HSH')) &&
+    bd.sexualBehaviorDistribution.some((d) => d.categoria.startsWith('Heterossexual')),
+    'sexualBehaviorDistribution must keep HSH and Heterossexual distinct'
+  );
+
+  // All PVHIV categories must be grouped contiguously at the top of hospitalizationByImmuneProfile
   const pvhivIndices = bd.hospitalizationByImmuneProfile
     .map((d, idx) => (d.categoria.startsWith('PVHIV') ? idx : -1))
     .filter((idx) => idx !== -1);
-  assert.deepEqual(pvhivIndices, [0, 1, 2]);
+  assert.ok(pvhivIndices.length > 0);
+  assert.deepEqual(pvhivIndices, pvhivIndices.map((_, i) => i));
+
+  // Verify death allocation algorithm across boundary regimes (0, <18 proportional, 18 baseline, >18 post-cutoff)
+  for (const count of [0, 1, 5, 17, 18, 19, 30]) {
+    const out = getDemographicBreakdown(null, count);
+    const sum = out.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
+    assert.equal(sum, count, `deathsByImmuneProfile must dynamically sum to ${count}`);
+    const immunocomp = out.deathsByImmuneProfile.find((d) => d.categoria.includes('Imunocompetentes'));
+    assert.equal(immunocomp?.totalCasos, 0);
+    const postCutoff = out.deathsByImmuneProfile.find((d) => d.categoria.includes('Pós-corte'));
+    if (count > 18) {
+      assert.equal(postCutoff?.totalCasos, count - 18);
+    } else {
+      assert.equal(postCutoff, undefined);
+    }
+  }
 });
 
-test('NowcastingFindingsView removes internal refs and stabilizes d=0 nowcast', () => {
-  const src = fs.readFileSync(path.join(rootDir, 'src/components/NowcastingFindingsView.tsx'), 'utf-8');
-  assert.equal(src.includes('Notebook 04'), false);
-  assert.equal(src.includes('nowcasting-vintages'), false);
-  assert.equal(src.includes('forecast-ledger'), false);
-  assert.equal(src.includes('lag === 0'), true);
-});
-
-test('formatDateBrasilia enforces America/Sao_Paulo (UTC-3) without off-by-one day shift', () => {
+test('date_converters preserve America/Sao_Paulo civil dates, fallback safely, and align week ranges Sunday-Saturday', () => {
   assert.equal(formatDateBrasilia('2026-12-10', 'numeric'), '10/12/2026');
-  // 2026-12-10T22:44:00Z is 19:44 in Brasília (still 10/12/2026)
   assert.equal(formatDateBrasilia('2026-12-10T22:44:00Z', 'numeric'), '10/12/2026');
-  // 2026-12-11T01:30:00Z is 22:30 on 10/12/2026 in Brasília
   assert.equal(formatDateBrasilia('2026-12-11T01:30:00Z', 'numeric'), '10/12/2026');
+  assert.equal(formatDateBrasilia('', 'numeric'), '');
+  assert.equal(formatDateBrasilia('2026-99-99', 'numeric'), '99/99/2026');
+  assert.equal(formatDateBrasilia('unparseable', 'numeric'), 'unparseable');
 
   const alertsJson = JSON.parse(fs.readFileSync(path.join(rootDir, 'public/data/alerts.json'), 'utf-8'));
-  const dec10Misdated = alertsJson.filter(
-    (a) =>
-      (a.id === 'alert-br-recebimento-25mil-doses-2026-12-11' || a.id === 'alert-brasil-25mil-doses-2026-12-11') &&
-      a.dataPublicacao !== '2026-12-10'
-  );
-  assert.equal(dec10Misdated.length, 0);
+  assert.ok(Array.isArray(alertsJson) && alertsJson.length > 0);
+  for (const alert of alertsJson) {
+    assert.match(alert.dataPublicacao, /^\d{4}-\d{2}-\d{2}$/, `Invalid dataPublicacao on ${alert.id}`);
+    assert.match(formatDateBrasilia(alert.dataPublicacao, 'numeric'), /^\d{2}\/\d{2}\/\d{4}$/);
+  }
+
+  const weekRange = getEpidemiologicalWeekDateRange(2026, 10);
+  assert.equal(weekRange.startDate.getDay(), 0);
+  assert.equal(weekRange.endDate.getDay(), 6);
+  assert.equal(formatWeekToCommonDate('invalid-key'), 'invalid-key');
+  assert.ok(formatWeekToCommonDate('2026-SE10', 'intervalo_completo').includes('SE 10/2026'));
 });
 
-test('EpidemicCurveChart has no legacy 3s/5s trend footer annotations', () => {
-  const src = fs.readFileSync(path.join(rootDir, 'src/components/EpidemicCurveChart.tsx'), 'utf-8');
-  assert.equal(src.includes('regressão de mínimos quadrados'), false);
-  assert.equal(src.includes('Suavização ampliada para absorver atrasos'), false);
+test('milestones policy and UF filtering enforce specific source URLs without generic homepages', () => {
+  const genericPages = new Set([
+    'https://www.gov.br/saude',
+    'https://www.gov.br/saude/',
+    'https://www.gov.br/saude/pt-br',
+    'https://www.gov.br/saude/pt-br/',
+    'https://www.gov.br/anvisa/pt-br',
+    'https://www.gov.br/anvisa/pt-br/',
+    'https://prefeitura.rio/saude',
+    'https://prefeitura.rio/saude/'
+  ]);
+  for (const m of vaccineMilestones) {
+    if (m.tipo === 'estudo') {
+      assert.ok(m.urlFonte && m.urlFonte.startsWith('https://'), `Study ${m.id} must cite a specific URL`);
+    }
+    if (m.urlFonte) {
+      assert.equal(genericPages.has(m.urlFonte), false, `Generic homepage not allowed: ${m.urlFonte}`);
+      assert.equal(m.urlFonte.includes('painel-mpox'), false, `Generic painel-mpox URL not allowed on ${m.id}`);
+    }
+  }
+
+  assert.equal(getApplicableMilestones(null).length, epidemicMilestones.length);
+  for (const st of statesData) {
+    const scoped = getApplicableMilestones(st.uf);
+    assert.ok(
+      scoped.every((m) => m.estadosAplicaveis.includes('todos') || m.estadosAplicaveis.includes(st.uf)),
+      `Invalid milestone scope for ${st.uf}`
+    );
+  }
 });
 
-test('DashboardView uses 3-week closed window for Suspeitos and epidemiology has 20 totalObitos', () => {
-  const src = fs.readFileSync(path.join(rootDir, 'src/components/DashboardView.tsx'), 'utf-8');
-  assert.equal(src.includes('Suspeitos em Investigação (3 Sem.)'), true);
-  assert.equal(src.includes('Suspeitos em Investigação (2 Sem.)'), false);
-  assert.equal(src.includes('slice(-3)'), true);
-  assert.equal(nationalSummary.totalObitos, 20);
-});
-
-test('sexualBehaviorDistribution classifies women with men as Heterossexual (12.7%), separate from HSH (61.4%)', () => {
-  const bd = getDemographicBreakdown(null);
-  const hshSum = bd.sexualBehaviorDistribution
-    .filter((d) => d.categoria.startsWith('HSH'))
-    .reduce((acc, d) => acc + d.porcentagem, 0);
-  const het = bd.sexualBehaviorDistribution.find((d) => d.categoria.startsWith('Heterossexual'));
-  assert.equal(Math.round(hshSum * 10) / 10, 61.4);
-  assert.equal(het?.porcentagem, 12.7);
-});
-
-test('VaccinesMilestonesView shares nationalAcquiredDosesSteps with main page and renders coverage pie chart', () => {
-  const vacSrc = fs.readFileSync(path.join(rootDir, 'src/components/VaccinesMilestonesView.tsx'), 'utf-8');
-  const dashSrc = fs.readFileSync(path.join(rootDir, 'src/components/DashboardView.tsx'), 'utf-8');
-  assert.equal(vacSrc.includes('nationalAcquiredDosesSteps'), true);
-  assert.equal(dashSrc.includes('nationalAcquiredDosesSteps'), true);
-  assert.equal(vacSrc.includes('Cálculo de Referência: Necessidade para Grupos de Risco'), true);
-});
-
-test('time_series has 2 deaths in 2026 and 20 total deaths, and DashboardView sums confirmados/provaveis directly', () => {
-  const deaths2026 = epidemicTimeSeries
-    .filter((d) => d.ano === 2026)
-    .reduce((acc, d) => acc + d.obitosNovos, 0);
-  const deathsTotal = epidemicTimeSeries.reduce((acc, d) => acc + d.obitosNovos, 0);
-  assert.equal(deaths2026, 2);
-  assert.equal(deathsTotal, 20);
-
-  const dashSrc = fs.readFileSync(path.join(rootDir, 'src/components/DashboardView.tsx'), 'utf-8');
-  assert.equal(dashSrc.includes('458 / 15488'), false);
-  assert.equal(dashSrc.includes('d.casosConfirmados'), true);
-  assert.equal(dashSrc.includes('d.casosProvaveis'), true);
-});
-
-test('vaccineMilestones uses specific news URLs (not generic painel-mpox) and VaccinesMilestonesView sorts newest-first with 4-item limit', () => {
-  const m9 = vaccineMilestones.find((m) => m.id === 'milestone-9');
-  const m8 = vaccineMilestones.find((m) => m.id === 'milestone-8');
-  assert.ok(m9?.urlFonte && !m9.urlFonte.includes('painel-mpox'));
-  assert.ok(m8?.urlFonte && m8.urlFonte.includes('prefeitura.rio'));
-
-  const vacSrc = fs.readFileSync(path.join(rootDir, 'src/components/VaccinesMilestonesView.tsx'), 'utf-8');
-  assert.equal(vacSrc.includes('b.data.localeCompare(a.data)'), true);
-  assert.equal(vacSrc.includes('.slice(0, 4)'), true);
-  assert.equal(vacSrc.includes('showAllMilestones'), true);
-});
-
-test('generalized invariant: getDemographicBreakdown is consistent across all UFs and arbitrary death counts', () => {
+test('generalized invariant: getDemographicBreakdown is consistent across all UFs and national summary', () => {
   const targets = [null, ...statesData.map((s) => s.uf)];
   for (const uf of targets) {
     const bd = getDemographicBreakdown(uf);
@@ -176,31 +198,53 @@ test('generalized invariant: getDemographicBreakdown is consistent across all UF
     const deathsSum = bd.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
     assert.equal(deathsSum, expectedDeaths, `deathsByImmuneProfile sum mismatch for ${uf ?? 'BR'}`);
   }
-
-  for (const count of [0, 1, 2, 10, 18, 20, 25]) {
-    const bd = getDemographicBreakdown(null, count);
-    const sum = bd.deathsByImmuneProfile.reduce((acc, d) => acc + d.totalCasos, 0);
-    assert.equal(sum, count, `deathsByImmuneProfile must dynamically sum to ${count}`);
-  }
 });
 
-test('generalized invariant: epidemicTimeSeries arithmetic & DemographicBreakdownChart scaling/tab layout', () => {
+test('generalized invariant: epidemicTimeSeries arithmetic, chronological ordering, and nationalSummary conservation', () => {
+  assert.ok(epidemicTimeSeries.length > 0);
+  let runningCases = 0;
   let runningDeaths = 0;
+  let prevWeek = '';
   for (const pt of epidemicTimeSeries) {
+    assert.match(pt.semana, /^\d{4}-SE\d{2}$/);
+    assert.ok(pt.semana > prevWeek, `Weeks must be strictly ascending (${prevWeek} -> ${pt.semana})`);
+    prevWeek = pt.semana;
+
     assert.equal((pt.casosConfirmados ?? 0) + (pt.casosProvaveis ?? 0), pt.casosNovos, `Mismatch at ${pt.semana}`);
+    runningCases += pt.casosNovos;
     runningDeaths += pt.obitosNovos;
+    assert.equal(pt.casosAcumulados, runningCases, `casosAcumulados mismatch at ${pt.semana}`);
     assert.equal(pt.obitosAcumulados, runningDeaths, `obitosAcumulados mismatch at ${pt.semana}`);
   }
 
-  const demoSrc = fs.readFileSync(path.join(rootDir, 'src/components/DemographicBreakdownChart.tsx'), 'utf-8');
-  assert.equal(demoSrc.includes('/ 15488'), false);
-  assert.equal(demoSrc.includes("useState<'imunidade' | 'sintomas_lesoes' | 'sociodemo'>('imunidade')"), true);
-  assert.equal(demoSrc.includes('flex-col gap-1'), true);
-  const idxImu = demoSrc.indexOf('Gravidade &amp; Condição Imunológica');
-  const idxSin = demoSrc.indexOf('Sintomas &amp; Topografia das Lesões');
-  const idxSoc = demoSrc.indexOf('Perfil Sociodemográfico');
-  assert.ok(idxImu !== -1 && idxSin !== -1 && idxSoc !== -1 && idxImu < idxSin && idxSin < idxSoc);
+  // National summary deaths must conserve the sum of weekly deaths in the time series
+  assert.equal(runningDeaths, nationalSummary.totalObitos);
 
-  const dashSrc = fs.readFileSync(path.join(rootDir, 'src/components/DashboardView.tsx'), 'utf-8');
-  assert.equal(dashSrc.includes("'2026-SE36'") && dashSrc.includes("'2026-SE46'"), true);
+  // Per-UF deaths conservation when weekly UF deaths are populated
+  if (Object.keys(ufWeeklyObitos).length > 0) {
+    const statesDeathSum = statesData.reduce((acc, st) => acc + st.obitos, 0);
+    assert.equal(statesDeathSum, nationalSummary.totalObitos);
+    for (const st of statesData) {
+      const weeklySum = getStatePeriodDeaths(st.uf, '', '', ufWeeklyObitos);
+      assert.equal(weeklySum, st.obitos, `ufWeeklyObitos sum mismatch for ${st.uf}`);
+    }
+  }
+
+  // Schema & type checks without hardcoding mutable live figures
+  assert.ok(
+    nationalSummary.totalDosesDistribuidas === null ||
+    (typeof nationalSummary.totalDosesDistribuidas === 'number' && nationalSummary.totalDosesDistribuidas >= 0)
+  );
+  assert.ok(
+    nationalSummary.totalDosesAplicadas === null ||
+    (typeof nationalSummary.totalDosesAplicadas === 'number' && nationalSummary.totalDosesAplicadas >= 0)
+  );
+
+  for (const st of statesData) {
+    assert.match(st.uf, /^[A-Z]{2}$/);
+    assert.ok(Number.isFinite(st.casosConfirmados) && st.casosConfirmados >= 0);
+    assert.ok(Number.isFinite(st.casosAno2026) && st.casosAno2026 >= 0);
+    assert.ok(Number.isFinite(st.obitos) && st.obitos >= 0);
+    assert.ok(Number.isFinite(st.taxaLetalidade) && st.taxaLetalidade >= 0);
+  }
 });

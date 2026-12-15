@@ -44,4 +44,5 @@
 ## 6. Activación Obligatoria de Skills y Tests de Regresión
 - **Lectura Previa de Skills:** Antes de ejecutar tareas de UI/E2E, análisis de datos o creación de skills, el agente DEBE leer el `SKILL.md` correspondiente (`global-ui-functional-tester`, `playwright-cli`, `ml-best-practices`, `skill-creator`).
 - **Tests de Regresión Obligatorios:** Todo bug reportado o cambio en lógica de datos/UI/pipelines DEBE incorporar un test de regresión en `tests/` (`tests/regression.test.mjs` o `tests/test_python_scripts.py`).
+- **Tests de Lógica e Invariantes (Cero Datos Fijos):** Todos los tests deben probar la **lógica** (usando fixtures sintéticos controlados) o invariantes estructurales/de conservación, NUNCA valores fijos de snapshots ni conteos mutables en vivo (p. ej. totales de casos, óbitos, dosis o IDs concretos).
 - **Gate Local y CI:** Ejecutar `npm test` y `python -m unittest discover -s tests` antes de cualquier `git push` a `main`, además de la verificación visual con Playwright en producción (Regla 2).
