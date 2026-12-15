@@ -1,54 +1,43 @@
 {
-  "timestamp": "2026-12-15T13:01:28.671861-03:00",
-  "totalItensVarredura": 20,
+  "timestamp": "2026-12-15T14:54:28.939979-03:00",
+  "totalItensVarredura": 39,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Recebimento de 25 mil doses de vacina contra mpox pelo Ministério da Saúde",
+        "titulo": "Recebimento de 25 mil doses de vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu um novo lote com 25 mil doses de vacinas contra a mpox via OPAS para reforçar os estoques do SUS e ampliar a imunização de grupos prioritários."
+        "descricao": "Ministério da Saúde recebeu 25 mil doses de vacina contra mpox via OPAS para reforçar o estoque do SUS, com potencial para imunizar mais de 60 mil pessoas."
       },
       {
-        "titulo": "Confirmação do primeiro óbito por mpox em São Paulo em 2026",
+        "titulo": "Primeira morte por mpox em São Paulo em 2026",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado no ano de 2026, reforçando os alertas de vigilância epidemiológica."
+        "descricao": "São Paulo registrou sua primeira morte por mpox no ano, elevando o total de óbitos confirmados no Brasil para ao menos quatro."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-recebimento-doses-dez-2026",
-        "dataPublicacao": "2026-12-15",
+        "id": "alert-br-recebimento-lote-doses-2026-12-10",
+        "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "SUS recebe 25 mil doses de vacina contra a mpox para imunizar grupos prioritários",
+        "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox adquiridas por meio dos Fundos Rotatórios da OPAS. O imunizante reforça o estoque do SUS, permitindo potencial ampliação da vacinação para os grupos elegíveis.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses da vacina contra a mpox para o Sistema Único de Saúde (SUS), viabilizadas por meio dos Fundos Rotatórios da OPAS, com potencial para vacinar mais de 60 mil pessoas.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-primeira-morte-2026",
+        "id": "alert-sp-primeira-morte-2026-12-15",
         "dataPublicacao": "2026-12-15",
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
-        "titulo": "São Paulo confirma primeira morte por Mpox em 2026",
+        "titulo": "São Paulo confirma primeira morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "O estado de São Paulo registrou sua primeira morte por mpox em 2026, envolvendo um paciente do sexo masculino internado no Instituto de Infectologia Emílio Ribas com histórico de viagem ao exterior.",
+        "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026, somando ao balanço de óbitos da doença no país.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-ce-aumento-casos-nov-2026",
-        "dataPublicacao": "2026-11-20",
-        "orgaoEmissor": "SES-CE",
-        "ufRelacionada": "CE",
-        "titulo": "Ceará registra aumento de casos de mpox e alerta população",
-        "tipo": "nota_tecnica",
-        "resumo": "Casos de mpox no Ceará motivaram alertas de autoridades sanitárias e relatos públicos de pacientes diagnosticados no estado para conscientização sobre os sintomas e prevenção.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOQkNNMjZmNlBTeWhNVVJ1LWZ3R1pGYnVPWm5rOEE2NDVBdzdCNHRlLUp3dy0xd2pPNUhlaEh3dEdhVHNjNkZ2THhpcXVKM3FoOXB6TTR0WWNIQ3Z2T3RrSkJ4Y2tBRmdLUHNtTl82VUlJaWV0akQzZndQV1ozWUtSbkYyTG5JeTV2U2JTNDZfQWh1V2F3NHlQeU1WSlRhei1wemJxejBJcWcwWEEtckRvZlNRLVNJY1k4Y3J3MmhkTEtNNklwWjF2ODF2VmdUSGlnQzhTdEFnM0NndENDU3liMWVVb1RFd1VBTFctdjdIUktWalppbmNWdWl30gGIAkFVX3lxTE02bmhrVThzVUxUWm80MHdmN05CVGd3YXhmZml5TGVNMGZjZnlORlNpX0RyVFVtOEFBcHkwYVhfd2ppVnZTNExFVk1kZy1NVnJPTlRyQlNXb1NZYVZVODZPZ2hjT0FhaVlRQ0N5eXYwN2RkWFhaSzY5OERWZ01pN1JsRmgzbE5DZHB6TlFSb3RQWGFxWHRSd1FaUHBteHd0VUFuZk1ZR2RKVjVBWWREejRtVU4zS25lcWVvUTRIS212emFVREd5VDBkQlBqLTVnVVVxcXpTdVNwWnI0UUxBb21lQ3RXQ1d6TVQ4Vzh4ZmlCbHRWeDB0TUc0a3JqWU1kd3owNHBLVjY0YQ",
         "categoria": "Vigilância"
       }
     ]
