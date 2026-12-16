@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "brasil-casos-mpox-2026-uol",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "UOL Notícias",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil tem mais casos de mpox desde 2022 e mortes dobram ante 2025",
+    "tipo": "alerta_urgente",
+    "resumo": "Levantamento aponta crescimento expressivo nos registros de mpox em 2026 no país, superando os patamares dos anos anteriores e com duplicação de óbitos em relação ao ano passado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVmI2RlROZGxvb2JmZWp0SktCMzdrZFlEaVpJQVkxWVVqeFE5My1xYm9zTkx5X0M5SHlKNEU2aE0wb3RRT2ROTWpRMzFXdE8yTW1DZGFxbFEzNUhCblZnR0NrdlBfSllFMWpyaDdEdUhjNDZfTW90aG1vczliRnhBdC16YXR6Y05pRmtXZ3lha3VMU1pYemstdTR6c3VMRDBTcnhGUC0yOEl0c1BCWFZxWFZhanZGV0lydkhNZkY2eUpMS04zUk1sZDc0dnZUb0lJOHpIUTVZa1k?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "sp-primeira-morte-mpox-2026",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo tem primeira morte por Mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou o primeiro óbito por mpox no ano no estado, referente a um paciente de 30 anos internado no Instituto de Infectologia Emílio Ribas.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-sp-2026-12-15-s-o-paulo-confirma-primeira-morte-p",
     "dataPublicacao": "2026-12-15",
     "orgaoEmissor": "SES-SP",
