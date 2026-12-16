@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-15T22:40:04.537169-03:00",
-  "totalItensVarredura": 42,
+  "timestamp": "2026-12-16T03:06:53.325732-03:00",
+  "totalItensVarredura": 39,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de 25 mil doses de vacina contra mpox ao Brasil",
+        "titulo": "Chegada de 25 mil doses de vacinas contra mpox ao Brasil",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu um lote de 25 mil doses da vacina contra a mpox via Fundos Rotatórios da OPAS, com potencial para imunizar mais de 60 mil pessoas."
+        "descricao": "Ministério da Saúde recebeu lote de 25 mil doses via OPAS para reforçar a imunização de grupos prioritários pelo SUS."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-casos-2932-2026-12-15",
+        "id": "alert-br-quase-3-mil-casos-2026-12-15",
         "dataPublicacao": "2026-12-15",
         "orgaoEmissor": "EBC / Agência Brasil",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil chega a 2.932 casos confirmados de mpox em 2026",
+        "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "O painel epidemiológico do Ministério da Saúde registra 2.932 casos confirmados de mpox em 2026, além de 97 casos prováveis e 2.534 em investigação, representando o maior total anual desde 2022.",
+        "resumo": "O Brasil registrou 2.932 casos confirmados de mpox em 2026, representando o maior total desde 2022, com quatro mortes confirmadas e milhares de casos sob investigação.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
         "categoria": "Epidemiologia"
       },
@@ -28,20 +28,20 @@
         "dataPublicacao": "2026-12-15",
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
-        "titulo": "São Paulo confirma primeira morte por mpox em 2026",
+        "titulo": "São Paulo confirma primeira morte por mpox em 2026 e soma 897 casos",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Saúde de São Paulo confirmou a primeira morte por mpox no estado em 2026, referente a um homem de 30 anos com histórico de viagem ao exterior que estava internado no Instituto de Infectologia Emílio Ribas.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
+        "resumo": "O estado de São Paulo confirmou o primeiro óbito por mpox no ano, referente a um paciente internado no Instituto de Infectologia Emílio Ribas com histórico de viagem ao exterior.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXcteGtDVU5SUFZoZ3JzXzg4bEMyNnMtNFUwa09UR3lmeEV3ODl1ZFhPd3IwSnkxUU5uR0RjYmVRZldwSWRvSXFXVlF3cnFWRjFZOGhKSE8tUGkzd3ZrLUZZZHdfOUJkVi1Nem5GZVVGWUFQcGFYc3Z1RTlRY25LRmQ2SnlNa29FQlczY1J6ejRNWWVIQ2c2SEN2LXF0ZTFRZG0ydTk4WE5YMmZuS3Y4ZNIBtgFBVV95cUxQWDdNUjFhN1BoN29iMjZHekhmdHN3SkJ5Ni1kQ2MtbHFyalg5SXUwRWptOWdFYzJCUFR6ckh2aHIwMmFGYVZTeEV6NlBQWXpUZm1zbHZjUFhoTUpEZkc4M0Z2eWJoMkcxUV9RSkxSN19XaEFfUmNhVFdSVGl4b0tlMk1oeHRlX0pNcEFwZE9UWlpNRzZjTUZaM0NaNkVnRlhOc2o4VW9OaktNM2E2REhOVEhQaGdUdw?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-br-recebimento-doses-opas-2026-12-10",
+        "id": "alert-br-recebimento-lote-opas-2026-12-10",
         "dataPublicacao": "2026-12-10",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Ministério da Saúde recebe 25 mil doses de vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Brasil recebeu 25 mil doses de vacina contra a mpox por meio dos Fundos Rotatórios da OPAS para reforçar o estoque do SUS, destinadas a grupos prioritários.",
+        "resumo": "O Ministério da Saúde recebeu 25 mil doses adquiridas via OPAS. Com frascos multidoses, o quantitativo tem potencial para imunizar mais de 60 mil pessoas nos grupos prioritários do SUS.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
         "categoria": "Imunização"
       }
