@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-br-casos-3mil-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026 e reitera alerta",
+    "tipo": "alerta_urgente",
+    "resumo": "O painel epidemiológico do Ministério da Saúde aponta 2.932 casos confirmados de mpox em 2026, com alta expressiva em relação aos anos anteriores, reforçando a necessidade de prevenção e monitoramento rigoroso.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-sp-2026-12-16-s-o-paulo-confirma-segunda-morte-po",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo confirma segunda morte por mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou o segundo óbito por mpox no estado em 2026, referente a um paciente de 41 anos residente em Mogi Guaçu com comorbidade pré-existente.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ms-lote-vacinas-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde avalia novas aquisições e mantém vacinação restrita a grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Apesar da chegada recente de 25 mil doses ao país, o Ministério da Saúde esclarece que a imunização pelo SUS permanece restrita aos públicos elegíveis definidos em diretrizes técnicas, sem previsão de campanha em massa no momento.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb21DMTZvUy1veWZHNmNaZk1ybC1mT2t3RmxqeHRlVnNabGFPa3loUndvNkhtTGRSLTIxTFlxSExpT2tTNFFMSFpuZzBKTktyM2xwS0VTWlpMc1ZGZzZEV0JjalVRQVMzN1pycEstVlVSTXd0UG82UG1nbEZYQ2hJSktWbmVRaWpBaXhmanNsVlRLejFCNi1HTHVHbWpJRVFZWldBdnh2U3RSc3EwSXZpMTE0MXB3ZndSeXFHQ2lhSEVtQW1nRVVyWmFtcWR4ZHZDaFVDQXF2Tk5zdlZmQUh6Y3g0SWJRVVVWWUNEbNIB-wFBVV95cUxOcFNZTzlfN1plVENXRWJBNWoxQlI1NklsZms1cW1SVWZaTTNjXzR0clFXdzBaTHJVcUJiWWgwNE9fX0tMTUpDZzZXQTg3RDhzSVdreGpDTTBEZ05ZOVlZVXprX21hRlB4Qmo2Y1lHQmRaY0ctOGJFdG1XMmZGVmVGTlc3YS1YTnRiM2w0YXBPZkZfNllxTFZXc3pMS2hJdGZPLWlPbzNvZHZKZG5SRzBHQ3BPRzVlMWhQTlRvYTNCbld0OTJFbWjleUZwNDJJSTloNnN2U21LUTduWGplR0V6cEdWQUtGOFNIVVhIcXZLTFlJbUZGR0poSFo1dw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-recebimento-lote-25mil-2026-12-16",
     "dataPublicacao": "2026-12-16",
     "orgaoEmissor": "Ministério da Saúde",
