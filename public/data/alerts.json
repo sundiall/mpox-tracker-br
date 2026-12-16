@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-nacional-2026-12-16-brasil-registra-2-932-casos-confirm",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra 2.932 casos confirmados de mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Painel epidemiológico do Ministério da Saúde aponta quase 3 mil casos confirmados de mpox no Brasil em 2026, com alerta de autoridades para a alta na circulação do vírus e manutenção da vacinação restrita a grupos prioritários.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-sp-morte-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo confirma segunda morte por Mpox em 2026; estado tem 920 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Estado da Saúde de São Paulo confirma novos óbitos e totaliza 920 casos da doença no estado em 2026, reforçando o monitoramento contínuo e medidas de prevenção.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXVqYmdWdXI0c19ObXB5ZmU0TFEzOHc1RUtIanZjVWNodjZNNTdBcmV0R1JSUkZqM1NUZXRzNzJwY1FLbnQ5d2U2WmFZZmxTTEUtRjlUMXIzeUFudll2azBUV05NcFRJSWo1dllQTWpuNlFQbk5mdVctMEkxYU0yMTBMZFRhX1NmZDYteS00b1JYLTJoQUcxdzZQekJGYmppRG1nSm5XRmQzZ2Ff0gG7AUFVX3lxTFBmOTVSOWFKSGZqdnpEeW1NcmtxODNuTHFycHRZSEFua3JlRUhHcFhvdlBxdzEtX0ZYeDVIV2lyVVhmNzZMT3lLMnY2TjB4X3AyLTl3VkZVYm5jNE5hSy1FOUZkcm5ub3dEeEJXVkdYVTQ2bGR5YjlBcnBvUWZQcEoxN1JlSVlNR2s3Y0h5Tzd5NG9EYXRuNk5YclhLTkh3bmVvT0RWQ0dVYXNtTW5oaFBpM0NBS2d1VEN0Mk0?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ms-vacina-estoque-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Apesar de 25 mil doses compradas, novas vacinas contra mpox não chegaram aos postos",
+    "tipo": "alerta_urgente",
+    "resumo": "Ministério da Saúde esclarece que as 25 mil doses recém-chegadas de vacinas contra a mpox seguem com distribuição restrita a grupos prioritários e sem prazo imediato para ampliação para o público geral.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ05rcnpGZW9CQmVSN3RLaEdyaU9qN2s2ZGdqZzBxQW5sbUxWa2F4NlBzTHRXRndlTWRzbVJaZThLS1hEM1ltcTBoTXpScG1wNl9CdkJzbGp0VzJPdVFLaE9HSnhDZlJWWWFQZDhCQVVST1dXWFRHekhQd0FKcGJNOVVsRzN0emR4aTF2RjJIVlNfR1hVNU42bEJJNzRMZmxiWnAwYWhnLVQtQWpmLVpyeG1VNmpMNFdnejdlX18tRXdqTE83M1p0RldKblpidHRvMUxHbDFPdlNXUVhfenhINjU2Z0pTdjZMdm16djRxMHhESk9FdXFoNU9B0gGIAkFVX3lxTE1GYXRfUU9Od1lzWlpXdG0yb2czeHlGTHEteWtWYmtBU1g5TFBWNTNOU1J0RGhid1Z2RmpNeVNjbnprd1ZGWWF3TXMtTkNmM05zaFZELUsxZjRWQzFEbHZ5OXFHaWhjVEZaNVdxWVVSem5iZ2V2dERxUmtUMjVOR0J0bnR2LTlldFNHMkZFbTFHLUVONm9zSjk3RGRBOXdwMU41aVlOWFg3ZFM3QW8tSk1OMnp5S0NFMnV5b0Q0dzhXRjBQclA0TC1CTHB4enE3Mlc2eFA2T2F5dDBqVXpEdldvM1FwQ1dhX3RjNi1uOEtfanVxZDM0dWNoaDMxRXptNmlSWVkyenZnWQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-quase-3-mil-casos-2026-12-16",
     "dataPublicacao": "2026-12-16",
     "orgaoEmissor": "Ministério da Saúde",
