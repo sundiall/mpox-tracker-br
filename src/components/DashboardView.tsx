@@ -479,13 +479,13 @@ export const DashboardView: FC<DashboardViewProps> = ({
         />
 
         <KPICard
-          titulo={selectedUF ? `Remessas Anunciadas (${selectedUF})` : 'Vacinas Adquiridas (MS/OPAS)'}
+          titulo={selectedUF ? `Remessas Anunciadas (${selectedUF})` : 'Vacinas Disponíveis (Líquido MS)'}
           valor={vacinasAdquiridas !== null ? vacinasAdquiridas : 'N/D'}
           periodo={periodConfig.label}
           subtexto={
             vacinasAdquiridas === null
               ? `Sem repasse individual publicado para ${currentState?.uf}. Não há dado real de doses aplicadas (RNDS).`
-              : 'Sem dado real de doses aplicadas; após a NT nº 403/2026 (0,1 mL ID), 1 dose adquirida pode render até 5 aplicações.'
+              : 'Desconta −18.139 doses não aplicadas/perdidas da cohorte 2023 (set/2024). Pela NT nº 403/2026 (0,1 mL ID), 1 frasco rende até 5 doses.'
           }
           icon={Syringe}
           destaqueCor="emerald"

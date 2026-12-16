@@ -9,6 +9,7 @@ import { ClinicalGuideFAQView } from './components/ClinicalGuideFAQView';
 import { VaccinationSitesView } from './components/VaccinationSitesView';
 import { AlertsRSSView } from './components/AlertsRSSView';
 import { NowcastingFindingsView } from './components/NowcastingFindingsView';
+import { PatentTimelineView } from './components/PatentTimelineView';
 
 export function App() {
   const [activeTab, setActiveTab] = useState<string>('painel');
@@ -102,6 +103,15 @@ export function App() {
               onNavigateToTab={setActiveTab}
             />
           )}
+        </section>
+
+        <section
+          id="panel-patentes"
+          role="tabpanel"
+          aria-labelledby="tab-patentes"
+          hidden={activeTab !== 'patentes'}
+        >
+          {activeTab === 'patentes' && <PatentTimelineView />}
         </section>
       </main>
 

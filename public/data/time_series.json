@@ -7458,11 +7458,25 @@
       "rotuloFonte": "OMS / Declaração ESPII Clado Ib (Ago/2024)"
     },
     {
+      "id": "m10",
+      "semana": "2024-SE38",
+      "titulo": "Baixa de Estoque: −18.139 Doses Não Aplicadas (Cohorte 2023)",
+      "tituloCurto": "−18.1k Não Aplicadas (Set/24)",
+      "simbolo": "⑧",
+      "cor": "#f43f5e",
+      "descricao": "Levantamento junto às Secretarias Estaduais de Saúde (set/2024) revelou que de 48.052 doses distribuídas na cohorte de 2023, 29.913 (62%) foram aplicadas e 18.139 (−37,7%) ficaram sem aplicação, com perdas técnicas locais por validade de 28 dias pós-descongelamento (+2°C a +8°C), queda de casos em 2023 e critérios iniciais restritos.",
+      "estadosAplicaveis": [
+        "todos"
+      ],
+      "categoria": "vacina",
+      "rotuloFonte": "Levantamento G1 / Secretarias Estaduais (Set/2024) e Anvisa/MS"
+    },
+    {
       "id": "m9",
       "semana": "2026-SE42",
       "titulo": "Nota Técnica Conjunta nº 403/2026: Liberação Ampla PrEP ID",
       "tituloCurto": "NT 403 PrEP (Out/26)",
-      "simbolo": "⑧",
+      "simbolo": "⑨",
       "cor": "#e879f9",
       "descricao": "Ministério da Saúde (DPNI/SVSA/MS) formaliza a recomendação nacional de vacinação por via intradérmica (0,1 mL) para todos os usuários em Profilaxia Pré-Exposição (PrEP ao HIV) e técnicos de laboratório no SUS, mantendo via SC (0,5 mL) para PVHA.",
       "estadosAplicaveis": [
@@ -7477,8 +7491,8 @@
       "semana": "2026-SE46",
       "titulo": "Abertura Ampla PrEP & Saúde (Super Centros RJ e SP)",
       "tituloCurto": "PrEP Aberta (Nov/26)",
-      "simbolo": "⑨",
-      "cor": "#f43f5e",
+      "simbolo": "⑩",
+      "cor": "#f59e0b",
       "descricao": "A Secretaria Municipal de Saúde do Rio de Janeiro (SMS-Rio) e centros de SP liberaram a vacina MVA-BN em livre demanda para usuários em PrEP. No Rio, a grande procura esgotou as cerca de 5 mil doses em poucos dias, com a SMS-Rio solicitando novo lote de reposição ao Ministério da Saúde.",
       "estadosAplicaveis": [
         "RJ",
@@ -7923,5 +7937,5 @@
       "marcoCategoria": "distribuicao"
     }
   ],
-  "ultimaAtualizacao": "2026-12-16T17:09:25.467Z"
+  "ultimaAtualizacao": "2026-12-16T17:20:15.114Z"
 }

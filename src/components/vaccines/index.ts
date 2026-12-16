@@ -1,1 +1,0 @@
-export { PatentAndStockTimelineSection } from './PatentAndStockTimelineSection';

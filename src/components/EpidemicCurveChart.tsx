@@ -342,7 +342,7 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
           {dataPoint?.dosesAdquiridasAcumuladas !== undefined && dataPoint?.dosesAdquiridasAcumuladas > 0 && (
             <p className="text-emerald-400 font-semibold border-t border-slate-800/80 pt-1">
               <span className="text-slate-400 font-normal">
-                {selectedUF ? `Doses Anunciadas ${selectedUF} (Ref.): ` : 'Doses Adquiridas MS (Ref.): '}
+                {selectedUF ? `Doses Anunciadas ${selectedUF} (Ref.): ` : 'Estoque Disponível MS (Ref.): '}
               </span>
               {dataPoint?.dosesAdquiridasAcumuladas?.toLocaleString('pt-BR')}
             </p>
@@ -880,7 +880,7 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                     name={
                       selectedUF
                         ? `Doses Anunciadas ${selectedUF} — Ref. (Eixo Direito)`
-                        : 'Doses Adquiridas MS — Ref. (Eixo Direito)'
+                        : 'Estoque Disponível MS — Ref. (Eixo Direito)'
                     }
                     stroke="#10b981" 
                     fill="#064e3b" 
@@ -998,7 +998,7 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
               )
             ) : (
               <>
-                No nível nacional, os degraus representam as <strong>doses adquiridas/recebidas pelo Ministério da Saúde via OPAS</strong> (9.800 em out/2022, +26.000 em mar/2023, +25.000 em ago/2024 e +25.000 em nov–dez/2026; total 85.800), e <strong>não</strong> doses aplicadas (sem série semanal aberta na RNDS). Pela via intradérmica (0,1 mL), cada frasco pode render até 5 aplicações, exceto em PVHIV (0,5 mL SC, Nota Técnica nº 403/2026).
+                No nível nacional, os degraus representam o <strong>estoque líquido disponível pelo Ministério da Saúde</strong> (9.800 em out/2022, +26.000 em mar/2023, +25.000 em ago/2024, <strong>−18.139 não aplicadas/perdidas</strong> em set/2024 conforme balanço G1/SES da cohorte 2023 e +25.000 em nov–dez/2026; saldo líquido: 67.661 frascos), e <strong>não</strong> série semanal de doses aplicadas (RNDS sem série aberta). Pela via intradérmica (0,1 mL), cada frasco pode render até 5 aplicações, exceto em PVHIV (0,5 mL SC, Nota Técnica nº 403/2026).
               </>
             )}
           </div>

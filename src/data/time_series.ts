@@ -140,11 +140,23 @@ export const epidemicMilestones: MilestoneNote[] = [
     rotuloFonte: 'OMS / Declaração ESPII Clado Ib (Ago/2024)'
   },
   {
+    id: 'm10',
+    semana: '2024-SE38',
+    titulo: 'Baixa de Estoque: −18.139 Doses Não Aplicadas (Cohorte 2023)',
+    tituloCurto: '−18.1k Não Aplicadas (Set/24)',
+    simbolo: '⑧',
+    cor: '#f43f5e',
+    descricao: 'Levantamento junto às Secretarias Estaduais de Saúde (set/2024) revelou que de 48.052 doses distribuídas na cohorte de 2023, 29.913 (62%) foram aplicadas e 18.139 (−37,7%) ficaram sem aplicação, com perdas técnicas locais por validade de 28 dias pós-descongelamento (+2°C a +8°C), queda de casos em 2023 e critérios iniciais restritos.',
+    estadosAplicaveis: ['todos'],
+    categoria: 'vacina',
+    rotuloFonte: 'Levantamento G1 / Secretarias Estaduais (Set/2024) e Anvisa/MS'
+  },
+  {
     id: 'm9',
     semana: '2026-SE42',
     titulo: 'Nota Técnica Conjunta nº 403/2026: Liberação Ampla PrEP ID',
     tituloCurto: 'NT 403 PrEP (Out/26)',
-    simbolo: '⑧',
+    simbolo: '⑨',
     cor: '#e879f9',
     descricao: 'Ministério da Saúde (DPNI/SVSA/MS) formaliza a recomendação nacional de vacinação por via intradérmica (0,1 mL) para todos os usuários em Profilaxia Pré-Exposição (PrEP ao HIV) e técnicos de laboratório no SUS, mantendo via SC (0,5 mL) para PVHA.',
     estadosAplicaveis: ['todos'],
@@ -157,8 +169,8 @@ export const epidemicMilestones: MilestoneNote[] = [
     semana: '2026-SE46',
     titulo: 'Abertura Ampla PrEP & Saúde (Super Centros RJ e SP)',
     tituloCurto: 'PrEP Aberta (Nov/26)',
-    simbolo: '⑨',
-    cor: '#f43f5e',
+    simbolo: '⑩',
+    cor: '#f59e0b',
     descricao: 'A Secretaria Municipal de Saúde do Rio de Janeiro (SMS-Rio) e centros de SP liberaram a vacina MVA-BN em livre demanda para usuários em PrEP. No Rio, a grande procura esgotou as cerca de 5 mil doses em poucos dias, com a SMS-Rio solicitando novo lote de reposição ao Ministério da Saúde.',
     estadosAplicaveis: ['RJ', 'SP'],
     categoria: 'vacina',
@@ -7535,10 +7547,11 @@ export function getApplicableMilestones(selectedUF: string | null): MilestoneNot
 
 // Escalões de referência baseados exclusivamente em aquisições/remessas oficiais anunciadas (MS / OPAS / SES)
 export const nationalAcquiredDosesSteps: Record<string, number> = {
-  '2022-SE40': 9800,  // 04/10/2022 - 1ª remessa Fundo Rotatório OPAS (Guarulhos/SP)
-  '2023-SE11': 26000, // 13/03/2023 - Campanha nacional PNI
-  '2024-SE34': 25000, // 22/08/2024 - Compra COE Mpox / ESPII
-  '2026-SE47': 25000  // Nov-Dez/2026 - Compra Fundo Rotatório OPAS (20 mil + 5 mil)
+  '2022-SE40': 9800,   // 04/10/2022 - 1ª remessa Fundo Rotatório OPAS (Guarulhos/SP)
+  '2023-SE11': 26000,  // 13/03/2023 - Campanha nacional PNI
+  '2024-SE34': 25000,  // 22/08/2024 - Compra COE Mpox / ESPII
+  '2024-SE38': -18139, // 15/09/2024 - Balanço G1/SES: −18.139 doses não aplicadas / perdas pós-degelo (cohorte 2023)
+  '2026-SE47': 25000   // Nov-Dez/2026 - Compra Fundo Rotatório OPAS (20 mil + 5 mil)
 };
 
 export const ufAnnouncedDosesSteps: Record<string, Record<string, number>> = {
@@ -7566,8 +7579,8 @@ function buildStepCumulativeMap(
   const result: Record<string, number> = {};
   let acc = 0;
   for (const d of series) {
-    if (steps[d.semana]) {
-      acc += steps[d.semana];
+    if (steps[d.semana] !== undefined) {
+      acc = Math.max(0, acc + steps[d.semana]);
     }
     result[d.semana] = acc;
   }

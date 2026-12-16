@@ -70,15 +70,25 @@ test('getEpidemicCurve and getWeeklyByYear compute confirmed, cumulative, 3-week
   assert.equal(getStatePeriodDeaths('UF_C', '2026-SE01', '2026-SE47', synthObitos), 0);
 });
 
-test('stepped vaccine dose maps accumulate monotonically and match step definitions without hardcoded totals', () => {
+test('stepped vaccine dose maps apply additions and stock losses accurately with non-negative clamping', () => {
   assert.equal(typeof ufWeeklySuspeitos, 'object');
 
   const natCurve = getEpidemicCurve(null);
   let expectedNat = 0;
+  let sawStepDown = false;
+  let prevVal = 0;
   for (const pt of natCurve) {
-    expectedNat += nationalAcquiredDosesSteps[pt.semana] ?? 0;
+    if (nationalAcquiredDosesSteps[pt.semana] !== undefined) {
+      expectedNat = Math.max(0, expectedNat + nationalAcquiredDosesSteps[pt.semana]);
+    }
+    if (pt.dosesAdquiridasAcumuladas < prevVal) {
+      sawStepDown = true;
+    }
+    prevVal = pt.dosesAdquiridasAcumuladas ?? 0;
     assert.equal(pt.dosesAdquiridasAcumuladas, expectedNat);
+    assert.ok(pt.dosesAdquiridasAcumuladas >= 0);
   }
+  assert.equal(sawStepDown, true, 'National stepped vaccine curve must reflect stock loss adjustment');
   assert.equal(hasStateAnnouncedDoses(null), true);
 
   for (const [uf, steps] of Object.entries(ufAnnouncedDosesSteps)) {
@@ -86,7 +96,9 @@ test('stepped vaccine dose maps accumulate monotonically and match step definiti
     const ufCurve = getEpidemicCurve(uf);
     let expectedUf = 0;
     for (const pt of ufCurve) {
-      expectedUf += steps[pt.semana] ?? 0;
+      if (steps[pt.semana] !== undefined) {
+        expectedUf = Math.max(0, expectedUf + steps[pt.semana]);
+      }
       assert.equal(pt.dosesAdquiridasAcumuladas, expectedUf);
     }
   }

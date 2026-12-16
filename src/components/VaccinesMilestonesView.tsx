@@ -30,7 +30,6 @@ import type { VaccinationSite } from '../data/vaccination_sites';
 import { nationalAcquiredDosesSteps } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 import { formatDateBrasilia } from '../utils/date_converters';
-import { PatentAndStockTimelineSection } from './vaccines';
 
 interface VaccinesMilestonesViewProps {
   selectedUF: string | null;
@@ -84,16 +83,23 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
   })();
 
   // Fonte única compartilhada com o painel principal (nationalAcquiredDosesSteps)
-  const totalAdquiridas = Object.values(nationalAcquiredDosesSteps).reduce((acc, val) => acc + val, 0);
+  const stepValues = Object.values(nationalAcquiredDosesSteps);
+  const totalBrutoAdquirido = stepValues.filter((v) => v > 0).reduce((acc, val) => acc + val, 0);
+  const totalBaixasEstoque = Math.abs(stepValues.filter((v) => v < 0).reduce((acc, val) => acc + val, 0));
+  const totalAdquiridas = Math.max(0, totalBrutoAdquirido - totalBaixasEstoque);
   const demandaPvhivTarvFrascos = 827000 * 2; // 827 mil PVHIV em TARV * 2 doses (0,5 mL SC obrigatório pela NT 403/2026)
   const demandaPrepFrascosMin = Math.ceil((166159 * 2) / 5); // 166.159 usuários PrEP * 2 doses / 5 (0,1 mL ID teórico)
   const demandaMinimaFrascos = demandaPvhivTarvFrascos + demandaPrepFrascosMin; // 1.720.464 frascos
   const deficitFrascos = Math.max(0, demandaMinimaFrascos - totalAdquiridas);
+  const deficitLiquidoSemPerdas = Math.max(0, demandaMinimaFrascos - totalBrutoAdquirido);
   const coberturaPct = demandaMinimaFrascos > 0 ? (totalAdquiridas / demandaMinimaFrascos) * 100 : 0;
 
   const coveragePieData = [
-    { name: 'Vacinas Adquiridas (MS/OPAS)', value: totalAdquiridas, color: '#10b981' },
-    { name: 'Déficit Estimado (PVHIV TARV + PrEP)', value: deficitFrascos, color: '#334155' }
+    { name: 'Disponíveis Líquidas (MS/OPAS)', value: totalAdquiridas, color: '#10b981' },
+    ...(totalBaixasEstoque > 0
+      ? [{ name: 'Não Aplicadas / Perdas (Cohorte 2023)', value: totalBaixasEstoque, color: '#f43f5e' }]
+      : []),
+    { name: 'Déficit Estimado (PVHIV TARV + PrEP)', value: deficitLiquidoSemPerdas, color: '#334155' }
   ];
 
   const filteredMilestones = vaccineMilestones
@@ -306,7 +312,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
             </p>
           </div>
           <span className="text-[11px] font-mono text-emerald-300 bg-emerald-950/70 px-2.5 py-1 rounded border border-emerald-800/60">
-            Cobertura do Estoque Adquirido: {coberturaPct.toFixed(1)}%
+            Cobertura Líquida Disponível: {coberturaPct.toFixed(1)}%
           </span>
         </div>
 
@@ -314,7 +320,7 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
           {/* Pie Chart sincronizado com nationalAcquiredDosesSteps */}
           <div className="lg:col-span-5 p-4 bg-slate-950 rounded-xl border border-slate-800 flex flex-col items-center">
             <span className="text-xs font-semibold text-slate-200 mb-1 text-center">
-              Avanço das Aquisições ({totalAdquiridas.toLocaleString('pt-BR')} frascos) vs. Demanda Mínima
+              Disponíveis Líquidas ({totalAdquiridas.toLocaleString('pt-BR')} frascos) vs. Demanda Mínima
             </span>
             <div className="h-52 w-full">
               <ResponsiveContainer width="100%" height="100%">
@@ -343,8 +349,14 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
             <div className="flex flex-wrap items-center justify-center gap-3 text-[11px] font-mono pt-1">
               <span className="flex items-center gap-1.5 text-emerald-300 font-bold">
                 <span className="w-2.5 h-2.5 rounded-full bg-emerald-500"></span>
-                Adquiridas: {totalAdquiridas.toLocaleString('pt-BR')} ({coberturaPct.toFixed(1)}%)
+                Disponíveis: {totalAdquiridas.toLocaleString('pt-BR')} ({coberturaPct.toFixed(1)}%)
               </span>
+              {totalBaixasEstoque > 0 && (
+                <span className="flex items-center gap-1.5 text-rose-300 font-bold">
+                  <span className="w-2.5 h-2.5 rounded-full bg-rose-500"></span>
+                  Não aplicadas: −{totalBaixasEstoque.toLocaleString('pt-BR')}
+                </span>
+              )}
               <span className="flex items-center gap-1.5 text-slate-400">
                 <span className="w-2.5 h-2.5 rounded-full bg-slate-700"></span>
                 Déficit: {deficitFrascos.toLocaleString('pt-BR')} ({(100 - coberturaPct).toFixed(1)}%)
@@ -415,9 +427,6 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
           </div>
         </div>
       </div>
-
-      {/* Evolução da Patente MVA-BN, Ajuste de Estoque (-18.139) e Caminhos no Brasil */}
-      <PatentAndStockTimelineSection />
 
       {/* Destaque Científico Especial: Estratégia de 1/5 da Dose no Rio de Janeiro e Brasil */}
       <div className="bg-slate-900 border border-cyan-800/60 rounded-xl p-5 space-y-3">
