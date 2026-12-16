@@ -1,25 +1,31 @@
 {
-  "timestamp": "2026-12-16T18:09:19.735491-03:00",
+  "timestamp": "2026-12-16T19:07:16.820300-03:00",
   "totalItensVarredura": 44,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Atingimento de 3 mil casos de mpox no Brasil em 2026",
+        "titulo": "Chegada de lote com 25 mil doses de vacinas contra mpox ao SUS",
+        "dataEstimada": "2026-12",
+        "categoria": "vacina",
+        "descricao": "Ministério da Saúde recebe novo lote com 25 mil doses para reforçar o estoque nacional, mantendo a imunização restrita a grupos prioritários."
+      },
+      {
+        "titulo": "Aumento expressivo de casos de mpox em 2026",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "O Brasil ultrapassou a marca de 2.932 casos confirmados de mpox, registrando o maior número de ocorrências e duplicando o total de óbitos em comparação ao ano anterior."
+        "descricao": "O Brasil registra cerca de 3 mil casos confirmados de mpox no decorrer de 2026, representando o maior número em quatro anos e acendendo alertas para a prevenção."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-casos-3mil-2026-12-16",
+        "id": "alert-br-quase-3-mil-casos-2026-12-16",
         "dataPublicacao": "2026-12-16",
         "orgaoEmissor": "EBC / Agência Brasil",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026 e reitera alerta",
+        "titulo": "Brasil chega a quase 3 mil casos confirmados de mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "O painel epidemiológico do Ministério da Saúde aponta 2.932 casos confirmados de mpox em 2026, com alta expressiva em relação aos anos anteriores, reforçando a necessidade de prevenção e monitoramento rigoroso.",
+        "resumo": "Painel epidemiológico do Ministério da Saúde aponta 2.932 casos confirmados e 97 prováveis no país em 2026, reforçando a necessidade de medidas de prevenção e vigilância.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
         "categoria": "Epidemiologia"
       },
@@ -30,19 +36,30 @@
         "ufRelacionada": "SP",
         "titulo": "São Paulo confirma segunda morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou o segundo óbito por mpox no estado em 2026, referente a um paciente de 41 anos residente em Mogi Guaçu com comorbidade pré-existente.",
+        "resumo": "Secretaria de Estado da Saúde de São Paulo confirmou o segundo óbito no ano, referente a um paciente de 41 anos com comorbidade autoimune em Mogi Guaçu.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-ms-lote-vacinas-2026-12-16",
+        "id": "alert-ms-negociacao-novas-vacinas-2026-12-16",
         "dataPublicacao": "2026-12-16",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde avalia novas aquisições e mantém vacinação restrita a grupos prioritários",
+        "titulo": "Ministério da Saúde e Anvisa negociam com laboratório japonês para aquisição de novas vacinas",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Apesar da chegada recente de 25 mil doses ao país, o Ministério da Saúde esclarece que a imunização pelo SUS permanece restrita aos públicos elegíveis definidos em diretrizes técnicas, sem previsão de campanha em massa no momento.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb21DMTZvUy1veWZHNmNaZk1ybC1mT2t3RmxqeHRlVnNabGFPa3loUndvNkhtTGRSLTIxTFlxSExpT2tTNFFMSFpuZzBKTktyM2xwS0VTWlpMc1ZGZzZEV0JjalVRQVMzN1pycEstVlVSTXd0UG82UG1nbEZYQ2hJSktWbmVRaWpBaXhmanNsVlRLejFCNi1HTHVHbWpJRVFZWldBdnh2U3RSc3EwSXZpMTE0MXB3ZndSeXFHQ2lhSEVtQW1nRVVyWmFtcWR4ZHZDaFVDQXF2Tk5zdlZmQUh6Y3g0SWJRVVVWWUNEbNIB-wFBVV95cUxOcFNZTzlfN1plVENXRWJBNWoxQlI1NklsZms1cW1SVWZaTTNjXzR0clFXdzBaTHJVcUJiWWgwNE9fX0tMTUpDZzZXQTg3RDhzSVdreGpDTTBEZ05ZOVlZVXprX21hRlB4Qmo2Y1lHQmRaY0ctOGJFdG1XMmZGVmVGTlc3YS1YTnRiM2w0YXBPZkZfNllxTFZXc3pMS2hJdGZPLWlPbzNvZHZKZG5SRzBHQ3BPRzVlMWhQTlRvYTNCbld0OTJFbWjleUZwNDJJSTloNnN2U21LUTduWGplR0V6cEdWQUtGOFNIVVhIcXZLTFlJbUZGR0poSFo1dw?oc=5",
+        "resumo": "Governo federal relata tratativas com laboratório do Japão para ampliar o leque de vacinas contra mpox, enquanto a vacinação atual segue restrita a grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOS240TUxrODNwWjh2ZDhhOHNxcVlqcnh1aU5aUnhISjlBbmZjTUxfUGluWndXQUxLY0dkR1lubDhIaTF6Nk4wRGJINWItanYweDBhcG9HS194VXZBa3E0RU9JWVZ1ODY5UTA2RW1kTGp4M1puWFpmaS0zcGZUbFF5T2J6V252aDFCc09tZy1lQjg2RjZ5T2l2YnVkVUpJcmh2VUI2d2gyMG9rcnRDVmxLcjRpejkzOXU5Qm9VbGRPalM1U3NOQTdjMkVUWjZaYXB3Rldtb0dWemtpRmtTcS1McFVMYTIwRVdiUFZYaA?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-ms-recebimento-25-mil-doses-2026-12-11",
+        "dataPublicacao": "2026-12-11",
+        "orgaoEmissor": "Governo Federal",
+        "ufRelacionada": "Nacional",
+        "titulo": "Governo Federal recebe 25 mil doses da vacina contra a mpox para reforço do SUS",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Ministério da Saúde recebeu um lote com 25 mil doses de imunizantes contra mpox, destinados a abastecer a rede pública de saúde para grupos prioritários.",
+        "linkOficial": "https://www.gov.br",
         "categoria": "Imunização"
       }
     ]
