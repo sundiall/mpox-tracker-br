@@ -34,6 +34,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-br-casos-dez-2026",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil chega a quase 3 mil casos confirmados de mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O painel epidemiológico do Ministério da Saúde registrou 2.932 casos confirmados de mpox em 2026, além de 97 casos prováveis e 2.534 em investigação em todo o país.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "sp-primeira-morte-mpox-2026",
     "dataPublicacao": "2026-12-15",
     "orgaoEmissor": "SES-SP",
