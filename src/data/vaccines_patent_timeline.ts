@@ -176,17 +176,6 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     referencia: 'SVSA/MS · Levantamento G1/SES'
   },
   {
-    id: 'pat-2024-09-perda',
-    anoNumerico: 2024.7,
-    periodo: 'Set/2024',
-    categoria: 'estoque_br',
-    selo: 'Ajuste −18.139 Doses',
-    titulo: 'Estoque não aplicado / perdas técnicas da cohorte 2023 (−18.139 doses)',
-    impacto: 'De 48.052 doses enviadas, 29.913 (62%) foram aplicadas; 18.139 (−37,7%) ficaram sem uso, com vencimentos pontuais pós-descongelamento.',
-    detalhes: 'Não se trata de descarte recente em 2026: o episódio real documentado pelo G1 junto às Secretarias Estaduais (set/2024) mostrou que apenas 4 estados (PA, PE, SE, TO) aplicaram 100%, enquanto RR e PB registraram perdas técnicas pela janela curta de 28 dias após descongelar (+2°C a +8°C), apesar da prorrogação pela Anvisa para 60 meses entre -60°C e -40°C.',
-    referencia: 'Levantamento G1 / SES (Set/2024) · Anvisa / ESAVI-MS'
-  },
-  {
     id: 'pat-2024-12-sii',
     anoNumerico: 2024.95,
     periodo: 'Dez/2024',
