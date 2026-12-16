@@ -30,6 +30,7 @@ import type { VaccinationSite } from '../data/vaccination_sites';
 import { nationalAcquiredDosesSteps } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 import { formatDateBrasilia } from '../utils/date_converters';
+import { PatentAndStockTimelineSection } from './vaccines';
 
 interface VaccinesMilestonesViewProps {
   selectedUF: string | null;
@@ -415,6 +416,9 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
         </div>
       </div>
 
+      {/* Evolução da Patente MVA-BN, Ajuste de Estoque (-18.139) e Caminhos no Brasil */}
+      <PatentAndStockTimelineSection />
+
       {/* Destaque Científico Especial: Estratégia de 1/5 da Dose no Rio de Janeiro e Brasil */}
       <div className="bg-slate-900 border border-cyan-800/60 rounded-xl p-5 space-y-3">
         <div className="flex items-start gap-4">
@@ -555,9 +559,17 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
                     </span>
                   </div>
 
-                  {milestone.quantidadeDoses && (
-                    <span className="text-xs font-bold text-emerald-400 bg-emerald-950/40 px-2 py-0.5 rounded border border-emerald-800/40 font-mono">
-                      {milestone.quantidadeDoses.toLocaleString('pt-BR')} doses
+                  {milestone.quantidadeDoses !== undefined && milestone.quantidadeDoses !== 0 && (
+                    <span
+                      className={`text-xs font-bold px-2 py-0.5 rounded border font-mono ${
+                        milestone.quantidadeDoses < 0
+                          ? 'text-rose-300 bg-rose-950/50 border-rose-800/60'
+                          : 'text-emerald-400 bg-emerald-950/40 border-emerald-800/40'
+                      }`}
+                    >
+                      {milestone.quantidadeDoses < 0
+                        ? `${milestone.quantidadeDoses.toLocaleString('pt-BR')} doses não aplicadas`
+                        : `${milestone.quantidadeDoses.toLocaleString('pt-BR')} doses`}
                     </span>
                   )}
                 </div>

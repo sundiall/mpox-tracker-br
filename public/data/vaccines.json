@@ -92,6 +92,20 @@
     "status": "concluido"
   },
   {
+    "id": "milestone-stock-unapplied-2024",
+    "data": "2024-09-15",
+    "titulo": "Balanço Cohorte 2023: 18.139 Doses Não Aplicadas e Perdas Pós-Descongelamento",
+    "tipo": "distribuicao",
+    "quantidadeDoses": -18139,
+    "publicoAlvo": "Auditoria de uso nos estados (48.052 distribuídas vs. 29.913 aplicadas — 62% de aproveitamento)",
+    "estadosEnvolvidos": [
+      "Nacional"
+    ],
+    "detalhes": "Levantamento consolidado junto às Secretarias Estaduais de Saúde apontou que, de 48.052 doses distribuídas desde 2023, apenas 29.913 haviam sido aplicadas. Apenas 4 estados (PA, PE, SE, TO) aplicaram 100%, enquanto estados como RR e PB registraram perdas técnicas por validade curta após descongelamento (28 dias entre +2°C e +8°C), queda de casos em 2023 e critérios iniciais restritos.",
+    "fonteOficial": "Levantamento G1 / Secretarias Estaduais (Set/2024) e Anvisa / MS",
+    "status": "concluido"
+  },
+  {
     "id": "milestone-study-frey",
     "data": "2015-07-03",
     "titulo": "Ensaio Clínico NIH/NIAID: Equivalência da Dose Intradérmica (0,1 mL vs 0,5 mL SC)",

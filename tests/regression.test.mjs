@@ -19,6 +19,11 @@ import {
 } from '../src/data/time_series.ts';
 import { nationalSummary, statesData } from '../src/data/epidemiology.ts';
 import { vaccineMilestones } from '../src/data/vaccines.ts';
+import {
+  computeEffectiveStockTimeline,
+  vaccinePatentTimelineEvents,
+  brazilStrategicPaths
+} from '../src/data/vaccines_patent_timeline.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
 import {
   formatDateBrasilia,
@@ -247,4 +252,28 @@ test('generalized invariant: epidemicTimeSeries arithmetic, chronological orderi
     assert.ok(Number.isFinite(st.obitos) && st.obitos >= 0);
     assert.ok(Number.isFinite(st.taxaLetalidade) && st.taxaLetalidade >= 0);
   }
+});
+
+test('computeEffectiveStockTimeline subtracts unapplied/lost doses and clamps at zero on synthetic steps', () => {
+  const synthSteps = [
+    { id: 's1', periodo: 'P1', dataIso: '2023-01-01', deltaBruto: 1000, deltaPerda: 0, marco: 'A', detalhe: 'd1' },
+    { id: 's2', periodo: 'P2', dataIso: '2023-06-01', deltaBruto: 500, deltaPerda: 300, marco: 'B', detalhe: 'd2' },
+    { id: 's3', periodo: 'P3', dataIso: '2024-01-01', deltaBruto: 0, deltaPerda: 2000, marco: 'C', detalhe: 'd3' }
+  ];
+  const out = computeEffectiveStockTimeline(synthSteps);
+  assert.equal(out.length, 3);
+  assert.deepEqual(out.map((p) => p.estoqueBrutoAcumulado), [1000, 1500, 1500]);
+  assert.deepEqual(out.map((p) => p.perdasAcumuladas), [0, 300, 2300]);
+  assert.deepEqual(out.map((p) => p.estoqueEfetivoLiquido), [1000, 1200, 0]);
+});
+
+test('patent timeline and Brazil strategic paths maintain structural invariants', () => {
+  assert.ok(vaccinePatentTimelineEvents.length > 0);
+  const validCategories = new Set(['patente', 'evergreening', 'estoque_br', 'trials_assimetria', 'caminhos_br']);
+  for (const ev of vaccinePatentTimelineEvents) {
+    assert.ok(ev.id.length > 0 && ev.titulo.length > 0 && ev.detalhes.length > 0);
+    assert.ok(validCategories.has(ev.categoria), `Invalid category: ${ev.categoria}`);
+  }
+  assert.equal(brazilStrategicPaths.length, 3);
+  assert.ok(brazilStrategicPaths.every((p) => p.destinatarios.length > 0 && p.mecanismoLegal.length > 0));
 });

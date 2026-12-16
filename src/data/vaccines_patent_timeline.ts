@@ -1,0 +1,296 @@
+export type PatentTimelineCategory = 'patente' | 'evergreening' | 'estoque_br' | 'trials_assimetria' | 'caminhos_br';
+
+export interface PatentTimelineEvent {
+  id: string;
+  anoNumerico: number;
+  periodo: string;
+  categoria: PatentTimelineCategory;
+  selo: string;
+  titulo: string;
+  impacto: string;
+  detalhes: string;
+  referencia: string;
+}
+
+export interface StockTimelineStep {
+  id: string;
+  periodo: string;
+  dataIso: string;
+  deltaBruto: number;
+  deltaPerda: number;
+  marco: string;
+  detalhe: string;
+}
+
+export interface StockTimelinePoint extends StockTimelineStep {
+  estoqueBrutoAcumulado: number;
+  perdasAcumuladas: number;
+  estoqueEfetivoLiquido: number;
+}
+
+export interface BrazilPathStep {
+  nivel: string;
+  prazo: string;
+  titulo: string;
+  mecanismoLegal: string;
+  resumo: string;
+  destinatarios: string[];
+  destaqueMetrica: string;
+}
+
+/**
+ * Calcula a série histórica acumulada de estoque bruto vs. estoque efetivo líquido,
+ * descontando eventos de perdas técnicas ou doses não aplicadas/vencidas.
+ */
+export function computeEffectiveStockTimeline(steps: StockTimelineStep[]): StockTimelinePoint[] {
+  let bruto = 0;
+  let perdas = 0;
+  return steps.map((step) => {
+    bruto += Math.max(0, step.deltaBruto);
+    perdas += Math.max(0, step.deltaPerda);
+    const liquido = Math.max(0, bruto - perdas);
+    return {
+      ...step,
+      estoqueBrutoAcumulado: bruto,
+      perdasAcumuladas: perdas,
+      estoqueEfetivoLiquido: liquido
+    };
+  });
+}
+
+export const brazilVaccineStockSteps: StockTimelineStep[] = [
+  {
+    id: 'stock-2022-10',
+    periodo: 'Out/2022',
+    dataIso: '2022-10-04',
+    deltaBruto: 9800,
+    deltaPerda: 0,
+    marco: '1º Lote OPAS (+9.800)',
+    detalhe: 'Primeira remessa internacional recebida em Guarulhos/SP via Fundo Rotatório da OPAS para profissionais NB-3 e contatos.'
+  },
+  {
+    id: 'stock-2023-03',
+    periodo: 'Mar/2023',
+    dataIso: '2023-03-13',
+    deltaBruto: 38252,
+    deltaPerda: 0,
+    marco: 'Cohorte 2023 (48.052 dist.)',
+    detalhe: 'Total consolidado distribuído às Secretarias Estaduais de Saúde na campanha iniciada em mar/2023 (9.800 + 38.252 = 48.052 doses distribuídas segundo levantamento G1/SES).'
+  },
+  {
+    id: 'stock-2024-08',
+    periodo: 'Ago/2024',
+    dataIso: '2024-08-22',
+    deltaBruto: 25000,
+    deltaPerda: 0,
+    marco: 'Reforço ESPII (+25.000)',
+    detalhe: 'Nova encomenda estratégica anunciada pelo COE Mpox / SVSA diante da emergência internacional (Clado Ib).'
+  },
+  {
+    id: 'stock-2024-09',
+    periodo: 'Set/2024',
+    dataIso: '2024-09-15',
+    deltaBruto: 0,
+    deltaPerda: 18139,
+    marco: 'Ajuste −18.139 não aplicadas',
+    detalhe: 'Levantamento G1/Secretarias Estaduais apontou que de 48.052 doses da cohorte 2023, 29.913 (62%) foram aplicadas e 18.139 (−37,7%) ficaram sem aplicação, com registros de perdas técnicas por validade de 28 dias pós-descongelamento (ex.: RR e PB).'
+  },
+  {
+    id: 'stock-2026-12',
+    periodo: 'Dez/2026',
+    dataIso: '2026-12-10',
+    deltaBruto: 25000,
+    deltaPerda: 0,
+    marco: 'Lote Emergencial (+25.000)',
+    detalhe: 'Tope máximo disponibilizado pela Bavarian Nordic ao Brasil via Fundo Rotatório da OPAS frente aos 2.932 casos confirmados em 2026.'
+  }
+];
+
+export const brazilEffectiveStockTimeline: StockTimelinePoint[] = computeEffectiveStockTimeline(brazilVaccineStockSteps);
+
+export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
+  {
+    id: 'pat-1953',
+    anoNumerico: 1953,
+    periodo: '1953',
+    categoria: 'patente',
+    selo: 'Origem Pública',
+    titulo: 'Traslado da cepa Ankara da Turquia para Munique',
+    impacto: 'Base biológica originada em saúde pública, não em P&D farmacêutico privado.',
+    detalhes: 'A cepa do vírus vaccinia que originou a atual vacina contra mpox (MVA-BN) foi transferida de Ankara (Turquia) para instituições públicas em Munique em 1953.',
+    referencia: 'Google Patents / Literatura histórica MVA'
+  },
+  {
+    id: 'pat-1954-1968',
+    anoNumerico: 1968,
+    periodo: '1954–1968',
+    categoria: 'patente',
+    selo: 'Atenuação Pública',
+    titulo: 'Anton Mayr realiza >516 passagens seriadas em CEF (cepa MVA)',
+    impacto: 'Invenção científica fundamental financiada por instituições públicas alemãs (aprovada nos anos 1970).',
+    detalhes: 'Na Universidade de Munique e no Instituto Estatal Bávaro de Vacunas, Anton Mayr e equipe atenuaram o vírus em fibroblastos de embrião de galinha até torná-lo não replicante em humanos (Modifiziertes Vakziniavirus Ankara).',
+    referencia: 'PMC - NIH · Instituto Estatal Bávaro'
+  },
+  {
+    id: 'pat-2001-11',
+    anoNumerico: 2001.9,
+    periodo: 'Nov/2001',
+    categoria: 'patente',
+    selo: 'Patente Base',
+    titulo: 'Depósito da patente base MVA-BN (WO0242480 / BRPI0115533)',
+    impacto: 'Início da vigência ordinária de 20 anos sobre a subcepa clonada pela Bavarian Nordic.',
+    detalhes: 'No fim dos anos 1990 e em nov/2001, a Bavarian Nordic clonou a subcepa MVA-BN e protocolou o pedido internacional WO0242480 e o pedido brasileiro BRPI0115533.',
+    referencia: 'INPI Brasil (BRPI0115533) / WIPO'
+  },
+  {
+    id: 'pat-2000-2019',
+    anoNumerico: 2013,
+    periodo: '2000–2019',
+    categoria: 'trials_assimetria',
+    selo: 'Subsídio Público EUA',
+    titulo: 'Bilhões em contratos BARDA/NIH e ensaios pivotais no Norte Global',
+    impacto: 'Financiamento público norte-americano viabilizou reservas estratégicas e registros comerciais.',
+    detalhes: 'Ensaios clínicos de registro (como NCT01144637, >4.000 participantes) ocorreram nos EUA, Alemanha e Polônia, levando às aprovações de Imvanex (UE, 2013), Imvamune (Canadá) e Jynneos (FDA, 2019).',
+    referencia: 'BARDA / NIH / Bavarian Nordic'
+  },
+  {
+    id: 'pat-2021-2022',
+    anoNumerico: 2022,
+    periodo: '2021–2022',
+    categoria: 'patente',
+    selo: 'Patente Base Vencida',
+    titulo: 'Expiração ordinária (20 anos) da patente base WO0242480 / BRPI0115533',
+    impacto: 'A cepa base venceu em 2021–2022; a barreira atual decorre de evergreening e segredo industrial.',
+    detalhes: 'Cumprido o ciclo de 20 anos desde nov/2001, a cepa base não deveria bloquear pesquisa ou produção, mas patentes secundárias de processo e a retenção do know-how celular mantêm o monopólio efetivo.',
+    referencia: 'LPI (Lei nº 9.279/1996) / INPI'
+  },
+  {
+    id: 'pat-2022-2023-br',
+    anoNumerico: 2023.2,
+    periodo: 'Out/2022 – Mar/2023',
+    categoria: 'estoque_br',
+    selo: 'Cohorte Inicial BR',
+    titulo: 'Primeiras remessas ao Brasil (48.052 doses distribuídas aos estados)',
+    impacto: 'Entrada restrita via OPAS em paralelo à queda da onda inicial e critérios rígidos do PNI.',
+    detalhes: 'Após 9.800 doses em out/2022, a campanha nacional arrancou em mar/2023 com critérios focados em PVHIV (CD4 < 200) e profissionais NB-3, adotando dose intradérmica (0,1 mL) em ago/2023.',
+    referencia: 'SVSA/MS · Levantamento G1/SES'
+  },
+  {
+    id: 'pat-2024-09-perda',
+    anoNumerico: 2024.7,
+    periodo: 'Set/2024',
+    categoria: 'estoque_br',
+    selo: 'Ajuste −18.139 Doses',
+    titulo: 'Estoque não aplicado / perdas técnicas da cohorte 2023 (−18.139 doses)',
+    impacto: 'De 48.052 doses enviadas, 29.913 (62%) foram aplicadas; 18.139 (−37,7%) ficaram sem uso, com vencimentos pontuais pós-descongelamento.',
+    detalhes: 'Não se trata de descarte recente em 2026: o episódio real documentado pelo G1 junto às Secretarias Estaduais (set/2024) mostrou que apenas 4 estados (PA, PE, SE, TO) aplicaram 100%, enquanto RR e PB registraram perdas técnicas pela janela curta de 28 dias após descongelar (+2°C a +8°C), apesar da prorrogação pela Anvisa para 60 meses entre -60°C e -40°C.',
+    referencia: 'Levantamento G1 / SES (Set/2024) · Anvisa / ESAVI-MS'
+  },
+  {
+    id: 'pat-2024-12-sii',
+    anoNumerico: 2024.95,
+    periodo: 'Dez/2024',
+    categoria: 'evergreening',
+    selo: 'Precedente Índia',
+    titulo: 'Licenciamento e transferência de tecnologia ao Serum Institute of India (SII)',
+    impacto: 'Comprova viabilidade técnica da transferência de MVA-BN fora da Dinamarca.',
+    detalhes: 'A Bavarian Nordic firmou acordo de licença e manufatura com o SII para o mercado asiático, enfraquecendo qualquer argumento técnico contra uma PDP com Fiocruz ou Butantan.',
+    referencia: 'Fierce Pharma / Bavarian Nordic (Dez/2024)'
+  },
+  {
+    id: 'pat-2024-2026-trials',
+    anoNumerico: 2025.5,
+    periodo: '2024–2026',
+    categoria: 'trials_assimetria',
+    selo: 'Sul Global vs. Norte',
+    titulo: 'Ensaios na África e UNITY (Brasil/Argentina) vs. cobertura de 0,009% no Brasil',
+    impacto: 'Assimetria extrema: EUA (0,236%) e Reino Unido (0,175%) estocam milhões; Brasil vacinou ~0,009%.',
+    detalhes: 'Países africanos sediaram estudos pediátricos e antivirais com doações aquém das >10M de doses necessárias. O Brasil atuou no ensaio UNITY Fase III, mas segue dependente de compras reativas de 20–25 mil doses.',
+    referencia: 'IPPS / Bavarian Nordic / Painel MS'
+  },
+  {
+    id: 'pat-2026-01-eurofarma',
+    anoNumerico: 2026.05,
+    periodo: 'Jan/2026',
+    categoria: 'caminhos_br',
+    selo: 'Alavanca Comercial',
+    titulo: 'Acordo Bavarian Nordic + Eurofarma no Brasil (Chikungunya / Vimkunya)',
+    impacto: 'Demonstra interesse comercial ativo da fabricante no país, ampliando poder de barganha do MS.',
+    detalhes: 'Enquanto restringe o volume e a tecnologia da vacina de mpox no SUS, a fabricante celebrou parceria comercial no Brasil para outro imunizante (Vimkunya).',
+    referencia: 'Comunicado Bavarian Nordic (Jan/2026)'
+  },
+  {
+    id: 'pat-2026-12-tope',
+    anoNumerico: 2026.95,
+    periodo: '10/Dez/2026',
+    categoria: 'estoque_br',
+    selo: 'Teto 25 mil / Onda 2026',
+    titulo: 'Chegada de 25.000 doses via OPAS (“máximo liberado”) ante 2.932 casos em 2026',
+    impacto: 'Transmissão quase 3× maior que 2025 (1.081 casos) sob racionamento extremo e inquérito do MPF.',
+    detalhes: 'O MS informou que as 25.000 doses recebidas em 10/12/2026 correspondem ao limite máximo disponibilizado pelo fabricante ao Brasil.',
+    referencia: 'Ministério da Saúde / G1 / MPF (Dez/2026)'
+  },
+  {
+    id: 'pat-2028-2031',
+    anoNumerico: 2029.5,
+    periodo: 'Ago/2028 – Mar/2031',
+    categoria: 'evergreening',
+    selo: 'Evergreening Processo',
+    titulo: 'Vigência de patentes secundárias de processo (US7,964,395 e US8,268,329)',
+    impacto: 'Bloqueiam purificação livre de suero e validação reguladora de biossimilares (FDA/EMA).',
+    detalhes: 'Patentes secundárias de manufatura e purificação estendem a exclusividade comercial bem além do vencimento da cepa base em 2021–2022.',
+    referencia: 'USPTO (US7,964,395 / US8,268,329)'
+  },
+  {
+    id: 'pat-2043-2044',
+    anoNumerico: 2043.5,
+    periodo: 'Dez/2026 → 2043–2044',
+    categoria: 'evergreening',
+    selo: 'Nova Geração Codorniz',
+    titulo: 'Linhagem celular de codorniz (WO2024188801A1) para renovar monopólio até 2044',
+    impacto: 'Resultados pivotais apresentados em dez/2026 visam blindar o mercado por mais ~18 anos.',
+    detalhes: 'Pedido internacional sobre uso de linhagens celulares de codorniz para escalonamento produtivo; pedidos pendentes no INPI também são alcançáveis pelo Art. 71 da Lei nº 14.200/2021.',
+    referencia: 'WIPO WO2024188801A1 (Dez/2026)'
+  },
+  {
+    id: 'pat-caminhos-br',
+    anoNumerico: 2027.2,
+    periodo: '2026–2028 (Caminhos)',
+    categoria: 'caminhos_br',
+    selo: 'Estratégia Brasil & ONU',
+    titulo: 'Roteiro em 3 Níveis: OPAS/ANVISA → PDP Fiocruz/Butantan → Lei 14.200/2021',
+    impacto: 'Protocolo SEI com janela de 60 dias (§ 7º) para PDP ou Licença Compulsória (royalties de 1,5%).',
+    detalhes: 'Combina compra plurianual na OPAS + abertura privada via ANVISA (curto prazo), negociação de PDP no CEIS/GECEIS para Bio-Manguinhos/Fiocruz e Butantan (médio prazo) e instauração subsidiária de licença compulsória sob o Art. 71 da LPI + Art. 31 ADPIC/Doha.',
+    referencia: 'Lei nº 14.200/2021 · CF Art. 196 · TRIPS Art. 31'
+  }
+];
+
+export const brazilStrategicPaths: BrazilPathStep[] = [
+  {
+    nivel: 'Nível 1 · Curto Prazo',
+    prazo: '30 a 90 dias',
+    titulo: 'Acordo Plurianual via OPAS + Abertura na Rede Privada',
+    mecanismoLegal: 'Fundo Rotatório OPAS/OMS & Regulação ANVISA',
+    resumo: 'Substituir lotes reativos de 25 mil doses por contratos plurianuais antecipados, ampliar elegibilidade no PNI (sem exigir vínculo prévio com PrEP/HIV) e autorizar comercialização privada pela ANVISA para descomprimir o SUS.',
+    destinatarios: ['MS (SVSA / DPNI)', 'ANVISA', 'OPAS Brasília'],
+    destaqueMetrica: 'Eliminar teto reativo de 25 mil doses/lote'
+  },
+  {
+    nivel: 'Nível 2 · Médio Prazo',
+    prazo: '6 a 18 meses',
+    titulo: 'PDP & Transferência de Tecnologia para Fiocruz / Butantan',
+    mecanismoLegal: 'Estratégia Nacional do CEIS (SECTICS/MS & GECEIS)',
+    resumo: 'Negociar Parceria para o Desenvolvimento Produtivo (PDP) com transferência integral de tecnologia e banco celular para Bio-Manguinhos/Fiocruz e Instituto Butantan, invocando o precedente de transferência à Índia (SII, dez/2024) e a parceria comercial com Eurofarma (Vimkunya, jan/2026).',
+    destinatarios: ['SECTICS/MS', 'Casa Civil (GECEIS)', 'Bio-Manguinhos/Fiocruz', 'Instituto Butantan'],
+    destaqueMetrica: 'Polo produtor para Brasil & América Latina'
+  },
+  {
+    nivel: 'Nível 3 · Alavanca Legal',
+    prazo: 'Janela de 60 dias → LC',
+    titulo: 'Licença Compulsória por Interesse Público (“Quebra de Patente”)',
+    mecanismoLegal: 'Lei nº 14.200/2021 (Art. 71 LPI, §§ 6º, 7º, 13; Art. 71-A) + TRIPS Art. 31',
+    resumo: 'Notificar a fabricante com prazo de 60 dias (§ 7º): sem PDP ou fornecimento adequado ao SUS, declarar Interesse Público sobre patentes e pedidos no INPI (incluindo processos secundários e linhagens celulares), com royalties fixados em 1,5% (§ 13) e entrega obrigatória de know-how.',
+    destinatarios: ['Protocolo SEI (MS / GECEIS)', 'Comissão de Saúde / CAS', 'PFDC/MPF', 'ONU / ONUSIDA'],
+    destaqueMetrica: 'Royalties legais fixados em 1,5% sobre venda líquida'
+  }
+];
