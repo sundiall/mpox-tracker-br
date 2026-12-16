@@ -131,11 +131,6 @@ export const PropagationRoutesMap: FC = () => {
   }, [waveFrames]);
 
   useEffect(() => {
-    setFrameIdx(0);
-    setIsPlaying(true);
-  }, [selectedWaveId]);
-
-  useEffect(() => {
     if (!isPlaying || waveFrames.length === 0) return;
     const timer = window.setInterval(() => {
       setFrameIdx((prev) => (prev + 1 >= waveFrames.length ? 0 : prev + 1));
@@ -178,7 +173,11 @@ export const PropagationRoutesMap: FC = () => {
               <button
                 key={w.id}
                 type="button"
-                onClick={() => setSelectedWaveId(w.id)}
+                onClick={() => {
+                  setSelectedWaveId(w.id);
+                  setFrameIdx(0);
+                  setIsPlaying(true);
+                }}
                 className={`px-3 py-1.5 rounded-lg text-xs font-medium whitespace-nowrap transition-all ${
                   active
                     ? 'bg-slate-800 text-white shadow-sm'
