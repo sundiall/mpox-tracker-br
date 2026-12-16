@@ -45,20 +45,20 @@ const CATEGORY_META: Record<PatentTimelineCategory, { label: string; color: stri
 
 // Coordenadas gráficas por evento (eixo X comprimido por eras para leitura limpa sem sobreposição)
 const NODE_POSITIONS: Record<string, { x: number; lane: 'top' | 'bottom'; tier: 1 | 2; short: string }> = {
-  'pat-1953': { x: 56, lane: 'top', tier: 1, short: 'Ankara → Munique' },
-  'pat-1954-1968': { x: 142, lane: 'top', tier: 2, short: 'Anton Mayr (MVA)' },
-  'pat-2001-11': { x: 245, lane: 'top', tier: 1, short: 'WO0242480 / BRPI' },
-  'pat-2000-2019': { x: 325, lane: 'bottom', tier: 1, short: 'BARDA/NIH & Trials' },
-  'pat-2021-2022': { x: 415, lane: 'top', tier: 2, short: 'Base Vencida (20a)' },
-  'pat-2022-2023-br': { x: 495, lane: 'bottom', tier: 2, short: 'Cohorte BR (48k)' },
-  'pat-2024-09-perda': { x: 575, lane: 'bottom', tier: 1, short: '−18.139 não apl.' },
-  'pat-2024-12-sii': { x: 645, lane: 'top', tier: 1, short: 'SII Índia (Licença)' },
-  'pat-2024-2026-trials': { x: 720, lane: 'bottom', tier: 2, short: 'África & UNITY' },
-  'pat-2026-01-eurofarma': { x: 790, lane: 'bottom', tier: 1, short: 'Eurofarma Vimkunya' },
-  'pat-2026-12-tope': { x: 865, lane: 'top', tier: 2, short: 'Teto 25k / 2.932 casos' },
-  'pat-caminhos-br': { x: 940, lane: 'bottom', tier: 2, short: 'Lei 14.200 / PDP' },
-  'pat-2028-2031': { x: 1005, lane: 'top', tier: 1, short: 'Processo (2028–31)' },
-  'pat-2043-2044': { x: 1082, lane: 'top', tier: 2, short: 'Codorniz (2043–44)' }
+  'pat-1953': { x: 64, lane: 'top', tier: 1, short: 'Ankara → Munique' },
+  'pat-1954-1968': { x: 158, lane: 'top', tier: 2, short: 'Anton Mayr (MVA)' },
+  'pat-2001-11': { x: 258, lane: 'top', tier: 1, short: 'WO0242480 / BRPI' },
+  'pat-2000-2019': { x: 328, lane: 'bottom', tier: 1, short: 'BARDA/NIH & Trials' },
+  'pat-2021-2022': { x: 405, lane: 'top', tier: 2, short: 'Base Vencida (20a)' },
+  'pat-2022-2023-br': { x: 488, lane: 'bottom', tier: 2, short: 'Cohorte BR (48k)' },
+  'pat-2024-09-perda': { x: 568, lane: 'bottom', tier: 1, short: '−18.139 não apl.' },
+  'pat-2024-12-sii': { x: 640, lane: 'top', tier: 1, short: 'SII Índia (Licença)' },
+  'pat-2024-2026-trials': { x: 718, lane: 'bottom', tier: 2, short: 'África & UNITY' },
+  'pat-2026-01-eurofarma': { x: 792, lane: 'bottom', tier: 1, short: 'Eurofarma Vimkunya' },
+  'pat-2026-12-tope': { x: 855, lane: 'top', tier: 2, short: 'Teto 25k / 2.932 casos' },
+  'pat-caminhos-br': { x: 932, lane: 'bottom', tier: 2, short: 'Lei 14.200 / PDP' },
+  'pat-2028-2031': { x: 968, lane: 'top', tier: 1, short: 'Processo (2028–31)' },
+  'pat-2043-2044': { x: 1052, lane: 'top', tier: 2, short: 'Codorniz (2043–44)' }
 };
 
 export const PatentTimelineView: FC = () => {
@@ -75,7 +75,7 @@ export const PatentTimelineView: FC = () => {
     filteredEvents[0] ||
     vaccinePatentTimelineEvents[0];
 
-  const axisY = 180;
+  const axisY = 188;
 
   return (
     <div className="space-y-6" data-testid="patent-timeline-view">
@@ -192,10 +192,10 @@ export const PatentTimelineView: FC = () => {
             </text>
 
             {/* Rótulos das duas trilhas */}
-            <text x="30" y="58" fill="#94a3b8" fontSize="10" fontWeight="600">
+            <text x="30" y="54" fill="#94a3b8" fontSize="10" fontWeight="600">
               ▲ TRILHA SUPERIOR: PROPRIEDADE INTELECTUAL &amp; PATENTES
             </text>
-            <text x="30" y="324" fill="#94a3b8" fontSize="10" fontWeight="600">
+            <text x="30" y="330" fill="#94a3b8" fontSize="10" fontWeight="600">
               ▼ TRILHA INFERIOR: ENSAIOS CLÍNICOS, BRASIL &amp; AÇÕES ESTRATÉGICAS
             </text>
 
@@ -209,7 +209,7 @@ export const PatentTimelineView: FC = () => {
               const isVisible = selectedCategory === 'todos' || ev.categoria === selectedCategory;
               const isSelected = ev.id === activeEvent.id;
               const meta = CATEGORY_META[ev.categoria];
-              const yOffset = pos.tier === 1 ? 48 : 92;
+              const yOffset = pos.tier === 1 ? 42 : 82;
               const nodeY = pos.lane === 'top' ? axisY - yOffset : axisY + yOffset;
               const labelY = pos.lane === 'top' ? nodeY - 14 : nodeY + 20;
               const periodY = pos.lane === 'top' ? nodeY - 26 : nodeY + 32;
