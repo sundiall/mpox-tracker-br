@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-casos-vacinacao-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox não exige vacinação em massa; imunização segue restrita a grupos prioritários",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde esclarece dúvidas sobre a mpox e reforça que, com quase 3 mil casos registrados em 2026, a vacinação continuará restrita aos grupos prioritários, sem recomendação de imunização em massa.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-25mil-doses-sus-2026-12-16",
     "dataPublicacao": "2026-12-16",
     "orgaoEmissor": "EBC / Agência Brasil",
