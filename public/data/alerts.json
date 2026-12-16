@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-br-quase-3-mil-casos-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra quase 3 mil casos de mpox em 2026, maior número em quatro anos",
+    "tipo": "alerta_urgente",
+    "resumo": "O Brasil ultrapassou 2.900 casos confirmados de mpox em 2026, representando um aumento expressivo e o maior patamar desde 2022, com alerta para reforço na prevenção e monitoramento.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-alta-casos-2026-12-16",
     "dataPublicacao": "2026-12-16",
     "orgaoEmissor": "Ministério da Saúde",
