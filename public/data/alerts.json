@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-ms-vacinas-restritas-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Apesar de novas doses, vacinação contra mpox segue restrita e sem prazo para campanha",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Mesmo com o recebimento de 25 mil doses recentes, o Ministério da Saúde informou que a imunização continuará restrita aos grupos prioritários, sem previsão de chegada imediata aos postos de saúde ou início de campanha nacional.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ05rcnpGZW9CQmVSN3RLaEdyaU9qN2s2ZGdqZzBxQW5sbUxWa2F4NlBzTHRXRndlTWRzbVJaZThLS1hEM1ltcTBoTXpScG1wNl9CdkJzbGp0VzJPdVFLaE9HSnhDZlJWWWFQZDhCQVVST1dXWFRHekhQd0FKcGJNOVVsRzN0emR4aTF2RjJIVlNfR1hVNU42bEJJNzRMZmxiWnAwYWhnLVQtQWpmLVpyeG1VNmpMNFdnejdlX18tRXdqTE83M1p0RldKblpidHRvMUxHbDFPdlNXUVhfenhINjU2Z0pTdjZMdm16djRxMHhESk9FdXFoNU9B0gGIAkFVX3lxTE1GYXRfUU9Od1lzWlpXdG0yb2czeHlGTHEteWtWYmtBU1g5TFBWNTNOU1J0RGhid1Z2RmpNeVNjbnprd1ZGWWF3TXMtTkNmM05zaFZELUsxZjRWQzFEbHZ5OXFHaWhjVEZaNVdxWVVSem5iZ2V2dERxUmtUMjVOR0J0bnR2LTlldFNHMkZFbTFHLUVONm9zSjk3RGRBOXdwMU41aVlOWFg3ZFM3QW8tSk1OMnp5S0NFMnV5b0Q0dzhXRjBQclA0TC1CTHB4enE3Mlc2eFA2T2F5dDBqVXpEdldvM1FwQ1dhX3RjNi1uOEtfanVxZDM0dWNoaDMxRXptNmlSWVkyenZnWQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ms-negociacao-novas-vacinas-2026-12-16",
     "dataPublicacao": "2026-12-16",
     "orgaoEmissor": "Ministério da Saúde",
