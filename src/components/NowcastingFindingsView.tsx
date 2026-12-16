@@ -24,6 +24,7 @@ import { epidemicTimeSeries } from '../data/time_series';
 import type { EpidemiologicalWeekData } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 import { formatWeekToCommonDate } from '../utils/date_converters';
+import { PropagationRoutesMap } from './PropagationRoutesMap';
 
 interface NowcastingFindingsViewProps {
   onNavigateToTab: (tab: string) => void;
@@ -310,6 +311,9 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
           </table>
         </div>
       </div>
+
+      {/* Mapa Animado de Propagação e Rotas Interestaduais */}
+      <PropagationRoutesMap />
     </div>
   );
 };

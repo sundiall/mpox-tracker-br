@@ -289,3 +289,34 @@ test('patent timeline and Brazil strategic paths maintain structural invariants'
   assert.equal(brazilStrategicPaths.length, 3);
   assert.ok(brazilStrategicPaths.every((p) => p.destinatarios.length > 0 && p.mecanismoLegal.length > 0));
 });
+
+test('propagation_routes.json maintains 27-UF, route, wave, and weekly conservation invariants', () => {
+  const raw = JSON.parse(fs.readFileSync(path.join(rootDir, 'public', 'data', 'propagation_routes.json'), 'utf8'));
+  assert.equal(raw.ufs.length, 27);
+  const ufSet = new Set(raw.ufs.map((u) => u.uf));
+  for (const u of raw.ufs) {
+    assert.ok(u.lat >= -34 && u.lat <= 6, `Invalid lat for ${u.uf}`);
+    assert.ok(u.lon >= -75 && u.lon <= -32, `Invalid lon for ${u.uf}`);
+  }
+  assert.ok(raw.routes.length > 0);
+  for (const r of raw.routes) {
+    assert.ok(ufSet.has(r.src) && ufSet.has(r.dst) && r.src !== r.dst);
+    assert.ok(r.lag >= 1 && r.qValue < 0.05);
+  }
+  assert.ok(raw.waves.length >= 3);
+  for (const w of raw.waves) {
+    assert.ok(w.start <= w.end, `Wave ${w.id} start > end`);
+  }
+  assert.ok(raw.weekly.length > 0);
+  for (const frame of raw.weekly) {
+    const sumByUf = Object.values(frame.byUf).reduce((acc, v) => acc + v, 0);
+    assert.equal(frame.total, sumByUf, `Conservation mismatch in ${frame.semana}`);
+  }
+
+  const shapes = JSON.parse(fs.readFileSync(path.join(rootDir, 'public', 'data', 'brazil_uf_shapes.json'), 'utf8'));
+  assert.equal(Object.keys(shapes.ufs).length, 27);
+  for (const uf of ufSet) {
+    const s = shapes.ufs[uf];
+    assert.ok(s && typeof s.d === 'string' && s.d.startsWith('M') && Number.isFinite(s.cx) && Number.isFinite(s.cy), `Invalid SVG shape for ${uf}`);
+  }
+});
