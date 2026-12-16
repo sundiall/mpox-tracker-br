@@ -12,6 +12,39 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-casos-2932-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de mpox chegam a 2.932 no Brasil em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Painel epidemiológico do Ministério da Saúde aponta quase 3 mil casos confirmados da doença em 2026, com reforço no alerta para prevenção em todo o país.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PSmFTZUlXUm42LU5reVpObWFrWktMa3lsOHZOMmViQkNXeTZMbDZ6dWxpY3l2RU4yWVJfWWg5eVczaTJZVWxZTHQ4V3BMXzlTdk5rRklsTEpFT1hFQjRxMnVJanhrTDZjamUzR3FycHY3Mm5kcWc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ms-vacina-restrita-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde diz que vacinação seguirá restrita a grupos prioritários",
+    "tipo": "nota_tecnica",
+    "resumo": "Apesar da chegada recente de novas doses ao SUS, o governo federal reforça que a imunização contra a mpox continua direcionada exclusivamente aos grupos de risco definidos nas diretrizes.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQb21DMTZvUy1veWZHNmNaZk1ybC1mT2t3RmxqeHRlVnNabGFPa3loUndvNkhtTGRSLTIxTFlxSExpT2tTNFFMSFpuZzBKTktyM2xwS0VTWlpMc1ZGZzZEV0JjalVRQVMzN1pycEstVlVSTXd0UG82UG1nbEZYQ2hJSktWbmVRaWpBaXhmanNsVlRLejFCNi1HTHVHbWpJRVFZWldBdnh2U3RSc3EwSXZpMTE0MXB3ZndSeXFHQ2lhSEVtQW1nRVVyWmFtcWR4ZHZDaFVDQXF2Tk5zdlZmQUh6Y3g0SWJRVVVWWUNEbNIB-wFBVV95cUxOcFNZTzlfN1plVENXRWJBNWoxQlI1NklsZms1cW1SVWZaTTNjXzR0clFXdzBaTHJVcUJiWWgwNE9fX0tMTUpDZzZXQTg3RDhzSVdreGpDTTBEZ05ZOVlZVXprX21hRlB4Qmo2Y1lHQmRaY0ctOGJFdG1XMmZGVmVGTlc3YS1YTnRiM2w0YXBPZkZfNllxTFZXc3pMS2hJdGZPLWlPbzNvZHZKZG5SRzBHQ3BPRzVlMWhQTlRvYTNCbld0OTJFbWJleUZwNDJJSTloNnN2U21LUTduWGplR0V6cEdWQUtGOFNIVVhIcXZLTFlJbUZGR0poSFo1dw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-segunda-morte-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo confirma segunda morte por mpox em 2026 e soma 920 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Estado da Saúde de São Paulo confirma novo óbito associado à doença no estado, que já contabiliza centenas de casos confirmados neste ano.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPcXVqYmdWdXI0c19ObXB5ZmU0TFEzOHc1RUtIanZjVWNodjZNNTdBcmV0R1JSUkZqM1NUZXRzNzJwY1FLbnQ5d2U2WmFZZmxTTEUtRjlUMXIzeUFudll2azBUV05NcFRJSWo1dllQTWpuNlFQbk5mdVctMEkxYU0yMTBMZFRhX1NmZDYteS00b1JYLTJoQUcxdzZQekJGYmppRG1nSm5XRmQzZ2Ff0gG7AUFVX3lxTFBmOTVSOWFKSGZqdnpEeW1NcmtxODNuTHFycHRZSEFua3JlRUhHcFhvdlBxdzEtX0ZYeDVIV2lyVVhmNzZMT3lLMnY2TjB4X3AyLTl3VkZVYm5jNE5hSy1FOUZkcm5ub3dEeEJXVkdYVTQ2bGR5YjlBcnBvUWZQcEoxN1JlSVlNR2s3Y0h5Tzd5NG9EYXRuNk5YclhLTkh3bmVvT0RWQ0dVYXNtTW5oaFBpM0NBS2d1VEN0Mk0?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-nacional-2026-12-16-brasil-registra-2-932-casos-confirm",
     "dataPublicacao": "2026-12-16",
     "orgaoEmissor": "EBC / Agência Brasil",
