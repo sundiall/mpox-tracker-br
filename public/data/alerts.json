@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-br-casos-2932-2026-12-15",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil chega a 2.932 casos confirmados de mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O painel epidemiológico do Ministério da Saúde registra 2.932 casos confirmados de mpox em 2026, além de 97 casos prováveis e 2.534 em investigação, representando o maior total anual desde 2022.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-casos-3mil-2026-12-15",
     "dataPublicacao": "2026-12-15",
     "orgaoEmissor": "Ministério da Saúde",
