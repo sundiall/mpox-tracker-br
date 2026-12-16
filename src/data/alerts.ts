@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-25mil-doses-sus-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "SUS recebe 25 mil doses de vacina contra mpox e define grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra mpox via OPAS. Cada frasco permite até cinco aplicações, viabilizando a imunização de mais de 60 mil pessoas no SUS.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-recebe-25-mil-doses-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-casos-2026-12-16",
     "dataPublicacao": "2026-12-16",
     "orgaoEmissor": "EBC / Agência Brasil",
@@ -32,6 +43,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Levantamento aponta crescimento expressivo nos registros de mpox em 2026 no país, superando os patamares dos anos anteriores e com duplicação de óbitos em relação ao ano passado.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNVmI2RlROZGxvb2JmZWp0SktCMzdrZFlEaVpJQVkxWVVqeFE5My1xYm9zTkx5X0M5SHlKNEU2aE0wb3RRT2ROTWpRMzFXdE8yTW1DZGFxbFEzNUhCblZnR0NrdlBfSllFMWpyaDdEdUhjNDZfTW90aG1vczliRnhBdC16YXR6Y05pRmtXZ3lha3VMU1pYemstdTR6c3VMRDBTcnhGUC0yOEl0c1BCWFZxWFZhanZGV0lydkhNZkY2eUpMS04zUk1sZDc0dnZUb0lJOHpIUTVZa1k?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-pi-casos-2026-12-15",
+    "dataPublicacao": "2026-12-15",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí registra 12 casos confirmados de mpox em 2026 e investiga dezenas de suspeitas",
+    "tipo": "nota_tecnica",
+    "resumo": "Secretaria de Saúde do Piauí monitora o cenário epidemiológico com 12 casos confirmados e dezenas de notificações em investigação no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOQjRjbnRkRHhIR3ZwQ3RHUG54dXNEMkFNU3M2YmM5bE9VOUlrbUh1WlVxdVNsYS02Q0pZa1hJNTBkR3E2SGxKTUUtR2RlY1d0dHA1RHQwdXQ4QXV4X2VVMEcyMm0wQmdoQW9iNGlhSldvTXpha1pycG1SZEVoSmtHYWtR0gGQAUFVX3lxTFBjZlFpdkh1ZzR6R3dfaUJuYVhHLUQ2ZnZSRDNYYVVMUm55MEFyVlQ5N1ZpYlhOTTE4NF9ES0FLN0F6XzdiV3NBZ1dLVjJqWVNCalowWHNVSFBfMnVBTDhIVlN3WVFRdlFMc2E3TVpXZTE2MkpqUlhzd0hPeUpVUzc5Nmxud0M0MnhrSWNVbW9ONw?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-br-casos-dez-2026",
