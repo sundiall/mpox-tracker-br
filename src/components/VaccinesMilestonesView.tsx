@@ -428,6 +428,68 @@ export const VaccinesMilestonesView: FC<VaccinesMilestonesViewProps> = ({
         </div>
       </div>
 
+      {/* Card Explicativo: Por que -18.139 doses da cohorte 2023 não foram aplicadas */}
+      <div
+        className="bg-slate-900 border border-rose-800/50 rounded-xl p-5 space-y-3"
+        data-testid="unapplied-doses-explanation-card"
+      >
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 className="text-sm sm:text-base font-bold text-white flex items-center gap-2">
+            <AlertCircle className="w-4 h-4 text-rose-400 shrink-0" />
+            Por que 18.139 doses (−37,7%) da cohorte 2023 não foram aplicadas?
+          </h3>
+          <span className="text-[11px] font-mono px-2.5 py-0.5 rounded bg-rose-950/70 text-rose-300 border border-rose-800/60">
+            48.052 distribuídas • 29.913 aplicadas (62%)
+          </span>
+        </div>
+
+        <p className="text-xs text-slate-300 leading-relaxed">
+          Embora não haja descarte em massa recente em 2026 (cenário atual de escassez), o balanço da primeira campanha nacional (iniciada em março de 2023) apontou que apenas <strong>4 estados</strong> (PA, PE, SE e TO) aplicaram 100% das doses recebidas, enquanto diversos estados aplicaram menos da metade e outros registraram perdas técnicas locais (como RR e PB).
+        </p>
+
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
+            <span className="font-semibold text-rose-300">1. Validade curta pós-descongelamento</span>
+            <p className="text-[11px] text-slate-300 leading-relaxed">
+              Ultracongelada (−60 °C a −40 °C), a vacina MVA-BN dura até 60 meses; porém, após descongelada para sala de vacina (+2 °C a +8 °C), vence em apenas <strong>28 dias</strong> (e em poucas horas após perfurar o frasco).
+            </p>
+          </div>
+          <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
+            <span className="font-semibold text-amber-300">2. Queda de casos &amp; critérios rígidos</span>
+            <p className="text-[11px] text-slate-300 leading-relaxed">
+              A entrega em mar/2023 ocorreu após o recuo da 1ª onda, sob elegibilidade inicial restrita a PVHIV com CD4 &lt; 200 e laboratórios NB-3, tardando a abertura ampla para usuários de PrEP.
+            </p>
+          </div>
+          <div className="p-3 bg-slate-950 rounded-lg border border-slate-800 space-y-1">
+            <span className="font-semibold text-cyan-300">3. Assimetria &amp; baixa redistribuição</span>
+            <p className="text-[11px] text-slate-300 leading-relaxed">
+              Sem busca ativa suficiente e sem remanejamento interestadual ágil antes do descongelamento, estoques ociosos perderam prazo enquanto polos como RJ e SP enfrentavam alta demanda.
+            </p>
+          </div>
+        </div>
+
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1.5 pt-2 border-t border-slate-800 text-[11px] text-slate-400">
+          <strong className="text-slate-300">Fontes apuradas:</strong>
+          <span>Levantamento G1 / Secretarias Estaduais de Saúde (Set/2024: 48.052 dist. vs. 29.913 apl.)</span>
+          <a
+            href="https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/anvisa-prorroga-liberacao-de-vacina-contra-monkeypox-para-uso-pelo-ministerio-da-saude"
+            target="_blank"
+            rel="noreferrer"
+            className="text-cyan-400 hover:underline inline-flex items-center gap-1"
+          >
+            Anvisa — Prorrogação de validade MVA-BN <ExternalLink className="w-3 h-3" />
+          </a>
+          <a
+            href="https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf"
+            target="_blank"
+            rel="noreferrer"
+            className="text-cyan-400 hover:underline inline-flex items-center gap-1"
+          >
+            Ministério da Saúde (DPNI / SVSA — Critérios &amp; Cadeia de Frio) <ExternalLink className="w-3 h-3" />
+          </a>
+        </div>
+      </div>
+
       {/* Destaque Científico Especial: Estratégia de 1/5 da Dose no Rio de Janeiro e Brasil */}
       <div className="bg-slate-900 border border-cyan-800/60 rounded-xl p-5 space-y-3">
         <div className="flex items-start gap-4">

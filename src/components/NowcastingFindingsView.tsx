@@ -23,6 +23,7 @@ import { nationalSummary } from '../data/epidemiology';
 import { epidemicTimeSeries } from '../data/time_series';
 import type { EpidemiologicalWeekData } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
+import { formatWeekToCommonDate } from '../utils/date_converters';
 
 interface NowcastingFindingsViewProps {
   onNavigateToTab: (tab: string) => void;
@@ -57,6 +58,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
     const total = tail.length;
     const rows: Array<{
       semana: string;
+      intervaloDatas: string;
       lagLabel: string;
       completitudPct: number;
       observados: number;
@@ -85,6 +87,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
       const pendentesEstimados = Math.max(0, nowcastMediana - observados);
       rows.push({
         semana: d.semana,
+        intervaloDatas: formatWeekToCommonDate(d.semana, 'intervalo_completo'),
         lagLabel: `d=${lag}`,
         completitudPct: Math.round(compInfo.factor * 1000) / 10,
         observados,
@@ -100,6 +103,8 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
   const recent12WeeksData = useMemo(() => {
     return liveTimeSeries.slice(-12).map((d) => ({
       semana: d.semana.replace('2026-', ''),
+      semanaFull: d.semana,
+      intervaloDatas: formatWeekToCommonDate(d.semana, 'intervalo_completo'),
       confirmados: d.casosConfirmados ?? d.casosNovos,
       provaveis: d.casosProvaveis ?? 0,
       mediaMovel: d.mediaMovel7d
@@ -206,6 +211,9 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
                 <XAxis dataKey="semana" stroke="#94a3b8" fontSize={10} />
                 <YAxis stroke="#94a3b8" fontSize={10} />
                 <Tooltip
+                  labelFormatter={(label, payload) =>
+                    payload?.[0]?.payload?.intervaloDatas || formatWeekToCommonDate(String(label), 'intervalo_completo')
+                  }
                   contentStyle={{ backgroundColor: '#020617', borderColor: '#334155', borderRadius: '0.5rem', fontSize: '11px' }}
                 />
                 <Legend wrapperStyle={{ fontSize: '11px' }} />
@@ -238,6 +246,9 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
                 <XAxis dataKey="semana" stroke="#94a3b8" fontSize={10} />
                 <YAxis stroke="#94a3b8" fontSize={10} />
                 <Tooltip
+                  labelFormatter={(label, payload) =>
+                    payload?.[0]?.payload?.intervaloDatas || formatWeekToCommonDate(String(label), 'intervalo_completo')
+                  }
                   contentStyle={{ backgroundColor: '#020617', borderColor: '#334155', borderRadius: '0.5rem', fontSize: '11px' }}
                 />
                 <Legend wrapperStyle={{ fontSize: '11px' }} />
@@ -283,7 +294,9 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
                 return (
                   <tr key={row.lag} className="hover:bg-slate-800/30">
                     <td className="py-2.5 pr-3 font-mono text-cyan-300 whitespace-nowrap">{row.label}</td>
-                    <td className="py-2.5 pr-3 font-mono text-slate-400 whitespace-nowrap">{dyn?.semana ?? '—'}</td>
+                    <td className="py-2.5 pr-3 font-mono text-slate-400 whitespace-nowrap">
+                      {dyn ? dyn.intervaloDatas : '—'}
+                    </td>
                     <td className="py-2.5 pr-3 font-bold text-amber-300">{row.pctLabel}</td>
                     <td className="py-2.5 pr-3 text-right font-mono">{dyn ? dyn.observados.toLocaleString('pt-BR') : '—'}</td>
                     <td className="py-2.5 pr-3 text-right font-mono font-bold text-emerald-300">
