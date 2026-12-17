@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-br-altamira-ferias-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Prefeitura Municipal de Altamira",
+    "ufRelacionada": "PA",
+    "titulo": "Com aumento dos casos de mpox no Brasil, Altamira reforça orientações de prevenção e cuidados durante viagens de férias",
+    "tipo": "alerta_urgente",
+    "resumo": "Prefeitura Municipal de Altamira emite orientações de prevenção e cuidados durante viagens de férias devido ao aumento de casos de mpox no país.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeS1PeksyR1M3Q3NERl9oU2JGY3JEMHVKd19aYm41LWcwLWtkamhvd21BRXJZX19kTlVyLUFWblljWi1QbllyOVgwUnRGaGRKMGoxM3dxcDBwR2NnSmptSXYzMnBYRTlrOHROeFlhRkt6MlBhMFI4ZUhEckQ2OWJqalZTRE9vWWhxR2tHQjdNTTJEdkJfMDdxejNUUnNkR2dtVjBPLVVLdVBvV2praFpvelRUWDBBUVp1MDMtZHlQSXR3MldYSDVqRlo2bGFUUlVuTmNtQ2ROQVRwTnQ2VWFj?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alerta-mpox-casos-quase-triplicam-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Fonte Oficial",

@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-17T12:14:11.936711-03:00",
-  "totalItensVarredura": 44,
+  "timestamp": "2026-12-17T13:07:30.224487-03:00",
+  "totalItensVarredura": 47,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
@@ -8,92 +8,81 @@
         "titulo": "Chegada de lote com 25 mil doses de vacinas contra mpox ao SUS",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra mpox para reforçar os estoques do SUS, com discussões em andamento para futuras aquisições com laboratórios no Japão e na China."
+        "descricao": "O Ministério da Saúde recebeu um novo lote com 25 mil doses da vacina contra mpox para reforçar o estoque do SUS, com distribuição em andamento para estados e capitais em meio ao aumento de casos."
       },
       {
-        "titulo": "Atingido patamar de quase 3 mil casos confirmados de mpox no Brasil em 2026",
+        "titulo": "Brasil busca novas aquisições internacionais de vacinas",
         "dataEstimada": "2026-12",
-        "categoria": "vigilancia",
-        "descricao": "Painel epidemiológico do Ministério da Saúde registra quase 3 mil casos confirmados de mpox em 2026, com foco de alerta e pressão pública por ampliação da campanha de vacinação."
+        "categoria": "vacina",
+        "descricao": "O governo brasileiro, por meio do Ministério da Saúde e da Anvisa, iniciou conversas com laboratórios no Japão e na China para negociar a compra de novas remessas de imunizantes contra a mpox."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alerta-mpox-casos-quase-triplicam-2026-12-17",
+        "id": "alert-br-altamira-ferias-2026-12-17",
         "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "Nacional",
-        "titulo": "Casos de Mpox no Brasil quase triplicam; saiba como ocorre a transmissão e como se prevenir",
+        "orgaoEmissor": "Prefeitura Municipal de Altamira",
+        "ufRelacionada": "PA",
+        "titulo": "Com aumento dos casos de mpox no Brasil, Altamira reforça orientações de prevenção e cuidados durante viagens de férias",
         "tipo": "alerta_urgente",
-        "resumo": "Reportagens apontam o crescimento expressivo dos casos de mpox no Brasil em 2026, reforçando medidas preventivas, formas de transmissão e orientações à população.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMidenciais",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alerta-mpox-mortes-2026-exame",
-        "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "Nacional",
-        "titulo": "Mpox: Brasil registra cinco mortes em 2026; veja sintomas, transmissão e quem pode se vacinar",
-        "tipo": "alerta_urgente",
-        "resumo": "Balanço nacional confirma cinco óbitos por mpox no país ao longo de 2026, detalhando o perfil dos casos, sintomas e critérios atuais para imunização.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiuAFBVV",
+        "resumo": "Prefeitura Municipal de Altamira emite orientações de prevenção e cuidados durante viagens de férias devido ao aumento de casos de mpox no país.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeS1PeksyR1M3Q3NERl9oU2JGY3JEMHVKd19aYm41LWcwLWtkamhvd21BRXJZX19kTlVyLUFWblljWi1QbllyOVgwUnRGaGRKMGoxM3dxcDBwR2NnSmptSXYzMnBYRTlrOHROeFlhRkt6MlBhMFI4ZUhEckQ2OWJqalZTRE9vWWhxR2tHQjdNTTJEdkJfMDdxejNUUnNkR2dtVjBPLVVLdVBvV2praFpvelRUWDBBUVp1MDMtZHlQSXR3MldYSDVqRlo2bGFUUlVuTmNtQ2ROQVRwTnQ2VWFj?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alerta-mpox-piaui-25-casos-2026-12-17",
+        "id": "alert-pi-sesapi-25-casos-2026-12-17",
         "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "SESAPI",
+        "orgaoEmissor": "G1",
         "ufRelacionada": "PI",
         "titulo": "Número de casos confirmados de Mpox sobe para 25 no Piauí, afirma Sesapi",
-        "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde do Piauí (Sesapi) atualiza os dados locais e confirma 25 casos de mpox no estado.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMijwFBVV",
+        "tipo": "nota_tecnica",
+        "resumo": "A Secretaria de Estado da Saúde do Piauí (Sesapi) confirmou que o total de casos de mpox no estado subiu para 25, mantendo o monitoramento ativo.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3kzNXhpNUVtLXVzUFlGMVZUSkVqN19hSGNZOTlyOWdONDdzTE5mTENiQWpLVVhkR0t5eGxSVU1HUVpRbHZ1a20yOEJuc1FnN25nemIzOHBINGJBTWJPUjloY0ZZbmsxR2lrcUI4dTNJeFRXbkVtS01TVHZneGdGWjJld2RjdTl4bXBTNGZCb9IBngFBVV95cUxNZmlBNWxuMXhCLTVFc3daVHMyZWxHWFJpcDJ3emxUbFZiVXBQaUFNXzZYTHpfOXQ1SlZxN0JKdG5laEN5ZGY2Q2FCWF8wSUlLSXFlT2lkUDRDcVQ4Vk5YVE4tOF9tTl9ucWZHY3oyYnh2akFVUm9RWDZmMDNsMEVzZ0FyYURZeV9OT0tvby0xNzdUTTE2WHVaYTh2ZnZKdw?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alerta-mpox-parana-24-casos-lotes-2026-12-17",
+        "id": "alert-pr-lote-vacinas-2026-12-17",
         "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "Gazeta do Paraná",
         "ufRelacionada": "PR",
-        "titulo": "Paraná registra 24 casos de mpox em 2026 e recebe lote de doses da vacina",
+        "titulo": "Paraná registra 24 casos de mpox em 2026 e recebe lote de 25 mil doses da vacina",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O estado do Paraná contabiliza 24 casos confirmados da doença em 2026 e passa a receber lotes de vacinas para o enfrentamento.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV",
+        "resumo": "O Paraná contabiliza 24 casos de mpox em 2026 e passa a integrar a distribuição de doses para reforçar a imunização nos grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDBjbENrSU54V3lOcUtTTHpGWWVFSE9tSzVUbm1wZzJDOWhGaG5vS2JOakhmRXVuMWhWRHNUMHk4bTk2QUlJb2lOa2VfTHY1NFVjRFFVdGtFN3RRbGozcnJJay1zcUczMlZDY25WNVFzcHZHaXUwWFpfQ2hPZWR1b3VHbTRDUmRFOVFyZVBoUWtxcVk2VXg5S19lbThONWg3Q3pRSl9WUnhVcU9BSklNYlJISFpaeDRWQnc?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alerta-mpox-governo-prazos-vacinas-2026-12-17",
-        "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras em massa",
-        "tipo": "nota_tecnica",
-        "resumo": "Ministério da Saúde esclarece que o imunizante não pode estar presente em todos os postos de saúde de forma generalizada e pontua tratativas internacionais em andamento.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alerta-sp-segunda-morte-2026-12-16",
+        "id": "alert-br-busca-japao-china-2026-12-16",
         "dataPublicacao": "2026-12-16",
-        "orgaoEmissor": "SES-SP",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "Nacional",
+        "titulo": "Brasil busca Japão e China para conseguir novas vacinas contra MPox",
+        "tipo": "nota_tecnica",
+        "resumo": "Ministério da Saúde e Anvisa buscam novos acordos com laboratórios internacionais do Japão e da China para ampliar os estoques de vacinas contra a mpox no SUS.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2dmMmhVa2VybEFXMEpNR2R3VlktbTQzbDRyS1hEOFlZdWI1WmhWZGxnLTJ3YXJWNkRNUWJBX0JLalBzRlpvYlZEem1rNTc5ejFPYkw4NWpON3dWZ0VhcUtpbFVIZHRiSkgwWjJJVFU1LTB0VFk0YnM3aHp1REJ6QXo2VmNMRDQxVU96dE5nUU03LVhQd1J2eklheEJiRVRfS1drTFJBU0ZmUQ?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-sp-segunda-morte-2026-12-16",
+        "dataPublicacao": "2026-12-16",
+        "orgaoEmissor": "Agência Brasil",
         "ufRelacionada": "SP",
         "titulo": "São Paulo confirma segunda morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou a segunda morte por mpox no estado em 2026, referente a um paciente residente em Mogi Guaçu.",
+        "resumo": "Secretaria Estadual da Saúde de São Paulo confirmou a segunda morte por mpox no estado em 2026, referente a um homem de 41 anos de Mogi Guaçu com comorbidade autoimune.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
-        "categoria": "Vigilância"
+        "categoria": "Epidemiologia"
       },
       {
-        "id": "alerta-ms-balanco-3-mil-casos-2026-12-16",
-        "dataPublicacao": "2026-12-16",
-        "orgaoEmissor": "Ministério da Saúde",
+        "id": "alert-br-quase-3-mil-casos-2026-12-15",
+        "dataPublicacao": "2026-12-15",
+        "orgaoEmissor": "Agência Brasil",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil registra quase 3 mil casos confirmados de mpox em 2026",
-        "tipo": "nota_tecnica",
-        "resumo": "Dados consolidados pelo Ministério da Saúde mostram que o Brasil atingiu 2.932 casos confirmados de mpox em 2026, com milhares de casos em investigação e reforço no monitoramento nacional.",
+        "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "O painel epidemiológico do Ministério da Saúde registra 2.932 casos confirmados de mpox no Brasil em 2026, com alerta para reforço das medidas de prevenção.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
-        "categoria": "Epidemiologia"
+        "categoria": "Vigilância"
       }
     ]
   }
