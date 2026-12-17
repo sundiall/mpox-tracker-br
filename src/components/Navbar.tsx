@@ -1,3 +1,4 @@
+import { useState } from 'react';
 import type { FC } from 'react';
 import { 
   Activity, 
@@ -8,7 +9,9 @@ import {
   ShieldCheck,
   MessageSquare,
   TrendingUp,
-  Scale
+  Scale,
+  Link2,
+  Check
 } from 'lucide-react';
 import { syncMetadata } from '../data/sync_status';
 
@@ -23,6 +26,14 @@ export const Navbar: FC<NavbarProps> = ({
   onSelectTab,
   onOpenFeedback
 }) => {
+  const [copiedLink, setCopiedLink] = useState(false);
+
+  const handleCopyDirectLink = () => {
+    if (typeof window === 'undefined') return;
+    navigator.clipboard?.writeText(window.location.href).catch(() => {});
+    setCopiedLink(true);
+    window.setTimeout(() => setCopiedLink(false), 2000);
+  };
   const tabs = [
     { id: 'painel', label: 'Painel Geral & Séries', icon: Activity },
     { id: 'vacinas', label: 'Marcos & Vacinas', icon: Syringe },
@@ -62,6 +73,26 @@ export const Navbar: FC<NavbarProps> = ({
 
           {/* Status do Sistema & Botão de Feedback */}
           <div className="flex items-center gap-2 self-start md:self-auto">
+            <button
+              type="button"
+              onClick={handleCopyDirectLink}
+              data-testid="copy-direct-link-btn"
+              className="flex items-center gap-1.5 text-xs text-slate-200 bg-slate-900 hover:bg-slate-800 px-2.5 py-1.5 rounded-lg border border-slate-700 transition-colors font-medium cursor-pointer"
+              title="Copiar link direto para esta aba/seção"
+            >
+              {copiedLink ? (
+                <>
+                  <Check className="w-3.5 h-3.5 text-emerald-400" />
+                  <span className="text-emerald-300">Copiado!</span>
+                </>
+              ) : (
+                <>
+                  <Link2 className="w-3.5 h-3.5 text-cyan-400" />
+                  <span className="hidden sm:inline">Copiar link</span>
+                </>
+              )}
+            </button>
+
             {onOpenFeedback && (
               <button
                 type="button"

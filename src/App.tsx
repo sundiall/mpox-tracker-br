@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { statesData } from './data/epidemiology';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
@@ -10,18 +10,69 @@ import { VaccinationSitesView } from './components/VaccinationSitesView';
 import { AlertsRSSView } from './components/AlertsRSSView';
 import { NowcastingFindingsView } from './components/NowcastingFindingsView';
 import { PatentTimelineView } from './components/PatentTimelineView';
+import { buildAppUrl, parseAppUrlState } from './utils/url_state.ts';
 
 export function App() {
-  const [activeTab, setActiveTab] = useState<string>('painel');
-  const [selectedUF, setSelectedUF] = useState<string | null>(null);
+  const initialUrl =
+    typeof window !== 'undefined'
+      ? parseAppUrlState(window.location.search, window.location.hash)
+      : { tab: 'painel' as const, uf: null, section: null };
+
+  const [activeTab, setActiveTab] = useState<string>(initialUrl.tab);
+  const [selectedUF, setSelectedUF] = useState<string | null>(initialUrl.uf);
   const [isFeedbackOpen, setIsFeedbackOpen] = useState(false);
+
+  const handleSelectTab = (tab: string) => {
+    setActiveTab(tab);
+    if (typeof window !== 'undefined') {
+      const nextUrl = buildAppUrl(window.location.pathname, tab, selectedUF, null);
+      window.history.pushState({ tab, uf: selectedUF }, '', nextUrl);
+    }
+  };
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const nextUrl = buildAppUrl(
+      window.location.pathname,
+      activeTab,
+      selectedUF,
+      window.location.hash ? window.location.hash.slice(1) : null
+    );
+    const current = `${window.location.pathname}${window.location.search}${window.location.hash}`;
+    if (current !== nextUrl) {
+      window.history.replaceState({ tab: activeTab, uf: selectedUF }, '', nextUrl);
+    }
+  }, [activeTab, selectedUF]);
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return;
+    const onPopState = () => {
+      const parsed = parseAppUrlState(window.location.search, window.location.hash);
+      setActiveTab(parsed.tab);
+      setSelectedUF(parsed.uf);
+    };
+    window.addEventListener('popstate', onPopState);
+    return () => window.removeEventListener('popstate', onPopState);
+  }, []);
+
+  useEffect(() => {
+    if (typeof window === 'undefined' || !window.location.hash) return;
+    const targetId = window.location.hash.slice(1);
+    const timer = window.setTimeout(() => {
+      const el =
+        document.getElementById(targetId) ||
+        document.querySelector(`[data-testid="${CSS.escape(targetId)}"]`);
+      if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    }, 80);
+    return () => window.clearTimeout(timer);
+  }, [activeTab]);
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 flex flex-col font-sans selection:bg-cyan-500/30 selection:text-cyan-200">
       {/* Barra de Navegação Superior */}
       <Navbar
         activeTab={activeTab}
-        onSelectTab={setActiveTab}
+        onSelectTab={handleSelectTab}
         onOpenFeedback={() => setIsFeedbackOpen(true)}
       />
 
@@ -38,7 +89,7 @@ export function App() {
               states={statesData}
               selectedUF={selectedUF}
               onSelectUF={setSelectedUF}
-              onNavigateToTab={setActiveTab}
+              onNavigateToTab={handleSelectTab}
             />
           )}
         </section>
@@ -100,7 +151,7 @@ export function App() {
         >
           {activeTab === 'nowcasting' && (
             <NowcastingFindingsView
-              onNavigateToTab={setActiveTab}
+              onNavigateToTab={handleSelectTab}
             />
           )}
         </section>

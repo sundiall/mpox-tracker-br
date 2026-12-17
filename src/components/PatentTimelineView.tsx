@@ -441,6 +441,7 @@ export const PatentTimelineView: FC = () => {
 
       {/* Vacina Nacional em Desenvolvimento em Minas Gerais (CTVacinas / UFMG) */}
       <div
+        id="vacina-mg"
         className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4"
         data-testid="mg-vaccine-section"
       >

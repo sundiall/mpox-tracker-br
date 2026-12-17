@@ -183,6 +183,7 @@ export const ClinicalGuideFAQView: FC = () => {
 
       {/* Seção 2B: Clados do Vírus (Clado I, Ib e Clado II) */}
       <div
+        id="clados"
         className="bg-slate-900/80 border border-slate-800 rounded-2xl p-5 backdrop-blur-md space-y-4"
         data-testid="clades-section"
       >

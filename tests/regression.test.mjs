@@ -27,6 +27,7 @@ import {
 } from '../src/data/vaccines_patent_timeline.ts';
 import { mpoxClades, faqList } from '../src/data/clinical_guide.ts';
 import { computeAdaptiveNowcastSeries, parseBayesianNowcastCsv } from '../src/utils/nowcasting.ts';
+import { buildAppUrl, parseAppUrlState } from '../src/utils/url_state.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
 import {
   formatDateBrasilia,
@@ -361,4 +362,16 @@ test('adaptive nowcasting prevents upward d=0 explosion on declining curves and 
   const withBayes = computeAdaptiveNowcastSeries(decliningSynthetic, { d0: 0.02, d1: 0.634, d2: 0.895, d3: 1.0 }, parsed);
   assert.equal(withBayes[3].nowcastMediana, 247);
   assert.equal(withBayes[3].fonteModelo, 'Bayesiano (vintages)');
+});
+
+test('URL deep-linking parses and builds tab, UF, and section anchors safely', () => {
+  const parsed = parseAppUrlState('?tab=patentes&uf=mg', '#vacina-mg');
+  assert.deepEqual(parsed, { tab: 'patentes', uf: 'MG', section: 'vacina-mg' });
+
+  const invalid = parseAppUrlState('?tab=unknown&uf=123', '');
+  assert.deepEqual(invalid, { tab: 'painel', uf: null, section: null });
+
+  assert.equal(buildAppUrl('/', 'painel', null, null), '/');
+  assert.equal(buildAppUrl('/', 'nowcasting', null, null), '/?tab=nowcasting');
+  assert.equal(buildAppUrl('/', 'guia', 'RJ', 'clados'), '/?tab=guia&uf=RJ#clados');
 });
