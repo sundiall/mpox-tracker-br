@@ -218,6 +218,60 @@ export const faqList: FAQItem[] = [
     resposta: 'Não há antiviral específico recomendado para uso rotineiro contra a mpox. Na grande maioria dos casos, a doença é autolimitada e o manejo clínico é sintomático e de suporte (analgésicos para dor e febre, hidratação, manejo de dor anorretal/proctite e higiene rigorosa das lesões com água e sabão neutro para evitar infecção bacteriana secundária). O antiviral Tecovirimat (TPOXX) deixou de ser administrado porque três grandes ensaios clínicos randomizados demonstraram que ele não tem eficácia clínica na redução do tempo de resolução das lesões nem no clareamento viral: PALM 007 (Clado I, publicado no NEJM), STOMP (Clado II, publicado no NEJM) e UNITY (apresentado em congresso científico, aguardando publicação).',
     destaque: 'Evite o uso de pomadas caseiras, álcool ou substâncias irritantes diretamente sobre as lesões abertas. Em casos graves ou imunossuprimidos, procure atendimento hospitalar para suporte clínico especializado.',
     referencias: [scientificReferences[5], scientificReferences[6]]
+  },
+  {
+    id: 'faq-clados',
+    categoria: 'transmissao',
+    pergunta: 'O que significam Clado I, Clado Ib e Clado IIb do vírus da mpox?',
+    resposta: 'Um clado é um ramo genético principal do vírus MPXV. O Clado I (antes associado à África Central/Cuenca do Congo) divide-se em Clado Ia (transmissão zoonótica/intrafamiliar clássica) e Clado Ib (subvariante identificada em 2023–2024 no leste da RDC com transmissão sustentada pessoa a persona, motivo da declaração de ESPII pela OMS em ago/2024). Já o Clado II (antes África Occidental) divide-se em Clado IIa e Clado IIb — este último responsável pelo surto global desde 2022 e pela grande maioria dos casos no Brasil.',
+    destaque: 'As vacinas de plataforma MVA (JYNNEOS e a candidata nacional da UFMG) oferecem imunidade cruzada entre os clados, enquanto a vigilância genômica monitora eventual introdução do Clado Ib.',
+    referencias: [scientificReferences[2], scientificReferences[5]]
+  }
+];
+
+export interface MpoxCladeInfo {
+  id: string;
+  nome: string;
+  nomeAnterior: string;
+  sublinajes: { codigo: string; resumo: string }[];
+  gravidade: string;
+  relevanciaBrasil: string;
+}
+
+export const mpoxClades: MpoxCladeInfo[] = [
+  {
+    id: 'clado-1',
+    nome: 'Clado I (Ia e Ib)',
+    nomeAnterior: 'Antigo clado da África Central / Cuenca do Congo',
+    sublinajes: [
+      {
+        codigo: 'Clado Ia',
+        resumo: 'Linhagem clássica na República Democrática do Congo (RDC) e países vizinhos, ligada sobretudo a contato zoonótico e surtos intrafamiliares.'
+      },
+      {
+        codigo: 'Clado Ib',
+        resumo: 'Subvariante detectada em 2023–2024 no leste da RDC com mutações associadas à transmissão sustentada pessoa a pessoa (contato íntimo e sexual), motivando a ESPII da OMS em ago/2024.'
+      }
+    ],
+    gravidade: 'Historicamente associado a quadros clínicos mais severos em contextos com menor acesso a suporte hospitalar.',
+    relevanciaBrasil: 'Alvo prioritário da vigilância genômica no Brasil e de avaliações específicas de eficácia (como o ensaio PALM 007 para tecovirimat).'
+  },
+  {
+    id: 'clado-2',
+    nome: 'Clado II (IIa e IIb)',
+    nomeAnterior: 'Antigo clado da África Ocidental',
+    sublinajes: [
+      {
+        codigo: 'Clado IIa',
+        resumo: 'Linhagem tradicional endêmica na África Ocidental.'
+      },
+      {
+        codigo: 'Clado IIb',
+        resumo: 'Linhagem responsável pelo surto global iniciado em 2022 e pela ampla maioria dos casos notificados no Brasil e nas Américas.'
+      }
+    ],
+    gravidade: 'Associado em geral a menor letalidade comparado ao Clado I, embora possa causar dor intensa, proctite e complicações em imunossuprimidos.',
+    relevanciaBrasil: 'Circulação predominante no país; vacinas de plataforma MVA (MVA-BN / UFMG) induzem proteção cruzada contra ambos os clados.'
   }
 ];
 

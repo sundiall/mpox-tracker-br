@@ -8,12 +8,14 @@ import {
   ExternalLink, 
   Search, 
   AlertCircle,
-  HeartHandshake
+  HeartHandshake,
+  Dna
 } from 'lucide-react';
 import { 
   clinicalStages, 
   scientificReferences, 
-  faqList
+  faqList,
+  mpoxClades
 } from '../data/clinical_guide';
 
 export const ClinicalGuideFAQView: FC = () => {
@@ -176,6 +178,58 @@ export const ClinicalGuideFAQView: FC = () => {
             derem lugar a uma nova camada lisa de pele rosada ou reepitelizada. Jamais arranque as cascas, pois isso expõe vírus viável e
             aumenta o risco de cicatrizes profundas.
           </div>
+        </div>
+      </div>
+
+      {/* Seção 2B: Clados do Vírus (Clado I, Ib e Clado II) */}
+      <div
+        className="bg-slate-900/80 border border-slate-800 rounded-2xl p-5 backdrop-blur-md space-y-4"
+        data-testid="clades-section"
+      >
+        <div className="border-b border-slate-800 pb-3">
+          <h3 className="text-base sm:text-lg font-bold text-white flex items-center gap-2">
+            <Dna className="w-5 h-5 text-purple-400" />
+            Clados do Vírus Mpox (Clado I, Clado Ib e Clado II)
+          </h3>
+          <p className="text-xs text-slate-400 mt-0.5">
+            Entenda o que significam as linhagens genéticas citadas em alertas sanitários, vigilância genômica e estudos clínicos
+          </p>
+        </div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
+          {mpoxClades.map((clado, idx) => (
+            <div
+              key={clado.id}
+              className="p-4 rounded-xl bg-slate-950/80 border border-slate-800 space-y-3"
+            >
+              <div>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h4 className={`text-sm font-bold ${idx === 0 ? 'text-amber-300' : 'text-cyan-300'}`}>
+                    {clado.nome}
+                  </h4>
+                  <span className="text-[10px] font-mono text-slate-400">{clado.nomeAnterior}</span>
+                </div>
+              </div>
+
+              <div className="space-y-2">
+                {clado.sublinajes.map((sub) => (
+                  <div key={sub.codigo} className="border-l-2 border-purple-500/50 pl-3 space-y-0.5">
+                    <div className="font-semibold text-white">{sub.codigo}</div>
+                    <p className="text-[11px] text-slate-300 leading-relaxed">{sub.resumo}</p>
+                  </div>
+                ))}
+              </div>
+
+              <div className="pt-2 border-t border-slate-800/80 space-y-1 text-[11px]">
+                <p className="text-slate-300">
+                  <strong className="text-slate-200">Perfil clínico:</strong> {clado.gravidade}
+                </p>
+                <p className="text-slate-300">
+                  <strong className="text-emerald-300">Relevância no Brasil:</strong> {clado.relevanciaBrasil}
+                </p>
+              </div>
+            </div>
+          ))}
         </div>
       </div>
 

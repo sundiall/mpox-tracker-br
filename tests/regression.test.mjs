@@ -25,6 +25,7 @@ import {
   brazilStrategicPaths,
   mgVaccineDevelopment
 } from '../src/data/vaccines_patent_timeline.ts';
+import { mpoxClades, faqList } from '../src/data/clinical_guide.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
 import {
   formatDateBrasilia,
@@ -327,4 +328,12 @@ test('propagation_routes.json maintains 27-UF, route, wave, and weekly conservat
     const s = shapes.ufs[uf];
     assert.ok(s && typeof s.d === 'string' && s.d.startsWith('M') && Number.isFinite(s.cx) && Number.isFinite(s.cy), `Invalid SVG shape for ${uf}`);
   }
+});
+
+test('clinical guide includes Clado I (Ia/Ib) and Clado II (IIa/IIb) metadata and FAQ', () => {
+  assert.equal(mpoxClades.length, 2);
+  const subCodes = new Set(mpoxClades.flatMap((c) => c.sublinajes.map((s) => s.codigo)));
+  assert.ok(subCodes.has('Clado Ia') && subCodes.has('Clado Ib'));
+  assert.ok(subCodes.has('Clado IIa') && subCodes.has('Clado IIb'));
+  assert.ok(faqList.some((f) => f.id === 'faq-clados'));
 });
