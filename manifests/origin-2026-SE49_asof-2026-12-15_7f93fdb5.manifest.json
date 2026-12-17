@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0.0",
+  "issued_at_utc": "2026-12-17T23:30:57Z",
+  "origin_week": "2026-SE49",
+  "target_weeks": [
+    "2026-SE50",
+    "2026-SE51",
+    "2026-SE52"
+  ],
+  "horizons_weeks": [
+    1,
+    2,
+    3
+  ],
+  "monitored_ufs": [
+    "SP",
+    "RJ",
+    "MG",
+    "CE",
+    "DF",
+    "PR",
+    "SC",
+    "GO",
+    "RS",
+    "BA",
+    "PE",
+    "AM"
+  ],
+  "submission_file": "submissions/origin-2026-SE49_asof-2026-12-15_7f93fdb5.csv",
+  "submission_csv_sha256": "c6c951d836c3c84784aba01c7997b2d13af542303e46d3857b979c34ab756685",
+  "prev_manifest_sha256": "8e2a6347816d96abade37f6bf6fbcbeeebfae739d4628151a27cb08a6d4ca7e5",
+  "data_lineage": {
+    "vintage_id": "uf_vintage_2026-12-15_623f464",
+    "as_of_utc": "2026-12-15T22:06:45Z",
+    "source_main_commit": "623f464ca88b3e6d146ffd908407eab2feab6cd8",
+    "time_series_blob_sha256": "40bdf54f2250fb77e7ce9c5601d0750b4009b1dcd38ef854e6041d139f23bdb7",
+    "canonical_panel_sha256": "7f93fdb5a7d7791fe74b91cbf6200c095fc38a558247e0eed1cc9ef50d7a56bb",
+    "nowcasting_branch_commit": "5a53f46b183798cf0f077b900a1a706e54cf7aa2"
+  },
+  "model_provenance": {
+    "foundation_checkpoint": "google/timesfm-2.5-200m-pytorch",
+    "timesfm_version": "3.0.2",
+    "torch_version": "2.14.1+cu130",
+    "device": "NVIDIA GeForce RTX 5070 Laptop GPU",
+    "max_context": 128,
+    "frozen_cascade_xreg": {
+      "xreg_mode": "xreg + timesfm",
+      "ridge": 100.0
+    },
+    "frozen_obslag34_xreg": {
+      "xreg_mode": "xreg + timesfm",
+      "ridge": 25.0
+    }
+  }
+}

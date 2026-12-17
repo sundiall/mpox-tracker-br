@@ -1,17 +1,17 @@
 {
-  "updated_at_utc": "2026-12-09T17:44:48Z",
-  "latest_origin_week": "2026-SE48",
-  "latest_submission_file": "submissions/origin-2026-SE48_asof-2026-12-07_331ba535.csv",
-  "new_submission_created_in_run": false,
+  "updated_at_utc": "2026-12-17T23:30:57Z",
+  "latest_origin_week": "2026-SE49",
+  "latest_submission_file": "submissions/origin-2026-SE49_asof-2026-12-15_7f93fdb5.csv",
+  "new_submission_created_in_run": true,
   "evaluation_summary": {
-    "total_submissions_files": 2,
-    "total_forecast_rows": 378,
-    "evaluated_rows": 63,
-    "pending_future_rows": 315
+    "total_submissions_files": 3,
+    "total_forecast_rows": 693,
+    "evaluated_rows": 189,
+    "pending_future_rows": 504
   },
   "cryptographic_chain": {
     "chain_valid": true,
-    "manifests_verified": 2,
-    "head_manifest_sha256": "8e2a6347816d96abade37f6bf6fbcbeeebfae739d4628151a27cb08a6d4ca7e5"
+    "manifests_verified": 3,
+    "head_manifest_sha256": "b7dc114ec2cb641250720fd0918fa3c9f6d0c1daf61e105855ea5c41e363b8fa"
   }
 }
