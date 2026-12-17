@@ -1,5 +1,49 @@
 [
   {
+    "id": "alert-br-casos-3mil-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de mpox no Brasil chegam a quase 3 mil em 2026 e governo reforça orientações",
+    "tipo": "alerta_urgente",
+    "resumo": "O Brasil registra cerca de 3 mil casos confirmados de mpox em 2026, com aumento expressivo que motivou alertas do Ministério da Saúde e secretarias municipais e estaduais sobre prevenção, especialmente em períodos de viagens e férias.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeS1PeksyR1M3Q3NERl9oU2JGY3JEMHVKd19aYm41LWcwLWtkamhvd21BRXJZX19kTlVyLUFWblljWi1QbllyOVgwUnRGaGRKMGoxM3dxcDBwR2NnSmptSXYzMnBYRTlrOHROeFlhRkt6MlBhMFI4ZUhEckQ2OWJqalZTRE9vWWhxR2tHQjdNTTJEdkJfMDdxejNUUnNkR2dtVjBPLVVLdVBvV2praFpvelRUWDBBUVp1MDMtZHlQSXR3MldYSDVqRlo2bGFUUlVuTmNtQ2ROQVRwTnQ2VWFj?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-vacina-sem-prazo-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Governo esclarece que vacinas contra mpox não estão disponíveis para todos os postos e não há prazo para novas compras",
+    "tipo": "nota_tecnica",
+    "resumo": "Apesar da chegada recente de um lote com 25 mil doses, o Ministério da Saúde informou que a vacinação permanece restrita a grupos prioritários e que ainda não há prazo fixado para novas aquisições ou expansão para a rede básica geral.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGpkaXItRVQzSk5kMm9OZXRaS09zRVFNUndDeXNaSG1xNGdkb215eFNGbHpnX3E5bFVFZXNzdGNnVTFLb2djdEZKeUljWUFFLVNSSU1ZZEV4VjhQTDVMX0VyVE9wMlk0SVdDV1Zmcnctb3k3UE5VTlQ1RGNwZ3FWT2xUM2NUN24ySFVGRGRPMVZ6M1ZnLWNSdUJORmFQc0I1YWtWUTBiMi0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-pi-casos-25-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "SESAPI",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí registra alta e chega a 25 casos confirmados de mpox, afirma Sesapi",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Estado da Saúde do Piauí (Sesapi) atualizou os números da doença no estado, confirmando 25 casos de mpox e mantendo monitoramento contínuo.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3kzNXhpNUVtLXVzUFlGMVZUSkVqN19hSGNZOTlyOWdONDdzTE5mTENiQWpLVVhkR0t5eGxSVU1HUVpRbHZ1a20yOEJuc1FnN25nemIzOHBINGJBTWJPUjloY0ZZbmsxR2lrcUI4dTNJeFRXbkVtS01TVHZneGdGWjJld2RjdTl4bXBTNGZCb9IBngFBVV95cUxNZmlBNWxuMXhCLTVFc3daVHMyZWxHWFJpcDJ3emxUbFZiVXBQaUFNXzZYTHpfOXQ1SlZxN0JKdG5laEN5ZGY2Q2FCWF8wSUlLSXFlT2lkUDRDcVQ4Vk5YVE4tOF9tTl9ucWZHY3oyYnh2akFVUm9RWDZmMDNsMEVzZ0FyYURZeV9OT0tvby0xNzdUTTE2WHVaYTh2ZnZKdw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-pr-lote-vacina-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "SESA-PR",
+    "ufRelacionada": "PR",
+    "titulo": "Paraná recebe lote de 25 mil doses da vacina após registrar 24 casos de mpox em 2026",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado do Paraná contabilizou 24 casos confirmados de mpox ao longo de 2026 e foi contemplado na distribuição do lote federal de imunizantes para atendimento aos grupos elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDBjbENrSU54V3lOcUtTTHpGWWVFSE9tSzVUbm1wZzJDOWhGaG5vS2JOakhmRXVuMWhWRHNUMHk4bTk2QUlJb2lOa2VfTHY1NFVjRFFVdGtFN3RRbGozcnJJay1zcUczMlZDY25WNVFzcHZHaXUwWFpfQ2hPZWR1b3VHbTRDUmRFOVFyZVBoUWtxcVk2VXg5S19lbThONWg3Q3pRSl9WUnhVcU9BSklNYlJISFpaeDRWQnc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-altamira-prevencao-ferias-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Prefeitura Municipal de Altamira",
