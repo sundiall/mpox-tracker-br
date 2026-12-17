@@ -99,8 +99,8 @@ export const PatentTimelineView: FC = () => {
         </h2>
         <p className="text-xs sm:text-sm text-slate-300 leading-relaxed max-w-4xl">
           Rastreamento histórico da cepa Ankara (desenvolvida com verba pública alemã e financiada por contratos dos EUA),
-          o vencimento da patente base em 2021–2022, a blindagem por patentes secundárias (<em>evergreening</em>) e as três frentes
-          jurídico-institucionais para superar o racionamento de 25 mil doses/lote no SUS.
+          o vencimento da patente base em 2021–2022, a extensão por patentes secundárias (<em>evergreening</em>) e as alternativas
+          regulatórias, produtivas e jurídicas para ampliar o acesso no SUS.
         </p>
 
         {/* 4 KPIs de Patentes & Cobertura */}
@@ -121,9 +121,9 @@ export const PatentTimelineView: FC = () => {
             <p className="text-[11px] text-slate-400">US7,964,395 / US8,268,329 + codorniz WO2024188801A1</p>
           </div>
           <div className="p-3.5 rounded-xl bg-slate-950 border border-cyan-900/50 space-y-1">
-            <span className="text-slate-400">Brecha Sul vs. Norte Global</span>
-            <div className="text-sm font-bold text-cyan-300">Brasil ~0,009% cobertura</div>
-            <p className="text-[11px] text-slate-400">EUA 0,236% / UK 0,175% vs. lotes limitados de 25 mil no SUS</p>
+            <span className="text-slate-400">Cobertura Aplicada (Comparativo)</span>
+            <div className="text-sm font-bold text-cyan-300">Brasil ~0,009% da população</div>
+            <p className="text-[11px] text-slate-400">EUA ~0,236% / UK ~0,175% (uso + reservas) vs. remessas de 25 mil no SUS</p>
           </div>
         </div>
       </div>
@@ -370,7 +370,7 @@ export const PatentTimelineView: FC = () => {
                 <td className="py-2.5 pr-3 font-medium text-rose-300">Nova geração (linhagem celular)</td>
                 <td className="py-2.5 pr-3 font-mono">WO2024188801A1 (células de codorniz)</td>
                 <td className="py-2.5 pr-3 font-semibold text-rose-300">Horizonte 2043–2044</td>
-                <td className="py-2.5">Resultados pivotais em dez/2026 para renovar o monopólio; alcançável pela Lei 14.200/2021.</td>
+                <td className="py-2.5">Resultados pivotais em dez/2026 com potencial de proteção até 2043–2044; alcançável pela Lei 14.200/2021.</td>
               </tr>
             </tbody>
           </table>
@@ -385,7 +385,7 @@ export const PatentTimelineView: FC = () => {
             Possíveis Caminhos à Frente no Brasil (Escalada Institucional &amp; Jurídica)
           </h3>
           <p className="text-xs text-slate-400 mt-0.5">
-            Roteiro em 3 níveis para superar o racionamento de lotes de 25 mil doses via OPAS, PDP (Fiocruz/Butantan) e Lei nº 14.200/2021.
+            Roteiro em 3 níveis para ampliar o abastecimento além de remessas pontuais de 25 mil doses via OPAS, PDP (Fiocruz/Butantan) e Lei nº 14.200/2021.
           </p>
         </div>
 

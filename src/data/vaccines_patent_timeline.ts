@@ -116,7 +116,7 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     categoria: 'patente',
     selo: 'Origem Pública',
     titulo: 'Traslado da cepa Ankara da Turquia para Munique',
-    impacto: 'Base biológica originada em saúde pública, não em P&D farmacêutico privado.',
+    impacto: 'Base biológica originada em instituições públicas de saúde.',
     detalhes: 'A cepa do vírus vaccinia que originou a atual vacina contra mpox (MVA-BN) foi transferida de Ankara (Turquia) para instituições públicas em Munique em 1953.',
     referencia: 'Google Patents / Literatura histórica MVA'
   },
@@ -160,8 +160,8 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     categoria: 'patente',
     selo: 'Patente Base Vencida',
     titulo: 'Expiração ordinária (20 anos) da patente base WO0242480 / BRPI0115533',
-    impacto: 'A cepa base venceu em 2021–2022; a barreira atual decorre de evergreening e segredo industrial.',
-    detalhes: 'Cumprido o ciclo de 20 anos desde nov/2001, a cepa base não deveria bloquear pesquisa ou produção, mas patentes secundárias de processo e a retenção do know-how celular mantêm o monopólio efetivo.',
+    impacto: 'A proteção da cepa base expirou em 2021–2022; a exclusividade atual concentra-se em patentes secundárias de processo e know-how produtivo.',
+    detalhes: 'Cumprido o ciclo de 20 anos desde nov/2001, a cepa original deixou de ter proteção primária, enquanto patentes secundárias de manufatura e o sigilo sobre o processo celular seguem vigentes.',
     referencia: 'LPI (Lei nº 9.279/1996) / INPI'
   },
   {
@@ -182,8 +182,8 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     categoria: 'evergreening',
     selo: 'Precedente Índia',
     titulo: 'Licenciamento e transferência de tecnologia ao Serum Institute of India (SII)',
-    impacto: 'Comprova viabilidade técnica da transferência de MVA-BN fora da Dinamarca.',
-    detalhes: 'A Bavarian Nordic firmou acordo de licença e manufatura com o SII para o mercado asiático, enfraquecendo qualquer argumento técnico contra uma PDP com Fiocruz ou Butantan.',
+    impacto: 'Demonstra viabilidade técnica da transferência de MVA-BN fora da Dinamarca.',
+    detalhes: 'A Bavarian Nordic firmou acordo de licença e manufatura com o SII para o mercado asiático, indicando precedente de transferência produtiva fora da sede dinamarquesa.',
     referencia: 'Fierce Pharma / Bavarian Nordic (Dez/2024)'
   },
   {
@@ -192,9 +192,9 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     periodo: '2024–2026',
     categoria: 'trials_assimetria',
     selo: 'Sul Global vs. Norte',
-    titulo: 'Ensaios na África e UNITY (Brasil/Argentina) vs. cobertura de 0,009% no Brasil',
-    impacto: 'Assimetria extrema: EUA (0,236%) e Reino Unido (0,175%) estocam milhões; Brasil vacinou ~0,009%.',
-    detalhes: 'Países africanos sediaram estudos pediátricos e antivirais com doações aquém das >10M de doses necessárias. O Brasil atuou no ensaio UNITY Fase III, mas segue dependente de compras reativas de 20–25 mil doses.',
+    titulo: 'Ensaios na África e UNITY (Brasil/Argentina) vs. cobertura aplicada de ~0,009% no Brasil',
+    impacto: 'Diferença de cobertura aplicada: EUA (~0,236%) e Reino Unido (~0,175%), com uso contínuo e reservas estratégicas, frente a ~0,009% no Brasil.',
+    detalhes: 'Países africanos sediaram estudos pediátricos e antivirais com volumes doados inferiores à demanda estimada pelo Africa CDC (>10M de doses). O Brasil participou do ensaio UNITY Fase III e adquiriu remessas pontuais de até 25 mil doses via OPAS.',
     referencia: 'IPPS / Bavarian Nordic / Painel MS'
   },
   {
@@ -204,8 +204,8 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     categoria: 'caminhos_br',
     selo: 'Alavanca Comercial',
     titulo: 'Acordo Bavarian Nordic + Eurofarma no Brasil (Chikungunya / Vimkunya)',
-    impacto: 'Demonstra interesse comercial ativo da fabricante no país, ampliando poder de barganha do MS.',
-    detalhes: 'Enquanto restringe o volume e a tecnologia da vacina de mpox no SUS, a fabricante celebrou parceria comercial no Brasil para outro imunizante (Vimkunya).',
+    impacto: 'Indica presença comercial e regulatória ativa da fabricante no país em paralelo às tratativas de suprimento de mpox.',
+    detalhes: 'A fabricante celebrou parceria comercial no Brasil com a Eurofarma para outro imunizante (Vimkunya), mantendo operação local junto ao mercado brasileiro.',
     referencia: 'Comunicado Bavarian Nordic (Jan/2026)'
   },
   {
@@ -236,8 +236,8 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     periodo: 'Dez/2026 → 2043–2044',
     categoria: 'evergreening',
     selo: 'Nova Geração Codorniz',
-    titulo: 'Linhagem celular de codorniz (WO2024188801A1) para renovar monopólio até 2044',
-    impacto: 'Resultados pivotais apresentados em dez/2026 visam blindar o mercado por mais ~18 anos.',
+    titulo: 'Pedido de patente em linhagem celular de codorniz (WO2024188801A1, horizonte 2043–2044)',
+    impacto: 'Resultados pivotais apresentados em dez/2026 ampliam o portfólio de proteção tecnológica por ~18 anos adicionais.',
     detalhes: 'Pedido internacional sobre uso de linhagens celulares de codorniz para escalonamento produtivo; pedidos pendentes no INPI também são alcançáveis pelo Art. 71 da Lei nº 14.200/2021.',
     referencia: 'WIPO WO2024188801A1 (Dez/2026)'
   },
