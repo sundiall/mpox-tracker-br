@@ -26,6 +26,7 @@ import {
   mgVaccineDevelopment
 } from '../src/data/vaccines_patent_timeline.ts';
 import { mpoxClades, faqList } from '../src/data/clinical_guide.ts';
+import { computeAdaptiveNowcastSeries, parseBayesianNowcastCsv } from '../src/utils/nowcasting.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
 import {
   formatDateBrasilia,
@@ -336,4 +337,28 @@ test('clinical guide includes Clado I (Ia/Ib) and Clado II (IIa/IIb) metadata an
   assert.ok(subCodes.has('Clado Ia') && subCodes.has('Clado Ib'));
   assert.ok(subCodes.has('Clado IIa') && subCodes.has('Clado IIb'));
   assert.ok(faqList.some((f) => f.id === 'faq-clados'));
+});
+
+test('adaptive nowcasting prevents upward d=0 explosion on declining curves and uses Bayesian rows when aligned', () => {
+  const decliningSynthetic = [
+    { semana: '2026-SE47', ano: 2026, semanaNum: 47, casosNovos: 500, casosConfirmados: 500, casosAcumulados: 1000, mediaMovel7d: 400, statusConsolidacao: 'consolidado' },
+    { semana: '2026-SE48', ano: 2026, semanaNum: 48, casosNovos: 350, casosConfirmados: 350, casosAcumulados: 1350, mediaMovel7d: 420, statusConsolidacao: 'consolidado' },
+    { semana: '2026-SE49', ano: 2026, semanaNum: 49, casosNovos: 280, casosConfirmados: 280, casosAcumulados: 1630, mediaMovel7d: 376, statusConsolidacao: 'consolidado' },
+    { semana: '2026-SE50', ano: 2026, semanaNum: 50, casosNovos: 15, casosConfirmados: 15, casosAcumulados: 1645, mediaMovel7d: 215, statusConsolidacao: 'preliminar_em_curso' }
+  ];
+  const out = computeAdaptiveNowcastSeries(decliningSynthetic, { d0: 0.02, d1: 0.634, d2: 0.895, d3: 1.0 });
+  assert.equal(out.length, 4);
+  const se49 = out[2];
+  const se50 = out[3];
+  assert.ok(se50.nowcastMediana < se49.nowcastMediana, `Expected declining d=0 (${se50.nowcastMediana}) < d=1 (${se49.nowcastMediana})`);
+
+  const csv = [
+    'uf,semana,delay_weeks_d,status_consolidacao,confirmados_observados,completitud_estimada_media,nowcast_mediana',
+    'BR_NACIONAL,2026-SE50,0,preliminar_em_curso,14,0.021,247'
+  ].join('\n');
+  const parsed = parseBayesianNowcastCsv(csv);
+  assert.equal(parsed.length, 1);
+  const withBayes = computeAdaptiveNowcastSeries(decliningSynthetic, { d0: 0.02, d1: 0.634, d2: 0.895, d3: 1.0 }, parsed);
+  assert.equal(withBayes[3].nowcastMediana, 247);
+  assert.equal(withBayes[3].fonteModelo, 'Bayesiano (vintages)');
 });

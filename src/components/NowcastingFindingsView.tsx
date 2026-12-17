@@ -25,22 +25,36 @@ import type { EpidemiologicalWeekData } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 import { formatWeekToCommonDate } from '../utils/date_converters';
 import { PropagationRoutesMap } from './PropagationRoutesMap';
+import {
+  computeAdaptiveNowcastSeries,
+  DEFAULT_POSTERIOR_COMPLETENESS,
+  parseBayesianNowcastCsv
+} from '../utils/nowcasting';
+import type {
+  BayesianCsvRow,
+  CompletenessPosterior,
+  NowcastingStatusMeta
+} from '../utils/nowcasting';
 
 interface NowcastingFindingsViewProps {
   onNavigateToTab: (tab: string) => void;
 }
 
-const POSTERIOR_COMPLETENESS = [
-  { lag: 0, label: 'd = 0 (Em curso)', factor: 0.024, pctLabel: '1,4% – 2,4%', note: 'Semana aberta; subregistro severo por atraso de digitação.' },
-  { lag: 1, label: 'd = 1 (1º fechamento)', factor: 0.620, pctLabel: '62,0%', note: 'Queda aparente artificial: ~38% das notificações ainda pendentes.' },
-  { lag: 2, label: 'd = 2 (2º fechamento)', factor: 0.876, pctLabel: '87,6%', note: 'Aproximação da consolidação; ~12,4% ainda em processamento.' },
-  { lag: 3, label: 'd ≥ 3 (Consolidado)', factor: 1.0, pctLabel: '100,0%', note: 'Patamar de referência consolidado no SINAN.' }
+const VINTAGES_RAW_BASE = 'https://raw.githubusercontent.com/sundiall/mpox-tracker-br/nowcasting-vintages';
+
+const LAG_META = [
+  { lag: 0, label: 'd = 0 (Em curso)', note: 'Semana aberta; subregistro severo por atraso de digitação (projeção amortecida pela tendência observada).' },
+  { lag: 1, label: 'd = 1 (1º fechamento)', note: 'Fechamento preliminar; fração residual de notificações ainda pendentes de digitação.' },
+  { lag: 2, label: 'd = 2 (2º fechamento)', note: 'Aproximação da consolidação; parcela minoritária ainda em processamento.' },
+  { lag: 3, label: 'd ≥ 3 (Consolidado)', note: 'Patamar de referência consolidado no SINAN.' }
 ];
 
 export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
   onNavigateToTab
 }) => {
   const [liveTimeSeries, setLiveTimeSeries] = useState<EpidemiologicalWeekData[]>(epidemicTimeSeries);
+  const [nowcastStatus, setNowcastStatus] = useState<NowcastingStatusMeta | null>(null);
+  const [bayesianRows, setBayesianRows] = useState<BayesianCsvRow[]>([]);
 
   useEffect(() => {
     fetch('/data/time_series.json')
@@ -51,54 +65,38 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
         }
       })
       .catch(() => {});
+
+    fetch(`${VINTAGES_RAW_BASE}/nowcasting_status.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && typeof data === 'object') setNowcastStatus(data);
+      })
+      .catch(() => {});
+
+    fetch(`${VINTAGES_RAW_BASE}/triangles/bayesian_nowcast_latest.csv`)
+      .then((res) => (res.ok ? res.text() : ''))
+      .then((text) => {
+        if (text) setBayesianRows(parseBayesianNowcastCsv(text));
+      })
+      .catch(() => {});
   }, []);
 
-  // Últimas 4 semanas para comparação dinâmica Observado SINAN vs Nowcast (atualizado semanalmente)
-  const recentNowcastData = useMemo(() => {
-    const tail = liveTimeSeries.slice(-4);
-    const total = tail.length;
-    const rows: Array<{
-      semana: string;
-      intervaloDatas: string;
-      lagLabel: string;
-      completitudPct: number;
-      observados: number;
-      pendentesEstimados: number;
-      nowcastMediana: number;
-      status: string;
-    }> = [];
+  const posteriorCompleteness = useMemo<CompletenessPosterior>(() => {
+    const est = nowcastStatus?.estimated_cumulative_completeness_by_lag_week;
+    if (!est) return DEFAULT_POSTERIOR_COMPLETENESS;
+    return {
+      d0: typeof est['d=0'] === 'number' && est['d=0'] > 0 ? est['d=0'] : DEFAULT_POSTERIOR_COMPLETENESS.d0,
+      d1: typeof est['d=1'] === 'number' && est['d=1'] > 0 ? est['d=1'] : DEFAULT_POSTERIOR_COMPLETENESS.d1,
+      d2: typeof est['d=2'] === 'number' && est['d=2'] > 0 ? est['d=2'] : DEFAULT_POSTERIOR_COMPLETENESS.d2,
+      d3: typeof est['d=3'] === 'number' && est['d=3'] > 0 ? est['d=3'] : DEFAULT_POSTERIOR_COMPLETENESS.d3
+    };
+  }, [nowcastStatus]);
 
-    for (let idx = 0; idx < total; idx++) {
-      const d = tail[idx];
-      const lag = total - 1 - idx; // 3, 2, 1, 0
-      const compInfo = POSTERIOR_COMPLETENESS.find((c) => c.lag === Math.min(lag, 3)) || POSTERIOR_COMPLETENESS[3];
-      const observados = d.casosConfirmados ?? d.casosNovos;
-
-      let nowcastMediana: number;
-      if (lag === 0) {
-        // Para semana em curso (d=0), usar prior estabilizado pela tendência de d=1/d=2 e evitar explosão de 1/0.024
-        const prev1 = rows.length >= 1 ? rows[rows.length - 1].nowcastMediana : (d.mediaMovel7d || observados);
-        const prev2 = rows.length >= 2 ? rows[rows.length - 2].nowcastMediana : prev1;
-        const dampedRatio = prev2 > 0 ? Math.min(1.05, Math.max(0.7, prev1 / prev2)) : 0.85;
-        nowcastMediana = Math.max(observados, Math.round(prev1 * dampedRatio));
-      } else {
-        nowcastMediana = Math.round(observados / compInfo.factor);
-      }
-
-      const pendentesEstimados = Math.max(0, nowcastMediana - observados);
-      rows.push({
-        semana: d.semana,
-        intervaloDatas: formatWeekToCommonDate(d.semana, 'intervalo_completo'),
-        lagLabel: `d=${lag}`,
-        completitudPct: Math.round(compInfo.factor * 1000) / 10,
-        observados,
-        pendentesEstimados,
-        nowcastMediana,
-        status: d.statusConsolidacao === 'preliminar_em_curso' ? 'Em curso' : 'Fechado'
-      });
-    }
-    return rows;
-  }, [liveTimeSeries]);
+  // Últimas 4 semanas para comparação dinâmica Observado SINAN vs Nowcast (adaptativo + Bayesiano)
+  const recentNowcastData = useMemo(
+    () => computeAdaptiveNowcastSeries(liveTimeSeries, posteriorCompleteness, bayesianRows),
+    [liveTimeSeries, posteriorCompleteness, bayesianRows]
+  );
 
   // Últimas 12 semanas para acompanhar Confirmados vs Prováveis & Média Móvel
   const recent12WeeksData = useMemo(() => {
@@ -156,11 +154,11 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
           </div>
           <p className="text-xs text-slate-300 leading-relaxed">
             A modelagem Bayesiana de atraso de notificação (<em>Dirichlet–Binomial Negativa</em>) demonstra que os casos confirmados
-            das últimas semanas sofrem truncamento severo por atraso de digitação e liberação de laudos PCR: apenas{' '}
-            <strong className="text-amber-300">1,4%–2,4%</strong> constam na semana aberta (<code className="text-cyan-300">d=0</code>),{' '}
-            <strong className="text-amber-300">62,0%</strong> no primeiro fechamento (<code className="text-cyan-300">d=1</code>) e{' '}
-            <strong className="text-amber-300">87,6%</strong> no segundo (<code className="text-cyan-300">d=2</code>), atingindo consolidação
-            plena apenas a partir de <code className="text-cyan-300">d ≥ 3</code> semanas.
+            das últimas semanas sofrem truncamento por atraso de digitação e liberação de laudos PCR: cerca de{' '}
+            <strong className="text-amber-300">{(posteriorCompleteness.d0 * 100).toFixed(1).replace('.', ',')}%</strong> constam na semana aberta (<code className="text-cyan-300">d=0</code>),{' '}
+            <strong className="text-amber-300">{(posteriorCompleteness.d1 * 100).toFixed(1).replace('.', ',')}%</strong> no primeiro fechamento (<code className="text-cyan-300">d=1</code>) e{' '}
+            <strong className="text-amber-300">{(posteriorCompleteness.d2 * 100).toFixed(1).replace('.', ',')}%</strong> no segundo (<code className="text-cyan-300">d=2</code>), atingindo consolidação
+            plena a partir de <code className="text-cyan-300">d ≥ 3</code> semanas.
           </p>
           <div className="bg-slate-950/80 border border-slate-800 rounded-lg p-3 text-[11px] text-slate-300 space-y-1">
             <p className="font-semibold text-cyan-300">Por que não ler a última semana como queda real:</p>
@@ -273,7 +271,9 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
             Perfil Posterior de Completitud SINAN por Semana de Atraso
           </h3>
           <span className="text-[11px] font-mono text-cyan-300 bg-cyan-950/70 px-2.5 py-0.5 rounded border border-cyan-800/60">
-            Dirichlet–Binomial Negativa
+            {nowcastStatus
+              ? `${nowcastStatus.maturity_tier} (${nowcastStatus.uf_weekly_periods_collected}/${nowcastStatus.min_periods_for_pooled_nowcast} sem. UF)`
+              : 'Dirichlet–Binomial Negativa'}
           </span>
         </div>
 
@@ -290,15 +290,24 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-800/70 text-slate-300">
-              {POSTERIOR_COMPLETENESS.map((row) => {
+              {LAG_META.map((row) => {
                 const dyn = recentNowcastData.find((r) => r.lagLabel === `d=${row.lag}`);
+                const fallbackPct =
+                  row.lag === 0
+                    ? posteriorCompleteness.d0 * 100
+                    : row.lag === 1
+                    ? posteriorCompleteness.d1 * 100
+                    : row.lag === 2
+                    ? posteriorCompleteness.d2 * 100
+                    : posteriorCompleteness.d3 * 100;
+                const pctText = `${(dyn ? dyn.completitudPct : fallbackPct).toFixed(1).replace('.', ',')}%`;
                 return (
                   <tr key={row.lag} className="hover:bg-slate-800/30">
                     <td className="py-2.5 pr-3 font-mono text-cyan-300 whitespace-nowrap">{row.label}</td>
                     <td className="py-2.5 pr-3 font-mono text-slate-400 whitespace-nowrap">
                       {dyn ? dyn.intervaloDatas : '—'}
                     </td>
-                    <td className="py-2.5 pr-3 font-bold text-amber-300">{row.pctLabel}</td>
+                    <td className="py-2.5 pr-3 font-bold text-amber-300">{pctText}</td>
                     <td className="py-2.5 pr-3 text-right font-mono">{dyn ? dyn.observados.toLocaleString('pt-BR') : '—'}</td>
                     <td className="py-2.5 pr-3 text-right font-mono font-bold text-emerald-300">
                       {dyn ? dyn.nowcastMediana.toLocaleString('pt-BR') : '—'}
