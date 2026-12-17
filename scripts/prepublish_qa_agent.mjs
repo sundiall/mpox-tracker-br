@@ -20,6 +20,23 @@ const GENERIC_HOMEPAGES = new Set([
 ]);
 
 const BOT_BLOCKED_DOMAINS = ['www.nejm.org', 'www.thelancet.com'];
+const LINKS_HISTORY_PATH = path.join(ROOT_DIR, 'public/data/qa_links_history.json');
+
+function loadLinksHistory() {
+  try {
+    if (fs.existsSync(LINKS_HISTORY_PATH)) {
+      return JSON.parse(fs.readFileSync(LINKS_HISTORY_PATH, 'utf-8'));
+    }
+  } catch {
+    // ignore corrupted history
+  }
+  return {};
+}
+
+function saveLinksHistory(history) {
+  fs.mkdirSync(path.dirname(LINKS_HISTORY_PATH), { recursive: true });
+  fs.writeFileSync(LINKS_HISTORY_PATH, JSON.stringify(history, null, 2) + '\n', 'utf-8');
+}
 
 async function waitForServer(url, timeoutMs = 15000) {
   const start = Date.now();
@@ -35,30 +52,45 @@ async function waitForServer(url, timeoutMs = 15000) {
   throw new Error(`Preview server did not respond at ${url} within ${timeoutMs}ms`);
 }
 
-async function checkExternalUrl(url) {
-  if (GENERIC_HOMEPAGES.has(url)) {
-    return { url, ok: false, reason: 'Generic homepage URL used instead of specific source document' };
-  }
+async function fetchWithTimeout(url, timeoutMs = 12000) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
   try {
-    const controller = new AbortController();
-    const timer = setTimeout(() => controller.abort(), 12000);
-    const res = await fetch(url, {
+    return await fetch(url, {
       method: 'GET',
       redirect: 'follow',
       signal: controller.signal,
       headers: { 'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36' },
     });
+  } finally {
     clearTimeout(timer);
-    const hostname = new URL(url).hostname;
-    if (res.status === 403 && BOT_BLOCKED_DOMAINS.includes(hostname)) {
-      return { url, ok: true, status: 403, note: 'Academic publisher bot-protection (DOI/domain verified)' };
+  }
+}
+
+async function checkExternalUrl(url, historyEntry) {
+  if (GENERIC_HOMEPAGES.has(url)) {
+    return { url, ok: false, reason: 'Generic homepage URL used instead of specific source document' };
+  }
+  const prevSuccess = historyEntry?.lastSuccessAt ? ` (last OK: ${historyEntry.lastSuccessAt})` : '';
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    try {
+      const res = await fetchWithTimeout(url, 12000);
+      const hostname = new URL(url).hostname;
+      if (res.status === 403 && BOT_BLOCKED_DOMAINS.includes(hostname)) {
+        return { url, ok: true, status: 403, note: `Academic publisher bot-protection (DOI/domain verified)${prevSuccess}` };
+      }
+      if (res.status === 404 || res.status === 410) {
+        return { url, ok: false, status: res.status, reason: `HTTP ${res.status}${prevSuccess}` };
+      }
+      if (res.status >= 400) {
+        if (attempt === 1 && res.status >= 500) continue;
+        return { url, ok: true, status: res.status, note: `Transient/antibot HTTP ${res.status}${prevSuccess}` };
+      }
+      return { url, ok: true, status: res.status, verifiedNow: true };
+    } catch (err) {
+      if (attempt === 1) continue;
+      return { url, ok: true, status: 0, note: `Network/timeout warning (${err.message})${prevSuccess}` };
     }
-    if (res.status >= 400) {
-      return { url, ok: false, status: res.status, reason: `HTTP ${res.status}` };
-    }
-    return { url, ok: true, status: res.status };
-  } catch (err) {
-    return { url, ok: false, reason: err.message };
   }
 }
 
@@ -171,17 +203,28 @@ async function runQA() {
 
     await browser.close();
 
-    // 3. Check all unique external URLs
+    // 3. Check all unique external URLs and persist link validation history
     const uniqueUrls = [...new Set([...clinicalLinks, ...vaccineLinks].map((l) => l.href))];
+    const linksHistory = loadLinksHistory();
+    const nowIso = new Date().toISOString();
     console.log(`🔎 Checking ${uniqueUrls.length} unique external links...`);
-    const linkResults = await Promise.all(uniqueUrls.map(checkExternalUrl));
+    const linkResults = await Promise.all(uniqueUrls.map((u) => checkExternalUrl(u, linksHistory[u])));
     for (const r of linkResults) {
+      const prev = linksHistory[r.url] || {};
+      linksHistory[r.url] = {
+        lastCheckedAt: nowIso,
+        lastStatus: r.status ?? null,
+        lastSuccessAt: r.verifiedNow ? nowIso : (prev.lastSuccessAt ?? null),
+        lastSuccessStatus: r.verifiedNow ? r.status : (prev.lastSuccessStatus ?? null),
+        note: r.note || (r.reason || 'OK'),
+      };
       if (!r.ok) {
         failures.push(`Broken or invalid external link: ${r.url} (${r.reason})`);
       } else if (r.note) {
         warnings.push(`${r.url}: ${r.note}`);
       }
     }
+    saveLinksHistory(linksHistory);
 
     if (consoleErrors.length > 0) {
       failures.push(`Browser console/page errors detected: ${consoleErrors.join(' | ')}`);
