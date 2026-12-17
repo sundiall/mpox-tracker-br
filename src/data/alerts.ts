@@ -12,6 +12,39 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-distribuicao-lote-mpox-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil novas doses contra a Mpox e solicita mais 127 mil doses",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra mpox para 18 estados, com base no número de casos confirmados. Além disso, foi solicitada a aquisição de um lote adicional de 127 mil doses junto à OPAS para suprir a demanda a partir de janeiro.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-casos-morte-mpox-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa 3 mil casos de Mpox e registra quinta morte em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Painel epidemiológico do Ministério da Saúde aponta que o Brasil ultrapassou a marca de 3 mil casos confirmados de mpox e registrou a quinta morte pela doença em 2026, reforçando o alerta para a vigilância e prevenção.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-mpf-recomendacao-vacinacao-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "MPF recomenda medidas para ampliar vacinação e transparência sobre a mpox no Brasil",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério Público Federal emitiu recomendações para ampliar o acesso aos imunizantes e garantir maior transparência na distribuição e divulgação de dados sobre a vacinação contra a mpox no SUS.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUpNT0wzaUFqZVJ5MEVhdkZxdktTTnhiRXplM01NdEdhZ1lEa051Y3RQbElXT2J2aG9XNG5JWU5weGpSMUVQdVRSU2JSV1BuRENOb1RjTUVJQVpYLWxHUjZfN2RrWGdjcnlUQ2djRENheW9ka3NpWE14U0hhaElMOW1PYU82c21MYUR5QW56dG95cnI0TllqVy1MNkFwWkl1dEpxQjIzZnRfQWlhSVRtM3dOSzRqUUtiY19SbGdWdk00Ym54aTJBekN2dEFDU0ZY?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-br-distribuicao-vacinas-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
