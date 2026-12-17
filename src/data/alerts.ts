@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-nacional-2026-12-16-brasil-chega-a-quase-3-mil-casos-de",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil chega a quase 3 mil casos de mpox em 2026, o maior número em quatro anos",
+    "tipo": "alerta_urgente",
+    "resumo": "O painel epidemiológico do Ministério da Saúde aponta 2.932 casos confirmados de mpox em 2026. A alta expressiva de contágios reforça os alertas sanitários e de prevenção em todo o país.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-vacinas-estoque-2026-12-16",
+    "dataPublicacao": "2026-12-16",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde mantém vacinação restrita a grupos prioritários apesar de lote com 25 mil doses",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Mesmo após o recebimento de 25 mil novas doses e negociações em andamento com laboratórios internacionais, a imunização contra mpox no SUS segue restrita aos grupos prioritários definidos pelo governo.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-pi-casos-mpox-2026-12-16",
     "dataPublicacao": "2026-12-16",
     "orgaoEmissor": "CNN Brasil",
