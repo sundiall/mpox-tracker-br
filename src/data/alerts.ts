@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-aquisicao-127mil-doses-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde vai adquirir nova remessa de 127 mil doses de vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Governo Federal iniciou a distribuição de um lote de 25 mil doses e solicitou mais 127 mil doses ao fundo da OPAS, com entregas previstas a partir de janeiro de 2027.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQeFhYU1NRTm5IcVlQRE5LRFZ1cWQ0TmIwVlg5c2hQcjZSNG9SNWZlQzFsNF9LandvT1E4WHlvYXVHMmZzN3c4Z3h1NjB0Z255eGZ6RU5JZTloOVpQcDU2UkNJUkFqdV90TDVrSVdGWFYwM0JFZHR1Szk4SDVDdWRPRGZPcXRWb1Rpd25BdGw2SjVSeFlnMnRMZUZNU3ozeVhmQkRuTnEwU2pwRl9iQWlBVGk5WWZpbExXZVU0dURuSVFqa3VfblJldy1qYnNGYmtvSUdoSUR1MkhHUVhfaDRPWnlaMi00VHBCZXhId0FwT3dqUdIBgAJBVV95cUxNNF9XSThvM3k4Nlh6Z2l1aGFhV0dlZ2lDXzJBYmZYSVFhMmVvXzU2aWRSc2NJRzVkYi1KOVRlT0Rlalh6RHh0N2tXSlkwQ0JMWkprNXpXaG40S2lIeHJJV1hNWnFCOFBqemNXX3MyblFOYm4tX0ZxVG9EY2pITzZVaUFGblg5cjhZbXdhWkZNOExMbE1KNUF2Z1EwaEltcTEtbFpaUExFb05oMG1ZNzlsenNkLTMxUlQtYnVHbm1uOC03aVljRnlfMHUxbEprT0FiR1RXTldINGxsUlU5eHpWNWdHNFI0QWg3VG54VzdUUFhMWUlCaU1Id210YUpIbjAz?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-casos-3mil-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",

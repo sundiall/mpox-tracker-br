@@ -38,7 +38,7 @@ export interface NationalSummary {
 // Dados oficiais consolidados pelo Centro Nacional de Inteligência Epidemiológica (CNIE/SVSA/MS)
 // Fonte direta: https://www.gov.br/saude/pt-br/composicao/svsa/cnie/painel-mpox
 export const nationalSummary: NationalSummary = {
-  "ultimaAtualizacao": "2026-12-17T15:00:10.653811-03:00",
+  "ultimaAtualizacao": "2026-12-17T16:15:24.338514-03:00",
   "totalConfirmados": 17970,
   "totalProvaveis": 512,
   "totalSuspeitos": 2635,
