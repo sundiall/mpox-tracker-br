@@ -165,15 +165,15 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     referencia: 'LPI (Lei nº 9.279/1996) / INPI'
   },
   {
-    id: 'pat-2022-2023-br',
-    anoNumerico: 2023.2,
-    periodo: 'Out/2022 – Mar/2023',
-    categoria: 'estoque_br',
-    selo: 'Cohorte Inicial BR',
-    titulo: 'Primeiras remessas ao Brasil (48.052 doses distribuídas aos estados)',
-    impacto: 'Entrada restrita via OPAS em paralelo à queda da onda inicial e critérios rígidos do PNI.',
-    detalhes: 'Após 9.800 doses em out/2022, a campanha nacional arrancou em mar/2023 com critérios focados em PVHIV (CD4 < 200) e profissionais NB-3, adotando dose intradérmica (0,1 mL) em ago/2023.',
-    referencia: 'SVSA/MS · Levantamento G1/SES'
+    id: 'pat-2022-10-ufmg',
+    anoNumerico: 2022.8,
+    periodo: 'Out/2022',
+    categoria: 'caminhos_br',
+    selo: 'Início Vacina MG',
+    titulo: 'Início do desenvolvimento nacional em MG (CTVacinas / UFMG)',
+    impacto: 'Primeira rota tecnológica 100% nacional para reduzir dependência exclusiva da Bavarian Nordic.',
+    detalhes: 'Após a emergência de 2022, o CTVacinas da UFMG (Belo Horizonte/MG), articulado à Rede Vírus/MCTI, recebeu alíquota-semente da cepa atenuada MVA doada pelo NIH (EUA) para desenvolver o Insumo Farmacêutico Ativo (IFA) nacional.',
+    referencia: 'UFMG / CTVacinas / MCTI (2022)'
   },
   {
     id: 'pat-2024-12-sii',
@@ -209,15 +209,15 @@ export const vaccinePatentTimelineEvents: PatentTimelineEvent[] = [
     referencia: 'Comunicado Bavarian Nordic (Jan/2026)'
   },
   {
-    id: 'pat-2026-12-tope',
-    anoNumerico: 2026.95,
-    periodo: '10/Dez/2026',
-    categoria: 'estoque_br',
-    selo: 'Teto 25 mil / Onda 2026',
-    titulo: 'Chegada de 25.000 doses via OPAS (“máximo liberado”) ante 2.932 casos em 2026',
-    impacto: 'Transmissão quase 3× maior que 2025 (1.081 casos) sob racionamento extremo e inquérito do MPF.',
-    detalhes: 'O MS informou que as 25.000 doses recebidas em 10/12/2026 correspondem ao limite máximo disponibilizado pelo fabricante ao Brasil.',
-    referencia: 'Ministério da Saúde / G1 / MPF (Dez/2026)'
+    id: 'pat-2027-2030-ufmg',
+    anoNumerico: 2028.4,
+    periodo: '2027–2030 (Prev.)',
+    categoria: 'caminhos_br',
+    selo: 'Conclusão Esperada MG',
+    titulo: 'Horizonte esperado da vacina MG (Fases 1–3 + Bio-Manguinhos)',
+    impacto: 'Sem data oficial fechada: depende do aval do DDCM pela Anvisa, ensaios em humanos e transferência industrial.',
+    detalhes: 'Com a fase pré-clínica concluída e o escalonamento laboratorial estruturado, o CTVacinas/UFMG prepara o DDCM para submissão à Anvisa (Fase 1). A incorporação ao SUS exige concluir Fases 1, 2 e 3 e transferir a tecnologia para Bio-Manguinhos/Fiocruz.',
+    referencia: 'UFMG / CTVacinas / Anvisa / Bio-Manguinhos'
   },
   {
     id: 'pat-2028-2031',
@@ -283,3 +283,71 @@ export const brazilStrategicPaths: BrazilPathStep[] = [
     destaqueMetrica: 'Royalties legais fixados em 1,5% sobre venda líquida'
   }
 ];
+
+export interface MgVaccineDevelopmentInfo {
+  nome: string;
+  instituicao: string;
+  local: string;
+  parceiros: string[];
+  plataforma: string;
+  inicioDesenvolvimento: string;
+  estagioAtual: string;
+  conclusaoEsperada: string;
+  detalhesTecnicos: { titulo: string; descricao: string }[];
+  limitantes: { titulo: string; descricao: string }[];
+}
+
+export const mgVaccineDevelopment: MgVaccineDevelopmentInfo = {
+  nome: 'Vacina Nacional Mpox (MVA-CTVacinas)',
+  instituicao: 'CTVacinas — Centro de Tecnologia de Vacinas (UFMG)',
+  local: 'Belo Horizonte, Minas Gerais (MG)',
+  parceiros: ['Rede Vírus / MCTI', 'Ministério da Saúde', 'Bio-Manguinhos / Fiocruz', 'Funed-MG (diagnóstico)'],
+  plataforma: 'Vetor viral vivo atenuado não replicante (cepa MVA — Modified Vaccinia Ankara)',
+  inicioDesenvolvimento: 'Set–Out/2022 (após doação de alíquota-semente MVA pelo NIH/EUA)',
+  estagioAtual: 'Pré-clínica concluída; escalonamento do IFA e preparação do DDCM para submissão à Anvisa',
+  conclusaoEsperada: 'Sem data oficial fechada (horizonte plurianual 2027–2030+, condicionado às Fases 1–3 e transferência industrial)',
+  detalhesTecnicos: [
+    {
+      titulo: 'Plataforma MVA Não-Replicante & Segurança',
+      descricao:
+        'Utiliza cepa altamente atenuada do vírus vaccinia (mesmo gênero Orthopoxvirus) incapaz de se multiplicar em células humanas, oferecendo alto perfil de segurança inclusive para PVHIV, imunossuprimidos e gestantes.'
+    },
+    {
+      titulo: 'Imunidade Cruzada & Resultados Pré-Clínicos',
+      descricao:
+        'Nos testes em modelos animais (camundongos), induziu anticorpos neutralizantes e forte resposta celular com proteção robusta e esterilizante contra formas graves da doença.'
+    },
+    {
+      titulo: 'Escalonamento Industrial do IFA Nacional',
+      descricao:
+        'Substituiu métodos laboratoriais de ultracentrifugação por processo de cultivo e purificação escalonável e transferível para produção em larga escala de Insumo Farmacêutico Ativo (IFA).'
+    },
+    {
+      titulo: 'Transferência Bio-Manguinhos & Ecossistema MG',
+      descricao:
+        'Prevê transferência de tecnologia para Bio-Manguinhos/Fiocruz para abastecer o PNI/SUS, complementada por protótipo de teste rápido (15 min) com anticorpos monoclonais avaliado junto à Funed-MG.'
+    }
+  ],
+  limitantes: [
+    {
+      titulo: 'Ausência de Dados Clínicos em Humanos',
+      descricao:
+        'Ainda não iniciou ensaios clínicos (Fase 1); depende da aprovação formal do Dossiê de Desenvolvimento Clínico de Medicamento (DDCM) pela Anvisa antes de recrutar voluntários.'
+    },
+    {
+      titulo: 'Exigências de Boas Práticas (BPF/GMP)',
+      descricao:
+        'A produção de lotes clínicos de vetor viral vivo atenuado exige infraestrutura certificada em BPF pela Anvisa e investimentos contínuos em biomanufatura.'
+    },
+    {
+      titulo: 'Cronograma Longo & Sensível a Fomento',
+      descricao:
+        'Fases 1, 2 e 3 demandam anos de execução, recrutamento e acompanhamento de segurança; não há data oficial fechada e a vacina não resolve o déficit imediato do SUS.'
+    },
+    {
+      titulo: 'Cobertura de Novas Linhagens (Clado Ib)',
+      descricao:
+        'Exige monitoramento contínuo de proteção cruzada frente à evolução genômica do MPXV e às variantes circulantes.'
+    }
+  ]
+};

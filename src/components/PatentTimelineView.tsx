@@ -7,11 +7,14 @@ import {
   ArrowRight,
   Globe2,
   ShieldAlert,
-  FileText
+  FileText,
+  FlaskConical,
+  AlertTriangle
 } from 'lucide-react';
 import {
   vaccinePatentTimelineEvents,
-  brazilStrategicPaths
+  brazilStrategicPaths,
+  mgVaccineDevelopment
 } from '../data/vaccines_patent_timeline';
 import type { PatentTimelineCategory, PatentTimelineEvent } from '../data/vaccines_patent_timeline';
 
@@ -50,13 +53,13 @@ const NODE_POSITIONS: Record<string, { x: number; lane: 'top' | 'bottom'; tier: 
   'pat-2001-11': { x: 258, lane: 'top', tier: 1, short: 'WO0242480 / BRPI' },
   'pat-2000-2019': { x: 328, lane: 'bottom', tier: 1, short: 'BARDA/NIH & Trials' },
   'pat-2021-2022': { x: 405, lane: 'top', tier: 2, short: 'Base Vencida (20a)' },
-  'pat-2022-2023-br': { x: 505, lane: 'bottom', tier: 2, short: 'Cohorte BR (48k)' },
+  'pat-2022-10-ufmg': { x: 505, lane: 'bottom', tier: 2, short: 'Início MG (UFMG)' },
   'pat-2024-12-sii': { x: 625, lane: 'top', tier: 1, short: 'SII Índia (Licença)' },
-  'pat-2024-2026-trials': { x: 718, lane: 'bottom', tier: 2, short: 'África & UNITY' },
-  'pat-2026-01-eurofarma': { x: 792, lane: 'bottom', tier: 1, short: 'Eurofarma Vimkunya' },
-  'pat-2026-12-tope': { x: 855, lane: 'top', tier: 2, short: 'Teto 25k / 2.932 casos' },
-  'pat-caminhos-br': { x: 932, lane: 'bottom', tier: 2, short: 'Lei 14.200 / PDP' },
-  'pat-2028-2031': { x: 968, lane: 'top', tier: 1, short: 'Processo (2028–31)' },
+  'pat-2024-2026-trials': { x: 705, lane: 'bottom', tier: 2, short: 'África & UNITY' },
+  'pat-2026-01-eurofarma': { x: 785, lane: 'bottom', tier: 1, short: 'Eurofarma Vimkunya' },
+  'pat-caminhos-br': { x: 870, lane: 'bottom', tier: 2, short: 'Lei 14.200 / PDP' },
+  'pat-2027-2030-ufmg': { x: 945, lane: 'bottom', tier: 1, short: 'Prev. Vacina MG' },
+  'pat-2028-2031': { x: 955, lane: 'top', tier: 1, short: 'Processo (2028–31)' },
   'pat-2043-2044': { x: 1052, lane: 'top', tier: 2, short: 'Codorniz (2043–44)' }
 };
 
@@ -149,7 +152,9 @@ export const PatentTimelineView: FC = () => {
             >
               Todos ({vaccinePatentTimelineEvents.length})
             </button>
-            {(Object.keys(CATEGORY_META) as PatentTimelineCategory[]).map((cat) => (
+            {(Object.keys(CATEGORY_META) as PatentTimelineCategory[])
+              .filter((cat) => vaccinePatentTimelineEvents.some((ev) => ev.categoria === cat))
+              .map((cat) => (
               <button
                 key={cat}
                 type="button"
@@ -187,7 +192,7 @@ export const PatentTimelineView: FC = () => {
 
             <rect x="465" y="18" width="655" height="318" rx="10" fill="#f59e0b" fillOpacity="0.05" stroke="#f59e0b" strokeOpacity="0.18" />
             <text x="792" y="36" textAnchor="middle" fill="#fcd34d" fontSize="11" fontWeight="700">
-              2023–2044 · EVERGREENING, CRISE NO SUS &amp; CAMINHOS BRASIL
+              2022–2044 · EVERGREENING, VACINA MG &amp; CAMINHOS BRASIL
             </text>
 
             {/* Rótulos das duas trilhas */}
@@ -431,6 +436,90 @@ export const PatentTimelineView: FC = () => {
               </div>
             </div>
           ))}
+        </div>
+      </div>
+
+      {/* Vacina Nacional em Desenvolvimento em Minas Gerais (CTVacinas / UFMG) */}
+      <div
+        className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-4"
+        data-testid="mg-vaccine-section"
+      >
+        <div className="border-b border-slate-800/80 pb-3 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          <div>
+            <div className="flex flex-wrap items-center gap-2 mb-1">
+              <span className="px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-cyan-950/80 text-cyan-300 border border-cyan-700/60 flex items-center gap-1.5">
+                <FlaskConical className="w-3.5 h-3.5" />
+                Alternativa Nacional em Desenvolvimento (MG)
+              </span>
+              <span className="text-[11px] font-mono text-slate-400">{mgVaccineDevelopment.local}</span>
+            </div>
+            <h3 className="text-base font-bold text-white">{mgVaccineDevelopment.nome}</h3>
+            <p className="text-xs text-slate-400 mt-0.5">{mgVaccineDevelopment.instituicao}</p>
+          </div>
+          <div className="flex flex-wrap gap-1.5">
+            {mgVaccineDevelopment.parceiros.map((p) => (
+              <span
+                key={p}
+                className="px-2 py-0.5 rounded text-[10px] bg-slate-950 border border-slate-800 text-slate-300"
+              >
+                {p}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        {/* Linha resumo de marco temporal e plataforma */}
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
+            <span className="text-slate-400">Início do Desenvolvimento</span>
+            <div className="font-bold text-cyan-300">{mgVaccineDevelopment.inicioDesenvolvimento}</div>
+          </div>
+          <div className="p-3 rounded-xl bg-slate-950 border border-slate-800 space-y-1">
+            <span className="text-slate-400">Estágio Atual</span>
+            <div className="font-semibold text-emerald-300">{mgVaccineDevelopment.estagioAtual}</div>
+          </div>
+          <div className="p-3 rounded-xl bg-slate-950 border border-amber-900/50 space-y-1">
+            <span className="text-slate-400">Conclusão Esperada</span>
+            <div className="font-semibold text-amber-300">{mgVaccineDevelopment.conclusaoEsperada}</div>
+          </div>
+        </div>
+
+        <div className="p-3 rounded-lg bg-slate-950 border border-slate-800 text-xs text-slate-200">
+          <span className="font-semibold text-cyan-300">Plataforma Tecnológica: </span>
+          {mgVaccineDevelopment.plataforma}
+        </div>
+
+        {/* Detalhes Técnicos vs. Limitantes */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 text-xs">
+          <div className="p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
+            <h4 className="text-sm font-bold text-emerald-300 flex items-center gap-1.5">
+              <CheckCircle2 className="w-4 h-4 shrink-0" />
+              Detalhes Técnicos &amp; Avanços
+            </h4>
+            <div className="space-y-2.5">
+              {mgVaccineDevelopment.detalhesTecnicos.map((item) => (
+                <div key={item.titulo} className="border-l-2 border-emerald-500/50 pl-3 space-y-0.5">
+                  <div className="font-semibold text-white">{item.titulo}</div>
+                  <p className="text-[11px] text-slate-300 leading-relaxed">{item.descricao}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <div className="p-4 rounded-xl bg-slate-950 border border-amber-900/40 space-y-3">
+            <h4 className="text-sm font-bold text-amber-300 flex items-center gap-1.5">
+              <AlertTriangle className="w-4 h-4 shrink-0" />
+              Limitantes &amp; Gargalos Regulatórios
+            </h4>
+            <div className="space-y-2.5">
+              {mgVaccineDevelopment.limitantes.map((item) => (
+                <div key={item.titulo} className="border-l-2 border-amber-500/50 pl-3 space-y-0.5">
+                  <div className="font-semibold text-white">{item.titulo}</div>
+                  <p className="text-[11px] text-slate-300 leading-relaxed">{item.descricao}</p>
+                </div>
+              ))}
+            </div>
+          </div>
         </div>
       </div>
     </div>

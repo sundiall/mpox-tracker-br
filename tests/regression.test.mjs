@@ -22,7 +22,8 @@ import { vaccineMilestones } from '../src/data/vaccines.ts';
 import {
   computeEffectiveStockTimeline,
   vaccinePatentTimelineEvents,
-  brazilStrategicPaths
+  brazilStrategicPaths,
+  mgVaccineDevelopment
 } from '../src/data/vaccines_patent_timeline.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
 import {
@@ -288,6 +289,13 @@ test('patent timeline and Brazil strategic paths maintain structural invariants'
   }
   assert.equal(brazilStrategicPaths.length, 3);
   assert.ok(brazilStrategicPaths.every((p) => p.destinatarios.length > 0 && p.mecanismoLegal.length > 0));
+
+  const ids = new Set(vaccinePatentTimelineEvents.map((e) => e.id));
+  assert.ok(ids.has('pat-2022-10-ufmg'), 'Missing MG vaccine development start node');
+  assert.ok(ids.has('pat-2027-2030-ufmg'), 'Missing MG vaccine expected completion node');
+  assert.ok(!ids.has('pat-2022-2023-br') && !ids.has('pat-2026-12-tope'), 'Brazil epidemic/stock events must not be in patent timeline');
+  assert.ok(mgVaccineDevelopment.detalhesTecnicos.length >= 3 && mgVaccineDevelopment.limitantes.length >= 3);
+  assert.ok(mgVaccineDevelopment.inicioDesenvolvimento.length > 0 && mgVaccineDevelopment.conclusaoEsperada.length > 0);
 });
 
 test('propagation_routes.json maintains 27-UF, route, wave, and weekly conservation invariants', () => {
