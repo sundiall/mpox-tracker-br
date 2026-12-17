@@ -129,5 +129,23 @@
     "conclusiones": [
       "Actualización automática (2026-SE49): menor MAE h=1 = `timesfm_2p5_xreg_sprj_obslag34` (5.663)."
     ]
+  },
+  {
+    "origin_week": "2026-SE49",
+    "issued_at_utc": "2026-12-17T23:30:57Z",
+    "target_weeks": [
+      "2026-SE50",
+      "2026-SE51",
+      "2026-SE52"
+    ],
+    "evaluation_status": "pendiente_consolidacion",
+    "evaluated_target_weeks": [],
+    "metrics_summary_h1": {},
+    "decisiones": [
+      "Corte prospectivo sellado (submissions/origin-2026-SE49_asof-2026-12-15_7f93fdb5.csv) tras consolidación oficial MS."
+    ],
+    "conclusiones": [
+      "Pendiente de evaluación contra real consolidado."
+    ]
   }
 ]
