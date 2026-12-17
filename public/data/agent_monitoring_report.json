@@ -1,25 +1,64 @@
 {
-  "timestamp": "2026-12-16T19:59:42.025031-03:00",
-  "totalItensVarredura": 45,
+  "timestamp": "2026-12-17T00:19:54.939530-03:00",
+  "totalItensVarredura": 46,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote de 25 mil doses ao Brasil",
+        "titulo": "Chegada de 25 mil doses de vacinas contra mpox ao Brasil",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde recebeu um lote com 25 mil doses da vacina contra mpox, porém o imunizante segue restrito aos grupos prioritários e ainda sem prazo definido para distribuição ampla ou campanha nacional nos postos."
+        "descricao": "Ministério da Saúde recebeu um lote de 25 mil doses de vacina contra mpox para reforçar o estoque do SUS, mantendo a imunização restrita a grupos prioritários."
+      },
+      {
+        "titulo": "Aumento expressivo de casos de mpox em 2026",
+        "dataEstimada": "2026-12",
+        "categoria": "vigilancia",
+        "descricao": "O Brasil ultrapassou a marca de 2.932 casos confirmados de mpox em 2026, representando o maior número em quatro anos, acompanhado de óbitos registrados em São Paulo e no Rio de Janeiro."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-casos-3mil-2026-12-16",
+        "id": "alert-pi-casos-mpox-2026-12-16",
         "dataPublicacao": "2026-12-16",
-        "orgaoEmissor": "EBC / Agência Brasil",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "PI",
+        "titulo": "Mpox no nordeste: Piauí registra quase 20 casos da doença",
+        "tipo": "alerta_urgente",
+        "resumo": "Levantamento aponta que o Piauí já registra quase 20 casos confirmados de mpox, acompanhando o crescimento nacional de ocorrências da doença em 2026.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVc2MmZJaHBaYXM1MEZWZWpPcU9FNzZvV2NNOHo5cWdVTllwSDJfQzd1WFF5QmhLVldPaFVDb0lGN0JNODEzYW1LdHh4NXV2Z0FJWkRGZ0V4U3lwSVBHZGV0OXMtX0FpUDJLSWZHSk8zR0htM1ZSN1pHUmtPUVVFOVhhZ1g1UC1wYmgyVmxqYXJXa0lBU2syZ09vNkJtQXpCWkhCUDhtTFhteW8?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-br-busca-japao-china-vacinas-2026-12-16",
+        "dataPublicacao": "2026-12-16",
+        "orgaoEmissor": "CNN Brasil",
+        "ufRelacionada": "Nacional",
+        "titulo": "Brasil busca Japão e China para conseguir novas vacinas contra MPox",
+        "tipo": "nota_tecnica",
+        "resumo": "Governo federal intensifica conversas com laboratórios no Japão e na China para adquirir novos lotes e ampliar o estoque de vacinas contra mpox diante da alta de casos.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2dmMmhVa2VybEFXMEpNR2R3VlktbTQzbDRyS1hEOFlZdWI1WmhWZGxnLTJ3YXJWNkRNUWJBX0JLalBzRlpvYlZEem1rNTc5ejFPYkw4NWpON3dWZ0VhcUtpbFVIZHRiSkgwWjJJVFU1LTB0VFk0YnM3aHp1REJ6QXo2VmNMRDQxVU96dE5nUU03LVhQd1J2eklheEJiRVRfS1drTFJBU0ZmUQ?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-br-mais-de-2-mil-casos-2026-12-16",
+        "dataPublicacao": "2026-12-16",
+        "orgaoEmissor": "CBN",
+        "ufRelacionada": "Nacional",
+        "titulo": "Brasil soma mais de 2 mil casos confirmados de Mpox, confirma Ministério da Saúde",
+        "tipo": "alerta_urgente",
+        "resumo": "Ministério da Saúde confirma que o Brasil ultrapassou a marca de 2 mil casos confirmados de mpox, acendendo o alerta para as medidas de vigilância e prevenção.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNakRTTUVnZG4taXhUdnFjSWN6NmZhUzZqQVp1dHVmOWQ4SUJPSjV6OC1QZ3NVbUJrSjNVLWc3MzVlSEcyenVaYTNSRUN6dVBOV0xNSXdPektrVmwwLVR4ZmE4YkZTWUs4TlJpQ1ctbVhkQ0pjeTZrVXh1SUFPN3o3ZHZyLUV5TW5NajRPNjdqUHAzYlVrUVJQeHU4WEVzdWRBUE5US2RCdlZscU91TzRTemRsUnRmM2tNc3ZiUVhhYXNfc1hTMFEtTzh0ZHpfQdIB3AFBVV95cUxQQkpJdGpTbGpjOFR1WUVyZS0xeDRaWk5KWGk1eTloaDNoT05pWEZxNUMwZWw1X2FuZTJkVU9hdDMtUkJicWlPa3BCWGFGWGk4bmRwZi1EbUd6akNVdWRxVGZxc3NoZHFyUXh5d2EwdFR5NmRNNU5Ndmw3ZjJuMUlfc1RuSWVwQkk0c2RhblhlR1lfSGFMd2EzVEJoTjZobzc2cWUtQUwyaGdXVW9YSkFrNktMSF9Pel9iRnhVTkNhQjMxbTVWUmFfYnVQLXNBVkNNMEthdjZkcEl0ZDdq?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-br-3mil-casos-2026-12-16",
+        "dataPublicacao": "2026-12-16",
+        "orgaoEmissor": "Agência Brasil",
         "ufRelacionada": "Nacional",
         "titulo": "Brasil registra quase 3 mil casos confirmados de mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "O painel epidemiológico do Ministério da Saúde aponta que o Brasil chegou a 2.932 casos confirmados de mpox em 2026, com 97 casos prováveis e mais de 2.500 investigações em andamento, representando o maior número em quatro anos.",
+        "resumo": "O painel epidemiológico do Ministério da Saúde aponta 2.932 casos confirmados de mpox em 2026, com centenas de casos prováveis e em investigação, configurando o maior patamar em quatro anos.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
         "categoria": "Epidemiologia"
       },
@@ -30,18 +69,18 @@
         "ufRelacionada": "SP",
         "titulo": "São Paulo confirma segunda morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual da Saúde de São Paulo confirmou a segunda morte pela doença no estado em 2026, referente a um paciente de 41 anos residente de Mogi Guaçu com comorbidade pré-existente.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
+        "resumo": "A Secretaria Estadual de Saúde de São Paulo confirmou a segunda morte por mpox no estado em 2026, referente a um paciente de 41 anos residente em Mogi Guaçu.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-sp-confirma-segunda-morte-por-mpox-em-2026",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-ms-vacinas-restritas-2026-12-16",
+        "id": "alert-ms-vacina-prioritarios-2026-12-16",
         "dataPublicacao": "2026-12-16",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Apesar de novas doses, vacinação contra mpox segue restrita e sem prazo para campanha",
+        "titulo": "Apesar de 25 mil doses compradas, vacinação contra mpox seguirá restrita a grupos prioritários",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Mesmo com o recebimento de 25 mil doses recentes, o Ministério da Saúde informou que a imunização continuará restrita aos grupos prioritários, sem previsão de chegada imediata aos postos de saúde ou início de campanha nacional.",
+        "resumo": "O Ministério da Saúde esclareceu que o recente lote de 25 mil doses de vacinas contra mpox será distribuído de forma restrita aos grupos prioritários definidos pelo SUS, sem previsão de vacinação em massa no momento.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ05rcnpGZW9CQmVSN3RLaEdyaU9qN2s2ZGdqZzBxQW5sbUxWa2F4NlBzTHRXRndlTWRzbVJaZThLS1hEM1ltcTBoTXpScG1wNl9CdkJzbGp0VzJPdVFLaE9HSnhDZlJWWWFQZDhCQVVST1dXWFRHekhQd0FKcGJNOVVsRzN0emR4aTF2RjJIVlNfR1hVNU42bEJJNzRMZmxiWnAwYWhnLVQtQWpmLVpyeG1VNmpMNFdnejdlX18tRXdqTE83M1p0RldKblpidHRvMUxHbDFPdlNXUVhfenhINjU2Z0pTdjZMdm16djRxMHhESk9FdXFoNU9B0gGIAkFVX3lxTE1GYXRfUU9Od1lzWlpXdG0yb2czeHlGTHEteWtWYmtBU1g5TFBWNTNOU1J0RGhid1Z2RmpNeVNjbnprd1ZGWWF3TXMtTkNmM05zaFZELUsxZjRWQzFEbHZ5OXFHaWhjVEZaNVdxWVVSem5iZ2V2dERxUmtUMjVOR0J0bnR2LTlldFNHMkZFbTFHLUVONm9zSjk3RGRBOXdwMU41aVlOWFg3ZFM3QW8tSk1OMnp5S0NFMnV5b0Q0dzhXRjBQclA0TC1CTHB4enE3Mlc2eFA2T2F5dDBqVXpEdldvM1FwQ1dhX3RjNi1uOEtfanVxZDM0dWNoaDMxRXptNmlSWVkyenZnWQ?oc=5",
         "categoria": "Imunização"
       }
