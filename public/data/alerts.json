@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-pi-sesapi-casos-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Número de casos confirmados de Mpox sobe para 25 no Piauí, afirma Sesapi",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Estado da Saúde do Piauí (Sesapi) confirmou que o número de casos de mpox no estado subiu para 25, refletindo a alta de registros na região Nordeste.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY3kzNXhpNUVtLXVzUFlGMVZUSkVqN19hSGNZOTlyOWdONDdzTE5mTENiQWpLVVhkR0t5eGxSVU1HUVpRbHZ1a20yOEJuc1FnN25nemIzOHBINGJBTWJPUjloY0ZZbmsxR2lrcUI4dTNJeFRXbkVtS01TVHZneGdGWjJld2RjdTl4bXBTNGZCb9IBngFBVV95cUxNZmlBNWxuMXhCLTVFc3daVHMyZWxHWFJpcDJ3emxUbFZiVXBQaUFNXzZYTHpfOXQ1SlZxN0JKdG5laEN5ZGY2Q2FCWF8wSUlLSXFlT2lkUDRDcVQ4Vk5YVE4tOF9tTl9ucWZHY3oyYnh2akFVUm9RWDZmMDNsMEVzZ0FyYURZeV9OT0tvby0xNzdUTTE2WHVaYTh2ZnZKdw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-veja-saude-vacinacao-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "Vacina contra mpox: por que ela não está disponível para todos",
+    "tipo": "nota_tecnica",
+    "resumo": "Matéria da Veja Saúde esclarece os critérios de priorização e os desafios de abastecimento e distribuição das vacinas contra mpox no âmbito do SUS.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOEJUeDhfOFJVQTg3VmlWdjZSNDAyQXd6T3VQU3RlU3ItdFY2MU51aGVZaE51QXpJY05jcHRJYVZGQXVpaktQU3JHeHdkclhna2VWQ2tXbWRSQkdOOXVaOHQ2eDdxVkJvdjVfWng3Uk50elJhbWFSQjkzMTJIZTNSaGJjZXRhamVENDNnUU1LaEVUNlhtR3B2Skw0VmVBbTA?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-cnn-brasil-nao-postos-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Vacina contra Mpox não tem como estar em todos os postos, diz governo",
+    "tipo": "nota_tecnica",
+    "resumo": "Governo federal reitera que a vacina contra mpox possui especificidades de armazenamento e público-alvo restrito, sendo inviável a sua disponibilização em todos os postos básicos de saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVDNfRFFBZ3dHeEVuVEhqWTZpR0JLb21QSUZhdnFPNEhWZDBPRVduNzlSZDRVb2VQUzNNenI4THR1UkNLUmV4WHZNNWtXR3lQbmpKTWhDclpNU0ozX3lSNXRZa2ljVlZZNm5pTzRYeVpCZGVPUXpDQVVxdmUxeGFIOTBVNEhBal9jOUhIN2t5TW91V2t2NlFDSFlmZElHa1B2WnZpVWxNOA?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-casos-mortes-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Metrópoles",
