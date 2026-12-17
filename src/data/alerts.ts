@@ -12,6 +12,50 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alerta-mpox-casos-quase-triplicam-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de Mpox no Brasil quase triplicam; saiba como ocorre a transmissão e como se prevenir",
+    "tipo": "alerta_urgente",
+    "resumo": "Reportagens apontam o crescimento expressivo dos casos de mpox no Brasil em 2026, reforçando medidas preventivas, formas de transmissão e orientações à população.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMidenciais",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alerta-mpox-mortes-2026-exame",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Brasil registra cinco mortes em 2026; veja sintomas, transmissão e quem pode se vacinar",
+    "tipo": "alerta_urgente",
+    "resumo": "Balanço nacional confirma cinco óbitos por mpox no país ao longo de 2026, detalhando o perfil dos casos, sintomas e critérios atuais para imunização.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuAFBVV",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alerta-mpox-parana-24-casos-lotes-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "PR",
+    "titulo": "Paraná registra 24 casos de mpox em 2026 e recebe lote de doses da vacina",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado do Paraná contabiliza 24 casos confirmados da doença em 2026 e passa a receber lotes de vacinas para o enfrentamento.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alerta-mpox-governo-prazos-vacinas-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras em massa",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde esclarece que o imunizante não pode estar presente em todos os postos de saúde de forma generalizada e pontua tratativas internacionais em andamento.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-pi-sesapi-casos-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "G1",
