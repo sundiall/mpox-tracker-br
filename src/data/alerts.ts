@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-distribuicao-25mil-doses-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta e solicita mais 127 mil doses",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde inicia a distribuição de 25 mil doses da vacina contra mpox, com envio inicial de 13.120 doses para 18 estados a partir de sexta-feira (18). Além disso, foi solicitada uma nova remessa de 127 mil doses ao fundo da OPAS, esperada a partir de janeiro.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-casos-5-mortes-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa 3 mil casos de Mpox e registra 5ª morte em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Painel epidemiológico do Ministério da Saúde aponta que o Brasil ultrapassou a marca de 3 mil casos confirmados e prováveis de mpox em 2026, com cinco óbitos registrados no país, reforçando o alerta para os cuidados de prevenção.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQc2xiMFRfby1pYzNYX0JXNDFyNE9VV1B6NzRCYzVXT1lmdkZHNExTYWxfb01HOTIxenUxZXk2X1FFX0hTRDZxVlNGOXk3cFBxZ0xFWEQ3NUExaVlNaHl3amJ6Y1VGX2JDdGNQREtjTlRVY3RXYXR0cFRRWEgxMEVsY2Z4dFAxUkItalBYMWZVMkdDMHRLSzNObkhaSm9YZUJDcjZLbWJiSTBnaWJSVVRzTmxwWmhqeW9MOEhSWEpQcThlYkF2aGljTzBjTdIB2gFBVV95cUxOTzJHY3hEUnl1MHhJbm5NNzdIYlp4ODl3TXdHQWVSQUtRYVpQZEFSbWJLWkVMLVlSLXktbWxPeFExeEZncVQtblF2UDU0ejZFNW9idTRkU3dhbTBuTkQzX0pIaGRpNTN4d3N0eHpWN2d5d1ZfQVJVR0Y0SWdrYzNGUGRMN0hHbnBpOTFiNFByZUZNV0JNa2gzek52Z0tHdHdjX2NPOUhCbHdGYXBIaFQ1cEt4bGRpTmpPN29LdHA0Zk96UEsxT3VCMTVDdWxlR3Q3aDV0ZW5udzNkdw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ms-aquisicao-127mil-doses-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
