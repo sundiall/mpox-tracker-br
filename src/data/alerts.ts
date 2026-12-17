@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-distribuicao-25mil-doses-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e solicita mais 127 mil",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 18 estados, priorizando unidades federativas com maior número de casos confirmados. Paralelamente, foi solicitada a aquisição de um novo lote com 127 mil doses junto ao fundo da Organização Pan-Americana da Saúde (OPAS).",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjlIQ3l0WDBvWkxWSVNyRHJSWUpBX1dBZG9lZVBuMGZIazZYSmxrbEhGNnFaQmNHUWFiWUcxMU0yQ255NS1PSzRvVEpueS1YT0ZXYVRIeUIwRWlPbVR0TTlBZFF6aTBxVmV5VGNHRy11TURLU3A4RU9qcDRHMF9vRzRGWC1rLTV5TGxRTlViM3BRRXBranpPZVRjbzJRNENOYXhycTVQNTd4NVVnSHY3WTBBVWd2V09PalIzTVlrVHdnTlBQSlZFUE9UUUM3SzRGUWVuZUJia1R1RkNDUGVHdXhJdmxKQXRiLVpSRlRBbw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-distribuicao-25mil-doses-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
