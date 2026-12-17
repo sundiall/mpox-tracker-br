@@ -1,38 +1,49 @@
 {
-  "timestamp": "2026-12-17T18:55:13.260245-03:00",
-  "totalItensVarredura": 47,
+  "timestamp": "2026-12-17T18:59:40.728227-03:00",
+  "totalItensVarredura": 48,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil novas doses da vacina contra mpox",
+        "titulo": "Distribuição de 25 mil novas doses e aquisição de lote de 127 mil doses",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Início da distribuição de 25 mil doses para 18 estados a partir de 18 de dezembro de 2026, com solicitação adicional de 127 mil doses junto à OPAS."
+        "descricao": "Ministério da Saúde iniciou em 18/12/2026 a distribuição de um novo lote com 25 mil doses da vacina contra mpox para 18 estados, além de solicitar a compra de mais 127 mil doses via OPAS."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-distribuicao-vacinas-dez-2026",
+        "id": "alert-br-distribuicao-vacinacao-dez-2026",
         "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde inicia distribuição de 25 mil novas doses contra a mpox e solicita mais 127 mil",
+        "titulo": "Ministério da Saúde inicia distribuição de 25 mil novas doses contra a mpox e solicita mais 127 mil doses",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde inicia a partir de sexta-feira (18) a distribuição de um lote de 25 mil doses da vacina contra a mpox para 18 estados, com base no número de casos confirmados. Além disso, o governo solicitou a aquisição de um lote complementar de 127 mil doses.",
+        "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra mpox para 18 estados a partir de 18 de dezembro de 2026, com foco nos estados com maior número de casos confirmados. Além disso, foi solicitada a aquisição de um lote adicional de 127 mil doses junto à OPAS com previsão de entrega a partir de janeiro.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-br-casos-mortalidade-dez-2026",
+        "id": "alert-br-casos-e-mortes-dez-2026",
         "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "EBC / Agência Brasil",
         "ufRelacionada": "Nacional",
         "titulo": "Brasil ultrapassa 3 mil casos de mpox e registra 5ª morte em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Painel epidemiológico do Ministério da Saúde aponta que o Brasil chegou a 2.932 casos confirmados de mpox em 2026 (podendo ter superado 3 mil com casos prováveis), além da confirmação da quinta morte pela doença no ano.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+        "resumo": "Dados epidemiológicos indicam que o Brasil superou a marca de 3 mil casos confirmados de mpox em 2026, com transmissão sustentada impulsionando surtos pelo país. O total de óbitos no ano chegou a cinco, reforçando a necessidade de medidas de prevenção e vigilância.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-quase-3-mil",
         "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-mpf-transparencia-vacinacao-dez-2026",
+        "dataPublicacao": "2026-12-17",
+        "orgaoEmissor": "Ministério Público Federal",
+        "ufRelacionada": "Nacional",
+        "titulo": "MPF recomenda medidas para ampliar vacinação e transparência sobre a mpox no Brasil",
+        "tipo": "nota_tecnica",
+        "resumo": "O Ministério Público Federal emitiu recomendações ao governo federal cobrando maior transparência na distribuição e nos estoques de vacinas contra a mpox, em meio a relatos de dificuldades de acesso por grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUpNT0wzaUFqZVJ5MEVhdkZxdktTTnhiRXplM01NdEdhZ1lEa051Y3RQbElXT2J2aG9XNG5JWU5weGpSMUVQdVRSU2JSV1BuRENOb1RjTUVJQVpYLWxHUjZfN2RrWGdjcnlUQ2djRENheW9ka3NpWE14U0hhaElMOW1PYU82c21MYUR5QW56dG95cnI0TllqVy1MNkFwWkl1dEpxQjIzZnRfQWlhSVRtM3dOSzRqUUtiY19SbGdWdk00Ym54aTJBekN2dEFDU0ZY?oc=5",
+        "categoria": "Vigilância"
       },
       {
         "id": "alert-sp-segunda-morte-dez-2026",
@@ -41,20 +52,9 @@
         "ufRelacionada": "SP",
         "titulo": "São Paulo confirma segunda morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual de Saúde de São Paulo confirmou a segunda morte por mpox no estado em 2026, referente a um paciente de Mogi Guaçu com comorbidade autoimune.",
+        "resumo": "A Secretaria Estadual da Saúde de São Paulo confirmou a segunda morte por mpox no estado em 2026, referente a um paciente com comorbidades preexistentes na cidade de Mogi Guaçu.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
         "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-mpf-recomendacoes-vacinacao-dez-2026",
-        "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "Nacional",
-        "titulo": "MPF recomenda medidas para ampliar vacinação e transparência sobre a mpox no Brasil",
-        "tipo": "nota_tecnica",
-        "resumo": "Ministério Público Federal cobra maior transparência na distribuição e estratégias de imunização contra a mpox em meio ao crescimento de registros no país.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUpNT0wzaUFqZVJ5MEVhdkZxdktTTnhiRXplM01NdEdhZ1lEa051Y3RQbElXT2J2aG9XNG5JWU5weGpSMUVQdVRSU2JSV1BuRENOb1RjTUVJQVpYLWxHUjZfN2RrWGdjcnlUQ2djRENheW9ka3NpWE14U0hhaElMOW1PYU82c21MYUR5QW56dG95cnI0TllqVy1MNkFwWkl1dEpxQjIzZnRfQWlhSVRtM3dOSzRqUUtiY19SbGdWdk00Ym54aTJBekN2dEFDU0ZY?oc=5",
-        "categoria": "Vigilância"
       }
     ]
   }
