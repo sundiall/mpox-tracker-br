@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-br-distribuicao-vacinas-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil novas doses contra a Mpox e solicita mais 127 mil",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 18 estados, com foco inicial em unidades da Federação com maior número de casos confirmados. Além disso, solicitou a compra de mais 127 mil doses junto ao fundo da OPAS.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-balanco-casos-obitos-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa os 3 mil casos de Mpox e registra 5ª morte em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Dados epidemiológicos mostram que o Brasil superou a marca de 3 mil casos confirmados e prováveis de mpox em 2026, com cinco óbitos registrados no período, reforçando o alerta de transmissão sustentada no país.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-chega-quase-3-mil-casos-de-mpox-em-2026",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-nacional-2026-12-17-minist-rio-da-sa-de-inicia-distribu",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
