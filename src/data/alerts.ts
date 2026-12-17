@@ -12,6 +12,50 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-altamira-prevencao-ferias-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Prefeitura Municipal de Altamira",
+    "ufRelacionada": "PA",
+    "titulo": "Com aumento dos casos de mpox no Brasil, Altamira reforça orientações de prevenção durante viagens",
+    "tipo": "nota_tecnica",
+    "resumo": "Prefeitura de Altamira reforça orientações de prevenção e cuidados contra a mpox durante viagens de férias em meio ao crescimento de casos no país.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeS1PeksyR1M3Q3NERl9oU2JGY3JEMHVKd19aYm41LWcwLWtkamhvd21BRXJZX19kTlVyLUFWblljWi1QbllyOVgwUnRGaGRKMGoxM3dxcDBwR2NnSmptSXYzMnBYRTlrOHROeFlhRkt6MlBhMFI4ZUhEckQ2OWJqalZTRE9vWWhxR2tHQjdNTTJEdkJfMDdxejNUUnNkR2dtVjBPLVVLdVBvV2praFpvelRUWDBBUVp1MDMtZHlQSXR3MldYSDVqRlo2bGFUUlVuTmNtQ2ROQVRwTnQ2VWFj?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-br-alma-preta-casos-crescem-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Alma Preta Jornalismo",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de Mpox no Brasil quase triplicam; saiba como ocorre a transmissão e prevenção",
+    "tipo": "alerta_urgente",
+    "resumo": "Reportagem detalha a alta expressiva nos registros de mpox no Brasil, formas de transmissão e métodos de prevenção recomendados pelas autoridades sanitárias.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5HMEl6N29QMXVNYlQ5dDJrZDB4cUZoekZjOGYzaW50cENmeEpQTFJkUU5pRlRxX0ZoT2o1REU1MW9ZVlhvbTgtVzhxbG9pT1hyeUgxU0RQQ0NGWEVmaXZBZUZYT3Jrd2tJR3lqU3k3dFFNNjZW?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-exame-mortes-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Exame",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Brasil registra cinco mortes em 2026; veja sintomas e transmissão",
+    "tipo": "nota_tecnica",
+    "resumo": "Levantamento aponta que o Brasil registrou cinco óbitos por mpox em 2026, detalhando também o perfil dos sintomas, transmissão e critérios de vacinação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcHlrcTJ5N21TR2lrR0s4NllEQ3JmeWdxbVN1UV9kRnZPZUJic1dDckN0aXVYMFp2Q01sem9qU1daN1VYZkF5azZ0RlRkWWtKZmxScW8zMEVnTVYwakFlWE4yTlBFMlA3ZVhRb0R4d0V5anpNVkVlUTBvQlhIdDhZVk9VWDJPN1VJdFNET3oxZTBmdzR2eEJaa21XZGYtR3hUX0JFZ3Y5RUQzcnlBd2QtakpkM0Jva3Rs?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-cnn-sem-prazo-novas-compras-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras e ampla distribuição",
+    "tipo": "nota_tecnica",
+    "resumo": "Governo federal esclarece que vacinas não podem estar em todos os postos de saúde e que ainda não há prazo fixado para novas compras em grande escala.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGpkaXItRVQzSk5kMm9OZXRaS09zRVFNUndDeXNaSG1xNGdkb215eFNGbHpnX3E5bFVFZXNzdGNnVTFLb2djdEZKeUljWUFFLVNSSU1ZZEV4VjhQTDVMX0VyVE9wMlk0SVdDV1Zmcnctb3k3UE5VTlQ1RGNwZ3FWT2xUM2NUN24ySFVGRGRPMVZ6M1ZnLWNSdUJORmFQc0I1YWtWUTBiMi0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-altamira-ferias-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Prefeitura Municipal de Altamira",
