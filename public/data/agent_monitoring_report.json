@@ -1,81 +1,92 @@
 {
-  "timestamp": "2026-12-17T08:11:06.485165-03:00",
-  "totalItensVarredura": 46,
+  "timestamp": "2026-12-17T09:05:12.034822-03:00",
+  "totalItensVarredura": 45,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Chegada de lote com 25 mil doses de vacina contra mpox ao SUS",
+        "titulo": "Atingimento de 3 mil casos de mpox em 2026",
         "dataEstimada": "2026-12",
-        "categoria": "vacina",
-        "descricao": "Ministério da Saúde recebeu novo lote de 25 mil doses para reforço da imunização no SUS, porém com distribuição e campanha nacional ainda sem prazo definido para postos locais."
+        "categoria": "vigilancia",
+        "descricao": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, representando o maior número registrado em quatro anos."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-pr-casos-vacinacao-2026-12-17",
+        "id": "alert-pr-casos-lote-2026-12-17",
         "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "Gazeta do Paraná",
         "ufRelacionada": "PR",
         "titulo": "Paraná registra 24 casos de mpox em 2026 e recebe lote de 25 mil doses da vacina",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O estado do Paraná contabiliza 24 casos confirmados de mpox em 2026 e figura entre os destinatários do novo lote de imunizantes enviado ao país.",
+        "resumo": "O estado do Paraná contabiliza 24 casos de mpox em 2026 e está entre os estados contemplados no recebimento do lote nacional de 25 mil doses da vacina.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDBjbENrSU54V3lOcUtTTHpGWWVFSE9tSzVUbm1wZzJDOWhGaG5vS2JOakhmRXVuMWhWRHNUMHk4bTk2QUlJb2lOa2VfTHY1NFVjRFFVdGtFN3RRbGozcnJJay1zcUczMlZDY25WNVFzcHZHaXUwWFpfQ2hPZWR1b3VHbTRDUmRFOVFyZVBoUWtxcVk2VXg5S19lbThONWg3Q3pRSl9WUnhVcU9BSklNYlJISFpaeDRWQnc?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-dificuldades-vacinacao-2026-12-17",
+        "id": "alert-br-casos-mortes-2026-12-17",
+        "dataPublicacao": "2026-12-17",
+        "orgaoEmissor": "Metrópoles",
+        "ufRelacionada": "Nacional",
+        "titulo": "Mpox: com 5 mortes e 3 mil casos, governo é pressionado por mais vacinas",
+        "tipo": "alerta_urgente",
+        "resumo": "Com 5 mortes confirmadas e cerca de 3 mil casos em 2026, o governo federal enfrenta forte pressão de especialistas, pacientes e artistas por novas compras e ampliação da distribuição de vacinas.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0g1MDAtZGVLWVByeXFzVUNaNm9pX3dhTXUtXzgxc3RwVHo4X1pra2hnS0dERk1ya2tJZUNrSTJDNkI4VUk5UktUVU81YndDajBPcVlCSnVOMnREZWNnM2J1a3J6aG9SVUJxaWhtSVg1dmtxaFZCdEtfaENDS0J0RmxMVFVWUE1vSEwzVkV4b2pPaEtRQUJ3bnRRQmQtWjhKVDQ3djVZdw?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-sp-dificuldade-vacinacao-2026-12-17",
         "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "Folha de S.Paulo",
         "ufRelacionada": "SP",
         "titulo": "Grupos prioritários relatam dificuldades para se vacinar contra mpox em SP",
         "tipo": "alerta_urgente",
-        "resumo": "Usuários pertencentes aos grupos elegíveis relatam obstáculos e restrições de acesso às doses da vacina contra mpox nos postos e centros de referência do estado de São Paulo.",
+        "resumo": "Pessoas pertencentes aos grupos prioritários em São Paulo relatam barreiras e dificuldades para conseguir acessar a imunização contra a mpox na rede de saúde.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUHZNNXpiX3Z1LWljSE9ITU4xZWlud0E3MVFuQVJXZlBCcnRMRlduSkxJOWpNRXRiUVFEWnM0d3ZIdEpuVlh5TXdWZ1hEQWdZM3c0cWR0Nmdqb3hxMFY4Vi1lR1R1TlZUZFk3S0J6QW9NU25rNGJWUml1VFlVQVdIUGcyNU42eV9FUDk5aVVSb3NqYm5WVWQ0SlNHSkZNR3UwdWdQT2wxaWQ2REZQT1lYZE81MnNFNTVnWjU2VV85MlcxWlVOU0ZHMjZuMUVDemdq?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-br-compras-vacina-prazo-2026-12-17",
+        "id": "alert-br-sem-prazo-novas-compras-2026-12-17",
         "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "CNN Brasil",
         "ufRelacionada": "Nacional",
-        "titulo": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras e distribuição ampla",
+        "titulo": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras",
         "tipo": "nota_tecnica",
-        "resumo": "Ministério da Saúde esclarece que novas aquisições de vacinas enfrentam entraves e que os imunizantes não estão disponíveis em todos os postos de saúde do país.",
+        "resumo": "O Ministério da Saúde relata entraves nas negociações internacionais e afirma que atualmente não possui um prazo estabelecido para novas aquisições de vacinas contra a mpox.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGpkaXItRVQzSk5kMm9OZXRaS09zRVFNUndDeXNaSG1xNGdkb215eFNGbHpnX3E5bFVFZXNzdGNnVTFLb2djdEZKeUljWUFFLVNSSU1ZZEV4VjhQTDVMX0VyVE9wMlk0SVdDV1Zmcnctb3k3UE5VTlQ1RGNwZ3FWT2xUM2NUN24ySFVGRGRPMVZ6M1ZnLWNSdUJORmFQc0I1YWtWUTBiMi0?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-pi-casos-mpox-2026-12-16",
+        "id": "alert-pi-casos-2026-12-16",
         "dataPublicacao": "2026-12-16",
         "orgaoEmissor": "CNN Brasil",
         "ufRelacionada": "PI",
         "titulo": "Mpox no nordeste: Piauí registra quase 20 casos da doença",
         "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde do Piauí aponta avanço regional com o registro de quase 20 casos confirmados de mpox no estado.",
+        "resumo": "O estado do Piauí confirmou quase 20 casos de mpox, refletindo a disseminação da doença na região Nordeste em meio ao aumento de registros no país.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPVVc2MmZJaHBaYXM1MEZWZWpPcU9FNzZvV2NNOHo5cWdVTllwSDJfQzd1WFF5QmhLVldPaFVDb0lGN0JNODEzYW1LdHh4NXV2Z0FJWkRGZ0V4U3lwSVBHZGV0OXMtX0FpUDJLSWZHSk8zR0htM1ZSN1pHUmtPUVVFOVhhZ1g1UC1wYmgyVmxqYXJXa0lBU2syZ09vNkJtQXpCWkhCUDhtTFhteW8?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-br-total-casos-3mil-2026-12-16",
-        "dataPublicacao": "2026-12-16",
-        "orgaoEmissor": "Agência Brasil",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil registra quase 3 mil casos confirmados de mpox em 2026, maior número em quatro anos",
-        "tipo": "alerta_urgente",
-        "resumo": "Painel epidemiológico do Ministério da Saúde aponta 2.932 casos confirmados de mpox em 2026, representando o maior patamar de incidência no país desde o início do monitoramento quadrienal.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdUF5cHVQMXJlNXBISndZVng4QzcyTWpJNERrcDhqYml6dHBXNjJDbUNST2xlVElJbTJlZlM2eHdEQWRBTFVGYmIzOFBGUUUwazFuTmJySDgydUs4ZXo3dXREQUNTTnZnXzBtU3F1b0dsdXhjV0hNMExnem5Hb2NEYlk0X2ppU0pQSWhDRnVmTmxhU0ROaFdDM1gzMXAtWlVQTEVLY3VCZVZhX0k0YnJyMXZFRdIBuAFBVV95cUxOcTBTZDlKcEx5Y2d6dzg2MHc2MmFhNlUwQUx4bXNNUzF2RmVRYzFPRGUxX3FDaHVnN09CeWw2eGhSWHhWVEdoeDN0SnF5UWFPUnMzOWY2LWNPTHN6WGRkSEVSMDg5TEpuMnR4NlYzZ01pT3JPUmU0VVBmaGFrM3JQWFJ5MDUwNUJkci1OdlJ0RXdkVW4tbUhiLTV4dzk2WldZdUMyMlVQWjZqRE0zQnJxbEJITS1iY3Q1?oc=5",
         "categoria": "Epidemiologia"
       },
       {
         "id": "alert-sp-segunda-morte-2026-12-16",
         "dataPublicacao": "2026-12-16",
-        "orgaoEmissor": "SES-SP",
+        "orgaoEmissor": "Agência Brasil",
         "ufRelacionada": "SP",
-        "titulo": "São Paulo confirma segunda morte por mpox em 2026 e soma 932 casos",
+        "titulo": "São Paulo confirma segunda morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Estado da Saúde de São Paulo confirmou o segundo óbito por mpox no ano (homem de 41 anos em Mogi Guaçu, com comorbidade) e elevou o total estadual para 932 casos.",
+        "resumo": "A Secretaria de Estado da Saúde de São Paulo confirmou a segunda morte por mpox no estado em 2026, referente a um homem de 41 anos morador de Mogi Guaçu.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-sp-primeira-morte-2026-12-15",
+        "dataPublicacao": "2026-12-15",
+        "orgaoEmissor": "Agência Brasil",
+        "ufRelacionada": "SP",
+        "titulo": "São Paulo tem primeira morte por Mpox em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "O estado de São Paulo registrou o primeiro óbito por mpox do ano, tratando-se de um homem de 30 anos com histórico de viagem internacional, internado no Instituto Emílio Ribas.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-tem-primeira-morte-por-mpox-em-2026",
         "categoria": "Epidemiologia"
       }
     ]

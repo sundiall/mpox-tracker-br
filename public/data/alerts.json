@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-br-casos-mortes-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Metrópoles",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: com 5 mortes e 3 mil casos, governo é pressionado por mais vacinas",
+    "tipo": "alerta_urgente",
+    "resumo": "Com 5 mortes confirmadas e cerca de 3 mil casos em 2026, o governo federal enfrenta forte pressão de especialistas, pacientes e artistas por novas compras e ampliação da distribuição de vacinas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNS0g1MDAtZGVLWVByeXFzVUNaNm9pX3dhTXUtXzgxc3RwVHo4X1pra2hnS0dERk1ya2tJZUNrSTJDNkI4VUk5UktUVU81YndDajBPcVlCSnVOMnREZWNnM2J1a3J6aG9SVUJxaWhtSVg1dmtxaFZCdEtfaENDS0J0RmxMVFVWUE1vSEwzVkV4b2pPaEtRQUJ3bnRRQmQtWjhKVDQ3djVZdw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-sem-prazo-novas-compras-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Vacina contra Mpox: governo do Brasil não tem prazo para novas compras",
+    "tipo": "nota_tecnica",
+    "resumo": "O Ministério da Saúde relata entraves nas negociações internacionais e afirma que atualmente não possui um prazo estabelecido para novas aquisições de vacinas contra a mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGpkaXItRVQzSk5kMm9OZXRaS09zRVFNUndDeXNaSG1xNGdkb215eFNGbHpnX3E5bFVFZXNzdGNnVTFLb2djdEZKeUljWUFFLVNSSU1ZZEV4VjhQTDVMX0VyVE9wMlk0SVdDV1Zmcnctb3k3UE5VTlQ1RGNwZ3FWT2xUM2NUN24ySFVGRGRPMVZ6M1ZnLWNSdUJORmFQc0I1YWtWUTBiMi0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-pr-casos-vacinacao-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Gazeta do Paraná",
