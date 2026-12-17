@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-nacional-2026-12-17-minist-rio-da-sa-de-inicia-distribu",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e solicita mais 127 mil doses",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil novas doses da vacina contra mpox para os estados e solicitou uma nova compra de 127 mil doses ao Fundo Rotatório da OPAS, com chegada prevista a partir de janeiro de 2027.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-mpf-recomendacoes-vacinacao-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério Público Federal recomenda transparência e ampliação da vacinação contra mpox",
+    "tipo": "nota_tecnica",
+    "resumo": "O MPF emitiu recomendações ao poder público para garantir maior transparência na distribuição e dados de vacinação contra a mpox, além de cobrar estratégias para ampliar o acesso aos grupos elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUpNT0wzaUFqZVJ5MEVhdkZxdktTTnhiRXplM01NdEdhZ1lEa051Y3RQbElXT2J2aG9XNG5JWU5weGpSMUVQdVRSU2JSV1BuRENOb1RjTUVJQVpYLWxHUjZfN2RrWGdjcnlUQ2djRENheW9ka3NpWE14U0hhaElMOW1PYU82c21MYUR5QW56dG95cnI0TllqVy1MNkFwWkl1dEpxQjIzZnRfQWlhSVRtM3dOSzRqUUtiY19SbGdWdk00Ym54aTJBekN2dEFDU0ZY?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ms-distribuicao-25mil-doses-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
