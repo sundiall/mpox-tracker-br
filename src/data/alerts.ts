@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-nacional-2026-12-17-governo-do-brasil-n-o-tem-prazo-par",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Governo do Brasil não tem prazo para novas compras e distribuição de vacinas",
+    "tipo": "nota_tecnica",
+    "resumo": "Apesar da recepção de um lote de 25 mil doses, as vacinas contra mpox ainda não chegaram aos postos de forma ampla e o Ministério da Saúde segue sem prazo definido para campanha nacional, mantendo tratativas com novos fornecedores.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGpkaXItRVQzSk5kMm9OZXRaS09zRVFNUndDeXNaSG1xNGdkb215eFNGbHpnX3E5bFVFZXNzdGNnVTFLb2djdEZKeUljWUFFLVNSSU1ZZEV4VjhQTDVMX0VyVE9wMlk0SVdDV1Zmcnctb3k3UE5VTlQ1RGNwZ3FWT2xUM2NUN24ySFVGRGRPMVZ6M1ZnLWNSdUJORmFQc0I1YWtWUTBiMi0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-vacinas-sem-prazo-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",

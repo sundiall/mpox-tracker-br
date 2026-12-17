@@ -1,52 +1,52 @@
 {
   "https://www.nejm.org/doi/full/10.1056/NEJMoa2412439": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
     "lastStatus": 403,
     "lastSuccessAt": null,
     "lastSuccessStatus": null,
     "note": "Academic publisher bot-protection (DOI/domain verified)"
   },
   "https://www.nejm.org/doi/full/10.1056/NEJMoa2506495": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
     "lastStatus": 403,
     "lastSuccessAt": null,
     "lastSuccessStatus": null,
     "note": "Academic publisher bot-protection (DOI/domain verified)"
   },
   "https://pubmed.ncbi.nlm.nih.gov/26143613/": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
     "lastStatus": 203,
-    "lastSuccessAt": "2026-12-17T07:35:28.776Z",
+    "lastSuccessAt": "2026-12-17T10:16:18.544Z",
     "lastSuccessStatus": 203,
     "note": "OK"
   },
   "https://www.nejm.org/doi/full/10.1056/NEJMoa2207323": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
     "lastStatus": 403,
     "lastSuccessAt": null,
     "lastSuccessStatus": null,
     "note": "Academic publisher bot-protection (DOI/domain verified)"
   },
   "https://www.who.int/news-room/fact-sheets/detail/monkeypox": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-17T07:35:28.776Z",
+    "lastSuccessAt": "2026-12-17T10:16:18.544Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
   "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(22)01436-2/fulltext": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
     "lastStatus": 403,
     "lastSuccessAt": null,
     "lastSuccessStatus": null,
     "note": "Academic publisher bot-protection (DOI/domain verified)"
   },
   "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
-    "lastStatus": 200,
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
+    "lastStatus": 0,
     "lastSuccessAt": "2026-12-17T07:35:28.776Z",
     "lastSuccessStatus": 200,
-    "note": "OK"
+    "note": "Network/timeout warning (fetch failed) (last OK: 2026-12-17T07:35:28.776Z)"
   },
   "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQQ05rcnpGZW9CQmVSN3RLaEdyaU9qN2s2ZGdqZzBxQW5sbUxWa2F4NlBzTHRXRndlTWRzbVJaZThLS1hEM1ltcTBoTXpScG1wNl9CdkJzbGp0VzJPdVFLaE9HSnhDZlJWWWFQZDhCQVVST1dXWFRHekhQd0FKcGJNOVVsRzN0emR4aTF2RjJIVlNfR1hVNU42bEJJNzRMZmxiWnAwYWhnLVQtQWpmLVpyeG1VNmpMNFdnejdlX18tRXdqTE83M1p0RldKblpidHRvMUxHbDFPdlNXUVhfenhINjU2Z0pTdjZMdm16djRxMHhESk9FdXFoNU9B0gGIAkFVX3lxTE1GYXRfUU9Od1lzWlpXdG0yb2czeHlGTHEteWtWYmtBU1g5TFBWNTNOU1J0RGhid1Z2RmpNeVNjbnprd1ZGWWF3TXMtTkNmM05zaFZELUsxZjRWQzFEbHZ5OXFHaWhjVEZaNVdxWVVSem5iZ2V2dERxUmtUMjVOR0J0bnR2LTlldFNHMkZFbTFHLUVONm9zSjk3RGRBOXdwMU41aVlOWFg3ZFM3QW8tSk1OMnp5S0NFMnV5b0Q0dzhXRjBQclA0TC1CTHB4enE3Mlc2eFA2T2F5dDBqVXpEdldvM1FwQ1dhX3RjNi1uOEtfanVxZDM0dWNoaDMxRXptNmlSWVkyenZnWQ?oc=5": {
     "lastCheckedAt": "2026-12-17T03:17:22.929Z",
@@ -56,32 +56,32 @@
     "note": "OK"
   },
   "https://www.gov.br/aids/pt-br": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
-    "lastStatus": 200,
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
+    "lastStatus": 0,
     "lastSuccessAt": "2026-12-17T07:35:28.776Z",
     "lastSuccessStatus": 200,
-    "note": "OK"
+    "note": "Network/timeout warning (fetch failed) (last OK: 2026-12-17T07:35:28.776Z)"
   },
   "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/anvisa-prorroga-liberacao-de-vacina-contra-monkeypox-para-uso-pelo-ministerio-da-saude": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
-    "lastStatus": 200,
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
+    "lastStatus": 0,
     "lastSuccessAt": "2026-12-17T07:35:28.776Z",
     "lastSuccessStatus": 200,
-    "note": "OK"
+    "note": "Network/timeout warning (fetch failed) (last OK: 2026-12-17T07:35:28.776Z)"
   },
   "https://www.correiobraziliense.com.br/brasil/2026/11/7540667-governo-envia-mil-frascos-de-vacina-contra-mpox-ao-rio-de-janeiro.html": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-17T07:35:28.776Z",
+    "lastSuccessAt": "2026-12-17T10:16:18.544Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
   "https://prefeitura.rio/saude/rio-amplia-vacinacao-contra-mpox/": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
-    "lastStatus": 200,
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
+    "lastStatus": 0,
     "lastSuccessAt": "2026-12-17T07:35:28.776Z",
     "lastSuccessStatus": 200,
-    "note": "OK"
+    "note": "Network/timeout warning (fetch failed) (last OK: 2026-12-17T07:35:28.776Z)"
   },
   "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ2dmMmhVa2VybEFXMEpNR2R3VlktbTQzbDRyS1hEOFlZdWI1WmhWZGxnLTJ3YXJWNkRNUWJBX0JLalBzRlpvYlZEem1rNTc5ejFPYkw4NWpON3dWZ0VhcUtpbFVIZHRiSkgwWjJJVFU1LTB0VFk0YnM3aHp1REJ6QXo2VmNMRDQxVU96dE5nUU03LVhQd1J2eklheEJiRVRfS1drTFJBU0ZmUQ?oc=5": {
     "lastCheckedAt": "2026-12-17T03:20:27.770Z",
@@ -98,9 +98,9 @@
     "note": "OK"
   },
   "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSGpkaXItRVQzSk5kMm9OZXRaS09zRVFNUndDeXNaSG1xNGdkb215eFNGbHpnX3E5bFVFZXNzdGNnVTFLb2djdEZKeUljWUFFLVNSSU1ZZEV4VjhQTDVMX0VyVE9wMlk0SVdDV1Zmcnctb3k3UE5VTlQ1RGNwZ3FWT2xUM2NUN24ySFVGRGRPMVZ6M1ZnLWNSdUJORmFQc0I1YWtWUTBiMi0?oc=5": {
-    "lastCheckedAt": "2026-12-17T07:35:28.776Z",
+    "lastCheckedAt": "2026-12-17T10:16:18.544Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-17T07:35:28.776Z",
+    "lastSuccessAt": "2026-12-17T10:16:18.544Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   }
