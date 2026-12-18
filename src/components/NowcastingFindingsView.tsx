@@ -111,9 +111,9 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
     [liveTimeSeries, posteriorCompleteness, bayesianRows]
   );
 
-  // Curvas de consolidação nacional por dias de atraso (adiciona 1 nova série por semana)
+  // Curvas de consolidação nacional por dias de atraso (últimas 6 semanas, encerrando após 3 pontos iguais)
   const reportingDelaySeries = useMemo(
-    () => buildReportingDelaySeries(triangleObs, 12),
+    () => buildReportingDelaySeries(triangleObs, 6, 3),
     [triangleObs]
   );
   const delayLinePalette = ['#06b6d4', '#f59e0b', '#10b981', '#f43f5e', '#a855f7', '#38bdf8', '#fb923c', '#4ade80', '#e879f9', '#facc15'];
@@ -282,7 +282,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
             </ResponsiveContainer>
           </div>
           <div className="bg-slate-950/80 border border-slate-800 rounded-lg p-2.5 text-[11px] text-slate-300 leading-relaxed">
-            <strong className="text-emerald-300">Nota metodológica:</strong> Cada curva acompanha uma coorte semanal ao longo dos dias desde sua abertura (<code className="text-emerald-300">delay_days</code>). O crescimento acentuado entre os dias 4 e 15 reflete a entrada tardia de fichas e laudos PCR até a estabilização após 21 dias (<code className="text-emerald-300">d ≥ 3</code>).
+            <strong className="text-emerald-300">Nota metodológica:</strong> Exibe as <strong>últimas 6 semanas</strong> ao longo dos dias desde a abertura (<code className="text-emerald-300">delay_days</code>). O crescimento entre os dias 4 e 15 reflete a entrada tardia no SINAN; após mais de <strong>3 leituras consecutivas idênticas</strong>, a curva é considerada estabilizada e não recebe pontos redundantes.
           </div>
         </div>
       </div>

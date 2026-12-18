@@ -380,17 +380,23 @@ test('adaptive nowcasting covers 6 weeks, prevents upward d=0 explosion on decli
     'semana,ano,semana_num,week_start,casos_conf_mas_prov,delay_days,delay_weeks',
     '2026-SE47,2026,47,2026-11-22,57,4,0',
     '2026-SE47,2026,47,2026-11-22,494,19,2',
+    '2026-SE47,2026,47,2026-11-22,494,20,2',
+    '2026-SE47,2026,47,2026-11-22,494,21,3',
+    '2026-SE47,2026,47,2026-11-22,494,22,3',
     '2026-SE48,2026,48,2026-11-29,0,-3,0',
     '2026-SE48,2026,48,2026-11-29,70,4,0',
     '2026-SE48,2026,48,2026-11-29,353,16,2'
   ].join('\n');
   const triObs = parseNationalReportingTriangleCsv(triCsv);
-  assert.equal(triObs.length, 4);
-  const delaySeries = buildReportingDelaySeries(triObs, 4);
+  assert.equal(triObs.length, 7);
+  const delaySeries = buildReportingDelaySeries(triObs, 6, 3);
   assert.deepEqual(delaySeries.weeks, ['2026-SE47', '2026-SE48']);
   assert.equal(delaySeries.data[0].delayDays, 4);
   assert.equal(delaySeries.data[0]['2026-SE47'], 57);
   assert.equal(delaySeries.data[0]['2026-SE48'], 70);
+  // 4th consecutive equal value (494 at delayDays=22) is truncated
+  assert.equal(delaySeries.data.some((r) => r.delayDays === 21 && r['2026-SE47'] === 494), true);
+  assert.equal(delaySeries.data.some((r) => r.delayDays === 22), false);
 });
 
 test('URL deep-linking parses and builds tab, UF, and section anchors safely', () => {

@@ -50,6 +50,6 @@
 ---
 
 ## 7. Política de Series Semanales en Nowcasting & Curva de Rezago SINAN
-- **Adición Semanal Obligatoria:** Cada semana epidemiológica nueva debe añadir una **nueva serie (cohorte)** a la gráfica *Consolidação Nacional por Dias de Atraso (SINAN)* en la página web (`src/components/NowcastingFindingsView.tsx` / `buildReportingDelaySeries` alimentado por `national_reporting_triangle.csv` en `nowcasting-vintages`). No se deben eliminar cohortes previas de forma prematura.
-- **Evaluación Futura de Meseta (*Plateau*):** Solo en el futuro, tras acumular suficientes semanas y verificar empíricamente que las curvas se mantienen planas después de $X$ días ($n$ lecturas consecutivas idénticas sin *backfill*), se podrá decidir retirar una curva estabilizada o acotar el rango máximo del eje X (`delay_days`).
+- **Ventana de 6 Semanas y Adición Semanal:** La gráfica *Consolidação Nacional por Dias de Atraso (SINAN)* (`src/components/NowcastingFindingsView.tsx` / `buildReportingDelaySeries`) muestra por ahora las **últimas 6 semanas** epidemiológicas, añadiendo cada semana la nueva coorte desde `national_reporting_triangle.csv`.
+- **Corte por Meseta (*Plateau* > 3 Puntos Iguales):** Si una curva acumula **más de 3 puntos consecutivos idénticos**, no se actualiza/grafica del 4.º punto igual en adelante (`maxEqualPoints = 3`), evitando alargar artificialmente el eje X con colas planas redundantes.
 - **Intervalo de Incertidumbre (PI80):** El gráfico *Nowcast das Últimas 6 Semanas* debe mostrar siempre la banda/barra de incertidumbre del 80% (`nowcast_q10` a `nowcast_q90`).

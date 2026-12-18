@@ -222,17 +222,17 @@ export function parseNationalReportingTriangleCsv(csvText: string): TriangleObse
 
 /**
  * Pivots triangle observations into Recharts-ready rows indexed by delayDays.
- * Keeps all monitored weekly cohorts (default up to 12) so every new week adds
- * a new curve without dropping existing cohorts until plateau retirement is evaluated.
+ * Shows the last `maxWeeks` cohorts (default 6) and stops extending a curve
+ * from the 4th consecutive identical value onward (`maxEqualPoints = 3`).
  */
 export function buildReportingDelaySeries(
   observations: TriangleObservation[],
-  maxWeeks = 12
+  maxWeeks = 6,
+  maxEqualPoints = 3
 ): ReportingDelayCurveResult {
   if (observations.length === 0) return { weeks: [], data: [] };
 
   const uniqueWeeks = Array.from(new Set(observations.map((o) => o.semana))).sort();
-  // Prefer the last `maxWeeks` weeks that have >= 2 distinct delay observations (excluding single-point open week if needed)
   const countsByWeek = new Map<string, number>();
   for (const o of observations) {
     countsByWeek.set(o.semana, (countsByWeek.get(o.semana) ?? 0) + 1);
@@ -241,14 +241,31 @@ export function buildReportingDelaySeries(
   const selectedWeeks = (multiPointWeeks.length > 0 ? multiPointWeeks : uniqueWeeks).slice(-maxWeeks);
 
   const byDelay = new Map<number, Record<string, number | string>>();
-  for (const o of observations) {
-    if (!selectedWeeks.includes(o.semana)) continue;
-    let row = byDelay.get(o.delayDays);
-    if (!row) {
-      row = { delayDays: o.delayDays };
-      byDelay.set(o.delayDays, row);
+  for (const wk of selectedWeeks) {
+    const wkObs = observations
+      .filter((o) => o.semana === wk)
+      .sort((a, b) => a.delayDays - b.delayDays);
+
+    let lastVal: number | null = null;
+    let streak = 0;
+    for (const o of wkObs) {
+      if (lastVal !== null && o.casos === lastVal) {
+        streak += 1;
+        if (streak > maxEqualPoints) {
+          break;
+        }
+      } else {
+        lastVal = o.casos;
+        streak = 1;
+      }
+
+      let row = byDelay.get(o.delayDays);
+      if (!row) {
+        row = { delayDays: o.delayDays };
+        byDelay.set(o.delayDays, row);
+      }
+      row[wk] = o.casos;
     }
-    row[o.semana] = o.casos;
   }
 
   const data = Array.from(byDelay.values()).sort((a, b) => Number(a.delayDays) - Number(b.delayDays));
