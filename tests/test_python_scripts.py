@@ -296,6 +296,9 @@ class TestAdaptiveGatekeeperLogic(unittest.TestCase):
 
 class TestNowcastingWindowLogic(unittest.TestCase):
     def test_bayesian_nowcast_outputs_six_weeks_with_consolidated_tail(self):
+        import importlib.util
+        if importlib.util.find_spec("pandas") is None:
+            self.skipTest("pandas not installed in base CI environment")
         import pandas as pd
         import archive_nowcasting_vintage as anv
 
