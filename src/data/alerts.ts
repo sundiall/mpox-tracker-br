@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-supera-tres-mil-casos-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa os 3 mil casos de Mpox em 2026 com transmissão sustentada",
+    "tipo": "alerta_urgente",
+    "resumo": "O Brasil registrou mais de 3 mil casos confirmados de mpox em 2026, impulsionado por uma dinâmica de transmissão sustentada que explica os surtos anuais no país, exigindo reforço na vigilância epidemiológica.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ms-distribuicao-lote-mpox-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
