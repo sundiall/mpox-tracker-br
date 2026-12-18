@@ -1,48 +1,48 @@
 {
-  "timestamp": "2026-12-17T21:55:17.986905-03:00",
+  "timestamp": "2026-12-18T03:57:58.014657-03:00",
   "totalItensVarredura": 46,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil doses da vacina contra mpox",
+        "titulo": "Distribuição de 25 mil doses da vacina contra mpox para 18 estados",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde inicia a distribuição de 25 mil doses da vacina contra mpox para 18 estados, com pedido adicional de 127 mil doses junto à OPAS."
+        "descricao": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox, contemplando 18 estados nesta primeira etapa, além de solicitar mais 127 mil doses ao fundo da OPAS."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-distribuicao-vacinas-2026-12-17",
+        "id": "alert-ms-distribuicao-25mil-doses-2026-12-17",
         "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e solicita mais 127 mil",
+        "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses da vacina contra mpox e solicita mais 127 mil doses",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde começou a distribuir 25 mil doses da vacina contra a mpox para 18 estados, priorizando unidades federativas com maior número de casos confirmados. O governo também solicitou a aquisição de outras 127 mil doses por meio do fundo da OPAS.",
+        "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 18 estados, priorizando unidades da Federação com maior número de casos confirmados. O governo também solicitou a compra de outras 127 mil unidades ao fundo da OPAS.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-segunda-morte-2026-12-16",
-        "dataPublicacao": "2026-12-16",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "São Paulo confirma segunda morte por mpox em 2026",
-        "tipo": "alerta_urgente",
-        "resumo": "A Secretaria estadual da Saúde de São Paulo confirmou a segunda morte por mpox no estado em 2026, referente a um paciente com comorbidade autoimune em Mogi Guaçu.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-br-supera-tres-mil-casos-2026-12-17",
+        "id": "alert-brasil-3mil-casos-mpox-2026-12-17",
         "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil ultrapassa os 3 mil casos de Mpox em 2026 com transmissão sustentada",
+        "titulo": "Brasil ultrapassa a marca de 3 mil casos confirmados de mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "O Brasil registrou mais de 3 mil casos confirmados de mpox em 2026, impulsionado por uma dinâmica de transmissão sustentada que explica os surtos anuais no país, exigindo reforço na vigilância epidemiológica.",
+        "resumo": "O total de casos confirmados de mpox no Brasil ultrapassou 3 mil em 2026. O aumento expressivo acendeu alerta nas autoridades de saúde pública, com registros de óbitos em São Paulo e no Rio de Janeiro, reforçando a necessidade de medidas de prevenção.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-mpf-recomendacoes-vacinacao-2026-12-17",
+        "dataPublicacao": "2026-12-17",
+        "orgaoEmissor": "Ministério Público Federal",
+        "ufRelacionada": "Nacional",
+        "titulo": "Ministério Público Federal recomenda medidas para ampliar vacinação e transparência sobre mpox",
+        "tipo": "nota_tecnica",
+        "resumo": "O MPF emitiu recomendações para ampliar a transparência e melhorar a estratégia de distribuição e aplicação das vacinas contra mpox no país, cobrando maior agilidade na cobertura dos grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUpNT0wzaUFqZVJ5MEVhdkZxdktTTnhiRXplM01NdEdhZ1lEa051Y3RQbElXT2J2aG9XNG5JWU5weGpSMUVQdVRSU2JSV1BuRENOb1RjTUVJQVpYLWxHUjZfN2RrWGdjcnlUQ2djRENheW9ka3NpWE14U0hhaElMOW1PYU82c21MYUR5QW56dG95cnI0TllqVy1MNkFwWkl1dEpxQjIzZnRfQWlhSVRtM3dOSzRqUUtiY19SbGdWdk00Ym54aTJBekN2dEFDU0ZY?oc=5",
         "categoria": "Vigilância"
       }
     ]

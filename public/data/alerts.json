@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-nacional-2026-12-17-minist-rio-da-sa-de-inicia-distribu",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses da vacina contra mpox e solicita mais 127 mil doses",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 18 estados, priorizando unidades da Federação com maior número de casos confirmados. O governo também solicitou a compra de outras 127 mil unidades ao fundo da OPAS.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-brasil-3mil-casos-mpox-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa a marca de 3 mil casos confirmados de mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O total de casos confirmados de mpox no Brasil ultrapassou 3 mil em 2026. O aumento expressivo acendeu alerta nas autoridades de saúde pública, com registros de óbitos em São Paulo e no Rio de Janeiro, reforçando a necessidade de medidas de prevenção.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-nacional-2026-12-17-minist-rio-p-blico-federal-recomend",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério Público Federal",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério Público Federal recomenda medidas para ampliar vacinação e transparência sobre mpox",
+    "tipo": "nota_tecnica",
+    "resumo": "O MPF emitiu recomendações para ampliar a transparência e melhorar a estratégia de distribuição e aplicação das vacinas contra mpox no país, cobrando maior agilidade na cobertura dos grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRUpNT0wzaUFqZVJ5MEVhdkZxdktTTnhiRXplM01NdEdhZ1lEa051Y3RQbElXT2J2aG9XNG5JWU5weGpSMUVQdVRSU2JSV1BuRENOb1RjTUVJQVpYLWxHUjZfN2RrWGdjcnlUQ2djRENheW9ka3NpWE14U0hhaElMOW1PYU82c21MYUR5QW56dG95cnI0TllqVy1MNkFwWkl1dEpxQjIzZnRfQWlhSVRtM3dOSzRqUUtiY19SbGdWdk00Ym54aTJBekN2dEFDU0ZY?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-br-supera-tres-mil-casos-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
