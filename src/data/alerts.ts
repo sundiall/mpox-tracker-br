@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-distribuicao-25mil-doses-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses da vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou o envio de 25 mil novas doses da vacina contra mpox para 18 estados em sua primeira etapa, com solicitação de mais 127 mil unidades ao fundo da OPAS.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-df-casos-144-2026-12-18",
     "dataPublicacao": "2026-12-18",
     "orgaoEmissor": "Fonte Oficial",

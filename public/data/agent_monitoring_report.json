@@ -1,14 +1,14 @@
 {
-  "timestamp": "2026-12-18T12:48:04.470205-03:00",
-  "totalItensVarredura": 48,
+  "timestamp": "2026-12-18T13:30:16.525899-03:00",
+  "totalItensVarredura": 47,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil novas doses da vacina contra mpox",
+        "titulo": "Distribuição de 25 mil doses da vacina contra mpox pelo Ministério da Saúde",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde inicia o envio de 25 mil doses de vacina contra mpox para 18 estados e solicita mais 127 mil doses à OPAS."
+        "descricao": "Início da distribuição de 25 mil doses da vacina contra mpox para 18 estados e solicitação adicional de 127 mil doses à OPAS em meio ao aumento de casos no Brasil em 2026."
       }
     ],
     "alertasNoticias": [
@@ -17,11 +17,22 @@
         "dataPublicacao": "2026-12-18",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e solicita mais 127 mil",
+        "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses da vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde iniciou nesta sexta-feira (18) a distribuição de 25 mil novas doses da vacina contra a mpox para 18 estados, em meio a um total de quase 3 mil casos confirmados no Brasil em 2026. Uma nova remessa de 127 mil doses foi solicitada à OPAS para janeiro.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTW1jSnNzNDZManRWRnJFaEpab19hVS13LXFWd3A1bUNxS3k3YWRTS3RSYVRrRzJ6Zml1Q3Eyc0xVcDZhM0UzMW1rWW1qOFZOT3l4YzU4emhkWVdsVDUwWFFvWjA5UExFZVIxeEs4SVpTYlVOaXlQa296UkQwYUtoVTgzeFNtRXJGZHJsTm9uRmlhVms4TmZVSF8xVFlheDh1Mmg1TGcxbHJ1aUtWM2hEQ0V5QlpKcEVOUEJrSUJyaVVzNWVVTFRlZ1JMa2lsUmFCSF9QTWtKUTJydw?oc=5",
+        "resumo": "O Ministério da Saúde iniciou o envio de 25 mil novas doses da vacina contra mpox para 18 estados em sua primeira etapa, com solicitação de mais 127 mil unidades ao fundo da OPAS.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
         "categoria": "Imunização"
+      },
+      {
+        "id": "alert-br-ultrapassa-3mil-casos-2026-12-18",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "Nacional",
+        "titulo": "Brasil ultrapassa 3 mil casos de mpox em meio à oferta limitada de vacinas",
+        "tipo": "alerta_urgente",
+        "resumo": "O número de casos confirmados de mpox no Brasil ultrapassou a marca de 3 mil em 2026, mantendo o alerta para vigilância e a corrida pela vacinação dos grupos de risco.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
+        "categoria": "Epidemiologia"
       },
       {
         "id": "alert-sp-segunda-morte-2026-12-16",
@@ -30,19 +41,8 @@
         "ufRelacionada": "SP",
         "titulo": "São Paulo confirma segunda morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual de Saúde de São Paulo confirmou a segunda morte por mpox no estado em 2026, referente a um paciente de 41 anos com comorbidade, reforçando a necessidade de vigilância e prevenção.",
+        "resumo": "A Secretaria Estadual da Saúde de São Paulo confirmou o segundo óbito por mpox no estado em 2026, em paciente com comorbidade, reforçando a gravidade do surto atual.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-df-casos-144-2026-12-18",
-        "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "DF",
-        "titulo": "Mpox: Distrito Federal chega a 144 casos confirmados e vacinação segue restrita",
-        "tipo": "alerta_urgente",
-        "resumo": "O Distrito Federal atingiu a marca de 144 casos confirmados de mpox, mantendo a vacinação restrita aos grupos prioritários enquanto novos lotes federais são integrados à rede local.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFpcXBJQmJ1dENQaDJVUjVMckVsem93Z3NxRXhGYmlhZlZSc0VUYzRfWThYU3VpNVBDNWRqOWFWa3F6cjNqbWpoRU81MWRTQTRMam54dTJXeEtoX2w3MzM4WHhPbDV2aWFzVnEwWmRLWHJRQ2ZOY1BEdUZKSFR4WGxfc3JoaUhvNmNCX3FQbV9ZYTFmWTBJbFp0RHMzbDZsbm04c2NHRlRyVkNEaVJwcUNKdw?oc=5",
         "categoria": "Vigilância"
       }
     ]
