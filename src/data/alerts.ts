@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-df-casos-144-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: Distrito Federal chega a 144 casos confirmados e vacinação segue restrita",
+    "tipo": "alerta_urgente",
+    "resumo": "O Distrito Federal atingiu a marca de 144 casos confirmados de mpox, mantendo a vacinação restrita aos grupos prioritários enquanto novos lotes federais são integrados à rede local.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPQkFpcXBJQmJ1dENQaDJVUjVMckVsem93Z3NxRXhGYmlhZlZSc0VUYzRfWThYU3VpNVBDNWRqOWFWa3F6cjNqbWpoRU81MWRTQTRMam54dTJXeEtoX2w3MzM4WHhPbDV2aWFzVnEwWmRLWHJRQ2ZOY1BEdUZKSFR4WGxfc3JoaUhvNmNCX3FQbV9ZYTFmWTBJbFp0RHMzbDZsbm04c2NHRlRyVkNEaVJwcUNKdw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ms-distribuicao-25mil-doses-2026-12-18",
     "dataPublicacao": "2026-12-18",
     "orgaoEmissor": "Ministério da Saúde",
