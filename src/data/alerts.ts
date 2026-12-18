@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-distribuicao-25mil-doses-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou nesta sexta-feira (18) o envio de 25 mil novas doses da vacina contra a mpox para 18 estados, além de solicitar outras 127 mil unidades ao fundo da OPAS.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPTW1jSnNzNDZManRWRnJFaEpab19hVS13LXFWd3A1bUNxS3k3YWRTS3RSYVRrRzJ6Zml1Q3Eyc0xVcDZhM0UzMW1rWW1qOFZOT3l4YzU4emhkWVdsVDUwWFFvWjA5UExFZVIxeEs4SVpTYlVOaXlQa296UkQwYUtoVTgzeFNtRXJGZHJsTm9uRmlhVms4TmZVSF8xVFlheDh1Mmg1TGcxbHJ1aUtWM2hEQ0V5QlpKcEVOUEJrSUJyaVVzNWVVTFRlZ1JMa2lsUmFCSF9QTWtKUTJydw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-brasil-3mil-casos-mpox-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa 3 mil casos de mpox em meio à oferta limitada de vacinas",
+    "tipo": "alerta_urgente",
+    "resumo": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, com novos registros de óbitos em São Paulo e no Rio de Janeiro, intensificando o alerta sanitário e a cobrança por ampliação da vacinação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-nacional-2026-12-17-minist-rio-da-sa-de-inicia-distribu",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
