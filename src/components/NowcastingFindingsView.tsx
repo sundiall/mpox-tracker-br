@@ -11,6 +11,7 @@ import {
 import {
   ResponsiveContainer,
   ComposedChart,
+  LineChart,
   Bar,
   Line,
   XAxis,
@@ -26,14 +27,17 @@ import { syncMetadata } from '../data/sync_status';
 import { formatWeekToCommonDate } from '../utils/date_converters';
 import { PropagationRoutesMap } from './PropagationRoutesMap';
 import {
+  buildReportingDelaySeries,
   computeAdaptiveNowcastSeries,
   DEFAULT_POSTERIOR_COMPLETENESS,
-  parseBayesianNowcastCsv
+  parseBayesianNowcastCsv,
+  parseNationalReportingTriangleCsv
 } from '../utils/nowcasting';
 import type {
   BayesianCsvRow,
   CompletenessPosterior,
-  NowcastingStatusMeta
+  NowcastingStatusMeta,
+  TriangleObservation
 } from '../utils/nowcasting';
 
 interface NowcastingFindingsViewProps {
@@ -55,6 +59,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
   const [liveTimeSeries, setLiveTimeSeries] = useState<EpidemiologicalWeekData[]>(epidemicTimeSeries);
   const [nowcastStatus, setNowcastStatus] = useState<NowcastingStatusMeta | null>(null);
   const [bayesianRows, setBayesianRows] = useState<BayesianCsvRow[]>([]);
+  const [triangleObs, setTriangleObs] = useState<TriangleObservation[]>([]);
 
   useEffect(() => {
     fetch('/data/time_series.json')
@@ -79,6 +84,13 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
         if (text) setBayesianRows(parseBayesianNowcastCsv(text));
       })
       .catch(() => {});
+
+    fetch(`${VINTAGES_RAW_BASE}/triangles/national_reporting_triangle.csv`)
+      .then((res) => (res.ok ? res.text() : ''))
+      .then((text) => {
+        if (text) setTriangleObs(parseNationalReportingTriangleCsv(text));
+      })
+      .catch(() => {});
   }, []);
 
   const posteriorCompleteness = useMemo<CompletenessPosterior>(() => {
@@ -92,23 +104,18 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
     };
   }, [nowcastStatus]);
 
-  // Últimas 4 semanas para comparação dinâmica Observado SINAN vs Nowcast (adaptativo + Bayesiano)
+  // Últimas 6 semanas para comparação dinâmica Observado SINAN vs Nowcast (adaptativo + Bayesiano)
   const recentNowcastData = useMemo(
-    () => computeAdaptiveNowcastSeries(liveTimeSeries, posteriorCompleteness, bayesianRows),
+    () => computeAdaptiveNowcastSeries(liveTimeSeries, posteriorCompleteness, bayesianRows, 6),
     [liveTimeSeries, posteriorCompleteness, bayesianRows]
   );
 
-  // Últimas 12 semanas para acompanhar Confirmados vs Prováveis & Média Móvel
-  const recent12WeeksData = useMemo(() => {
-    return liveTimeSeries.slice(-12).map((d) => ({
-      semana: d.semana.replace('2026-', ''),
-      semanaFull: d.semana,
-      intervaloDatas: formatWeekToCommonDate(d.semana, 'intervalo_completo'),
-      confirmados: d.casosConfirmados ?? d.casosNovos,
-      provaveis: d.casosProvaveis ?? 0,
-      mediaMovel: d.mediaMovel7d
-    }));
-  }, [liveTimeSeries]);
+  // Curvas de consolidação nacional por dias de atraso (equivalente à Fig. 23 dos notebooks)
+  const reportingDelaySeries = useMemo(
+    () => buildReportingDelaySeries(triangleObs, 4),
+    [triangleObs]
+  );
+  const delayLinePalette = ['#06b6d4', '#f59e0b', '#10b981', '#f43f5e', '#a855f7'];
 
   const latestWeekLabel = liveTimeSeries.length > 0 ? liveTimeSeries[liveTimeSeries.length - 1].semana : syncMetadata.semanaEpidemiologica;
 
@@ -192,12 +199,12 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
 
       {/* Gráficos Atualizados Semanalmente */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-        {/* Gráfico 1: Observado SINAN vs Nowcast Estimado */}
+        {/* Gráfico 1: Observado SINAN vs Nowcast Estimado (6 Semanas) */}
         <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
           <div className="flex items-center justify-between gap-2">
             <h3 className="text-sm font-bold text-white flex items-center gap-2">
               <BarChart3 className="w-4 h-4 text-cyan-400" />
-              Nowcast das Últimas 4 Semanas (Atualização Semanal)
+              Nowcast das Últimas 6 Semanas (Atualização Semanal)
             </h3>
             <span className="text-[10px] font-mono text-cyan-300 bg-cyan-950/70 px-2 py-0.5 rounded border border-cyan-800/60">
               Obs. SINAN vs Estimado
@@ -222,44 +229,58 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
               </ComposedChart>
             </ResponsiveContainer>
           </div>
-          <p className="text-[11px] text-slate-400">
-            Recalcula automaticamente toda semana conforme novas notificações entram no SINAN para <code className="text-cyan-300">d=0..3</code>.
-          </p>
+          <div className="bg-slate-950/80 border border-slate-800 rounded-lg p-2.5 text-[11px] text-slate-300 leading-relaxed">
+            <strong className="text-cyan-300">Nota metodológica:</strong> A janela ampliada de <strong>6 semanas</strong> (<code className="text-cyan-300">d=0..5</code>) contrasta o patamar já consolidado (<code className="text-cyan-300">d ≥ 3</code>, 100% de completitud) com a janela ativa de atraso (<code className="text-cyan-300">d=0..2</code>), estimada pelo modelo <em>Dirichlet–Binomial Negativa</em> sobre os cortes semanais do SINAN.
+          </div>
         </div>
 
-        {/* Gráfico 2: Evolução das Últimas 12 Semanas */}
+        {/* Gráfico 2: Consolidação Nacional por Dias de Atraso (SINAN) - estilo Fig. 23 */}
         <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
           <div className="flex items-center justify-between gap-2">
             <h3 className="text-sm font-bold text-white flex items-center gap-2">
               <Activity className="w-4 h-4 text-emerald-400" />
-              Últimas 12 Semanas: Confirmados vs Prováveis & Média Móvel
+              Consolidação Nacional por Dias de Atraso (SINAN)
             </h3>
             <span className="text-[10px] font-mono text-emerald-300 bg-emerald-950/70 px-2 py-0.5 rounded border border-emerald-800/60">
-              Série Viva SINAN
+              Triângulo de Vintages
             </span>
           </div>
           <div className="h-[250px] w-full">
             <ResponsiveContainer width="100%" height="100%">
-              <ComposedChart data={recent12WeeksData} margin={{ top: 10, right: 10, left: -15, bottom: 0 }}>
+              <LineChart data={reportingDelaySeries.data} margin={{ top: 10, right: 10, left: -15, bottom: 0 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
-                <XAxis dataKey="semana" stroke="#94a3b8" fontSize={10} />
+                <XAxis
+                  dataKey="delayDays"
+                  type="number"
+                  domain={['dataMin', 'dataMax']}
+                  stroke="#94a3b8"
+                  fontSize={10}
+                  tickFormatter={(v) => `${v}d`}
+                />
                 <YAxis stroke="#94a3b8" fontSize={10} />
                 <Tooltip
-                  labelFormatter={(label, payload) =>
-                    payload?.[0]?.payload?.intervaloDatas || formatWeekToCommonDate(String(label), 'intervalo_completo')
-                  }
+                  labelFormatter={(label) => `Atraso: ${label} dias desde o início da SE`}
                   contentStyle={{ backgroundColor: '#020617', borderColor: '#334155', borderRadius: '0.5rem', fontSize: '11px' }}
                 />
                 <Legend wrapperStyle={{ fontSize: '11px' }} />
-                <Bar dataKey="confirmados" stackId="s12" name="Confirmados" fill="#06b6d4" />
-                <Bar dataKey="provaveis" stackId="s12" name="Prováveis" fill="#f59e0b" radius={[4, 4, 0, 0]} />
-                <Line type="monotone" dataKey="mediaMovel" name="Média Móvel (3 sem.)" stroke="#a855f7" strokeWidth={2} dot={false} />
-              </ComposedChart>
+                {reportingDelaySeries.weeks.map((wk, idx) => (
+                  <Line
+                    key={wk}
+                    type="monotone"
+                    dataKey={wk}
+                    name={wk}
+                    stroke={delayLinePalette[idx % delayLinePalette.length]}
+                    strokeWidth={2.2}
+                    dot={{ r: 3 }}
+                    connectNulls
+                  />
+                ))}
+              </LineChart>
             </ResponsiveContainer>
           </div>
-          <p className="text-[11px] text-slate-400">
-            Atualizado automaticamente com o corte oficial mais recente do Ministério da Saúde.
-          </p>
+          <div className="bg-slate-950/80 border border-slate-800 rounded-lg p-2.5 text-[11px] text-slate-300 leading-relaxed">
+            <strong className="text-emerald-300">Nota metodológica:</strong> Cada curva acompanha uma coorte semanal ao longo dos dias desde sua abertura (<code className="text-emerald-300">delay_days</code>). O crescimento acentuado entre os dias 4 e 15 reflete a entrada tardia de fichas e laudos PCR até a estabilização após 21 dias (<code className="text-emerald-300">d ≥ 3</code>).
+          </div>
         </div>
       </div>
 

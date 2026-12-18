@@ -156,6 +156,7 @@ def compute_bayesian_delay_nowcast(
     df_uf_latest: pd.DataFrame,
     n_uf_epi_weeks: int,
     max_delay: int = 3,
+    display_weeks: int = 6,
     seed: int = 42,
 ) -> tuple[pd.DataFrame, dict]:
     alpha_prior = np.array([0.8, 13.6, 4.0, 1.6], dtype=float)
@@ -191,7 +192,7 @@ def compute_bayesian_delay_nowcast(
         df_uf_latest[["semana", "ano", "semana_num", "week_start", "status_consolidacao"]]
         .drop_duplicates()
         .sort_values(["ano", "semana_num"])
-        .tail(max_delay + 1)
+        .tail(max(max_delay + 1, display_weeks))
         .reset_index(drop=True)
     )
     weeks_sorted["delay_d"] = list(range(len(weeks_sorted) - 1, -1, -1))
@@ -214,7 +215,8 @@ def compute_bayesian_delay_nowcast(
         for r in weeks_sorted.itertuples():
             obs_n = int(val_map.get(r.semana, 0))
             d_idx = int(r.delay_d)
-            f_draws = np.clip(cum_completeness_draws[:, d_idx], 0.02, 0.9999)
+            d_capped = min(d_idx, max_delay)
+            f_draws = np.clip(cum_completeness_draws[:, d_capped], 0.02, 0.9999)
             if d_idx >= max_delay:
                 tot_draws = np.full(len(f_draws), float(obs_n))
             else:

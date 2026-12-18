@@ -26,7 +26,12 @@ import {
   mgVaccineDevelopment
 } from '../src/data/vaccines_patent_timeline.ts';
 import { mpoxClades, faqList } from '../src/data/clinical_guide.ts';
-import { computeAdaptiveNowcastSeries, parseBayesianNowcastCsv } from '../src/utils/nowcasting.ts';
+import {
+  buildReportingDelaySeries,
+  computeAdaptiveNowcastSeries,
+  parseBayesianNowcastCsv,
+  parseNationalReportingTriangleCsv
+} from '../src/utils/nowcasting.ts';
 import { buildAppUrl, parseAppUrlState } from '../src/utils/url_state.ts';
 import { getDemographicBreakdown } from '../src/data/epidemiology_breakdown.ts';
 import {
@@ -340,17 +345,22 @@ test('clinical guide includes Clado I (Ia/Ib) and Clado II (IIa/IIb) metadata an
   assert.ok(faqList.some((f) => f.id === 'faq-clados'));
 });
 
-test('adaptive nowcasting prevents upward d=0 explosion on declining curves and uses Bayesian rows when aligned', () => {
+test('adaptive nowcasting covers 6 weeks, prevents upward d=0 explosion on declining curves, and parses reporting triangle', () => {
   const decliningSynthetic = [
-    { semana: '2026-SE47', ano: 2026, semanaNum: 47, casosNovos: 500, casosConfirmados: 500, casosAcumulados: 1000, mediaMovel7d: 400, statusConsolidacao: 'consolidado' },
-    { semana: '2026-SE48', ano: 2026, semanaNum: 48, casosNovos: 350, casosConfirmados: 350, casosAcumulados: 1350, mediaMovel7d: 420, statusConsolidacao: 'consolidado' },
-    { semana: '2026-SE49', ano: 2026, semanaNum: 49, casosNovos: 280, casosConfirmados: 280, casosAcumulados: 1630, mediaMovel7d: 376, statusConsolidacao: 'consolidado' },
-    { semana: '2026-SE50', ano: 2026, semanaNum: 50, casosNovos: 15, casosConfirmados: 15, casosAcumulados: 1645, mediaMovel7d: 215, statusConsolidacao: 'preliminar_em_curso' }
+    { semana: '2026-SE45', ano: 2026, semanaNum: 45, casosNovos: 340, casosConfirmados: 340, casosAcumulados: 500, mediaMovel7d: 320, statusConsolidacao: 'consolidado' },
+    { semana: '2026-SE46', ano: 2026, semanaNum: 46, casosNovos: 440, casosConfirmados: 440, casosAcumulados: 940, mediaMovel7d: 360, statusConsolidacao: 'consolidado' },
+    { semana: '2026-SE47', ano: 2026, semanaNum: 47, casosNovos: 500, casosConfirmados: 500, casosAcumulados: 1440, mediaMovel7d: 400, statusConsolidacao: 'consolidado' },
+    { semana: '2026-SE48', ano: 2026, semanaNum: 48, casosNovos: 350, casosConfirmados: 350, casosAcumulados: 1790, mediaMovel7d: 420, statusConsolidacao: 'consolidado' },
+    { semana: '2026-SE49', ano: 2026, semanaNum: 49, casosNovos: 280, casosConfirmados: 280, casosAcumulados: 2070, mediaMovel7d: 376, statusConsolidacao: 'consolidado' },
+    { semana: '2026-SE50', ano: 2026, semanaNum: 50, casosNovos: 15, casosConfirmados: 15, casosAcumulados: 2085, mediaMovel7d: 215, statusConsolidacao: 'preliminar_em_curso' }
   ];
   const out = computeAdaptiveNowcastSeries(decliningSynthetic, { d0: 0.02, d1: 0.634, d2: 0.895, d3: 1.0 });
-  assert.equal(out.length, 4);
-  const se49 = out[2];
-  const se50 = out[3];
+  assert.equal(out.length, 6);
+  assert.equal(out[0].lagLabel, 'd=5');
+  assert.equal(out[0].pendentesEstimados, 0);
+  assert.equal(out[2].lagLabel, 'd=3');
+  const se49 = out[4];
+  const se50 = out[5];
   assert.ok(se50.nowcastMediana < se49.nowcastMediana, `Expected declining d=0 (${se50.nowcastMediana}) < d=1 (${se49.nowcastMediana})`);
 
   const csv = [
@@ -360,8 +370,24 @@ test('adaptive nowcasting prevents upward d=0 explosion on declining curves and 
   const parsed = parseBayesianNowcastCsv(csv);
   assert.equal(parsed.length, 1);
   const withBayes = computeAdaptiveNowcastSeries(decliningSynthetic, { d0: 0.02, d1: 0.634, d2: 0.895, d3: 1.0 }, parsed);
-  assert.equal(withBayes[3].nowcastMediana, 247);
-  assert.equal(withBayes[3].fonteModelo, 'Bayesiano (vintages)');
+  assert.equal(withBayes[5].nowcastMediana, 247);
+  assert.equal(withBayes[5].fonteModelo, 'Bayesiano (vintages)');
+
+  const triCsv = [
+    'semana,ano,semana_num,week_start,casos_conf_mas_prov,delay_days,delay_weeks',
+    '2026-SE47,2026,47,2026-11-22,57,4,0',
+    '2026-SE47,2026,47,2026-11-22,494,19,2',
+    '2026-SE48,2026,48,2026-11-29,0,-3,0',
+    '2026-SE48,2026,48,2026-11-29,70,4,0',
+    '2026-SE48,2026,48,2026-11-29,353,16,2'
+  ].join('\n');
+  const triObs = parseNationalReportingTriangleCsv(triCsv);
+  assert.equal(triObs.length, 4);
+  const delaySeries = buildReportingDelaySeries(triObs, 4);
+  assert.deepEqual(delaySeries.weeks, ['2026-SE47', '2026-SE48']);
+  assert.equal(delaySeries.data[0].delayDays, 4);
+  assert.equal(delaySeries.data[0]['2026-SE47'], 57);
+  assert.equal(delaySeries.data[0]['2026-SE48'], 70);
 });
 
 test('URL deep-linking parses and builds tab, UF, and section anchors safely', () => {

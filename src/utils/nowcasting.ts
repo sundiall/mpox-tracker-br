@@ -84,22 +84,23 @@ export function parseBayesianNowcastCsv(csvText: string): BayesianCsvRow[] {
 }
 
 /**
- * Computes the last 4 weeks of nowcasting using live Bayesian posterior completeness
+ * Computes the last N weeks (default 6) of nowcasting using live Bayesian posterior completeness
  * and observed-trend damping for d=0 (preventing artificial spikes on declining curves).
  */
 export function computeAdaptiveNowcastSeries(
   timeSeries: EpidemiologicalWeekData[],
   posterior: CompletenessPosterior = DEFAULT_POSTERIOR_COMPLETENESS,
-  bayesianRows: BayesianCsvRow[] = []
+  bayesianRows: BayesianCsvRow[] = [],
+  windowWeeks = 6
 ): NowcastPoint[] {
-  const tail = timeSeries.slice(-4);
+  const tail = timeSeries.slice(-windowWeeks);
   const total = tail.length;
   const bayesianByWeek = new Map(bayesianRows.map((r) => [r.semana, r]));
   const rows: NowcastPoint[] = [];
 
   for (let idx = 0; idx < total; idx++) {
     const d = tail[idx];
-    const lag = total - 1 - idx; // 3, 2, 1, 0
+    const lag = total - 1 - idx; // e.g. 5, 4, 3, 2, 1, 0
     const factor =
       lag >= 3 ? posterior.d3 : lag === 2 ? posterior.d2 : lag === 1 ? posterior.d1 : posterior.d0;
     const observados = d.casosConfirmados ?? d.casosNovos;
@@ -154,4 +155,74 @@ export function computeAdaptiveNowcastSeries(
   }
 
   return rows;
+}
+
+export interface TriangleObservation {
+  semana: string;
+  delayDays: number;
+  casos: number;
+}
+
+export interface ReportingDelayCurveResult {
+  weeks: string[];
+  data: Array<Record<string, number | string>>;
+}
+
+/**
+ * Parses national_reporting_triangle.csv for recent weeks (delay_days >= 0).
+ */
+export function parseNationalReportingTriangleCsv(csvText: string): TriangleObservation[] {
+  const lines = csvText.trim().split(/\r?\n/);
+  if (lines.length < 2) return [];
+  const headers = lines[0].split(',').map((h) => h.trim());
+  const semIdx = headers.indexOf('semana');
+  const casosIdx = headers.indexOf('casos_conf_mas_prov');
+  const delayIdx = headers.indexOf('delay_days');
+  if (semIdx < 0 || casosIdx < 0 || delayIdx < 0) return [];
+
+  const out: TriangleObservation[] = [];
+  for (let i = 1; i < lines.length; i++) {
+    const cols = lines[i].split(',');
+    if (cols.length < headers.length) continue;
+    const semana = cols[semIdx].trim();
+    const delayDays = Number(cols[delayIdx]);
+    const casos = Number(cols[casosIdx]);
+    if (!semana || Number.isNaN(delayDays) || Number.isNaN(casos) || delayDays < 0) continue;
+    out.push({ semana, delayDays, casos });
+  }
+  return out;
+}
+
+/**
+ * Pivots triangle observations into Recharts-ready rows indexed by delayDays
+ * for the most recent N weeks (default 4 cohorts, e.g. SE46..SE49).
+ */
+export function buildReportingDelaySeries(
+  observations: TriangleObservation[],
+  maxWeeks = 4
+): ReportingDelayCurveResult {
+  if (observations.length === 0) return { weeks: [], data: [] };
+
+  const uniqueWeeks = Array.from(new Set(observations.map((o) => o.semana))).sort();
+  // Prefer the last `maxWeeks` weeks that have >= 2 distinct delay observations (excluding single-point open week if needed)
+  const countsByWeek = new Map<string, number>();
+  for (const o of observations) {
+    countsByWeek.set(o.semana, (countsByWeek.get(o.semana) ?? 0) + 1);
+  }
+  const multiPointWeeks = uniqueWeeks.filter((w) => (countsByWeek.get(w) ?? 0) >= 2);
+  const selectedWeeks = (multiPointWeeks.length > 0 ? multiPointWeeks : uniqueWeeks).slice(-maxWeeks);
+
+  const byDelay = new Map<number, Record<string, number | string>>();
+  for (const o of observations) {
+    if (!selectedWeeks.includes(o.semana)) continue;
+    let row = byDelay.get(o.delayDays);
+    if (!row) {
+      row = { delayDays: o.delayDays };
+      byDelay.set(o.delayDays, row);
+    }
+    row[o.semana] = o.casos;
+  }
+
+  const data = Array.from(byDelay.values()).sort((a, b) => Number(a.delayDays) - Number(b.delayDays));
+  return { weeks: selectedWeeks, data };
 }

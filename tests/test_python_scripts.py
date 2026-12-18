@@ -294,5 +294,49 @@ class TestAdaptiveGatekeeperLogic(unittest.TestCase):
             self.assertIn("should_run=true", gh_output.read_text(encoding="utf-8"))
 
 
+class TestNowcastingWindowLogic(unittest.TestCase):
+    def test_bayesian_nowcast_outputs_six_weeks_with_consolidated_tail(self):
+        import pandas as pd
+        import archive_nowcasting_vintage as anv
+
+        weeks = [
+            ("2026-SE45", 2026, 45, "2026-11-08", "consolidado", 300),
+            ("2026-SE46", 2026, 46, "2026-11-15", "consolidado", 400),
+            ("2026-SE47", 2026, 47, "2026-11-22", "consolidado", 500),
+            ("2026-SE48", 2026, 48, "2026-11-29", "consolidado", 350),
+            ("2026-SE49", 2026, 49, "2026-12-06", "consolidado", 230),
+            ("2026-SE50", 2026, 50, "2026-12-13", "preliminar_em_curso", 4),
+        ]
+        df_nat = pd.DataFrame([
+            {
+                "as_of_utc": "2026-12-15T22:06:45Z",
+                "as_of_epi_week": "2026-SE50",
+                "semana": s,
+                "week_start": ws,
+                "casos_conf_mas_prov": c,
+            }
+            for s, _, _, ws, _, c in weeks
+        ])
+        df_uf = pd.DataFrame([
+            {
+                "as_of_utc": "2026-12-15T22:06:45Z",
+                "uf": "SP",
+                "semana": s,
+                "ano": y,
+                "semana_num": wn,
+                "week_start": ws,
+                "status_consolidacao": st,
+                "casos_confirmados": c,
+            }
+            for s, y, wn, ws, st, c in weeks
+        ])
+        df_nc, _ = anv.compute_bayesian_delay_nowcast(df_nat, df_uf, n_uf_epi_weeks=3, display_weeks=6)
+        br = df_nc[df_nc["uf"] == "BR_NACIONAL"].sort_values("semana")
+        self.assertEqual(len(br), 6)
+        consolidated = br[br["delay_weeks_d"] >= 3]
+        self.assertEqual(len(consolidated), 3)
+        self.assertTrue((consolidated["nowcast_mediana"] == consolidated["confirmados_observados"]).all())
+
+
 if __name__ == "__main__":
     unittest.main()
