@@ -1,38 +1,49 @@
 {
-  "timestamp": "2026-12-18T13:30:16.525899-03:00",
-  "totalItensVarredura": 47,
+  "timestamp": "2026-12-18T16:10:36.199022-03:00",
+  "totalItensVarredura": 46,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil doses da vacina contra mpox pelo Ministério da Saúde",
+        "titulo": "Distribuição de 25 mil doses da vacina contra mpox para 18 estados e DF",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Início da distribuição de 25 mil doses da vacina contra mpox para 18 estados e solicitação adicional de 127 mil doses à OPAS em meio ao aumento de casos no Brasil em 2026."
+        "descricao": "Ministério da Saúde iniciou em 18 de dezembro de 2026 a distribuição de um novo lote com 25 mil doses da vacina contra mpox, contemplando inicialmente 18 estados e o Distrito Federal."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-distribuicao-25mil-doses-2026-12-18",
+        "id": "alert-ms-recebe-350-doses-2026-12-18",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "MS",
+        "titulo": "MS vai receber 350 doses de vacina contra mpox após registrar 45 casos e 17 internações",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Mato Grosso do Sul vai receber 350 doses de vacina contra mpox em meio ao registro de 45 casos e 17 internações no estado.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORkFCRmhMYlhxVnIxUm92bF91SVIwWnhvUUIzR1dMcktKclVNTUVTTTJOY1RzSmVBcENNV2FRSkpjOWlzWTBDMWh1MDlSbmFuWnJIVktZNmQ0cng5M2p2NzZqRFVsWG9fdkNGc3Z4OXVLRUhCbWxTbXQtRlY0QUJ5Q1pWSXZBb2otdG5YQlNmNWxLczBmZGU5Q25Bcnk1aHowMXNsWDN2dUp3VVdDbmVHSU1iY0FwaS0yblZhTWM5akNXYWdwX05JTkVpazZ4M2t0QjNTV1Ntb2ZmR183ZTBEblAtdHFLQ3U1dDZV0gH6AUFVX3lxTFA4R0RLUGhXQk04ZHFaWTYzY0tGQU9ZOG1jTzFpNDM3NmZVSVNOazE4NFREcXNJRTVELXBEQ19nanVqT1lNcTNMWWFmльникиXzZtaXBPRG8wSENYVkhTbW01UUNFOXNjdUIxMzl2VkpHWGVoU1RhNUNJUUszWGZtLTVaMjJpclZoczR0bV9WM085ZGNVd0JaS1kwd2dMdWdlOFhoM2dyWVNZVkJZOHdEYlZuWFNZSnFqNThaNTRIdFlURjZ5SUZDbUVleHc3Yk1BY21DRVdWZEcwUXdkdnI3LTdRdnZoemhmVWdzMGk1ZUxBRnJ3LUtyTzJZQXc?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-brasil-3-mil-casos-2026-12-18",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "Globo",
+        "ufRelacionada": "Nacional",
+        "titulo": "Mpox também pode afetar crianças – são 3 mil casos no Brasil em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Brasil atinge a marca de 3 mil casos confirmados de mpox em 2026, com alertas reforçados para o público infantil e novas medidas de vigilância.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQU25jRVE1cDBzRWM4R1M2U2tYX3E5UVpaUzdyMnBuOHBjeFlUd2hMMDJ6Sl9BTE8tWHFXTmhyNk53NS0xVmxmY2NQekxpcDdWMHpacXZxbHgzdkhpVTBUUVd5RkE5QlEwWWd5VlV1OVAzZTY5Y1ZFdGtLUTNjallNTlhlVXlsUzZSTlJMRGtITG9YNktkMzRFbUZKeXJMUEdjdWh4eHNBTlJ0WDNJOTg4b3Q3a3AxeS1YZjA2MVVyM2JER29IN0HSAdQBQVVfeXFMT3QyLW1OSjl1Qjk4ZVNQdXppTTRvZHVJOFdYeXN0bkdEYzNYSVZLalU4Y1d4SGhLLTgzeFJJNERBYUg3emMtVHllYjdPVi1vVnJZbFRzeTMyT1B1UzE0MnlIQThVaE1VdkZtNGFvRTBoVjdLYlZtVjBBWjlnSm9EcElETmhKT21nQ2lqU3JQaEdJeUR0R0dNV201VmdMZzhDeXBKZEhaVmJlazdhRG5JdllXMW1rN1lIbFIzQnhKREN6ck5jVnlzT0RqS2lIeHZKdDlKQm8?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-distribuicao-25-mil-doses-ms-2026-12-18",
         "dataPublicacao": "2026-12-18",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses da vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde iniciou o envio de 25 mil novas doses da vacina contra mpox para 18 estados em sua primeira etapa, com solicitação de mais 127 mil unidades ao fundo da OPAS.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+        "resumo": "Governo federal inicia a entrega de um lote de 25 mil doses da vacina contra mpox para 18 estados e o Distrito Federal, além de solicitar mais 127 mil doses junto à OPAS.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
         "categoria": "Imunização"
-      },
-      {
-        "id": "alert-br-ultrapassa-3mil-casos-2026-12-18",
-        "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil ultrapassa 3 mil casos de mpox em meio à oferta limitada de vacinas",
-        "tipo": "alerta_urgente",
-        "resumo": "O número de casos confirmados de mpox no Brasil ultrapassou a marca de 3 mil em 2026, mantendo o alerta para vigilância e a corrida pela vacinação dos grupos de risco.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
-        "categoria": "Epidemiologia"
       },
       {
         "id": "alert-sp-segunda-morte-2026-12-16",
@@ -41,7 +52,7 @@
         "ufRelacionada": "SP",
         "titulo": "São Paulo confirma segunda morte por mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria Estadual da Saúde de São Paulo confirmou o segundo óbito por mpox no estado em 2026, em paciente com comorbidade, reforçando a gravidade do surto atual.",
+        "resumo": "Secretaria Estadual de Saúde de São Paulo confirma a segunda morte por mpox no estado em 2026, em paciente com comorbidade e sem histórico de viagens ao exterior.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-confirma-segunda-morte-por-mpox-em-2026",
         "categoria": "Vigilância"
       }
