@@ -364,13 +364,16 @@ test('adaptive nowcasting covers 6 weeks, prevents upward d=0 explosion on decli
   assert.ok(se50.nowcastMediana < se49.nowcastMediana, `Expected declining d=0 (${se50.nowcastMediana}) < d=1 (${se49.nowcastMediana})`);
 
   const csv = [
-    'uf,semana,delay_weeks_d,status_consolidacao,confirmados_observados,completitud_estimada_media,nowcast_mediana',
-    'BR_NACIONAL,2026-SE50,0,preliminar_em_curso,14,0.021,247'
+    'uf,semana,delay_weeks_d,status_consolidacao,confirmados_observados,completitud_estimada_media,nowcast_mediana,nowcast_q10,nowcast_q90',
+    'BR_NACIONAL,2026-SE50,0,preliminar_em_curso,14,0.021,247,128,424'
   ].join('\n');
   const parsed = parseBayesianNowcastCsv(csv);
   assert.equal(parsed.length, 1);
   const withBayes = computeAdaptiveNowcastSeries(decliningSynthetic, { d0: 0.02, d1: 0.634, d2: 0.895, d3: 1.0 }, parsed);
   assert.equal(withBayes[5].nowcastMediana, 247);
+  assert.equal(withBayes[5].nowcastQ10, 128);
+  assert.equal(withBayes[5].nowcastQ90, 424);
+  assert.deepEqual(withBayes[5].nowcastError, [119, 177]);
   assert.equal(withBayes[5].fonteModelo, 'Bayesiano (vintages)');
 
   const triCsv = [

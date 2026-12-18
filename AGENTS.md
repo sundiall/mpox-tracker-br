@@ -46,3 +46,10 @@
 - **Tests de Regresión Obligatorios:** Todo bug reportado o cambio en lógica de datos/UI/pipelines DEBE incorporar un test de regresión en `tests/` (`tests/regression.test.mjs` o `tests/test_python_scripts.py`).
 - **Tests de Lógica e Invariantes (Cero Datos Fijos):** Todos los tests deben probar la **lógica** (usando fixtures sintéticos controlados) o invariantes estructurales/de conservación, NUNCA valores fijos de snapshots ni conteos mutables en vivo (p. ej. totales de casos, óbitos, dosis o IDs concretos).
 - **Gate Local y CI:** Ejecutar `npm test` y `python -m unittest discover -s tests` antes de cualquier `git push` a `main`, además de la verificación visual con Playwright en producción (Regla 2).
+
+---
+
+## 7. Política de Series Semanales en Nowcasting & Curva de Rezago SINAN
+- **Adición Semanal Obligatoria:** Cada semana epidemiológica nueva debe añadir una **nueva serie (cohorte)** a la gráfica *Consolidação Nacional por Dias de Atraso (SINAN)* en la página web (`src/components/NowcastingFindingsView.tsx` / `buildReportingDelaySeries` alimentado por `national_reporting_triangle.csv` en `nowcasting-vintages`). No se deben eliminar cohortes previas de forma prematura.
+- **Evaluación Futura de Meseta (*Plateau*):** Solo en el futuro, tras acumular suficientes semanas y verificar empíricamente que las curvas se mantienen planas después de $X$ días ($n$ lecturas consecutivas idénticas sin *backfill*), se podrá decidir retirar una curva estabilizada o acotar el rango máximo del eje X (`delay_days`).
+- **Intervalo de Incertidumbre (PI80):** El gráfico *Nowcast das Últimas 6 Semanas* debe mostrar siempre la banda/barra de incertidumbre del 80% (`nowcast_q10` a `nowcast_q90`).

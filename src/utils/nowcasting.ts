@@ -24,8 +24,10 @@ export interface BayesianCsvRow {
   confirmados_observados: number;
   completitud_estimada_media: number;
   nowcast_mediana: number;
+  nowcast_q10?: number;
   nowcast_q25?: number;
   nowcast_q75?: number;
+  nowcast_q90?: number;
 }
 
 export interface NowcastPoint {
@@ -36,6 +38,9 @@ export interface NowcastPoint {
   observados: number;
   pendentesEstimados: number;
   nowcastMediana: number;
+  nowcastQ10: number;
+  nowcastQ90: number;
+  nowcastError: [number, number];
   status: string;
   fonteModelo: 'Bayesiano (vintages)' | 'Adaptativo (SINAN + Posterior)';
 }
@@ -61,8 +66,10 @@ export function parseBayesianNowcastCsv(csvText: string): BayesianCsvRow[] {
   const obsIdx = idx('confirmados_observados');
   const compIdx = idx('completitud_estimada_media');
   const medIdx = idx('nowcast_mediana');
+  const q10Idx = idx('nowcast_q10');
   const q25Idx = idx('nowcast_q25');
   const q75Idx = idx('nowcast_q75');
+  const q90Idx = idx('nowcast_q90');
   if (ufIdx < 0 || semIdx < 0 || medIdx < 0) return [];
 
   const rows: BayesianCsvRow[] = [];
@@ -76,9 +83,11 @@ export function parseBayesianNowcastCsv(csvText: string): BayesianCsvRow[] {
       confirmados_observados: Number(cols[obsIdx] ?? 0),
       completitud_estimada_media: Number(cols[compIdx] ?? 1),
       nowcast_mediana: Number(cols[medIdx] ?? 0),
-      q25: q25Idx >= 0 ? Number(cols[q25Idx]) : undefined,
-      q75: q75Idx >= 0 ? Number(cols[q75Idx]) : undefined
-    } as BayesianCsvRow & { q25?: number; q75?: number });
+      nowcast_q10: q10Idx >= 0 ? Number(cols[q10Idx]) : undefined,
+      nowcast_q25: q25Idx >= 0 ? Number(cols[q25Idx]) : undefined,
+      nowcast_q75: q75Idx >= 0 ? Number(cols[q75Idx]) : undefined,
+      nowcast_q90: q90Idx >= 0 ? Number(cols[q90Idx]) : undefined
+    });
   }
   return rows;
 }
@@ -109,6 +118,14 @@ export function computeAdaptiveNowcastSeries(
     // Use direct Bayesian CSV estimate when it matches current observed count (or within small delta)
     if (bayes && bayes.nowcast_mediana > 0 && Math.abs(bayes.confirmados_observados - observados) <= 5) {
       const nowcastMediana = Math.max(observados, Math.round(bayes.nowcast_mediana));
+      const nowcastQ10 =
+        typeof bayes.nowcast_q10 === 'number' && !Number.isNaN(bayes.nowcast_q10)
+          ? Math.max(observados, Math.round(bayes.nowcast_q10))
+          : nowcastMediana;
+      const nowcastQ90 =
+        typeof bayes.nowcast_q90 === 'number' && !Number.isNaN(bayes.nowcast_q90)
+          ? Math.max(nowcastMediana, Math.round(bayes.nowcast_q90))
+          : nowcastMediana;
       rows.push({
         semana: d.semana,
         intervaloDatas: formatWeekToCommonDate(d.semana, 'intervalo_completo'),
@@ -117,6 +134,9 @@ export function computeAdaptiveNowcastSeries(
         observados,
         pendentesEstimados: Math.max(0, nowcastMediana - observados),
         nowcastMediana,
+        nowcastQ10,
+        nowcastQ90,
+        nowcastError: [Math.max(0, nowcastMediana - nowcastQ10), Math.max(0, nowcastQ90 - nowcastMediana)],
         status: d.statusConsolidacao === 'preliminar_em_curso' ? 'Em curso' : 'Fechado',
         fonteModelo: 'Bayesiano (vintages)'
       });
@@ -141,6 +161,10 @@ export function computeAdaptiveNowcastSeries(
       nowcastMediana = Math.round(observados / safeFactor);
     }
 
+    const spreadPct = lag >= 3 ? 0 : lag === 2 ? 0.06 : lag === 1 ? 0.14 : 0.45;
+    const nowcastQ10 = Math.max(observados, Math.round(nowcastMediana * (1 - spreadPct)));
+    const nowcastQ90 = Math.max(nowcastMediana, Math.round(nowcastMediana * (1 + spreadPct)));
+
     rows.push({
       semana: d.semana,
       intervaloDatas: formatWeekToCommonDate(d.semana, 'intervalo_completo'),
@@ -149,6 +173,9 @@ export function computeAdaptiveNowcastSeries(
       observados,
       pendentesEstimados: Math.max(0, nowcastMediana - observados),
       nowcastMediana,
+      nowcastQ10,
+      nowcastQ90,
+      nowcastError: [Math.max(0, nowcastMediana - nowcastQ10), Math.max(0, nowcastQ90 - nowcastMediana)],
       status: d.statusConsolidacao === 'preliminar_em_curso' ? 'Em curso' : 'Fechado',
       fonteModelo: 'Adaptativo (SINAN + Posterior)'
     });
@@ -194,12 +221,13 @@ export function parseNationalReportingTriangleCsv(csvText: string): TriangleObse
 }
 
 /**
- * Pivots triangle observations into Recharts-ready rows indexed by delayDays
- * for the most recent N weeks (default 4 cohorts, e.g. SE46..SE49).
+ * Pivots triangle observations into Recharts-ready rows indexed by delayDays.
+ * Keeps all monitored weekly cohorts (default up to 12) so every new week adds
+ * a new curve without dropping existing cohorts until plateau retirement is evaluated.
  */
 export function buildReportingDelaySeries(
   observations: TriangleObservation[],
-  maxWeeks = 4
+  maxWeeks = 12
 ): ReportingDelayCurveResult {
   if (observations.length === 0) return { weeks: [], data: [] };
 

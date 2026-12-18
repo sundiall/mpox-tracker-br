@@ -14,6 +14,7 @@ import {
   LineChart,
   Bar,
   Line,
+  ErrorBar,
   XAxis,
   YAxis,
   CartesianGrid,
@@ -110,12 +111,12 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
     [liveTimeSeries, posteriorCompleteness, bayesianRows]
   );
 
-  // Curvas de consolidação nacional por dias de atraso (equivalente à Fig. 23 dos notebooks)
+  // Curvas de consolidação nacional por dias de atraso (adiciona 1 nova série por semana)
   const reportingDelaySeries = useMemo(
-    () => buildReportingDelaySeries(triangleObs, 4),
+    () => buildReportingDelaySeries(triangleObs, 12),
     [triangleObs]
   );
-  const delayLinePalette = ['#06b6d4', '#f59e0b', '#10b981', '#f43f5e', '#a855f7'];
+  const delayLinePalette = ['#06b6d4', '#f59e0b', '#10b981', '#f43f5e', '#a855f7', '#38bdf8', '#fb923c', '#4ade80', '#e879f9', '#facc15'];
 
   const latestWeekLabel = liveTimeSeries.length > 0 ? liveTimeSeries[liveTimeSeries.length - 1].semana : syncMetadata.semanaEpidemiologica;
 
@@ -225,12 +226,14 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
                 <Legend wrapperStyle={{ fontSize: '11px' }} />
                 <Bar dataKey="observados" stackId="nc" name="Confirmados Observados (SINAN)" fill="#0891b2" />
                 <Bar dataKey="pendentesEstimados" stackId="nc" name="Atraso Estimado (Nowcast)" fill="#f59e0b" fillOpacity={0.65} radius={[4, 4, 0, 0]} />
-                <Line type="monotone" dataKey="nowcastMediana" name="Nowcast Mediana" stroke="#34d399" strokeWidth={2} dot={{ r: 3 }} />
+                <Line type="monotone" dataKey="nowcastMediana" name="Nowcast Mediana (PI 80%)" stroke="#34d399" strokeWidth={2} dot={{ r: 3 }}>
+                  <ErrorBar dataKey="nowcastError" width={6} strokeWidth={1.6} stroke="#6ee7b7" direction="y" />
+                </Line>
               </ComposedChart>
             </ResponsiveContainer>
           </div>
           <div className="bg-slate-950/80 border border-slate-800 rounded-lg p-2.5 text-[11px] text-slate-300 leading-relaxed">
-            <strong className="text-cyan-300">Nota metodológica:</strong> A janela ampliada de <strong>6 semanas</strong> (<code className="text-cyan-300">d=0..5</code>) contrasta o patamar já consolidado (<code className="text-cyan-300">d ≥ 3</code>, 100% de completitud) com a janela ativa de atraso (<code className="text-cyan-300">d=0..2</code>), estimada pelo modelo <em>Dirichlet–Binomial Negativa</em> sobre os cortes semanais do SINAN.
+            <strong className="text-cyan-300">Nota metodológica:</strong> A janela ampliada de <strong>6 semanas</strong> (<code className="text-cyan-300">d=0..5</code>) contrasta o patamar consolidado (<code className="text-cyan-300">d ≥ 3</code>, 100%) com a janela ativa de atraso (<code className="text-cyan-300">d=0..2</code>), exibindo a mediana e o <strong>intervalo de incerteza de 80% (PI80: q10–q90)</strong> do modelo <em>Dirichlet–Binomial Negativa</em>.
           </div>
         </div>
 
