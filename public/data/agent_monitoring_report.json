@@ -1,59 +1,70 @@
 {
-  "timestamp": "2026-12-19T11:28:15.001315-03:00",
-  "totalItensVarredura": 45,
+  "timestamp": "2026-12-19T15:43:46.949749-03:00",
+  "totalItensVarredura": 42,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de novo lote de 25 mil doses de vacinas contra mpox pelo Ministério da Saúde",
+        "titulo": "Distribuição de 25 mil doses de vacina contra mpox para 17 estados e DF",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde iniciou a distribuição de 25 mil novas doses de vacina contra a mpox para 18 estados e o Distrito Federal, com foco nos locais com maior número de casos confirmados, além de solicitar a compra de outras 127 mil unidades."
+        "descricao": "Ministério da Saúde inicia distribuição de novo lote de 25 mil doses da vacina contra mpox para estados e Distrito Federal, priorizando regiões com maior número de casos confirmados, além de solicitar nova compra de 127 mil doses."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-distribuicao-vacinas-mpox-2026-12-18",
-        "dataPublicacao": "2026-12-18",
+        "id": "alert-br-distribuicao-doses-mpox-2026-12-19",
+        "dataPublicacao": "2026-12-19",
         "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "SP",
-        "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+        "ufRelacionada": "Nacional",
+        "titulo": "SUS inicia distribuição de 25 mil doses da vacina contra a mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde entregou três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações.",
+        "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 17 estados e o Distrito Federal. A partilha é feita com base no número de casos confirmados, destacando entregas a São Paulo, Mato Grosso e outras unidades federativas. Foi solicitada também a aquisição de mais 127 mil doses.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ms-distribuicao-25-mil-doses-2026-12-17",
-        "dataPublicacao": "2026-12-17",
+        "id": "alert-br-casos-totais-3mil-2026-12-18",
+        "dataPublicacao": "2026-12-18",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta e solicita nova remessa",
+        "titulo": "Brasil ultrapassa 3 mil casos de mpox em meio à oferta limitada de vacinas",
+        "tipo": "alerta_urgente",
+        "resumo": "O total de casos confirmados de mpox no Brasil ultrapassou a marca de 3.000 em 2026, com o registro de óbitos em estados como São Paulo e Rio de Janeiro, gerando pressão sobre a rede de saúde e demanda por ampliação da vacinação para grupos de risco.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-sp-entrega-frascos-2026-12-18",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "SES-SP",
+        "ufRelacionada": "SP",
+        "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, com base no número de casos confirmados, e solicitou a aquisição de outras 127 mil unidades por meio da OPAS.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+        "resumo": "O estado de São Paulo recebeu três mil frascos de vacina contra a mpox. Através da aplicação intradérmica, cada frasco rende até cinco aplicações, permitindo ao governo estadual ampliar a imunização dos grupos prioritários.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-fiocruz-srag-covid-influenza-2026-12-18",
+        "id": "alert-ms-novas-doses-2026-12-18",
         "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "Fiocruz",
-        "ufRelacionada": "Nacional",
-        "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
-        "tipo": "nota_tecnica",
-        "resumo": "Boletim da Fiocruz aponta alta nos casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 em todo o país, além de leve crescimento de influenza A impulsionado pelas hospitalizações no Rio de Janeiro.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
-        "categoria": "Epidemiologia"
+        "orgaoEmissor": "SES-MS",
+        "ufRelacionada": "MS",
+        "titulo": "Mato Grosso do Sul vai receber doses de vacina contra mpox após alta de casos",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Após registrar 45 casos e 17 internações por mpox, o estado de Mato Grosso do Sul foi incluído na lista de contemplados para receber novo lote de imunizantes do Ministério da Saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORkFCRmhMYlhxVnIxUm92bF91SVIwWnhvUUIzR1dMcktKclVNTUVTTTJOY1RzSmVBcENNV2FRSkpjOWlzWTBDMWh1MDlSbmFuWnJIVktZNmQ0cng5M2p2NzZqRFVsWG9fdkNGc3Z4OXVLRUhCbWxTbXQtRlY0QUJ5Q1pWSXZBb2otdG5YQlNmNWxLczBmZGU5Q25Bcnk1aHowMXNsWDN2dUp3VVdDbmVHSU1iY0FwaS0yblZhTWM5akNXYWdwX05JTkVpazZ4M2t0QjNTV1Ntb2ZmR183ZTBEblAtdHFLQ3U1dDZV0gH6AUFVX3lxTFA4R0RLUGhXQk04ZHFaWTYzY0tGQU9ZOG1jTzFpNDM3NmZVSVNOazE4NFREcXNJRTVELXBEQ19nanVqT1lNcTNMWWFmNjlrXzZtaXBPRG8wSENYVkhTbW01QUNFOXNjdUIxMzl2VkpHWGVoU1RhNUNJUUszWGZtLTVaMjJpclZoczR0bV9WM085ZGNVd0JaS1kwd2dMdWdlOFhoM2dyWVNZVkJZOHdEYlZuWFNZSnFqNThaNTRIdFlURjZ5SUZDbUVleHc3Yk1BY21DRVdWZEcwUXdkdnI3LTdRdnZoemhmVWdzMGk1ZUxBRnJ3LUtyTzJZQXc?oc=5",
+        "categoria": "Imunização"
       },
       {
-        "id": "alert-brasil-ultrapassa-3-mil-casos-mpox-2026-12-17",
-        "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil ultrapassa os 3 mil casos de Mpox em 2026",
-        "tipo": "alerta_urgente",
-        "resumo": "O avanço da mpox no Brasil em 2026 elevou o total para cerca de 3 mil casos confirmados, com registros de óbitos no Rio de Janeiro e em São Paulo, motivando o reforço nas ações de vigilância e imunização.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+        "id": "alert-pa-casos-2026-12-19",
+        "dataPublicacao": "2026-12-19",
+        "orgaoEmissor": "SES-PA",
+        "ufRelacionada": "PA",
+        "titulo": "Pará registra 21 casos de mpox em 2026 e reforça orientações de sintomas",
+        "tipo": "nota_tecnica",
+        "resumo": "Secretaria de Estado de Saúde do Pará confirmou o registro de 21 casos de mpox no estado ao longo de 2026, intensificando a vigilância epidemiológica e a difusão de informações sobre formas de transmissão e sintomas.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1FDZTdneWVVN0NmNGpVTVdibFJZVTlFVjNtbHFKa1Q5dFFoTXJQM3ZhbDJRc2F2QXlNSjhfMVVzUDdsdkN5MnhqMHBseUhEUGYwcXp2b2VfaHlHbjJMREpFd2ZRMWI1VzRuUE1lVHU5TURmY2lKTjhtZmJfQ3hZWjUyNUdmZnlObEdBT21zcXQ3ZFlocjNqTE1wWUlnY1h4MWlMblhXU2gta2lfcDZXSGhlU0dYbW5ZNEt5NWpYMlJPaW5PMnfSAdQBQVVfeXFMT2JybkpVSndrSHNjNXlCWjJwTmVkaGxMTlc1eGFiQjJaMFBJc2Y5amctdG5xdE1Iblp3UklIbUJhbm5CcHU0LXdTLXhIV1p1blVreVpkUFE1alJKWVF2cmowbzhCdGtzNXF5ajVTZ3FpOXlyMktUV1pVa01Cc1N2NVl0R1YxZThtYmJZZHpXZm9sU3c3UEdsdGdtYkx3bThvTF9sdkZ6ZnBDZGR4T29Sdy1MSWNySmh2bU5QWUxJcDN6QlJvcFJUa05ia0Q0aWRnMUNDLVU?oc=5",
         "categoria": "Vigilância"
       }
     ]

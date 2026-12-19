@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-br-distribuicao-doses-mpox-2026-12-19",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "SUS inicia distribuição de 25 mil doses da vacina contra a mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 17 estados e o Distrito Federal. A partilha é feita com base no número de casos confirmados, destacando entregas a São Paulo, Mato Grosso e outras unidades federativas. Foi solicitada também a aquisição de mais 127 mil doses.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-pa-casos-2026-12-19",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "SES-PA",
+    "ufRelacionada": "PA",
+    "titulo": "Pará registra 21 casos de mpox em 2026 e reforça orientações de sintomas",
+    "tipo": "nota_tecnica",
+    "resumo": "Secretaria de Estado de Saúde do Pará confirmou o registro de 21 casos de mpox no estado ao longo de 2026, intensificando a vigilância epidemiológica e a difusão de informações sobre formas de transmissão e sintomas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1FDZTdneWVVN0NmNGpVTVdibFJZVTlFVjNtbHFKa1Q5dFFoTXJQM3ZhbDJRc2F2QXlNSjhfMVVzUDdsdkN5MnhqMHBseUhEUGYwcXp2b2VfaHlHbjJMREpFd2ZRMWI1VzRuUE1lVHU5TURmY2lKTjhtZmJfQ3hZWjUyNUdmZnlObEdBT21zcXQ3ZFlocjNqTE1wWUlnY1h4MWlMblhXU2gta2lfcDZXSGhlU0dYbW5ZNEt5NWpYMlJPaW5PMnfSAdQBQVVfeXFMT2JybkpVSndrSHNjNXlCWjJwTmVkaGxMTlc1eGFiQjJaMFBJc2Y5amctdG5xdE1Iblp3UklIbUJhbm5CcHU0LXdTLXhIV1p1blVreVpkUFE1alJKWVF2cmowbzhCdGtzNXF5ajVTZ3FpOXlyMktUV1pVa01Cc1N2NVl0R1YxZThtYmJZZHpXZm9sU3c3UEdsdGdtYkx3bThvTF9sdkZ6ZnBDZGR4T29Sdy1MSWNySmh2bU5QWUxJcDN6QlJvcFJUa05ia0Q0aWRnMUNDLVU?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ms-novas-doses-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "SES-MS",
+    "ufRelacionada": "MS",
+    "titulo": "Mato Grosso do Sul vai receber doses de vacina contra mpox após alta de casos",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após registrar 45 casos e 17 internações por mpox, o estado de Mato Grosso do Sul foi incluído na lista de contemplados para receber novo lote de imunizantes do Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORkFCRmhMYlhxVnIxUm92bF91SVIwWnhvUUIzR1dMcktKclVNTUVTTTJOY1RzSmVBcENNV2FRSkpjOWlzWTBDMWh1MDlSbmFuWnJIVktZNmQ0cng5M2p2NzZqRFVsWG9fdkNGc3Z4OXVLRUhCbWxTbXQtRlY0QUJ5Q1pWSXZBb2otdG5YQlNmNWxLczBmZGU5Q25Bcnk1aHowMXNsWDN2dUp3VVdDbmVHSU1iY0FwaS0yblZhTWM5akNXYWdwX05JTkVpazZ4M2t0QjNTV1Ntb2ZmR183ZTBEblAtdHFLQ3U1dDZV0gH6AUFVX3lxTFA4R0RLUGhXQk04ZHFaWTYzY0tGQU9ZOG1jTzFpNDM3NmZVSVNOazE4NFREcXNJRTVELXBEQ19nanVqT1lNcTNMWWFmNjlrXzZtaXBPRG8wSENYVkhTbW01QUNFOXNjdUIxMzl2VkpHWGVoU1RhNUNJUUszWGZtLTVaMjJpclZoczR0bV9WM085ZGNVd0JaS1kwd2dMdWdlOFhoM2dyWVNZVkJZOHdEYlZuWFNZSnFqNThaNTRIdFlURjZ5SUZDbUVleHc3Yk1BY21DRVdWZEcwUXdkdnI3LTdRdnZoemhmVWdzMGk1ZUxBRnJ3LUtyTzJZQXc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ms-distribuicao-vacinas-mpox-2026-12-18",
     "dataPublicacao": "2026-12-18",
     "orgaoEmissor": "Ministério da Saúde",
