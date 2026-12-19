@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-para-21-casos-2026-12-19",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PA",
+    "titulo": "Pará registra 21 casos de mpox em 2026 e reforça orientações de sintomas e transmissão",
+    "tipo": "nota_tecnica",
+    "resumo": "A Secretaria de Saúde do Pará confirmou 21 casos de mpox no estado ao longo de 2026, mantendo ações de vigilância ativa, diagnóstico precoce e orientação à população sobre formas de transmissão e sintomas característicos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1FDZTdneWVVN0NmNGpVTVdibFJZVTlFVjNtbHFKa1Q5dFFoTXJQM3ZhbDJRc2F2QXlNSjhfMVVzUDdsdkN5MnhqMHBseUhEUGYwcXp2b2VfaHlHbjJMREpFd2ZRMWI1VzRuUE1lVHU5TURmY2lKTjhtZmJfQ3hZWjUyNUdmZnlObEdBT21zcXQ3ZFlocjNqTE1wWUlnY1h4MWlMblhXU2gta2lfcDZXSGhlU0dYbW5ZNEt5NWpYMlJPaW5PMnfSAdQBQVVfeXFMT2JybkpVSndrSHNjNXlCWjJwTmVkaGxMTlc1eGFiQjJaMFBJc2Y5amctdG5xdE1Iblp3UklIbUJhbm5CcHU0LXdTLXhIV1p1blVreVpkUFE1alJKWVF2cmowbzhCdGtzNXF5ajVTZ3FpOXlyMktUV1pVa01Cc1N2NVl0R1YxZThtYmJZZHpXZm9sU3c3UEdsdGdtYkx3bThvTF9sdkZ6ZnBDZGR4T29Sdy1MSWNySmh2bU5QWUxJcDN6QlJvcFJUa05ia0Q0aWRnMUNDLVU?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-br-distribuicao-doses-mpox-2026-12-19",
     "dataPublicacao": "2026-12-19",
     "orgaoEmissor": "Ministério da Saúde",
@@ -20,6 +31,17 @@
     "resumo": "Secretaria de Estado de Saúde do Pará confirmou o registro de 21 casos de mpox no estado ao longo de 2026, intensificando a vigilância epidemiológica e a difusão de informações sobre formas de transmissão e sintomas.",
     "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1FDZTdneWVVN0NmNGpVTVdibFJZVTlFVjNtbHFKa1Q5dFFoTXJQM3ZhbDJRc2F2QXlNSjhfMVVzUDdsdkN5MnhqMHBseUhEUGYwcXp2b2VfaHlHbjJMREpFd2ZRMWI1VzRuUE1lVHU5TURmY2lKTjhtZmJfQ3hZWjUyNUdmZnlObEdBT21zcXQ3ZFlocjNqTE1wWUlnY1h4MWlMblhXU2gta2lfcDZXSGhlU0dYbW5ZNEt5NWpYMlJPaW5PMnfSAdQBQVVfeXFMT2JybkpVSndrSHNjNXlCWjJwTmVkaGxMTlc1eGFiQjJaMFBJc2Y5amctdG5xdE1Iblp3UklIbUJhbm5CcHU0LXdTLXhIV1p1blVreVpkUFE1alJKWVF2cmowbzhCdGtzNXF5ajVTZ3FpOXlyMktUV1pVa01Cc1N2NVl0R1YxZThtYmJZZHpXZm9sU3c3UEdsdGdtYkx3bThvTF9sdkZ6ZnBDZGR4T29Sdy1MSWNySmh2bU5QWUxJcDN6QlJvcFJUa05ia0Q0aWRnMUNDLVU?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-12-18-minist-rio-da-sa-de-entrega-3-mil-f",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "SP",
+    "titulo": "Ministério da Saúde entrega 3 mil frascos de vacina contra mpox a São Paulo",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde entregou três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. A aplicação intradérmica permite até cinco doses por frasco, integrando a distribuição nacional de 25 mil doses a 18 estados e ao DF.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-ms-novas-doses-2026-12-18",
@@ -196,6 +218,17 @@
     "resumo": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, com novos registros de óbitos em São Paulo e no Rio de Janeiro, intensificando o alerta sanitário e a cobrança por ampliação da vacinação.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ms-solicitacao-127mil-doses-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses e solicita mais 127 mil doses via OPAS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Diante do recrudescimento dos casos de mpox, o Ministério da Saúde iniciou a entrega de 25 mil doses da vacina para os estados e formalizou solicitação de compra de outras 127 mil unidades ao Fundo Rotativo da Organização Pan-Americana da Saúde (OPAS), com entregas esperadas a partir de janeiro de 2027.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZjBJMzk3X3IyQV93NGtNdEM0N2lYRi1BaF9HWE5pbUNvQVhQWUc0clVoYzVqZHdtUFc4X3BXV3VLenR0ODN0S2wtTEV5OENPYjloSk16T241ZlVkeFdma19mcTdDek04YUlUZ2JNbDB4Nlpnd0RTMzhqWFBhMjhQRlBYclFuTnN3ZVBHWi1PT0pqVXhaWVNkMWRFLXNxYnBmQndic1RVZ09ybUZsQkxiUDZpQ0RBS19xSEdnWTNaTUl1djdHX05zUnNCU0J2dTE1RVRpb29yV19SazY1QkF1SUNVYjFGQVNoeTUtbzhFSVNvUDdIQjN1bGRRc1NOeUZuSVhDVWE1UWdGRHo1TnJWSmlEY0JScXNjb2dMTGRKU1hDX0tHZ2N0MTE3aEFSR2RLWlZ6b19R?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-ms-distribuicao-25-mil-doses-2026-12-17",
