@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-ms-distribuicao-vacinas-mpox-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "SP",
+    "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde entregou três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-fiocruz-srag-covid-influenza-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Fiocruz",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+    "tipo": "nota_tecnica",
+    "resumo": "Boletim da Fiocruz aponta alta nos casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 em todo o país, além de leve crescimento de influenza A impulsionado pelas hospitalizações no Rio de Janeiro.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ms-entrega-sp-3mil-frascos-2026-12-18",
     "dataPublicacao": "2026-12-18",
     "orgaoEmissor": "Ministério da Saúde",
@@ -141,6 +163,28 @@
     "resumo": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, com novos registros de óbitos em São Paulo e no Rio de Janeiro, intensificando o alerta sanitário e a cobrança por ampliação da vacinação.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ms-distribuicao-25-mil-doses-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta e solicita nova remessa",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, com base no número de casos confirmados, e solicitou a aquisição de outras 127 mil unidades por meio da OPAS.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-brasil-ultrapassa-3-mil-casos-mpox-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil ultrapassa os 3 mil casos de Mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O avanço da mpox no Brasil em 2026 elevou o total para cerca de 3 mil casos confirmados, com registros de óbitos no Rio de Janeiro e em São Paulo, motivando o reforço nas ações de vigilância e imunização.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-nacional-2026-12-17-minist-rio-da-sa-de-inicia-distribu",
