@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-ms-entrega-sp-3mil-frascos-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "SP",
+    "titulo": "Ministério da Saúde entrega a São Paulo 3 mil frascos de vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde entregou 3 mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos no país. Com a aplicação intradérmica, cada frasco rende até cinco doses.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-12-18-brasil-inicia-distribui-o-de-25-mil",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil inicia distribuição de 25 mil doses da vacina contra mpox e solicita mais 127 mil à OPAS",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com quase 3 mil casos de mpox registrados em 2026, o Ministério da Saúde iniciou a distribuição de 25 mil novas doses da vacina para 18 estados e o Distrito Federal, além de solicitar 127 mil novas unidades ao Fundo Rotativo da OPAS.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-fiocruz-srag-covid-alta-2026-12-18",
+    "dataPublicacao": "2026-12-18",
+    "orgaoEmissor": "Fiocruz",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, aponta Fiocruz",
+    "tipo": "nota_tecnica",
+    "resumo": "Boletim da Fiocruz indica alta nos casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 em âmbito nacional, acompanhada de leve crescimento por influenza A no Rio de Janeiro.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-distribuicao-vacina-mpox-2026-12-18",
     "dataPublicacao": "2026-12-18",
     "orgaoEmissor": "Ministério da Saúde",

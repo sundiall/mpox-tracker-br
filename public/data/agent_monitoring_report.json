@@ -1,71 +1,60 @@
 {
-  "timestamp": "2026-12-18T19:59:09.763575-03:00",
-  "totalItensVarredura": 47,
+  "timestamp": "2026-12-18T23:27:54.529783-03:00",
+  "totalItensVarredura": 46,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil novas doses da vacina contra mpox",
+        "titulo": "Distribuição de 25 mil doses da vacina contra mpox pelo Ministério da Saúde",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde inicia a distribuição de 25 mil novas doses de vacina contra mpox para 18 estados e o Distrito Federal, com solicitação adicional de 127 mil doses à OPAS."
+        "descricao": "O Ministério da Saúde iniciou a distribuição de um novo lote com 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, priorizando as unidades da Federação com maior número de casos confirmados em 2026."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-distribuicao-vacina-mpox-2026-12-18",
+        "id": "alert-ms-entrega-sp-3mil-frascos-2026-12-18",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "SP",
+        "titulo": "Ministério da Saúde entrega a São Paulo 3 mil frascos de vacina contra mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "O Ministério da Saúde entregou 3 mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos no país. Com a aplicação intradérmica, cada frasco rende até cinco doses.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-br-distribuicao-25mil-doses-2026-12-18",
         "dataPublicacao": "2026-12-18",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde inicia distribuição de 25 mil novas doses da vacina contra a mpox",
+        "titulo": "Brasil inicia distribuição de 25 mil doses da vacina contra mpox e solicita mais 127 mil à OPAS",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde começou a enviar um novo lote com 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal. Na primeira etapa, 13.120 doses são encaminhadas com base no número de casos confirmados nas unidades da federação.",
+        "resumo": "Com quase 3 mil casos de mpox registrados em 2026, o Ministério da Saúde iniciou a distribuição de 25 mil novas doses da vacina para 18 estados e o Distrito Federal, além de solicitar 127 mil novas unidades ao Fundo Rotativo da OPAS.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-br-casos-3mil-2026-12-17",
+        "id": "alert-fiocruz-srag-covid-alta-2026-12-18",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "Fiocruz",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, aponta Fiocruz",
+        "tipo": "nota_tecnica",
+        "resumo": "Boletim da Fiocruz indica alta nos casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 em âmbito nacional, acompanhada de leve crescimento por influenza A no Rio de Janeiro.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-br-ultrapassa-3mil-casos-2026-12-17",
         "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil ultrapassa a marca de 3 mil casos confirmados de Mpox em 2026",
+        "titulo": "Brasil ultrapassa a marca de 3 mil casos confirmados de mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Dados oficiais apontam que o Brasil ultrapassou 3 mil casos de mpox em 2026, com foco de alerta para o aumento de registros e óbitos em estados como São Paulo e Rio de Janeiro, motivando reforço na vigilância.",
+        "resumo": "O número de casos confirmados de mpox no Brasil ultrapassou 3 mil em 2026. A doença já provocou óbitos em estados como Rio de Janeiro e São Paulo, elevando o alerta epidemiológico nacional.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-sp-casos-interior-2026-12-18",
-        "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "SP",
-        "titulo": "Três novos casos de Mpox são confirmados em cidade do interior de São Paulo",
-        "tipo": "alerta_urgente",
-        "resumo": "Novos casos de mpox foram confirmados no interior do estado de São Paulo, com um dos pacientes necessitando de internação hospitalar, reforçando a circulação ativa do vírus no território paulista.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOdVdNZHBndUdWdE92elhvcFRtLVJ1eDJNbUVWd0Vka0RmMkl4eXlZV0ctVU5QN1hxd0tWYk9ydWg2N1NlYlpQczh3T1dPdUJiZnlfdTBrUFVWR05BMWFNdXRSbEF1NEJMNXYzZkpTV3diSlcwOEhkN1lFdTJEV05zX1VFYm5SNVFWQjlNZ3ItTExaLWNXQ2dhdkpnbE9ILVVPcFFsbHdLanBsV21fN0NUUXk5MGwwVWxHMnRwczVRLWtaVXFGcjNoUWNXZTlrQ0hJQkY1dFBtVGdJSlVHZzRzRjRXS2VBSXhqUnlretIB-wFBVV95cUxNSVg4Y2ZfT0ZwRE5kQTJMYmhTbU1EVUhnNnp6bGkxS1pXc3YySU8tX0xKdURiWHZDNG1LNFZkci12WndOM1dvZnpPVWYwRzlCVW5qcVk2UFAtMmFBT1lpb0RvbnJuY3pKc2JuRzVoLUtHVk15Wmg4V1Z0NjRqNXZaVGk3UnBRSUhoQS02OVdlTzh4MzNSeFBQbVdBeHBZT2VMaU5ja0M3VnlGclJ6OHAzZ01DSHc0ay1IUWtoUXA1ZE0zeGtKaUJHTkpieEp2OTJSRFpDVzd3aUhERThENzNtTm1JOW1McnpYYzhlbmxJUVVHQ1NxWDZFdThQSQ?oc=5",
         "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-ms-casos-vacina-2026-12-18",
-        "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "MS",
-        "titulo": "Mato Grosso do Sul receberá 350 doses de vacina contra mpox após registro de 45 casos",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O estado de Mato Grosso do Sul foi incluído na remessa para receber 350 doses da vacina contra mpox, após contabilizar 45 casos confirmados e 17 internações pela doença.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORkFCRmhMYlhxVnIxUm92bF91SVIwWnhvUUIzR1dMcktKclVNTUVTTTJOY1RzSmVBcENNV2FRSkpjOWlzWTBDMWh1MDlSbmFuWnJIVktZNmQ0cng5M2p2NzZqRFVsWG9fdkNGc3Z4OXVLRUhCbWxTbXQtRlY0QUJ5Q1pWSXZBb2otdG5YQlNmNWxLczBmZGU5Q25Bcnk1aHowMXNsWDN2dUp3VVdDbmVHSU1iY0FwaS0yblZhTWM5akNXYWdwX05JTkVpazZ4M2t0QjNTV1Ntb2ZmR183ZTBEblAtdHFLQ3U1dDZV0gH6AUFVX3lxTFA4R0RLUGhXQk04ZHFaWTYzY0tGQU9ZOG1jTzFpNDM3NmZVSVNOazE4NFREcXNJRTVELXBEQ19nanVqT1lNcTNMWWFmNjlrXzZtaXBPRG8wSENYVkhTbW01UUNFOXNjdUIxMzl2VkpHWGVoU1RhNUNJUUszWGZtLTVaMjJpclZoczR0bV9WM085ZGNVd0JaS1kwd2dMdWdlOFhoM2dyWVNZVkJZOHdEYlZuWFNZSnFqNThaNTRIdFlURjZ5SUZDbUVleHc3Yk1BY21DRVdWZEcwUXdkdnI3LTdRdnZoemhmVWdzMGk1ZUxBRnJ3LUtyTzJZQXc?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-ba-posicao-ranking-2026-12-18",
-        "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "SECOM-BA",
-        "ufRelacionada": "BA",
-        "titulo": "Bahia ocupa a 8ª posição nacional em casos de mpox em 2026",
-        "tipo": "nota_tecnica",
-        "resumo": "Secretaria de Comunicação Social da Bahia informou que o estado ocupa atualmente a oitava colocação no ranking nacional de casos confirmados de mpox ao longo de 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbk14NUFKWmM0anVEWHo5MlVZdDlTUW9KYTI5dFVES1FPQ19TaGM1WjhDU1Z1b0c5ZXNYdFBFTHFYSTVBMjktR0JLQ2NSS1JFV1dMbXlJdWdPSnFaRHctc2hZSm1HaTJrNmhYV2xnN3c4eWxMQkxIMWNtMjZ3MWZ0WmdwNFJDMG96RXk2cnFQMFhrejBZM0RBSjN6YXdSRDNFZG9KdWZGMEN1TXVBcnVkVm5ud3o1Nzl2RGc?oc=5",
-        "categoria": "Epidemiologia"
       }
     ]
   }
