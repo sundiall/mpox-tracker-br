@@ -12,6 +12,39 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-tocantins-vacinacao-mpox-2026-12-20",
+    "dataPublicacao": "2026-12-20",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "TO",
+    "titulo": "Vacinação contra a mpox: cinco cidades do Tocantins recebem doses destinadas a grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Cinco municípios do Tocantins passam a receber doses da vacina contra a mpox para imunização de grupos prioritários definidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNlVkeDQtUU5mX0RRV3QtR3Z1THd6U0NxemRYVWdrOXJRMW1iZnYtbU5VQjU0TExZZDFWZ1pERkZ4VU5mVDNQaEctcjVib2UyZ3pUVVJLaGFZbWdjY3M5eW1WRGRMRTdfTnEwak1XWVZ1cjFHQ3dwLUZhQktBSl9HNVJWMFlUckN5UDFrYkx1V09mUHpJeHJFRXNpUG41Wm9RX0s4VTRna1plclRsZ0tsbnFpbGh2Q011VklRekt0b3J0NnVHM1BvT210dEpjOHdYZkFKMEdR?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rj-recebe-15mil-doses-2026-12-20",
+    "dataPublicacao": "2026-12-20",
+    "orgaoEmissor": "SES-RJ",
+    "ufRelacionada": "RJ",
+    "titulo": "Rio recebe 15 mil doses de vacina contra mpox, com previsão de novo lote em janeiro",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado do Rio de Janeiro recebeu 15 mil doses da vacina contra a mpox integradas à nova remessa nacional, com expectativa de novos lotes no início de janeiro.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHlVZkp0cm9DbGxZLUZ4XzlvYi14ckRyZmpwSEx6akVXLTJvNmVCZXdOTnZIUUlZbnZhR3F3eWR0MGtLajJXOElKaDZhc0F6bXR4cUhaV3pEVmhWWTZRdkJYTHFiV2pMaWpMa0t0TDU4OXVrQXhBeV9yOWFieENqNGQ3SEg1d1hMT1JiVFYxc2lJdGJmLUw4QmpILWgxaThvT3lQUnRyR2E5UTZ2by05NWpHMWIydGZJek90RDhKaHVyRjNKcjdMSWVOdUpjVjVudVHSAeABQVVfeXFMTW5VVWFTNTdvMHhEUll5UDVzcjJha1Q5alpTTHRJUmxwUDJ5OXFOemQzQ2pXMnNWZmJ4ejJkbEx6X3I2NHRrRU1menZvbmlpVmwyWEduc2hHSjF5NVY5RURmb0xwZkU1Qi12RWRBVEpzWkd2YW5fX1NlSk5Sa0l6WHhwOWcwUkhiQ2dnY2l5bjIweUhUaHlubTZ1RUtBbnVfSTB2aE0tNGdYTUJpUlZpQ3paSExkTVFBOEJ4bnFYLXE5S1RlUm9oNVBRNWw3TG5KeFpmYjdGUC1maUU0cThvTDg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-df-recebe-500-frascos-2026-12-19",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "DF",
+    "titulo": "Mpox: Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Distrito Federal",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Distrito Federal recebeu 500 frascos da vacina contra a mpox, que por meio de aplicação intradérmica ampliam o número de doses disponíveis para os grupos de risco elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDc0TGFxeXdVN01TUzZOR3dHT09ZYkJNNFlxN09wa21JZ09oclJvZlExQk9sR0twdTBiNm9iZG9Gd0VJd2dWVFN5TUsxNGFXdGROUlcxZjlzSk9wS3BNNy1BbGxCclZJaTFnRl9lZXlxWUxRZ3VfTWRfT3doRkU1MUVBbldqa0xJMEk5Nl9KQkI5V2prTTE1RXhzWEVHRnhHNXdxVDVkSmc2a2R2N1BVeEc1bGllOGNBc214c2drNkVHTWV6QXoxOFBtQUpHM3dMWFJCQjhHTzF1NS1IaDVfbVBPOHVqZHNQc0Jmby1VTEJBMENIbHg3dVJlYm1qVl9SS3pPVUpHSXd6bG5fWWxWOEtB?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-brasil-distribuicao-vacinas-mpox-2026-12-19",
     "dataPublicacao": "2026-12-19",
     "orgaoEmissor": "Ministério da Saúde",
