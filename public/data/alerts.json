@@ -22,6 +22,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-rn-esgotado-dez-2026",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "RN",
+    "titulo": "RN chega a 26 casos de mpox e postos de vacinação ficam sem doses",
+    "tipo": "alerta_urgente",
+    "resumo": "O Rio Grande do Norte atingiu 26 casos confirmados de mpox, enquanto os três postos de vacinação do estado encontram-se temporariamente sem doses disponíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKLXYwN05fbXFPVk5uMmVhUF9lTjZKUzNrSEdWUnQxWW05Tmo4MklWTmJWbXYyb1NLX0t5SE80a0p3cUpleUlzNVZhVWthYjJ4WVJzcl9ScFIzblZWMEpHMkFpOGVUemlRbndHWG9FbFVNQQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-df-recebe-500-frascos-2026-12-19",
     "dataPublicacao": "2026-12-19",
     "orgaoEmissor": "Ministério da Saúde",

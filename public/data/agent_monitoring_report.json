@@ -1,88 +1,60 @@
 {
-  "timestamp": "2026-12-20T10:39:23.127920-03:00",
+  "timestamp": "2026-12-20T15:43:09.045589-03:00",
   "totalItensVarredura": 46,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil doses da vacina contra mpox para estados e DF",
+        "titulo": "Distribuição de 25 mil novas doses da vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde iniciou a distribuição de um lote de 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, priorizando as regiões com maior número de casos confirmados."
-      },
-      {
-        "titulo": "Solicitação de nova remessa de 127 mil doses via OPAS",
-        "dataEstimada": "2027-01",
-        "categoria": "vacina",
-        "descricao": "Governo federal solicitou ao fundo da Organização Pan-Americana da Saúde (OPAS) a compra de outras 127 mil doses de vacinas, com previsão de chegada a partir de janeiro de 2027."
+        "descricao": "Início da distribuição de 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, com pedido de aquisição adicional de 127 mil doses pela OPAS."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-tocantins-vacinacao-mpox-2026-12-20",
-        "dataPublicacao": "2026-12-20",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "TO",
-        "titulo": "Vacinação contra a mpox: cinco cidades do Tocantins recebem doses destinadas a grupos prioritários",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Cinco municípios do Tocantins passam a receber doses da vacina contra a mpox para imunização de grupos prioritários definidos pelo Ministério da Saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNlVkeDQtUU5mX0RRV3QtR3Z1THd6U0NxemRYVWdrOXJRMW1iZnYtbU5VQjU0TExZZDFWZ1pERkZ4VU5mVDNQaEctcjVib2UyZ3pUVVJLaGFZbWdjY3M5eW1WRGRMRTdfTnEwak1XWVZ1cjFHQ3dwLUZhQktBSl9HNVJWMFlUckN5UDFrYkx1V09mUHpJeHJFRXNpUG41Wm9RX0s4VTRna1plclRsZ0tsbnFpbGh2Q011VklRekt0b3J0NnVHM1BvT210dEpjOHdYZkFKMEdR?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rj-recebe-15mil-doses-2026-12-20",
-        "dataPublicacao": "2026-12-20",
-        "orgaoEmissor": "SES-RJ",
-        "ufRelacionada": "RJ",
-        "titulo": "Rio recebe 15 mil doses de vacina contra mpox, com previsão de novo lote em janeiro",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O estado do Rio de Janeiro recebeu 15 mil doses da vacina contra a mpox integradas à nova remessa nacional, com expectativa de novos lotes no início de janeiro.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHlVZkp0cm9DbGxZLUZ4XzlvYi14ckRyZmpwSEx6akVXLTJvNmVCZXdOTnZIUUlZbnZhR3F3eWR0MGtLajJXOElKaDZhc0F6bXR4cUhaV3pEVmhWWTZRdkJYTHFiV2pMaWpMa0t0TDU4OXVrQXhBeV9yOWFieENqNGQ3SEg1d1hMT1JiVFYxc2lJdGJmLUw4QmpILWgxaThvT3lQUnRyR2E5UTZ2by05NWpHMWIydGZJek90RDhKaHVyRjNKcjdMSWVOdUpjVjVudVHSAeABQVVfeXFMTW5VVWFTNTdvMHhEUll5UDVzcjJha1Q5alpTTHRJUmxwUDJ5OXFOemQzQ2pXMnNWZmJ4ejJkbEx6X3I2NHRrRU1menZvbmlpVmwyWEduc2hHSjF5NVY5RURmb0xwZkU1Qi12RWRBVEpzWkd2YW5fX1NlSk5Sa0l6WHhwOWcwUkhiQ2dnY2l5bjIweUhUaHlubTZ1RUtBbnVfSTB2aE0tNGdYTUJpUlZpQ3paSExkTVFBOEJ4bnFYLXE5S1RlUm9oNVBRNWw3TG5KeFpmYjdGUC1maUU0cThvTDg?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-df-recebe-500-frascos-2026-12-19",
-        "dataPublicacao": "2026-12-19",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "DF",
-        "titulo": "Mpox: Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Distrito Federal",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O Distrito Federal recebeu 500 frascos da vacina contra a mpox, que por meio de aplicação intradérmica ampliam o número de doses disponíveis para os grupos de risco elegíveis.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDc0TGFxeXdVN01TUzZOR3dHT09ZYkJNNFlxN09wa21JZ09oclJvZlExQk9sR0twdTBiNm9iZG9Gd0VJd2dWVFN5TUsxNGFXdGROUlcxZjlzSk9wS3BNNy1BbGxCclZJaTFnRl9lZXlxWUxRZ3VfTWRfT3doRkU1MUVBbldqa0xJMEk5Nl9KQkI5V2prTTE1RXhzWEVHRnhHNXdxVDVkSmc2a2R2N1BVeEc1bGllOGNBc214c2drNkVHTWV6QXoxOFBtQUpHM3dMWFJCQjhHTzF1NS1IaDVfbVBPOHVqZHNQc0Jmby1VTEJBMENIbHg3dVJlYm1qVl9SS3pPVUpHSXd6bG5fWWxWOEtB?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-sp-3mil-frascos-2026-12-18",
+        "id": "alert-br-vacinacao-25mil-dez-2026",
         "dataPublicacao": "2026-12-18",
         "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "SP",
-        "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "São Paulo, estado com maior número de casos confirmados no país, recebeu três mil frascos do imunizante para reforçar a campanha de vacinação dos grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVN6cExKTk92YURGT2piZmtKVWlMazZhY29rWXJEWllwZS1jM0ZmSlZ4dDlQajliNFdwM2kyWUgxeldUR2NScjJWUU5HNW00WlFXZm9vZlptNHhUWTZIMjZXVjlvLUZuLUF5c1pHN21LUGZ4MG51ZXpkakF1Z09Mdzh5c2U3SjNCR2VWb1FRSFZBNkd5Tk14cVBBTXBqOEI2MFFxV25COTlwcHF3QWtrRm5MWlRzUWNTUTZ3VkN3?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-ms-recebe-doses-2026-12-18",
-        "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "MS",
-        "titulo": "MS vai receber 350 doses de vacina contra mpox após registrar 45 casos e 17 internações",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O estado de Mato Grosso do Sul foi incluído na remessa de imunizantes após atingir a marca de 45 casos confirmados e 17 internações por mpox.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORkFCRmhMYlhxVnIxUm92bF91SVIwWnhvUUIzR1dMcktKclVNTUVTTTJOY1RzSmVBcENNV2FRSkpjOWlzWTBDMWh1MDlSbmFuWnJIVktZNmQ0cng5M2p2NzZqRFVsWG9fdkNGc3Z4OXVLRUhCbWxTbXQtRlY0QUJ5Q1pWSXZBb2otdG5YQlNmNWxLczBmZGU5Q25Bcnk1aHowMXNsWDN2dUp3VVdDbmVHSU1iY0FwaS0yblZhTWM5akNXYWdwX05JTkVpazZ4M2t0QjNTV1Ntb2ZmR183ZTBEblAtdHFLQ3U1dDZV0gH6AUFVX3lxTFA4R0RLUGhXQk04ZHFaWTYzY0tGQU9ZOG1jTzFpNDM3NmZVSVNOazE4NFREcXNJRTVELXBEQ19nanVqT1lNcTNMWWFmльникиXzZtaXBPRG8wSENYVkhTbW01UUNFOXNjdUIxMzl2VkpHWGVoU1RhNUNJUUszWGZtLTVaMjJpclZoczR0bV9WM085ZGNVd0JaS1kwd2dMdWdlOFhoM2dyWVNZVkJZOHdEYlZuWFNZSnFqNThaNTRIdFlURjZ5SUZDbUVleHc3Yk1BY21DRVdWZEcwUXdkdnI3LTdRdnZoemhmVWdzMGk1ZUxBRnJ3LUtyTzJZQXc?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-brasil-3mil-casos-2026-12-18",
-        "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "VEJA",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil ultrapassa 3 mil casos de mpox em meio à oferta limitada de vacinas",
+        "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses da vacina contra mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, priorizando unidades federativas com maior número de casos confirmados. Foi solicitada também a compra de outras 127 mil unidades previstas para janeiro.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-rn-esgotado-dez-2026",
+        "dataPublicacao": "2026-12-19",
+        "orgaoEmissor": "Fonte Oficial",
+        "ufRelacionada": "RN",
+        "titulo": "RN chega a 26 casos de mpox e postos de vacinação ficam sem doses",
         "tipo": "alerta_urgente",
-        "resumo": "O Ministério da Saúde confirmou que o Brasil ultrapassou a marca de 3 mil casos de mpox em 2026, com o avanço da doença gerando forte pressão sobre a oferta de vacinas em todo o território nacional.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
-        "categoria": "Epidemiologia"
+        "resumo": "O Rio Grande do Norte atingiu 26 casos confirmados de mpox, enquanto os três postos de vacinação do estado encontram-se temporariamente sem doses disponíveis.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKLXYwN05fbXFPVk5uMmVhUF9lTjZKUzNrSEdWUnQxWW05Tmo4MklWTmJWbXYyb1NLX0t5SE80a0p3cUpleUlzNVZhVWthYjJ4WVJzcl9ScFIzblZWMEpHMkFpOGVUemlRbndHWG9FbFVNQQ?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-sp-entrega-vacinacao-dez-2026",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "SES-SP",
+        "ufRelacionada": "SP",
+        "titulo": "Ministério da Saúde entrega 3 mil frascos de vacina contra mpox a São Paulo",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "São Paulo, estado que concentra o maior número de casos confirmados no país, recebeu 3 mil frascos da vacina contra a mpox, aplicados por via intradérmica para otimizar os estoques.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-fiocruz-srag-covid-dez-2026",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "Fiocruz",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, diz Fiocruz",
+        "tipo": "nota_tecnica",
+        "resumo": "Boletim da Fiocruz aponta alta nos casos de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 em todo o território nacional, acompanhado por um leve crescimento nas internações por influenza A no Rio de Janeiro.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+        "categoria": "Vigilância"
       }
     ]
   }
