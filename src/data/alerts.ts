@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-brasil-distribuicao-vacinas-mpox-2026-12-19",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde avança na distribuição de 25 mil doses de vacina contra mpox para estados e DF",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Estados como Maranhão, Distrito Federal e São Paulo recebem novas remessas de vacinas contra a mpox em dezembro de 2026, parte do lote de 25 mil doses distribuídas pelo SUS para imunização de grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDc0TGFxeXdVN01TUzZOR3dHT09ZYkJNNFlxN09wa21JZ09oclJvZlExQk9sR0twdTBiNm9iZG9Gd0VJd2dWVFN5TUsxNGFXdGROUlcxZjlzSk9wS3BNNy1BbGxCclZJaTFnRl9lZXlxWUxRZ3VfTWRfT3doRkU1MUVBbldqa0xJMEk5Nl9KQkI5V2prTTE1RXhzWEVHRnhHNXdxVDVkSmc2a2R2N1BVeEc1bGllOGNBc214c2drNkVHTWV6QXoxOFBtQUpHM3dMWFJCQjhHTzF1NS1IaDVfbVBPOHVqZHNQc0Jmby1VTEJBMENIbHg3dVJlYm1qVl9SS3pPVUpHSXd6bG5fWWxWOEtB?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-para-21-casos-2026-12-19",
     "dataPublicacao": "2026-12-19",
     "orgaoEmissor": "G1",

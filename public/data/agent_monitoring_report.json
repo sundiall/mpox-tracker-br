@@ -1,60 +1,60 @@
 {
-  "timestamp": "2026-12-19T19:27:13.635016-03:00",
-  "totalItensVarredura": 48,
+  "timestamp": "2026-12-19T22:18:41.976968-03:00",
+  "totalItensVarredura": 50,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil doses da vacina contra mpox para 18 estados e DF",
+        "titulo": "Distribuição de 25 mil novas doses da vacina contra mpox",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde iniciou em dezembro de 2026 a distribuição de um novo lote de 25 mil doses da vacina contra mpox (com solicitação adicional de 127 mil doses à OPAS), priorizando unidades federativas com maior número de casos confirmados."
+        "descricao": "O Ministério da Saúde iniciou a distribuição de um novo lote de 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, além de solicitar a compra de outras 127 mil unidades."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-distribuicao-25mil-doses-2026-12-18",
+        "id": "alert-brasil-distribuicao-vacinas-mpox-2026-12-19",
+        "dataPublicacao": "2026-12-19",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Ministério da Saúde avança na distribuição de 25 mil doses de vacina contra mpox para estados e DF",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Estados como Maranhão, Distrito Federal e São Paulo recebem novas remessas de vacinas contra a mpox em dezembro de 2026, parte do lote de 25 mil doses distribuídas pelo SUS para imunização de grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDc0TGFxeXdVN01TUzZOR3dHT09ZYkJNNFlxN09wa21JZ09oclJvZlExQk9sR0twdTBiNm9iZG9Gd0VJd2dWVFN5TUsxNGFXdGROUlcxZjlzSk9wS3BNNy1BbGxCclZJaTFnRl9lZXlxWUxRZ3VfTWRfT3doRkU1MUVBbldqa0xJMEk5Nl9KQkI5V2prTTE1RXhzWEVHRnhHNXdxVDVkSmc2a2R2N1BVeEc1bGllOGNBc214c2drNkVHTWV6QXoxOFBtQUpHM3dMWFJCQjhHTzF1NS1IaDVfbVBPOHVqZHNQc0Jmby1VTEJBMENIbHg3dVJlYm1qVl9SS3pPVUpHSXd6bG5fWWxWOEtB?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-sp-entrega-vacina-mpox-2026-12-18",
         "dataPublicacao": "2026-12-18",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "SP",
         "titulo": "Ministério da Saúde entrega 3 mil frascos de vacina contra mpox a São Paulo",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde entregou três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. A aplicação intradérmica permite até cinco doses por frasco, integrando a distribuição nacional de 25 mil doses a 18 estados e ao DF.",
+        "resumo": "São Paulo, estado com maior número de casos confirmados no país, recebeu 3 mil frascos da vacina contra a mpox. Com aplicação intradérmica, cada frasco permite até cinco aplicações.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-brasil-3mil-casos-mpox-2026-12-18",
-        "dataPublicacao": "2026-12-18",
+        "id": "alert-brasil-quase-3-mil-casos-mpox-2026-12-17",
+        "dataPublicacao": "2026-12-17",
         "orgaoEmissor": "EBC / Agência Brasil",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil ultrapassa 3 mil casos de mpox em meio à oferta limitada de vacinas",
+        "titulo": "Brasil ultrapassa a marca de 3 mil casos confirmados de mpox em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, com óbitos registrados no Rio de Janeiro e em São Paulo. O cenário de aumento de casos pressiona a rede de saúde e reforça a necessidade de ampliação da vacinação para os grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-ms-solicitacao-127mil-doses-2026-12-17",
-        "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses e solicita mais 127 mil doses via OPAS",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Diante do recrudescimento dos casos de mpox, o Ministério da Saúde iniciou a entrega de 25 mil doses da vacina para os estados e formalizou solicitação de compra de outras 127 mil unidades ao Fundo Rotativo da Organização Pan-Americana da Saúde (OPAS), com entregas esperadas a partir de janeiro de 2027.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZjBJMzk3X3IyQV93NGtNdEM0N2lYRi1BaF9HWE5pbUNvQVhQWUc0clVoYzVqZHdtUFc4X3BXV3VLenR0ODN0S2wtTEV5OENPYjloSk16T241ZlVkeFdma19mcTdDek04YUlUZ2JNbDB4Nlpnd0RTMzhqWFBhMjhQRlBYclFuTnN3ZVBHWi1PT0pqVXhaWVNkMWRFLXNxYnBmQndic1RVZ09ybUZsQkxiUDZpQ0RBS19xSEdnWTNaTUl1djdHX05zUnNCU0J2dTE1RVRpb29yV19SazY1QkF1SUNVYjFGQVNoeTUtbzhFSVNvUDdIQjN1bGRRc1NOeUZuSVhDVWE1UWdGRHo1TnJWSmlEY0JScXNjb2dMTGRKU1hDX0tHZ2N0MTE3aEFSR2RLWlZ6b19R?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-para-21-casos-2026-12-19",
-        "dataPublicacao": "2026-12-19",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "PA",
-        "titulo": "Pará registra 21 casos de mpox em 2026 e reforça orientações de sintomas e transmissão",
-        "tipo": "nota_tecnica",
-        "resumo": "A Secretaria de Saúde do Pará confirmou 21 casos de mpox no estado ao longo de 2026, mantendo ações de vigilância ativa, diagnóstico precoce e orientação à população sobre formas de transmissão e sintomas característicos.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNS1FDZTdneWVVN0NmNGpVTVdibFJZVTlFVjNtbHFKa1Q5dFFoTXJQM3ZhbDJRc2F2QXlNSjhfMVVzUDdsdkN5MnhqMHBseUhEUGYwcXp2b2VfaHlHbjJMREpFd2ZRMWI1VzRuUE1lVHU5TURmY2lKTjhtZmJfQ3hZWjUyNUdmZnlObEdBT21zcXQ3ZFlocjNqTE1wWUlnY1h4MWlMblhXU2gta2lfcDZXSGhlU0dYbW5ZNEt5NWpYMlJPaW5PMnfSAdQBQVVfeXFMT2JybkpVSndrSHNjNXlCWjJwTmVkaGxMTlc1eGFiQjJaMFBJc2Y5amctdG5xdE1Iblp3UklIbUJhbm5CcHU0LXdTLXhIV1p1blVreVpkUFE1alJKWVF2cmowbzhCdGtzNXF5ajVTZ3FpOXlyMktUV1pVa01Cc1N2NVl0R1YxZThtYmJZZHpXZm9sU3c3UEdsdGdtYkx3bThvTF9sdkZ6ZnBDZGR4T29Sdy1MSWNySmh2bU5QWUxJcDN6QlJvcFJUa05ia0Q0aWRnMUNDLVU?oc=5",
+        "resumo": "O aumento no número de casos de mpox em 2026 levou autoridades sanitárias a reforçarem as ações de vigilância e a ampliação da vacinação para conter o surto que já contabiliza óbitos e milhares de confirmações.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
         "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-fiocruz-srag-covid-influenza-2026-12-18",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "Fiocruz",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos de SRAG por covid-19 estão em alta em todo o país, aponta Fiocruz",
+        "tipo": "nota_tecnica",
+        "resumo": "Boletim da Fiocruz aponta crescimento de Síndrome Respiratória Aguda Grave (SRAG) por covid-19 nacionalmente, além de leve alta por Influenza A impulsionada pelo Rio de Janeiro.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/casos-de-srag-por-covid-19-estao-em-alta-em-todo-o-pais-diz-fiocruz",
+        "categoria": "Epidemiologia"
       }
     ]
   }
