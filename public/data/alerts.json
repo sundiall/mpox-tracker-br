@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-ms-vacinacao-11-cidades-2026-12-20",
+    "dataPublicacao": "2026-12-20",
+    "orgaoEmissor": "Campo Grande News",
+    "ufRelacionada": "MS",
+    "titulo": "MS recebe 350 doses contra mpox e terá vacinação em 11 cidades",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Mato Grosso do Sul recebeu 350 doses de vacina contra mpox e a imunização será expandida para 11 municípios.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlFxTWdPSmR1OEtwU3c2bjNDbGF2S0xVTUhOY3hOVW45dXU0dWV6YzR5d1JoWWxEQmJ5RXlOT0NKa0hXUlBkSWZwWjl5VTBWekhSWFRjb0tLUGtvUkY5Qy05U3RYcy1TOFNfOGsxYzg0U2d6bVB4bjFsaG16MU0tdUdrTTZEWF8zZWZZTFN6bVFsWTE5alZfYjBhMGQ1VDgwRDZNb0xBOWNPNC1VZktpNTdvY1BBZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-alto-tiete-2026-12-20",
+    "dataPublicacao": "2026-12-20",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SP",
+    "titulo": "Mpox: Alto Tietê registra 15 casos e recebe 27 doses de vacina em 2026",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A região do Alto Tietê registrou 15 casos de mpox e recebeu 27 doses de vacina para os grupos prioritários no ano de 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWFhRVBoNWJxX19Ja3ZuYkl5MFFWQmlHd2JBX2U1UkRmVGN5TkVLbTlSeUg4X2N2Umd3WjNlTV9DOW12MVduVVE0Z3EteDVvaXNSSDZVd2FjXzV6OFBQaUthYmZ1Rk9EMThDX1h0VmVCRXNHNmJ0V1pHRkR4N3BlZHhhOGNTa1lUNWdFZVBmX2htbGNQQ3FGX0ZteFRWbjRueHM4MG9xQVVERGpnc2E0RUhwbXF5N3V1bjNuejJTRzBqLUxaby03TTg2SGNZSGttQ3BzWDJZNmLSAecBQVVfeXFMUENLOG9aLVY5eEpuajluTHRvb3I5aVpXQnhDQnhETEsxQjdNNTE3TGd6Mk93a0M0LWVpOWF0MmNHUjZmU2ZBUDFZNnc5XzYyUGhwYVRKYVp5RWpYOGl5dGF5QzFxY2p1MmUtN2Z1aDA3YWQ5bC1VOC16c2xjWl9wbHpDd3ZESThMSG1uSGZNNVhReFI2Q3BQRE04Qk5obndBeFRHYWxBaE8tb1JCa2JRb1NlMlJCOXJ3c184dDFjWGRGaG5TRHVYdnU1N1ZwREM5NC16ZFltU19GOFJRdC10WHBuRHhTVWFR?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-lula-vacina-mpox-2026-12-20",
+    "dataPublicacao": "2026-12-20",
+    "orgaoEmissor": "O GLOBO",
+    "ufRelacionada": "Nacional",
+    "titulo": "Lula descarta cenário semelhante ao da Covid-19 com Mpox e afirma que não faltará vacina",
+    "tipo": "nota_tecnica",
+    "resumo": "O presidente Lula afirmou que o cenário da mpox não se compara ao da Covid-19 e garantiu que o governo está tomando medidas para que não falte vacina no SUS.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbXVzenZ1N013NUREMmg3QWRNaVVINTVELVoxMHRGTm9WSU8yU0JFazdleUhxeXJfR0lab2drWEhTTFNWQllVWHFyN3pudVZwWFdQX3RHQVpMMXQ0ZkNTcUhpVXBlYjBYRHp4V3JhakNiQXhHd0ZXLUFycFVhVXVsU3pOeGRienJHbkFNTHduWFE2eHE5eUJUZVlYWEVreFJzam1wZ3RXLVZkV1FfS0I0OGFRSUpsT19PSGZsVlk4QTFVcVZETTRqZlc4Z2FLMGJpdTd4dXZUM3pBOEtr0gHrAUFVX3lxTE5ZeEtNUjczWFhJeFk4MVJVZmFiTUpISktyN2xiTEFqRjBTSVI5NzkyM1BrTmk2UmNSaDBhNHB5NUZSY3VQOFNheXptcUF4dmNFU1BES0s3N3hTSnh5dGR6LXB4dFBVTUphUnV2QmpVdmZRUmdidm55UkcwZ0VZTjdLTnNKZDl1c0lIOUN1aGN1T3FiOWxrMXBnWV9wSlhWVnp2NllnSkNlVkRJM3Q4VXhETU1GUjNVQ0ZCaHlRXzRNUk9qdl8wZlRsQ285TkJvTG9TUE5uVDRtNkxmTVZwQi1vR3p0YlRIN0pldDA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-tocantins-vacinacao-mpox-2026-12-20",
     "dataPublicacao": "2026-12-20",
     "orgaoEmissor": "Fonte Oficial",
@@ -19,6 +52,28 @@
     "tipo": "disponibilidade_vacina",
     "resumo": "O estado do Rio de Janeiro recebeu 15 mil doses da vacina contra a mpox integradas à nova remessa nacional, com expectativa de novos lotes no início de janeiro.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHlVZkp0cm9DbGxZLUZ4XzlvYi14ckRyZmpwSEx6akVXLTJvNmVCZXdOTnZIUUlZbnZhR3F3eWR0MGtLajJXOElKaDZhc0F6bXR4cUhaV3pEVmhWWTZRdkJYTHFiV2pMaWpMa0t0TDU4OXVrQXhBeV9yOWFieENqNGQ3SEg1d1hMT1JiVFYxc2lJdGJmLUw4QmpILWgxaThvT3lQUnRyR2E5UTZ2by05NWpHMWIydGZJek90RDhKaHVyRjNKcjdMSWVOdUpjVjVudVHSAeABQVVfeXFMTW5VVWFTNTdvMHhEUll5UDVzcjJha1Q5alpTTHRJUmxwUDJ5OXFOemQzQ2pXMnNWZmJ4ejJkbEx6X3I2NHRrRU1menZvbmlpVmwyWEduc2hHSjF5NVY5RURmb0xwZkU1Qi12RWRBVEpzWkd2YW5fX1NlSk5Sa0l6WHhwOWcwUkhiQ2dnY2l5bjIweUhUaHlubTZ1RUtBbnVfSTB2aE0tNGdYTUJpUlZpQ3paSExkTVFBOEJ4bnFYLXE5S1RlUm9oNVBRNWw3TG5KeFpmYjdGUC1maUU0cThvTDg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-df-500-frascos-2026-12-19",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "Governo Federal",
+    "ufRelacionada": "DF",
+    "titulo": "Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Distrito Federal",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde entregou 500 frascos da vacina contra a mpox ao Distrito Federal para ampliação da imunização.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDc0TGFxeXdVN01TUzZOR3dHT09ZYkJNNFlxN09wa21JZ09oclJvZlExQk9sR0twdTBiNm9iZG9Gd0VJd2dWVFN5TUsxNGFXdGROUlcxZjlzSk9wS3BNNy1BbGxCclZJaTFnRl9lZXlxWUxRZ3VfTWRfT3doRkU1MUVBbldqa0xJMEk5Nl9KQkI5V2prTTE1RXhzWEVHRnhHNXdxVDVkSmc2a2R2N1BVeEc1bGllOGNBc214c2drNkVHTWV6QXoxOFBtQUpHM3dMWFJCQjhHTzF1NS1IaDVfbVBPOHVqZHNQc0Jmby1VTEJBMENIbHg3dVJlYm1qVl9SS3pPVUpHSXd6bG5fWWxWOEtB?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-sem-doses-2026-12-19",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "Agora RN",
+    "ufRelacionada": "RN",
+    "titulo": "RN chega a 26 casos de mpox, e os três postos de vacinação estão sem doses",
+    "tipo": "alerta_urgente",
+    "resumo": "O Rio Grande do Norte atingiu 26 casos confirmados de mpox, mas os três postos habilitados para vacinação no estado estão sem doses disponíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKLXYwN05fbXFPVk5uMmVhUF9lTjZKUzNrSEdWUnQxWW05Tmo4MklWTmJWbXYyb1NLX0t5SE80a0p3cUpleUlzNVZhVWthYjJ4WVJzcl9ScFIzblZWMEpHMkFpOGVUemlRbndHWG9FbFVNQQ?oc=5",
     "categoria": "Imunização"
   },
   {
@@ -273,6 +328,17 @@
     "resumo": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, com novos registros de óbitos em São Paulo e no Rio de Janeiro, intensificando o alerta sanitário e a cobrança por ampliação da vacinação.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ms-distribuicao-17-estados-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e pede compra de mais 127 mil",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Ministério da Saúde deu início à distribuição de 25 mil doses da vacina contra mpox para 18 estados e o DF, além de solicitar nova compra de 127 mil doses.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-ms-solicitacao-127mil-doses-2026-12-17",
