@@ -352,6 +352,17 @@
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-ms-distribuicao-25mil-2026-12-17",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses da vacina contra a mpox e solicita mais 127 mil",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Início da distribuição de 25 mil novas doses da vacina contra a mpox para 18 estados e o DF, com solicitação de mais 127 mil unidades ao fundo da OPAS.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ms-distribuicao-17-estados-2026-12-17",
     "dataPublicacao": "2026-12-17",
     "orgaoEmissor": "Ministério da Saúde",
