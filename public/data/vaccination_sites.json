@@ -182,11 +182,11 @@
     "agendamento": "Regulação SUS / Encaminhamento",
     "observacoes": "Referência terciária para vacinação de contatos de risco, imunossuprimidos graves e laboratoristas.",
     "requisitos": "Encaminhamento médico com justificativa clínica, documento com foto e cartão SUS.",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-11-24",
-    "notaStatus": "Recebimento e distribuição de novo lote de doses da vacina MVA-BN aos SAEs e CRIEs.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2026-12-21",
+    "notaStatus": "Fila com cerca de 200 pessoas no Instituto Emílio Ribas em SP, mas o hospital encontra-se sem doses de vacina contra mpox no momento.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Vacinação voltada aos públicos elegíveis."
+    "previsaoFutura": "Aguardando novos lotes de distribuição do Ministério da Saúde."
   },
   {
     "id": "sp-5",

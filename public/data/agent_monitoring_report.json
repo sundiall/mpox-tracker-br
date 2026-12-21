@@ -1,135 +1,86 @@
 {
-  "timestamp": "2026-12-20T19:40:00.418900-03:00",
+  "timestamp": "2026-12-21T10:50:18.460400-03:00",
   "totalItensVarredura": 49,
   "analiseAgente": {
     "alteracoesEstoque": [
       {
-        "siteId": "rn-indefinido",
-        "unidade": "Postos de Vacinação de Natal (RN)",
-        "uf": "RN",
+        "siteId": "sp-4",
+        "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital das Clínicas / Emílio Ribas)",
+        "uf": "SP",
         "statusEstoque": "esgotado",
-        "motivo": "RN chega a 26 casos de mpox, e os três postos de vacinação estão sem doses.",
-        "previsaoFutura": "Aguardando nova remessa do Ministério da Saúde.",
-        "fonte": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKLXYwN05fbXFPVk5uMmVhUF9lTjZKUzNrSEdWUnQxWW05Tmo4MklWTmJWbXYyb1NLX0t5SE80a0p3cUpleUlzNVZhVWthYjJ4WVJzcl9ScFIzblZWMEpHMkFpOGVUemlRbndHWG9FbFVNQQ?oc=5"
+        "motivo": "Fila com cerca de 200 pessoas no Instituto Emílio Ribas em SP, mas o hospital encontra-se sem doses de vacina contra mpox no momento.",
+        "previsaoFutura": "Aguardando novos lotes de distribuição do Ministério da Saúde.",
+        "fonte": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdU1TRFBON0dJZTlET2FuV0RoTjQxcVFFcGlER2NkSk5UcXROSG45Y19RNkU1Z0RrVFR6bk9KV0dLZHBYN3lnemVUcWpXbzBqaVg3YTAyTk8takI3UlJxV05oZlRxcHNVOURfb3ljcmRYWlhoa3pFTmdMVkEyUzdnQzhpdzlnNzRqWlA0aVRRall3N2ludGtPLWpMUUtHODRrQnJPLU9JQlhlSVdwMzNtOEF1SFJwTTRsaHVkUEUyV1hDR3NYYzg0OHhXNFRvWHBt?oc=5"
       }
     ],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil doses e solicitação de mais 127 mil doses",
+        "titulo": "Superação de 3 mil casos de mpox no Brasil em 2026",
+        "dataEstimada": "2026-12",
+        "categoria": "vigilancia",
+        "descricao": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox ao longo de 2026, impulsionando a distribuição emergencial de novas doses de vacina pelo SUS."
+      },
+      {
+        "titulo": "Distribuição de 25 mil novas doses e solicitação de 127 mil adicionais",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde inicia distribuição de nova remessa de 25 mil doses da vacina contra mpox para estados e Distrito Federal e solicita aquisição adicional de 127 mil unidades ao fundo da OPAS."
+        "descricao": "O Ministério da Saúde iniciou a entrega de um lote de 25 mil doses da vacina contra a mpox para 18 estados e o DF, além de solicitar 127 mil unidades adicionais via OPAS."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-vacinacao-11-cidades-2026-12-20",
+        "id": "alert-sp-emilio-ribas-sem-vacina-2026-12-21",
+        "dataPublicacao": "2026-12-21",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "SP",
+        "titulo": "200 pessoas fazem fila por vacina contra mpox no Emílio Ribas, mas hospital está sem doses",
+        "tipo": "alerta_urgente",
+        "resumo": "Cerca de 200 pessoas formaram fila no Instituto Emílio Ribas, em São Paulo, em busca da vacina contra a mpox, mas o local encontra-se temporariamente sem estoque de doses.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdU1TRFBON0dJZTlET2FuV0RoTjQxcVFFcGlER2NkSk5UcXROSG45Y19RNkU1Z0RrVFR6bk9KV0dLZHBYN3lnemVUcWpXbzBqaVg3YTAyTk8takI3UlJxV05oZlRxcHNVOURfb3ljcmRYWlhoa3pFTmdMVkEyUzdnQzhpdzlnNzRqWlA0aVRRall3N2ludGtPLWpMUUtHODRrQnJPLU9JQlhlSVdwMzNtOEF1SFJwTTRsaHVkUEUyV1hDR3NYYzg0OHhXNFRvWHBt?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-br-3-mil-casos-2026-12-21",
+        "dataPublicacao": "2026-12-21",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "Nacional",
+        "titulo": "Número de casos de mpox no Brasil passa de 3 mil e quase triplica em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "O Brasil registrou mais de 3 mil casos confirmados de mpox em 2026, representando um aumento expressivo no número de ocorrências e gerando alta demanda por imunizantes.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSFVCMzVpdGQySDZtN1BRRVJwV0FBb05hWjZ4TlZ2TWhZdVV0aEVHMFlZYTZTZC1IRWMxV25JUkVuWUh6NU0zRnF2VG9hS0tjY0ZDRkJLT3JyWElRdHVwcnd4ZUJHeUUwNFdqYmljR3NJNDFSaUtfc0d0U21BaHFqaGpqYTYwcHdvTEhLbnhjQlNINVV3aWJNeDhaWUF1T0ZwSFYzejB0emVsQ3F2V1U4bnpsZGoybXlyTkhyaGN0WDhSZzVqV1Z0THpQVWhycjRobG5uNEpHNkREZ2FJTnFJRnJRSHg4ekV5bjRZTDRWZ9IB_gFBVV95cUxPeldxeHJCSU04UnBtVUdYcW5ybkItcWdDM09Yc2tWZVptbzl0SF9VR1loaGpqd0x3MFB1NlVDRms4QUR3aTFJNFdXS09RQ2hoQS11VjhLY242TjFxcV8wOXR0MWpwd2lmTE5IYnQtaWhEZHpyejlYQnllWWxkdGxyUDRNdTRtNzZDQXBFX1VSZ244LTB2T0dIcE1XMWczTjcxZzB4Z1lBMHc3U09sb0ZJRHBlTG5ZTXVzcmlwY3VKeWZqTFZpZVFVRzFzMEtOOHdJRGVCMTJsZ1dFbzBIaVdyUUNVRVl0WEF1d2I5UTdWREhIVXlqTlZmM05aRU5UQQ?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-ms-recebe-lote-vacinas-2026-12-20",
         "dataPublicacao": "2026-12-20",
         "orgaoEmissor": "Campo Grande News",
         "ufRelacionada": "MS",
         "titulo": "MS recebe 350 doses contra mpox e terá vacinação em 11 cidades",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Mato Grosso do Sul recebeu 350 doses de vacina contra mpox e a imunização será expandida para 11 municípios.",
+        "resumo": "O Mato Grosso do Sul recebeu um novo lote com 350 doses de vacina contra a mpox para atender grupos prioritários em 11 municípios após registrar 45 casos da doença.",
         "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlFxTWdPSmR1OEtwU3c2bjNDbGF2S0xVTUhOY3hOVW45dXU0dWV6YzR5d1JoWWxEQmJ5RXlOT0NKa0hXUlBkSWZwWjl5VTBWekhSWFRjb0tLUGtvUkY5Qy05U3RYcy1TOFNfOGsxYzg0U2d6bVB4bjFsaG16MU0tdUdrTTZEWF8zZWZZTFN6bVFsWTE5alZfYjBhMGQ1VDgwRDZNb0xBOWNPNC1VZktpNTdvY1BBZw?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-alto-tiete-2026-12-20",
-        "dataPublicacao": "2026-12-20",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "SP",
-        "titulo": "Mpox: Alto Tietê registra 15 casos e recebe 27 doses de vacina em 2026",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "A região do Alto Tietê registrou 15 casos de mpox e recebeu 27 doses de vacina para os grupos prioritários no ano de 2026.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPaWFhRVBoNWJxX19Ja3ZuYkl5MFFWQmlHd2JBX2U1UkRmVGN5TkVLbTlSeUg4X2N2Umd3WjNlTV9DOW12MVduVVE0Z3EteDVvaXNSSDZVd2FjXzV6OFBQaUthYmZ1Rk9EMThDX1h0VmVCRXNHNmJ0V1pHRkR4N3BlZHhhOGNTa1lUNWdFZVBmX2htbGNQQ3FGX0ZteFRWbjRueHM4MG9xQVVERGpnc2E0RUhwbXF5N3V1bjNuejJTRzBqLUxaby03TTg2SGNZSGttQ3BzWDJZNmLSAecBQVVfeXFMUENLOG9aLVY5eEpuajluTHRvb3I5aVpXQnhDQnhETEsxQjdNNTE3TGd6Mk93a0M0LWVpOWF0MmNHUjZmU2ZBUDFZNnc5XzYyUGhwYVRKYVp5RWpYOGl5dGF5QzFxY2p1MmUtN2Z1aDA3YWQ5bC1VOC16c2xjWl9wbHpDd3ZESThMSG1uSGZNNVhReFI2Q3BQRE04Qk5obndBeFRHYWxBaE8tb1JCa2JRb1NlMlJCOXJ3c184dDFjWGRGaG5TRHVYdnU1N1ZwREM5NC16ZFltU19GOFJRdC10WHBuRHhTVWFR?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-lula-vacina-mpox-2026-12-20",
-        "dataPublicacao": "2026-12-20",
-        "orgaoEmissor": "O GLOBO",
-        "ufRelacionada": "Nacional",
-        "titulo": "Lula descarta cenário semelhante ao da Covid-19 com Mpox e afirma que não faltará vacina",
-        "tipo": "nota_tecnica",
-        "resumo": "O presidente Lula afirmou que o cenário da mpox não se compara ao da Covid-19 e garantiu que o governo está tomando medidas para que não falte vacina no SUS.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQbXVzenZ1N013NUREMmg3QWRNaVVINTVELVoxMHRGTm9WSU8yU0JFazdleUhxeXJfR0lab2drWEhTTFNWQllVWHFyN3pudVZwWFdQX3RHQVpMMXQ0ZkNTcUhpVXBlYjBYRHp4V3JhakNiQXhHd0ZXLUFycFVhVXVsU3pOeGRienJHbkFNTHduWFE2eHE5eUJUZVlYWEVreFJzam1wZ3RXLVZkV1FfS0I0OGFRSUpsT19PSGZsVlk4QTFVcVZETTRqZlc4Z2FLMGJpdTd4dXZUM3pBOEtr0gHrAUFVX3lxTE5ZeEtNUjczWFhJeFk4MVJVZmFiTUpISktyN2xiTEFqRjBTSVI5NzkyM1BrTmk2UmNSaDBhNHB5NUZSY3VQOFNheXptcUF4dmNFU1BES0s3N3hTSnh5dGR6LXB4dFBVTUphUnV2QmpVdmZRUmdidm55UkcwZ0VZTjdLTnNKZDl1c0lIOUN1aGN1T3FiOWxrMXBnWV9wSlhWVnp2NllnSkNlVkRJM3Q4VXhETU1GUjNVQ0ZCaHlRXzRNUk9qdl8wZlRsQ285TkJvTG9TUE5uVDRtNkxmTVZwQi1vR3p0YlRIN0pldDA?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-to-vacinacao-cidades-2026-12-20",
-        "dataPublicacao": "2026-12-20",
-        "orgaoEmissor": "Gazeta do Cerrado",
-        "ufRelacionada": "TO",
-        "titulo": "Vacinação contra a mpox: cinco cidades do Tocantins recebem doses destinadas a grupos prioritários",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Cinco municípios do Tocantins começaram a receber doses da vacina contra a mpox para aplicação em grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNlVkeDQtUU5mX0RRV3QtR3Z1THd6U0NxemRYVWdrOXJRMW1iZnYtbU5VQjU0TExZZDFWZ1pERkZ4VU5mVDNQaEctcjVib2UyZ3pUVVJLaGFZbWdjY3M5eW1WRGRMRTdfTnEwak1XWVZ1cjFHQ3dwLUZhQktBSl9HNVJWMFlUckN5UDFrYkx1V09mUHpJeHJFRXNpUG41Wm9RX0s4VTRna1plclRsZ0tsbnFpbGh2Q011VklRekt0b3J0NnVHM1BvT210dEpjOHdYZkFKMEdR?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rj-15mil-doses-2026-12-20",
+        "id": "alert-rj-lote-vacinas-2026-12-20",
         "dataPublicacao": "2026-12-20",
         "orgaoEmissor": "O GLOBO",
         "ufRelacionada": "RJ",
         "titulo": "Rio recebe 15 mil doses de vacina contra mpox, com previsão de novo lote em janeiro",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O estado do Rio de Janeiro recebeu um lote de 15 mil doses de vacinas contra a mpox, com nova remessa prevista para janeiro.",
+        "resumo": "A Secretaria de Estado de Saúde do Rio de Janeiro recebeu 15 mil doses da vacina contra a mpox para distribuição aos grupos prioritários, com expectativa de nova remessa em janeiro.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHlVZkp0cm9DbGxZLUZ4XzlvYi14ckRyZmpwSEx6akVXLTJvNmVCZXdOTnZIUUlZbnZhR3F3eWR0MGtLajJXOElKaDZhc0F6bXR4cUhaV3pEVmhWWTZRdkJYTHFiV2pMaWpMa0t0TDU4OXVrQXhBeV9yOWFieENqNGQ3SEg1d1hMT1JiVFYxc2lJdGJmLUw4QmpILWgxaThvT3lQUnRyR2E5UTZ2by05NWpHMWIydGZJek90RDhKaHVyRjNKcjdMSWVOdUpjVjVudVHSAeABQVVfeXFMTW5VVWFTNTdvMHhEUll5UDVzcjJha1Q5alpTTHRJUmxwUDJ5OXFOemQzQ2pXMnNWZmJ4ejJkbEx6X3I2NHRrRU1menZvbmlpVmwyWEduc2hHSjF5NVY5RURmb0xwZkU1Qi12RWRBVEpzWkd2YW5fX1NlSk5Sa0l6WHhwOWcwUkhiQ2dnY2l5bjIweUhUaHlubTZ1RUtBbnVfSTB2aE0tNGdYTUJpUlZpQ3paSExkTVFBOEJ4bnFYLXE5S1RlUm9oNVBRNWw3TG5KeFpmYjdGUC1maUU0cThvTDg?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-df-500-frascos-2026-12-19",
-        "dataPublicacao": "2026-12-19",
-        "orgaoEmissor": "Governo Federal",
-        "ufRelacionada": "DF",
-        "titulo": "Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Distrito Federal",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde entregou 500 frascos da vacina contra a mpox ao Distrito Federal para ampliação da imunização.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOcDc0TGFxeXdVN01TUzZOR3dHT09ZYkJNNFlxN09wa21JZ09oclJvZlExQk9sR0twdTBiNm9iZG9Gd0VJd2dWVFN5TUsxNGFXdGROUlcxZjlzSk9wS3BNNy1BbGxCclZJaTFnRl9lZXlxWUxRZ3VfTWRfT3doRkU1MUVBbldqa0xJMEk5Nl9KQkI5V2prTTE1RXhzWEVHRnhHNXdxVDVkSmc2a2R2N1BVeEc1bGllOGNBc214c2drNkVHTWV6QXoxOFBtQUpHM3dMWFJCQjhHTzF1NS1IaDVfbVBPOHVqZHNQc0Jmby1VTEJBMENIbHg3dVJlYm1qVl9SS3pPVUpHSXd6bG5fWWxWOEtB?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-sp-3mil-frascos-2026-12-18",
+        "id": "alert-ms-distribuicao-nacional-2026-12-18",
         "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "Agência Brasil",
+        "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "SP",
         "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde entregou 3 mil frascos de vacina contra a mpox a São Paulo, estado com maior número de casos. Com técnica intradérmica, cada frasco rende até cinco aplicações.",
+        "resumo": "O Ministério da Saúde entregou 3 mil frascos da vacina MVA-BN a São Paulo. Com a aplicação intradérmica, cada frasco permite até cinco aplicações para o público elegível.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rn-sem-doses-2026-12-19",
-        "dataPublicacao": "2026-12-19",
-        "orgaoEmissor": "Agora RN",
-        "ufRelacionada": "RN",
-        "titulo": "RN chega a 26 casos de mpox, e os três postos de vacinação estão sem doses",
-        "tipo": "alerta_urgente",
-        "resumo": "O Rio Grande do Norte atingiu 26 casos confirmados de mpox, mas os três postos habilitados para vacinação no estado estão sem doses disponíveis.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMickFVX3lxTFBKLXYwN05fbXFPVk5uMmVhUF9lTjZKUzNrSEdWUnQxWW05Tmo4MklWTmJWbXYyb1NLX0t5SE80a0p3cUpleUlzNVZhVWthYjJ4WVJzcl9ScFIzblZWMEpHMkFpOGVUemlRbndHWG9FbFVNQQ?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-ms-350-doses-2026-12-18",
-        "dataPublicacao": "2026-12-18",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "MS",
-        "titulo": "MS vai receber 350 doses de vacina contra mpox após registrar 45 casos e 17 internações",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Mato Grosso do Sul foi contemplado com 350 doses após contabilizar 45 casos e 17 internações pela doença.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxORkFCRmhMYlhxVnIxUm92bF91SVIwWnhvUUIzR1dMcktKclVNTUVTTTJOY1RzSmVBcENNV2FRSkpjOWlzWTBDMWh1MDlSbmFuWnJIVktZNmQ0cng5M2p2NzZqRFVsWG9fdkNGc3Z4OXVLRUhCbWxTbXQtRlY0QUJ5Q1pWSXZBb2otdG5YQlNmNWxLczBmZGU5Q25Bcnk1aHowMXNsWDN2dUp3VVdDbmVHSU1iY0FwaS0yblZhTWM5akNXYWdwX05JTkVpazZ4M2t0QjNTV1Ntb2ZmR183ZTBEblAtdHFLQ3U1dDZV0gH6AUFVX3lxTFA4R0RLUGhXQk04ZHFaWTYzY0tGQU9ZOG1jTzFpNDM3NmZVSVNOazE4NFREcXNJRTVELXBEQ19nanVqT1lNcTNMWWFmNjlrXzZtaXBPRG8wSENYVkhTbM01UUNFOXNjdUIxMzl2VkpHWGVoU1RhNUNJUUszWGZtLTVaMjJpclZoczR0bV9WM085ZGNVd0JaS1kwd2dMdWdlOFhoM2dyWVNZVkJZOHdEYlZuWFNZSnFqNThaNTRIdFlURjZ5SUZDbUVleHc3Yk1BY21DRVdWZEcwUXdkdnI3LTdRdnZoemhmVWdzMGk1ZUxBRnJ3LUtyTzJZQXc?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-ms-distribuicao-17-estados-2026-12-17",
-        "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e pede compra de mais 127 mil",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde deu início à distribuição de 25 mil doses da vacina contra mpox para 18 estados e o DF, além de solicitar nova compra de 127 mil doses.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-partir-de-sexta",
         "categoria": "Imunização"
       }
     ]
