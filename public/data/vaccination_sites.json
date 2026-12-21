@@ -15,10 +15,10 @@
     "observacoes": "Centro nacional de referência em infectologia. Aplicação para PVHA (prioridade CD4 < 200 / < 100 céls/mm³, 0,5 mL SC), usuários de PrEP (0,1 mL ID), pós-exposição e trabalhadores expostos.",
     "requisitos": "Documento oficial com foto, cartão SUS e laudo/receita de PrEP (até 6 meses), exame CD4 / registro SIMC ou comprovação de contato.",
     "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-04",
-    "notaStatus": "Prefeitura do Rio e SMS iniciam a aplicação da segunda dose da vacina contra a Mpox em 4 de dezembro de 2026.",
+    "dataAtualizacaoStatus": "2026-12-19",
+    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
     "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Liberada segunda dose para grupos prioritários e continuidade da vacinação com novos lotes."
+    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
   },
   {
     "id": "rj-2",
@@ -36,10 +36,10 @@
     "observacoes": "Polo principal de vacinação contra Mpox no Rio de Janeiro. Aplicação para PVHA (0,5 mL SC), usuários de PrEP (0,1 mL ID) e trabalhadores expostos.",
     "requisitos": "Documento com foto, CPF, cartão SUS e laudo/registro SIMC (PVHA) ou receita/laudo de PrEP emitido nos últimos 6 meses.",
     "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-04",
-    "notaStatus": "Prefeitura do Rio inicia a aplicação da segunda dose da vacina contra Mpox na rede municipal de saúde.",
+    "dataAtualizacaoStatus": "2026-12-19",
+    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
     "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Liberada segunda dose para grupos prioritários."
+    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
   },
   {
     "id": "rj-3",
@@ -57,10 +57,10 @@
     "observacoes": "Ponto estratégico de vacinação na Zona Norte carioca para PrEP e populações prioritárias.",
     "requisitos": "Documento de identidade com foto, CPF e receita/laudo de PrEP recente (até 6 meses).",
     "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-04",
-    "notaStatus": "Início da aplicação da segunda dose da vacina contra Mpox na rede municipal do Rio de Janeiro.",
+    "dataAtualizacaoStatus": "2026-12-19",
+    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
     "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Liberada segunda dose para grupos prioritários."
+    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
   },
   {
     "id": "rj-4",
@@ -78,10 +78,10 @@
     "observacoes": "Ponto de referência para a Zona Oeste para vacinação contra Mpox.",
     "requisitos": "Documento oficial com foto, cartão SUS e comprovação de PrEP (receita até 6 meses) ou indicação médica.",
     "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-04",
-    "notaStatus": "SMS-Rio inicia a vacinação com a segunda dose da vacina contra Mpox.",
+    "dataAtualizacaoStatus": "2026-12-19",
+    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
     "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Liberada segunda dose para grupos prioritários."
+    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
   },
   {
     "id": "rj-5",
@@ -99,10 +99,10 @@
     "observacoes": "Centro histórico especializado em imunobiológicos especiais no Centro do Rio de Janeiro.",
     "requisitos": "Documento com foto, CPF, cartão SUS e laudo/receita de PrEP emitido nos últimos 6 meses.",
     "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-04",
-    "notaStatus": "Início da aplicação da segunda dose da vacina contra Mpox na rede da capital fluminense.",
+    "dataAtualizacaoStatus": "2026-12-19",
+    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
     "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Liberada segunda dose para grupos prioritários."
+    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
   },
   {
     "id": "sp-1",
