@@ -185,7 +185,7 @@ export const faqList: FAQItem[] = [
     id: 'faq-5',
     categoria: 'vacina',
     pergunta: 'Quem pode tomar a dose fracionada de 0,1 mL e quem deve tomar a dose cheia de 0,5 mL?',
-    resposta: 'A dose fracionada intradérmica de 0,1 mL é indicada para usuários de PrEP (Profilaxia Pré-Exposição ao HIV) e profissionais de laboratório que manipulam o vírus, desde que não vivam com HIV nem apresentem imunodeficiências. Por outro lado, o Ministério da Saúde contraindica a dose fracionada de 0,1 mL em TODAS as pessoas vivendo com HIV (PVHIV), independentemente da contagem de linfócitos T-CD4, devido à carência de estudos nessa população. Todas as PVHIV (e demais indivíduos com imunossupressão) devem receber obrigatoriamente a dose cheia de 0,5 mL por via subcutânea (SC).',
+    resposta: 'Pela Nota Técnica Conjunta nº 403/2026 (itens 2.6–2.8), a dose de 0,1 mL pela via intradérmica (sem diluição) é indicada para usuários de PrEP e técnicos de laboratório que manipulam amostras de mpox, desde que NÃO apresentem infecção pelo HIV nem imunodeficiências congênitas ou adquiridas, incluindo uso de medicamentos imunossupressores. Já a dose de 0,5 mL pela via subcutânea (SC), sem diluição, é obrigatória para TODAS as pessoas vivendo com HIV (independentemente do CD4) e demais condições de imunossupressão descritas no item 2.7.',
     destaque: 'O esquema vacinal completo exige 2 doses com intervalo de 28 dias entre a primeira e a segunda dose. Todas as PVHIV recebem 0,5 mL SC, independentemente do CD4.',
     referencias: [scientificReferences[4]]
   },

@@ -120,7 +120,7 @@ export const VaccinationSitesView: FC<VaccinationSitesViewProps> = ({
             Pessoas Vivendo com HIV
           </span>
           <p className="text-xs text-slate-300 leading-relaxed">
-            NT 403/2026: prioridade inicial para CD4 &lt; 100 / &lt; 200 céls/mm³ conforme etapa local; dose cheia de <strong>0,5 mL subcutânea</strong> obrigatória (2 doses).
+            NT 403/2026 (2.6–2.9): prioridade CD4 &lt; 100 (10d: &lt; 200; 20d: todas PVHA); <strong>0,5 mL SC sem diluição</strong> para PVHIV e imunodeficientes/imunossuprimidos.
           </p>
         </div>
 
@@ -130,7 +130,7 @@ export const VaccinationSitesView: FC<VaccinationSitesViewProps> = ({
             Usuários de PrEP
           </span>
           <p className="text-xs text-slate-300 leading-relaxed">
-            NT 403/2026: dose fracionada de <strong>0,1 mL via intradérmica</strong> (sem HIV/imunodeficiência); esquema de 2 doses com intervalo de 28 dias.
+            NT 403/2026 (2.8a): <strong>0,1 mL via intradérmica</strong> sem diluição (sem HIV, imunodeficiências ou imunossupressores); 2 doses (28 dias).
           </p>
         </div>
 

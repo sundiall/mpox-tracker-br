@@ -150,13 +150,13 @@
   {
     "id": "milestone-nt-403-2026",
     "data": "2026-11-05",
-    "titulo": "Nota Técnica Conjunta nº 403/2026: Vacinação Pós-Exposição e Regra Integral para PVHIV",
+    "titulo": "Nota Técnica Conjunta nº 403/2026: Vias 0,1 mL ID / 0,5 mL SC, Imunossupressão e Escalonamento",
     "tipo": "normativa",
-    "publicoAlvo": "Contatos (18–49 anos), usuários de PrEP, PVHIV (0,5 mL SC) e trabalhadores expostos",
+    "publicoAlvo": "PVHIV e imunossuprimidos (0,5 mL SC), PrEP/Lab sem imunodeficiência (0,1 mL ID), PEP (18–49 anos)",
     "estadosEnvolvidos": [
       "Nacional"
     ],
-    "detalhes": "Atualiza a estratégia nacional: recomenda vacinação pós-exposição para contatos de 18 a 49 anos com exposição de médio ou alto risco (preferencialmente em até 4 dias, podendo ir até 14 dias se assintomáticos) e contraindica a dose fracionada de 0,1 mL em todas as PVHIV, independentemente do CD4 (todas recebem 0,5 mL SC).",
+    "detalhes": "Itens 2.6–2.9: mantém 0,5 mL SC sem diluição para todas as PVHIV (qualquer CD4) e pessoas com imunodeficiências congênitas/adquiridas ou em uso de imunossupressores (item 2.7). Usuários de PrEP e técnicos de laboratório sem HIV/imunodeficiência recebem 0,1 mL ID sem diluição (2.8). Escalonamento pós-descongelamento (2.9): prioridade CD4 < 100; após 10 dias amplia para CD4 < 200, PrEP e lab; após 20 dias para todas as PVHA.",
     "fonteOficial": "Ministério da Saúde - DPNI / SVSA (Nota Técnica nº 403/2026)",
     "urlFonte": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf",
     "status": "concluido"

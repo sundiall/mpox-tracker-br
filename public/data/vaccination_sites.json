@@ -16,9 +16,9 @@
     "requisitos": "Documento oficial com foto, cartão SUS e laudo/receita de PrEP (até 6 meses), exame CD4 / registro SIMC ou comprovação de contato.",
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-19",
-    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
-    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
+    "notaStatus": "Aplicação em dez/2026 restrita exclusivamente à 2ª dose (D2) para quem já recebeu a 1ª dose (intervalo ≥ 28 dias, retornar à mesma unidade com comprovante). Reforço de 3.000 frascos entregue ao RJ em 19/12/2026.",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf",
+    "previsaoFutura": "Novas diretrizes e ampliação para 1ª dose serão aplicadas somente em janeiro, com a chegada do próximo lote."
   },
   {
     "id": "rj-2",
@@ -37,9 +37,9 @@
     "requisitos": "Documento com foto, CPF, cartão SUS e laudo/registro SIMC (PVHA) ou receita/laudo de PrEP emitido nos últimos 6 meses.",
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-19",
-    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
-    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
+    "notaStatus": "Aplicação em dez/2026 restrita exclusivamente à 2ª dose (D2) para quem já recebeu a 1ª dose (intervalo ≥ 28 dias, retornar à mesma unidade com comprovante). Reforço de 3.000 frascos entregue ao RJ em 19/12/2026.",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf",
+    "previsaoFutura": "Novas diretrizes e ampliação para 1ª dose serão aplicadas somente em janeiro, com a chegada do próximo lote."
   },
   {
     "id": "rj-3",
@@ -58,9 +58,9 @@
     "requisitos": "Documento de identidade com foto, CPF e receita/laudo de PrEP recente (até 6 meses).",
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-19",
-    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
-    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
+    "notaStatus": "Aplicação em dez/2026 restrita exclusivamente à 2ª dose (D2) para quem já recebeu a 1ª dose (intervalo ≥ 28 dias, retornar à mesma unidade com comprovante). Reforço de 3.000 frascos entregue ao RJ em 19/12/2026.",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf",
+    "previsaoFutura": "Novas diretrizes e ampliação para 1ª dose serão aplicadas somente em janeiro, com a chegada do próximo lote."
   },
   {
     "id": "rj-4",
@@ -79,9 +79,9 @@
     "requisitos": "Documento oficial com foto, cartão SUS e comprovação de PrEP (receita até 6 meses) ou indicação médica.",
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-19",
-    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
-    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
+    "notaStatus": "Aplicação em dez/2026 restrita exclusivamente à 2ª dose (D2) para quem já recebeu a 1ª dose (intervalo ≥ 28 dias, retornar à mesma unidade com comprovante). Reforço de 3.000 frascos entregue ao RJ em 19/12/2026.",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf",
+    "previsaoFutura": "Novas diretrizes e ampliação para 1ª dose serão aplicadas somente em janeiro, com a chegada do próximo lote."
   },
   {
     "id": "rj-5",
@@ -100,9 +100,9 @@
     "requisitos": "Documento com foto, CPF, cartão SUS e laudo/receita de PrEP emitido nos últimos 6 meses.",
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-19",
-    "notaStatus": "Aplicação de 1ª e 2ª doses ativa na rede do Rio; Ministério da Saúde entregou novo reforço de 3.000 frascos ao estado em 19/12/2026 (até 15 mil doses via ID).",
-    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
-    "previsaoFutura": "Reforço de 3.000 frascos recebido em 19/12/2026; novas remessas via OPAS previstas a partir de janeiro."
+    "notaStatus": "Aplicação em dez/2026 restrita exclusivamente à 2ª dose (D2) para quem já recebeu a 1ª dose (intervalo ≥ 28 dias, retornar à mesma unidade com comprovante). Reforço de 3.000 frascos entregue ao RJ em 19/12/2026.",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf",
+    "previsaoFutura": "Novas diretrizes e ampliação para 1ª dose serão aplicadas somente em janeiro, com a chegada do próximo lote."
   },
   {
     "id": "sp-1",

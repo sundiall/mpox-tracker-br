@@ -127,11 +127,11 @@ export const vaccineMilestones: VaccineMilestone[] = [
   {
     id: 'milestone-nt-403-2026',
     data: '2026-11-05',
-    titulo: 'Nota Técnica Conjunta nº 403/2026: Vacinação Pós-Exposição e Regra Integral para PVHIV',
+    titulo: 'Nota Técnica Conjunta nº 403/2026: Vias 0,1 mL ID / 0,5 mL SC, Imunossupressão e Escalonamento',
     tipo: 'normativa',
-    publicoAlvo: 'Contatos (18–49 anos), usuários de PrEP, PVHIV (0,5 mL SC) e trabalhadores expostos',
+    publicoAlvo: 'PVHIV e imunossuprimidos (0,5 mL SC), PrEP/Lab sem imunodeficiência (0,1 mL ID), PEP (18–49 anos)',
     estadosEnvolvidos: ['Nacional'],
-    detalhes: 'Atualiza a estratégia nacional: recomenda vacinação pós-exposição para contatos de 18 a 49 anos com exposição de médio ou alto risco (preferencialmente em até 4 dias, podendo ir até 14 dias se assintomáticos) e contraindica a dose fracionada de 0,1 mL em todas as PVHIV, independentemente do CD4 (todas recebem 0,5 mL SC).',
+    detalhes: 'Itens 2.6–2.9: mantém 0,5 mL SC sem diluição para todas as PVHIV (qualquer CD4) e pessoas com imunodeficiências congênitas/adquiridas ou em uso de imunossupressores (item 2.7). Usuários de PrEP e técnicos de laboratório sem HIV/imunodeficiência recebem 0,1 mL ID sem diluição (2.8). Escalonamento pós-descongelamento (2.9): prioridade CD4 < 100; após 10 dias amplia para CD4 < 200, PrEP e lab; após 20 dias para todas as PVHA.',
     fonteOficial: 'Ministério da Saúde - DPNI / SVSA (Nota Técnica nº 403/2026)',
     urlFonte: 'https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf',
     status: 'concluido'
@@ -218,10 +218,10 @@ export const vaccinePopulationsRelease: PopulationReleaseCriteria[] = [
       'Cartão do SUS e caderneta de vacinação (se houver)'
     ],
     estadosComDisponibilidade: ['RJ', 'SP', 'DF', 'CE'],
-    esquemaVacinal: '2 doses de 0,1 mL via intradérmica (ID) com intervalo de 28 dias (NT Conjunta nº 403/2026, para pessoas sem HIV nem imunodeficiência; 0,5 mL SC caso haja imunossupressão).',
-    locaisAtendimento: 'RJ: Super Centros Cariocas (Botafogo, Del Castilho e Campo Grande), CEVAA e CRIE/INI/Fiocruz (novo lote de 3 mil frascos entregue ao estado em 19/12/2026; conferir abertura por unidade na SMS-Rio). SP: SAEs e CRIEs. DF: UBS de referência.',
+    esquemaVacinal: '2 doses de 0,1 mL via intradérmica (ID), sem diluição, com intervalo de 28 dias (NT 403/2026, item 2.8a: apenas sem HIV nem imunodeficiências congênitas/adquiridas ou uso de imunossupressores; caso contrário, 0,5 mL SC).',
+    locaisAtendimento: 'RJ: Super Centros Cariocas, CEVAA e CRIE/INI/Fiocruz — em dez/2026 apenas 2ª dose para quem já tomou a 1ª dose; novas diretrizes previstas para janeiro com o próximo lote. SP: SAEs e CRIEs. DF: UBS de referência.',
     statusLiberacao: 'estoque_limitado',
-    detalhesAdicionais: 'ATUALIZAÇÃO RJ (19/12/2026): O Ministério da Saúde entregou 3.000 frascos ao Rio de Janeiro (potencial de até 15 mil doses por via intradérmica) para repor os estoques após o esgotamento de novembro. A liberação ocorre conforme distribuição estadual/SMS-Rio nos polos de referência.'
+    detalhesAdicionais: 'ATUALIZAÇÃO RJ (Dez/2026): No município do Rio de Janeiro, as doses em aplicação em dezembro destinam-se exclusivamente à 2ª dose (D2) de quem já recebeu a 1ª dose (intervalo ≥ 28 dias, mesma unidade). As novas diretrizes para novos públicos/1ª dose entram em vigor apenas em janeiro, com a chegada do próximo lote.'
   },
   {
     id: 'pop-pvha',
@@ -229,14 +229,14 @@ export const vaccinePopulationsRelease: PopulationReleaseCriteria[] = [
     categoria: 'pre_exposicao',
     dataLiberacao: '2023-03-13 (Campanha Nacional PNI) • NT 403/2026',
     marcoTemporal: 'Grupo prioritário permanente — dose cheia 0,5 mL SC obrigatória',
-    criteriosElegibilidade: 'Pessoas vivendo com HIV com 18 anos ou mais. Pela NT Conjunta nº 403/2026-DPNI/SVSA/MS, há foco prioritário inicial em PVHIV com maior comprometimento imunológico (CD4 < 100 e < 200 céls/mm³ conforme estoque local), e a via intradérmica de 0,1 mL é contraindicada em TODAS as PVHIV, independentemente do CD4.',
+    criteriosElegibilidade: 'Pessoas vivendo com HIV (≥ 18 anos) ou com imunodeficiências congênitas/adquiridas, incluindo uso de medicamentos imunossupressores (NT 403/2026, itens 2.6–2.9). Escalonamento pós-descongelamento: prioridade inicial CD4 < 100 céls/mm³; após 10 dias CD4 < 200; a partir de 20 dias todas as PVHA.',
     documentosExigidos: [
       'Documento de identificação oficial com foto e CPF',
       'Comprovante de acompanhamento no SAE/CTA ou relatório médico (e exame de CD4 quando exigido na etapa local)',
       'Caderneta de vacinação (se houver)'
     ],
     estadosComDisponibilidade: ['Nacional', 'SP', 'RJ', 'MG', 'BA', 'DF', 'CE', 'PR', 'RS'],
-    esquemaVacinal: '2 doses de 0,5 mL via subcutânea (SC) com intervalo de 28 dias para TODAS as PVHIV, independentemente do CD4 (0,1 mL ID é contraindicado).',
+    esquemaVacinal: '2 doses de 0,5 mL via subcutânea (SC), sem diluição, com intervalo de 28 dias para TODAS as PVHIV (qualquer CD4) e imunossuprimidos (itens 2.6–2.8b; 0,1 mL ID é contraindicado).',
     locaisAtendimento: 'Centros de Referência para Imunobiológicos Especiais (CRIE) e Serviços de Atendimento Especializado (SAE) de todo o país.',
     statusLiberacao: 'liberado_ativo'
   },
