@@ -12,6 +12,61 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-sergipe-vacinas-mpox-2026-12-21",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SE",
+    "titulo": "Sergipe registra nove casos detectáveis de Mpox e recebe primeiras vacinas",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado de Sergipe registrou nove casos detectáveis de mpox e recebeu as primeiras doses de vacinas para imunização dos grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZmtTeE1FeFhtLWp0YTRqNUNNMWwyMm5QcmU5dm9yNUliRDBMcldYUUZySWtSOGU2em80bXRrb1EzUTN4TENoREUzcS1nWm4xbFZ6VVhGdnVLV3J3aW9lY0lNM2JhUGZsLWZSWWJDMzlSNnpyNVdDZjdlODlwODNhRnprMUtRVU9yeDZBX2ZPcDZpbExlMi0xemNVZDZPZ2EyVUlIZlJKOGVMeEFmN2lzRXVoc0FEb2tWWEpHNHZublVqenlaUTVpWmZEa9IB2gFBVV95cUxPWmpBbzYtX0t6cUhrQ3JBb24waU5MV092dUNvY20xVlpDTS1BOEVseXV1ZzdnRVU3RDBCNU0yc21URVg2OU5XRDBzQmt5MW1rUGxreWp0cTl3a01fSHM0RVBNc2tINE9MV2FqQ0hmemc0aVRuWmZ5NHdOX3ZGbXdSQXdJOWx0NEtNNWs4YWs3cnRNUE5YMW0xTXhtRmRlT1QxX0NVeU13ZXROc3hZX3BTRWQxOFRfX2EzdDhOVkJER3RKZWRfdlR1SlJWdk5SLU55MUZ5WmRxWm9aUQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ms-lote-vacinas-mpox-2026-12-21",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "Diário Corumbaense",
+    "ufRelacionada": "MS",
+    "titulo": "Mato Grosso do Sul recebe novo lote de vacinas contra a mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Mato Grosso do Sul recebeu novo lote de vacinas contra a mpox para ampliar a proteção nos municípios afetados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qQ1R6SHJRSENrV1dnRnZ5M3FRZnlZaG5kOXJEQlE0MHViYjFVRTV1aFY4bWlRbG9yVkR3SEY1QWhNVC1rVzRlRVM1emRveVp1NUhCU2Y3RUNkOGM?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rs-500-doses-mpox-2026-12-21",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "Sul 21",
+    "ufRelacionada": "RS",
+    "titulo": "Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Rio Grande do Sul",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Rio Grande do Sul recebeu 500 frascos da vacina contra a mpox enviados pelo Ministério da Saúde, com aplicação destinada a grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSUwzaTV1elVtTDRJUkFpaV9lVGNvUkxSYkhKTENhZTR5QkQwN1pyNFZ4WEE1b1dQN2lSMjVMSDJvM2YzVVlKSjR1bTczWjMxSFJKQUlxa1JiQWx0dXJ0WmtndlRaQ0xQcGM0NzlnQzQxMkhsSFl0TXd0WE03Rl9wQUJNbjE3d2g4LTJWbmJJRVUtSVVOLWFJZ20xOFhqVE5SaVA3UmpwMXBFZGZoX3VtNzdZam5URVg4TGd1T1JCdE1LdFhQa0dqRw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ms-reuniao-movimentos-sociais-2026-12-21",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "SP",
+    "titulo": "Ministério da Saúde reúne movimentos sociais em São Paulo para fortalecer a resposta à mpox",
+    "tipo": "nota_tecnica",
+    "resumo": "Encontro em São Paulo debate estratégias conjuntas com movimentos sociais para ampliar a comunicação, o combate ao estigma e a resposta à mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT1BlVUlVdS1GMGpLNS1UM1d0Q3Y3V1ozQnR2dUpZTl9kT1VPcVhXejNoeF9QVEhNUjAyNi0xQUtzYmFPODRJRG9sUHJMbnN1QXdhMTZLa2xFakxoeVEwTlRLeWkzUVdOUWU2Q1pOMTY5RWNCUlVzUDl3cWtBZUJRUjZlLU1WRmhWLWxOQmlXanRaVUd1ZEJuc3JsXzExeW1sdUhXNmdncjFNT1Y1UXFQemU4RHY4ZmFHeUlJQm9SbERJZkZSNW9WU0NCLUpFM3RoS2pNREZLT2tKbi1RZkZLelZSZWRtOVlERGc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-emilio-ribas-fila-2026-12-21",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SP",
+    "titulo": "200 pessoas fazem fila por vacina contra mpox no Emílio Ribas, em SP, mas hospital está sem doses",
+    "tipo": "alerta_urgente",
+    "resumo": "Fila com cerca de 200 pessoas se formou no Instituto Emílio Ribas, em São Paulo, à procura da vacina contra a mpox, mas o hospital encontra-se temporariamente sem doses.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd2hpN1l4eUs0WU9RWEhXcDFOUzk3QjJJNGxzdkduaHgyam5VQUxPeXhJMURxa2o4X053Z0pxeDFrUmVuQU1PQVZwX0xZWjUwZWx6bERWZ0hPTGo2NV80UENReGwtLVBzMHV1T29Za1p0MGRDYzJjZmRORGNJZlNvY1lYOWxPOFUyN3lSWXNwc3o4cERVNzQ1d19NaTlWQXVqOEM0a2ItbV9SYWtHak0tTU1BTHJlQV82dHBlLVM4Z2Z1X2dlMGg2NS1uejFDWHM3MDRMR2ZKNVFTbGlxMEdXNjY5V3JrclhqMEE?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-sp-emilio-ribas-sem-doses-2026-12-21",
     "dataPublicacao": "2026-12-21",
     "orgaoEmissor": "G1",
@@ -108,6 +163,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "disponibilidade_vacina",
     "resumo": "O estado do Rio de Janeiro recebeu 15 mil doses da vacina contra a mpox integradas à nova remessa nacional, com expectativa de novos lotes no início de janeiro.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHlVZkp0cm9DbGxZLUZ4XzlvYi14ckRyZmpwSEx6akVXLTJvNmVCZXdOTnZIUUlZbnZhR3F3eWR0MGtLajJXOElKaDZhc0F6bXR4cUhaV3pEVmhWWTZRdkJYTHFiV2pMaWpMa0t0TDU4OXVrQXhBeV9yOWFieENqNGQ3SEg1d1hMT1JiVFYxc2lJdGJmLUw4QmpILWgxaThvT3lQUnRyR2E5UTZ2by05NWpHMWIydGZJek90RDhKaHVyRjNKcjdMSWVOdUpjVjVudVHSAeABQVVfeXFMTW5VVWFTNTdvMHhEUll5UDVzcjJha1Q5alpTTHRJUmxwUDJ5OXFOemQzQ2pXMnNWZmJ4ejJkbEx6X3I2NHRrRU1menZvbmlpVmwyWEduc2hHSjF5NVY5RURmb0xwZkU1Qi12RWRBVEpzWkd2YW5fX1NlSk5Sa0l6WHhwOWcwUkhiQ2dnY2l5bjIweUhUaHlubTZ1RUtBbnVfSTB2aE0tNGdYTUJpUlZpQ3paSExkTVFBOEJ4bnFYLXE5S1RlUm9oNVBRNWw3TG5KeFpmYjdGUC1maUU0cThvTDg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-df-2026-12-19-distrito-federal-recebe-500-frascos",
+    "dataPublicacao": "2026-12-19",
+    "orgaoEmissor": "Agência Brasília",
+    "ufRelacionada": "DF",
+    "titulo": "Distrito Federal recebe 500 frascos da vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Distrito Federal recebeu 500 frascos da vacina contra a mpox para ampliar a imunização da população elegível nos postos de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0NvZ3lWSTdEYWpHRDdaSE9qY1FOS0t3VXJ1TmlsdGZ5Z0FXcnFMQlFFaHZDenhMbnFqSW14OXBCUlhXQnFBYmdQWndBeURsdEtRYzBEb0YweVRvclZFUWZzTnhZTG1zcWEtSkF6bXdGZDVWQUlsSkhSUTR3M1hHUDloVFV5dmJSS2ZKbGNDbEJ1eWsxTXh4cw?oc=5",
     "categoria": "Imunização"
   },
   {

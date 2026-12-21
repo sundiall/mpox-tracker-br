@@ -482,7 +482,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 15,
     "2024": 64,
     "2025": 20,
-    "2026": 29
+    "2026": 31
   },
   {
     "semana": 39,
@@ -522,7 +522,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 38,
     "2024": 68,
     "2025": 6,
-    "2026": 129
+    "2026": 130
   },
   {
     "semana": 44,
@@ -530,7 +530,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 24,
     "2024": 75,
     "2025": 11,
-    "2026": 233
+    "2026": 234
   },
   {
     "semana": 45,
@@ -538,7 +538,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 38,
     "2024": 78,
     "2025": 17,
-    "2026": 348
+    "2026": 347
   },
   {
     "semana": 46,
@@ -554,7 +554,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 26,
     "2024": 53,
     "2025": 8,
-    "2026": 530
+    "2026": 529
   },
   {
     "semana": 48,
@@ -562,7 +562,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 27,
     "2024": 51,
     "2025": 12,
-    "2026": 377
+    "2026": 380
   },
   {
     "semana": 49,
@@ -570,7 +570,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 20,
     "2024": 53,
     "2025": 13,
-    "2026": 380
+    "2026": 397
   },
   {
     "semana": 50,
@@ -578,7 +578,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 23,
     "2024": 44,
     "2025": 19,
-    "2026": 88
+    "2026": 150
   },
   {
     "semana": 51,
@@ -586,7 +586,7 @@ export const weeklyByYearData: WeeklyByYearPoint[] = [
     "2023": 24,
     "2024": 36,
     "2025": 16,
-    "2026": 0
+    "2026": 2
   },
   {
     "semana": 52,
@@ -4653,18 +4653,18 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "semana": "2026-SE38",
     "ano": 2026,
     "semanaNum": 38,
-    "casosNovos": 29,
-    "casosConfirmados": 29,
+    "casosNovos": 31,
+    "casosConfirmados": 31,
     "casosProvaveis": 0,
     "casosSuspeitos": 0,
-    "casosAcumulados": 15416,
+    "casosAcumulados": 15418,
     "obitosNovos": 0,
     "obitosAcumulados": 19,
     "dosesNovas": 66,
     "dosesAcumuladas": 47458,
-    "mediaMovel7d": 17,
-    "tendencia3s": 16,
-    "tendencia5s": 16,
+    "mediaMovel7d": 18,
+    "tendencia3s": 17,
+    "tendencia5s": 17,
     "statusConsolidacao": "consolidado"
   },
   {
@@ -4675,7 +4675,7 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "casosConfirmados": 30,
     "casosProvaveis": 0,
     "casosSuspeitos": 0,
-    "casosAcumulados": 15446,
+    "casosAcumulados": 15448,
     "obitosNovos": 0,
     "obitosAcumulados": 19,
     "dosesNovas": 79,
@@ -4693,14 +4693,14 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "casosConfirmados": 53,
     "casosProvaveis": 0,
     "casosSuspeitos": 0,
-    "casosAcumulados": 15499,
+    "casosAcumulados": 15501,
     "obitosNovos": 0,
     "obitosAcumulados": 19,
     "dosesNovas": 75,
     "dosesAcumuladas": 47612,
-    "mediaMovel7d": 37,
-    "tendencia3s": 35,
-    "tendencia5s": 34,
+    "mediaMovel7d": 38,
+    "tendencia3s": 36,
+    "tendencia5s": 35,
     "statusConsolidacao": "consolidado"
   },
   {
@@ -4711,7 +4711,7 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "casosConfirmados": 55,
     "casosProvaveis": 0,
     "casosSuspeitos": 0,
-    "casosAcumulados": 15554,
+    "casosAcumulados": 15556,
     "obitosNovos": 0,
     "obitosAcumulados": 19,
     "dosesNovas": 57,
@@ -4728,8 +4728,8 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "casosNovos": 82,
     "casosConfirmados": 82,
     "casosProvaveis": 0,
-    "casosSuspeitos": 10,
-    "casosAcumulados": 15636,
+    "casosSuspeitos": 5,
+    "casosAcumulados": 15638,
     "obitosNovos": 0,
     "obitosAcumulados": 19,
     "dosesNovas": 42,
@@ -4743,11 +4743,11 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "semana": "2026-SE43",
     "ano": 2026,
     "semanaNum": 43,
-    "casosNovos": 129,
-    "casosConfirmados": 126,
+    "casosNovos": 130,
+    "casosConfirmados": 127,
     "casosProvaveis": 3,
-    "casosSuspeitos": 16,
-    "casosAcumulados": 15765,
+    "casosSuspeitos": 15,
+    "casosAcumulados": 15768,
     "obitosNovos": 0,
     "obitosAcumulados": 19,
     "dosesNovas": 43,
@@ -4761,29 +4761,29 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "semana": "2026-SE44",
     "ano": 2026,
     "semanaNum": 44,
-    "casosNovos": 233,
-    "casosConfirmados": 227,
+    "casosNovos": 234,
+    "casosConfirmados": 228,
     "casosProvaveis": 6,
-    "casosSuspeitos": 23,
-    "casosAcumulados": 15998,
+    "casosSuspeitos": 22,
+    "casosAcumulados": 16002,
     "obitosNovos": 0,
     "obitosAcumulados": 19,
     "dosesNovas": 60,
     "dosesAcumuladas": 47814,
-    "mediaMovel7d": 148,
-    "tendencia3s": 141,
-    "tendencia5s": 136,
+    "mediaMovel7d": 149,
+    "tendencia3s": 142,
+    "tendencia5s": 137,
     "statusConsolidacao": "consolidado"
   },
   {
     "semana": "2026-SE45",
     "ano": 2026,
     "semanaNum": 45,
-    "casosNovos": 348,
-    "casosConfirmados": 340,
+    "casosNovos": 347,
+    "casosConfirmados": 339,
     "casosProvaveis": 8,
-    "casosSuspeitos": 63,
-    "casosAcumulados": 16346,
+    "casosSuspeitos": 60,
+    "casosAcumulados": 16349,
     "obitosNovos": 0,
     "obitosAcumulados": 19,
     "dosesNovas": 77,
@@ -4800,8 +4800,8 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "casosNovos": 451,
     "casosConfirmados": 438,
     "casosProvaveis": 13,
-    "casosSuspeitos": 170,
-    "casosAcumulados": 16797,
+    "casosSuspeitos": 168,
+    "casosAcumulados": 16800,
     "obitosNovos": 1,
     "obitosAcumulados": 20,
     "dosesNovas": 78,
@@ -4815,29 +4815,29 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "semana": "2026-SE47",
     "ano": 2026,
     "semanaNum": 47,
-    "casosNovos": 530,
+    "casosNovos": 529,
     "casosConfirmados": 512,
-    "casosProvaveis": 18,
-    "casosSuspeitos": 355,
-    "casosAcumulados": 17327,
+    "casosProvaveis": 17,
+    "casosSuspeitos": 346,
+    "casosAcumulados": 17329,
     "obitosNovos": 2,
     "obitosAcumulados": 22,
     "dosesNovas": 0,
     "dosesAcumuladas": 47969,
-    "mediaMovel7d": 443,
-    "tendencia3s": 421,
-    "tendencia5s": 408,
+    "mediaMovel7d": 442,
+    "tendencia3s": 420,
+    "tendencia5s": 407,
     "statusConsolidacao": "consolidado"
   },
   {
     "semana": "2026-SE48",
     "ano": 2026,
     "semanaNum": 48,
-    "casosNovos": 377,
-    "casosConfirmados": 372,
+    "casosNovos": 380,
+    "casosConfirmados": 375,
     "casosProvaveis": 5,
-    "casosSuspeitos": 415,
-    "casosAcumulados": 17704,
+    "casosSuspeitos": 394,
+    "casosAcumulados": 17709,
     "obitosNovos": 0,
     "obitosAcumulados": 22,
     "dosesNovas": 0,
@@ -4851,36 +4851,54 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "semana": "2026-SE49",
     "ano": 2026,
     "semanaNum": 49,
-    "casosNovos": 380,
-    "casosConfirmados": 361,
-    "casosProvaveis": 19,
-    "casosSuspeitos": 636,
-    "casosAcumulados": 18084,
+    "casosNovos": 397,
+    "casosConfirmados": 379,
+    "casosProvaveis": 18,
+    "casosSuspeitos": 554,
+    "casosAcumulados": 18106,
     "obitosNovos": 1,
     "obitosAcumulados": 23,
     "dosesNovas": 0,
     "dosesAcumuladas": 47969,
-    "mediaMovel7d": 429,
-    "tendencia3s": 408,
-    "tendencia5s": 395,
+    "mediaMovel7d": 435,
+    "tendencia3s": 413,
+    "tendencia5s": 400,
     "statusConsolidacao": "consolidado"
   },
   {
     "semana": "2026-SE50",
     "ano": 2026,
     "semanaNum": 50,
-    "casosNovos": 88,
-    "casosConfirmados": 83,
-    "casosProvaveis": 5,
-    "casosSuspeitos": 1420,
-    "casosAcumulados": 18172,
+    "casosNovos": 150,
+    "casosConfirmados": 142,
+    "casosProvaveis": 8,
+    "casosSuspeitos": 1683,
+    "casosAcumulados": 18256,
     "obitosNovos": 0,
     "obitosAcumulados": 23,
     "dosesNovas": 0,
     "dosesAcumuladas": 47969,
-    "mediaMovel7d": 282,
-    "tendencia3s": 268,
-    "tendencia5s": 259,
+    "mediaMovel7d": 309,
+    "tendencia3s": 294,
+    "tendencia5s": 284,
+    "statusConsolidacao": "consolidado"
+  },
+  {
+    "semana": "2026-SE51",
+    "ano": 2026,
+    "semanaNum": 51,
+    "casosNovos": 2,
+    "casosConfirmados": 2,
+    "casosProvaveis": 0,
+    "casosSuspeitos": 209,
+    "casosAcumulados": 18258,
+    "obitosNovos": 0,
+    "obitosAcumulados": 23,
+    "dosesNovas": 0,
+    "dosesAcumuladas": 47969,
+    "mediaMovel7d": 183,
+    "tendencia3s": 174,
+    "tendencia5s": 168,
     "statusConsolidacao": "preliminar_em_curso",
     "dadosTempoReal": {
       "notaVigilancia": "Semana epidemiol\u00f3gica aberta em monitoramento cont\u00ednuo. Sujeito \u00e0 consolida\u00e7\u00e3o oficial pelo Minist\u00e9rio da Sa\u00fade."
@@ -5119,8 +5137,9 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE45": 3,
     "2026-SE46": 8,
     "2026-SE47": 5,
-    "2026-SE48": 9,
-    "2026-SE49": 26
+    "2026-SE48": 10,
+    "2026-SE49": 27,
+    "2026-SE50": 3
   },
   "CE": {
     "2022-SE24": 1,
@@ -5199,8 +5218,8 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE46": 95,
     "2026-SE47": 98,
     "2026-SE48": 72,
-    "2026-SE49": 52,
-    "2026-SE50": 13
+    "2026-SE49": 57,
+    "2026-SE50": 32
   },
   "DF": {
     "2022-SE26": 1,
@@ -5295,12 +5314,13 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE42": 3,
     "2026-SE43": 2,
     "2026-SE44": 19,
-    "2026-SE45": 17,
+    "2026-SE45": 16,
     "2026-SE46": 24,
     "2026-SE47": 29,
-    "2026-SE48": 21,
-    "2026-SE49": 9,
-    "2026-SE50": 7
+    "2026-SE48": 20,
+    "2026-SE49": 12,
+    "2026-SE50": 16,
+    "2026-SE51": 1
   },
   "ES": {
     "2022-SE27": 4,
@@ -5488,7 +5508,7 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE47": 5,
     "2026-SE48": 8,
     "2026-SE49": 10,
-    "2026-SE50": 1
+    "2026-SE50": 3
   },
   "MA": {
     "2022-SE31": 1,
@@ -5536,7 +5556,7 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE47": 12,
     "2026-SE48": 12,
     "2026-SE49": 10,
-    "2026-SE50": 3
+    "2026-SE50": 7
   },
   "MG": {
     "2022-SE26": 9,
@@ -5695,10 +5715,11 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE44": 8,
     "2026-SE45": 20,
     "2026-SE46": 24,
-    "2026-SE47": 17,
-    "2026-SE48": 16,
-    "2026-SE49": 9,
-    "2026-SE50": 4
+    "2026-SE47": 18,
+    "2026-SE48": 17,
+    "2026-SE49": 11,
+    "2026-SE50": 4,
+    "2026-SE51": 1
   },
   "MS": {
     "2022-SE27": 1,
@@ -5747,7 +5768,7 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE47": 13,
     "2026-SE48": 11,
     "2026-SE49": 17,
-    "2026-SE50": 1
+    "2026-SE50": 2
   },
   "MT": {
     "2022-SE30": 2,
@@ -5872,7 +5893,8 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE46": 5,
     "2026-SE47": 3,
     "2026-SE48": 1,
-    "2026-SE49": 5
+    "2026-SE49": 5,
+    "2026-SE50": 1
   },
   "PB": {
     "2022-SE31": 1,
@@ -5915,7 +5937,7 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE47": 19,
     "2026-SE48": 19,
     "2026-SE49": 27,
-    "2026-SE50": 5
+    "2026-SE50": 9
   },
   "PE": {
     "2022-SE28": 2,
@@ -5997,8 +6019,8 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE46": 6,
     "2026-SE47": 6,
     "2026-SE48": 9,
-    "2026-SE49": 16,
-    "2026-SE50": 4
+    "2026-SE49": 17,
+    "2026-SE50": 6
   },
   "PI": {
     "2022-SE29": 1,
@@ -6022,8 +6044,8 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE46": 1,
     "2026-SE47": 3,
     "2026-SE48": 3,
-    "2026-SE49": 11,
-    "2026-SE50": 3
+    "2026-SE49": 12,
+    "2026-SE50": 4
   },
   "PR": {
     "2022-SE25": 1,
@@ -6147,7 +6169,7 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE47": 3,
     "2026-SE48": 3,
     "2026-SE49": 5,
-    "2026-SE50": 2
+    "2026-SE50": 3
   },
   "RJ": {
     "2022-SE24": 2,
@@ -6347,10 +6369,10 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE44": 90,
     "2026-SE45": 102,
     "2026-SE46": 85,
-    "2026-SE47": 138,
-    "2026-SE48": 75,
-    "2026-SE49": 43,
-    "2026-SE50": 5
+    "2026-SE47": 137,
+    "2026-SE48": 76,
+    "2026-SE49": 44,
+    "2026-SE50": 8
   },
   "RN": {
     "2022-SE25": 1,
@@ -6394,13 +6416,16 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE12": 1,
     "2026-SE14": 2,
     "2026-SE15": 1,
+    "2026-SE38": 2,
     "2026-SE40": 1,
     "2026-SE42": 1,
-    "2026-SE44": 1,
+    "2026-SE43": 1,
+    "2026-SE44": 2,
     "2026-SE45": 1,
     "2026-SE46": 1,
     "2026-SE47": 2,
-    "2026-SE48": 3,
+    "2026-SE48": 4,
+    "2026-SE49": 2,
     "2026-SE50": 1
   },
   "RO": {
@@ -6521,7 +6546,7 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE47": 7,
     "2026-SE48": 8,
     "2026-SE49": 14,
-    "2026-SE50": 5
+    "2026-SE50": 7
   },
   "SC": {
     "2022-SE28": 2,
@@ -6648,7 +6673,7 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE47": 5,
     "2026-SE48": 11,
     "2026-SE49": 16,
-    "2026-SE50": 3
+    "2026-SE50": 5
   },
   "SE": {
     "2022-SE33": 1,
@@ -6907,10 +6932,10 @@ export const ufWeeklyCases: Record<string, Record<string, number>> = {
     "2026-SE44": 58,
     "2026-SE45": 97,
     "2026-SE46": 150,
-    "2026-SE47": 160,
+    "2026-SE47": 159,
     "2026-SE48": 91,
-    "2026-SE49": 101,
-    "2026-SE50": 29
+    "2026-SE49": 102,
+    "2026-SE50": 35
   },
   "TO": {
     "2022-SE28": 1,
@@ -6971,7 +6996,8 @@ export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {
     "2024-SE41": 1,
     "2025-SE40": 1,
     "2026-SE45": 1,
-    "2026-SE49": 2
+    "2026-SE49": 2,
+    "2026-SE50": 1
   },
   "CE": {
     "2022-SE29": 1,
@@ -7048,7 +7074,7 @@ export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {
     "2026-SE44": 1,
     "2026-SE45": 1,
     "2026-SE46": 3,
-    "2026-SE50": 3
+    "2026-SE50": 2
   },
   "MG": {
     "2022-SE33": 1,
@@ -7121,7 +7147,8 @@ export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {
   },
   "PI": {
     "2022-SE35": 1,
-    "2022-SE41": 1
+    "2022-SE41": 1,
+    "2026-SE50": 1
   },
   "PR": {
     "2022-SE26": 1,
@@ -7215,7 +7242,8 @@ export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {
     "2025-SE43": 1,
     "2026-SE45": 1,
     "2026-SE48": 1,
-    "2026-SE49": 1
+    "2026-SE49": 1,
+    "2026-SE50": 2
   },
   "SC": {
     "2022-SE30": 2,
@@ -7315,9 +7343,9 @@ export const ufWeeklyProvaveis: Record<string, Record<string, number>> = {
     "2026-SE43": 1,
     "2026-SE45": 1,
     "2026-SE46": 1,
-    "2026-SE47": 4,
+    "2026-SE47": 3,
     "2026-SE48": 1,
-    "2026-SE49": 4
+    "2026-SE49": 3
   },
   "TO": {
     "2022-SE34": 1,
@@ -7336,11 +7364,12 @@ export const ufWeeklySuspeitos: Record<string, Record<string, number>> = {
   "AL": {
     "2026-SE46": 1,
     "2026-SE49": 2,
-    "2026-SE50": 7
+    "2026-SE50": 9,
+    "2026-SE51": 2
   },
   "AM": {
     "2026-SE44": 1,
-    "2026-SE50": 2
+    "2026-SE50": 4
   },
   "BA": {
     "2026-SE42": 1,
@@ -7349,116 +7378,125 @@ export const ufWeeklySuspeitos: Record<string, Record<string, number>> = {
     "2026-SE45": 4,
     "2026-SE46": 3,
     "2026-SE47": 14,
-    "2026-SE48": 16,
-    "2026-SE49": 32,
-    "2026-SE50": 62
+    "2026-SE48": 15,
+    "2026-SE49": 33,
+    "2026-SE50": 80,
+    "2026-SE51": 7
   },
   "CE": {
     "2026-SE44": 3,
     "2026-SE45": 7,
-    "2026-SE46": 52,
-    "2026-SE47": 124,
-    "2026-SE48": 148,
-    "2026-SE49": 181,
-    "2026-SE50": 237
+    "2026-SE46": 51,
+    "2026-SE47": 123,
+    "2026-SE48": 146,
+    "2026-SE49": 165,
+    "2026-SE50": 245,
+    "2026-SE51": 9
   },
   "DF": {
     "2026-SE45": 2,
     "2026-SE46": 1,
-    "2026-SE47": 4,
-    "2026-SE48": 8,
-    "2026-SE49": 20,
-    "2026-SE50": 30
+    "2026-SE47": 3,
+    "2026-SE48": 6,
+    "2026-SE49": 6,
+    "2026-SE50": 14,
+    "2026-SE51": 5
   },
   "GO": {
     "2026-SE45": 2,
     "2026-SE46": 3,
     "2026-SE47": 9,
-    "2026-SE48": 6,
+    "2026-SE48": 5,
     "2026-SE49": 9,
-    "2026-SE50": 36
+    "2026-SE50": 39,
+    "2026-SE51": 5
   },
   "MA": {
     "2026-SE48": 4,
-    "2026-SE49": 7,
-    "2026-SE50": 55
+    "2026-SE49": 3,
+    "2026-SE50": 52,
+    "2026-SE51": 16
   },
   "MG": {
     "2026-SE43": 4,
     "2026-SE44": 2,
     "2026-SE45": 6,
     "2026-SE46": 21,
-    "2026-SE47": 31,
-    "2026-SE48": 31,
-    "2026-SE49": 42,
-    "2026-SE50": 47
+    "2026-SE47": 30,
+    "2026-SE48": 29,
+    "2026-SE49": 31,
+    "2026-SE50": 53,
+    "2026-SE51": 7
   },
   "MS": {
-    "2026-SE42": 1,
     "2026-SE47": 4,
-    "2026-SE50": 29
+    "2026-SE50": 31,
+    "2026-SE51": 2
   },
   "MT": {
     "2026-SE45": 1,
     "2026-SE48": 1,
-    "2026-SE49": 1,
-    "2026-SE50": 2
+    "2026-SE50": 8
   },
   "PA": {
     "2026-SE46": 3,
     "2026-SE49": 2,
-    "2026-SE50": 11
+    "2026-SE50": 10
   },
   "PB": {
     "2026-SE47": 6,
     "2026-SE48": 39,
-    "2026-SE49": 64,
-    "2026-SE50": 133
+    "2026-SE49": 62,
+    "2026-SE50": 150,
+    "2026-SE51": 8
   },
   "PE": {
-    "2026-SE42": 1,
     "2026-SE45": 2,
     "2026-SE47": 2,
     "2026-SE48": 4,
-    "2026-SE49": 9,
-    "2026-SE50": 43
+    "2026-SE49": 7,
+    "2026-SE50": 53,
+    "2026-SE51": 8
   },
   "PI": {
     "2026-SE45": 1,
     "2026-SE47": 5,
     "2026-SE48": 13,
-    "2026-SE49": 24,
-    "2026-SE50": 50
+    "2026-SE49": 20,
+    "2026-SE50": 49,
+    "2026-SE51": 5
   },
   "PR": {
     "2026-SE44": 1,
     "2026-SE45": 1,
-    "2026-SE46": 3,
-    "2026-SE47": 4,
-    "2026-SE48": 5,
+    "2026-SE46": 2,
+    "2026-SE47": 3,
+    "2026-SE48": 3,
     "2026-SE49": 3,
-    "2026-SE50": 19
+    "2026-SE50": 24
   },
   "RJ": {
-    "2026-SE42": 3,
+    "2026-SE42": 1,
     "2026-SE43": 2,
     "2026-SE44": 5,
-    "2026-SE45": 19,
+    "2026-SE45": 17,
     "2026-SE46": 43,
-    "2026-SE47": 61,
-    "2026-SE48": 49,
-    "2026-SE49": 121,
-    "2026-SE50": 223
+    "2026-SE47": 60,
+    "2026-SE48": 45,
+    "2026-SE49": 108,
+    "2026-SE50": 288,
+    "2026-SE51": 16
   },
   "RN": {
-    "2026-SE43": 3,
-    "2026-SE44": 2,
-    "2026-SE45": 2,
+    "2026-SE43": 2,
+    "2026-SE44": 1,
+    "2026-SE45": 1,
     "2026-SE46": 3,
-    "2026-SE47": 18,
-    "2026-SE48": 30,
-    "2026-SE49": 43,
-    "2026-SE50": 44
+    "2026-SE47": 15,
+    "2026-SE48": 27,
+    "2026-SE49": 32,
+    "2026-SE50": 57,
+    "2026-SE51": 7
   },
   "RO": {
     "2026-SE44": 1,
@@ -7474,34 +7512,38 @@ export const ufWeeklySuspeitos: Record<string, Record<string, number>> = {
   "RS": {
     "2026-SE43": 1,
     "2026-SE45": 1,
-    "2026-SE47": 2,
+    "2026-SE47": 1,
     "2026-SE48": 4,
     "2026-SE49": 2,
-    "2026-SE50": 19
+    "2026-SE50": 26,
+    "2026-SE51": 9
   },
   "SC": {
     "2026-SE45": 1,
-    "2026-SE48": 4,
+    "2026-SE48": 2,
     "2026-SE49": 6,
-    "2026-SE50": 54
+    "2026-SE50": 59,
+    "2026-SE51": 3
   },
   "SE": {
     "2026-SE46": 4,
     "2026-SE47": 7,
     "2026-SE48": 4,
     "2026-SE49": 5,
-    "2026-SE50": 14
+    "2026-SE50": 17,
+    "2026-SE51": 5
   },
   "SP": {
-    "2026-SE42": 4,
+    "2026-SE42": 3,
     "2026-SE43": 4,
     "2026-SE44": 4,
     "2026-SE45": 13,
     "2026-SE46": 33,
     "2026-SE47": 57,
     "2026-SE48": 46,
-    "2026-SE49": 58,
-    "2026-SE50": 294
+    "2026-SE49": 53,
+    "2026-SE50": 407,
+    "2026-SE51": 94
   },
   "TO": {
     "2026-SE47": 1,

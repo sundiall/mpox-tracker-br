@@ -1,69 +1,114 @@
 {
-  "timestamp": "2026-12-21T11:34:10.561280-03:00",
-  "totalItensVarredura": 48,
+  "timestamp": "2026-12-21T16:22:59.049287-03:00",
+  "totalItensVarredura": 45,
   "analiseAgente": {
-    "alteracoesEstoque": [
-      {
-        "siteId": "sp-4",
-        "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital das Clínicas / Emílio Ribas)",
-        "uf": "SP",
-        "statusEstoque": "esgotado",
-        "motivo": "Fila com cerca de 200 pessoas no Emílio Ribas, em São Paulo, sem doses disponíveis no hospital no momento.",
-        "previsaoFutura": "Aguardando novos lotes de distribuição pelo Ministério da Saúde.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNdU1TRFBON0dJZTlET2FuV0RoTjQxcVFFcGlER2NkSk5UcXROSG45Y19RNkU1Z0RrVFR6bk9KV0dLZHBYN3lnemVUcWpXbzBqaVg3YTAyTk8takI3UlJxV05oZlRxcHNVOURfb3ljcmRYWlhoa3pFTmdMVkEyUzdnQzhpdzlnNzRqWlA0aVRRall3N2ludGtPLWpMUUtHODRrQnJPLU9JQlhlSVdwMzNtOEF1SFJwTTRsaHVkUEUyV1hDR3NYYzg0OHhXNFRvWHBt?oc=5"
-      }
-    ],
+    "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil doses e novos lotes estaduais",
+        "titulo": "Distribuição de 25 mil doses da vacina contra mpox para estados e DF",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde inicia a distribuição de 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, além de solicitar mais 127 mil doses ao fundo da OPAS."
+        "descricao": "O Ministério da Saúde iniciou a distribuição de um lote de 25 mil doses da vacina contra a mpox para 18 estados e o Distrito Federal, priorizando regiões com maior número de casos confirmados."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-sp-emilio-ribas-sem-doses-2026-12-21",
+        "id": "alert-sergipe-vacinas-mpox-2026-12-21",
         "dataPublicacao": "2026-12-21",
         "orgaoEmissor": "G1",
-        "ufRelacionada": "SP",
-        "titulo": "Fila por vacina contra mpox no Emílio Ribas, em SP, mas hospital está sem doses",
-        "tipo": "alerta_urgente",
-        "resumo": "Cerca de 200 pessoas formaram fila no Instituto Emílio Ribas em São Paulo em busca da vacina contra a mpox, mas o local encontra-se sem doses disponíveis.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd2hpN1l4eUs0WU9RWEhXcDFOUzk3QjJJNGxzdkduaHgyam5VQUxPeXhJMURxa2o4X053Z0pxeDFrUmVuQU1PQVZwX0xZWjUwZWx6bERWZ0hPTGo2NV80UENReGwtLVBzMHV1T29Za1p0MGRDYzJjZmRORGNJZlNvY1lYOWxPOFUyN3lSWXNwc3o4cERVNzQ1d19NaTlWQXVqOEM0a2ItbV9SYWtHak0tTU1BTHJlQV82dHBlLVM4Z2Z1X2dlMGg2NS1uejFDWHM3MDRMR2ZKNVFTbGlxMEdXNjY5V3JrclhqMEHSAfgBQVVfeXFMT1NpNkxPay1sZWROeklwdkVKd1Y4MnphQWw5Yk5BZDlvZnJjLTJkZlR5NkpFSnVpbWFKaHhEQU9vc0REWHhicjR2LU45VWlOaTZhMWxOTHo3X0NiODNmSncwSnczdTNVaW54TmxZS3BqZjhiVjY4a3dKRlhTZ1oxSEYyMmxJNHVYVnFxR3AyUnoxdEgxb1hlYm4wS012dEFWNzJuOU5zMFFXeGEtcXJaRGJmTndMOWNUVUw5a2sxM2o5X3F0c2k4N3BNZFJGdldOOXRWdzdGSk5CRENjYkNfLTFTOWdRZUIxU2xvdE9GVWNlS0VxbEZvc3A?oc=5",
+        "ufRelacionada": "SE",
+        "titulo": "Sergipe registra nove casos detectáveis de Mpox e recebe primeiras vacinas",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "O estado de Sergipe registrou nove casos detectáveis de mpox e recebeu as primeiras doses de vacinas para imunização dos grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZmtTeE1FeFhtLWp0YTRqNUNNMWwyMm5QcmU5dm9yNUliRDBMcldYUUZySWtSOGU2em80bXRrb1EzUTN4TENoREUzcS1nWm4xbFZ6VVhGdnVLV3J3aW9lY0lNM2JhUGZsLWZSWWJDMzlSNnpyNVdDZjdlODlwODNhRnprMUtRVU9yeDZBX2ZPcDZpbExlMi0xemNVZDZPZ2EyVUlIZlJKOGVMeEFmN2lzRXVoc0FEb2tWWEpHNHZublVqenlaUTVpWmZEa9IB2gFBVV95cUxPWmpBbzYtX0t6cUhrQ3JBb24waU5MV092dUNvY20xVlpDTS1BOEVseXV1ZzdnRVU3RDBCNU0yc21URVg2OU5XRDBzQmt5MW1rUGxreWp0cTl3a01fSHM0RVBNc2tINE9MV2FqQ0hmemc0aVRuWmZ5NHdOX3ZGbXdSQXdJOWx0NEtNNWs4YWs3cnRNUE5YMW0xTXhtRmRlT1QxX0NVeU13ZXROc3hZX3BTRWQxOFRfX2EzdDhOVkJER3RKZWRfdlR1SlJWdk5SLU55MUZ5WmRxWm9aUQ?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-br-3-mil-casos-2026-12-21",
+        "id": "alert-ms-lote-vacinas-mpox-2026-12-21",
         "dataPublicacao": "2026-12-21",
+        "orgaoEmissor": "Diário Corumbaense",
+        "ufRelacionada": "MS",
+        "titulo": "Mato Grosso do Sul recebe novo lote de vacinas contra a mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Mato Grosso do Sul recebeu novo lote de vacinas contra a mpox para ampliar a proteção nos municípios afetados.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1qQ1R6SHJRSENrV1dnRnZ5M3FRZnlZaG5kOXJEQlE0MHViYjFVRTV1aFY4bWlRbG9yVkR3SEY1QWhNVC1rVzRlRVM1emRveVp1NUhCU2Y3RUNkOGM?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-rs-500-doses-mpox-2026-12-21",
+        "dataPublicacao": "2026-12-21",
+        "orgaoEmissor": "Sul 21",
+        "ufRelacionada": "RS",
+        "titulo": "Ministério da Saúde entrega 500 frascos da vacina contra a mpox ao Rio Grande do Sul",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "O Rio Grande do Sul recebeu 500 frascos da vacina contra a mpox enviados pelo Ministério da Saúde, com aplicação destinada a grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNSUwzaTV1elVtTDRJUkFpaV9lVGNvUkxSYkhKTENhZTR5QkQwN1pyNFZ4WEE1b1dQN2lSMjVMSDJvM2YzVVlKSjR1bTczWjMxSFJKQUlxa1JiQWx0dXJ0WmtndlRaQ0xQcGM0NzlnQzQxMkhsSFl0TXd0WE03Rl9wQUJNbjE3d2g4LTJWbmJJRVUtSVVOLWFJZ20xOFhqVE5SaVA3UmpwMXBFZGZoX3VtNzdZam5URVg4TGd1T1JCdE1LdFhQa0dqRw?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-ms-reuniao-movimentos-sociais-2026-12-21",
+        "dataPublicacao": "2026-12-21",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "SP",
+        "titulo": "Ministério da Saúde reúne movimentos sociais em São Paulo para fortalecer a resposta à mpox",
+        "tipo": "nota_tecnica",
+        "resumo": "Encontro em São Paulo debate estratégias conjuntas com movimentos sociais para ampliar a comunicação, o combate ao estigma e a resposta à mpox.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQT1BlVUlVdS1GMGpLNS1UM1d0Q3Y3V1ozQnR2dUpZTl9kT1VPcVhXejNoeF9QVEhNUjAyNi0xQUtzYmFPODRJRG9sUHJMbnN1QXdhMTZLa2xFakxoeVEwTlRLeWkzUVdOUWU2Q1pOMTY5RWNCUlVzUDl3cWtBZUJRUjZlLU1WRmhWLWxOQmlXanRaVUd1ZEJuc3JsXzExeW1sdUhXNmdncjFNT1Y1UXFQemU4RHY4ZmFHeUlJQm9SbERJZkZSNW9WU0NCLUpFM3RoS2pNREZLT2tKbi1RZkZLelZSZWRtOVlERGc?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-sp-emilio-ribas-fila-2026-12-21",
+        "dataPublicacao": "2026-12-21",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "SP",
+        "titulo": "200 pessoas fazem fila por vacina contra mpox no Emílio Ribas, em SP, mas hospital está sem doses",
+        "tipo": "alerta_urgente",
+        "resumo": "Fila com cerca de 200 pessoas se formou no Instituto Emílio Ribas, em São Paulo, à procura da vacina contra a mpox, mas o hospital encontra-se temporariamente sem doses.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd2hpN1l4eUs0WU9RWEhXcDFOUzk3QjJJNGxzdkduaHgyam5VQUxPeXhJMURxa2o4X053Z0pxeDFrUmVuQU1PQVZwX0xZWjUwZWx6bERWZ0hPTGo2NV80UENReGwtLVBzMHV1T29Za1p0MGRDYzJjZmRORGNJZlNvY1lYOWxPOFUyN3lSWXNwc3o4cERVNzQ1d19NaTlWQXVqOEM0a2ItbV9SYWtHak0tTU1BTHJlQV82dHBlLVM4Z2Z1X2dlMGg2NS1uejFDWHM3MDRMR2ZKNVFTbGlxMEdXNjY5V3JrclhqMEE?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-brasil-3mil-casos-2026-12-20",
+        "dataPublicacao": "2026-12-20",
         "orgaoEmissor": "G1",
         "ufRelacionada": "Nacional",
         "titulo": "Número de casos de mpox no Brasil passa de 3 mil e quase triplica em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, com expressivo aumento em relação ao ano anterior, impulsionando a distribuição de vacinas e reforço na vigilância.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSFVCMzVpdGQySDZtN1BRRVJwV0FBb05hWjZ4TlZ2TWhZdVV0aEVHMFlZYTZTZC1IRWMxV25JUkVuWUh6NU0zRnF2VG9hS0tjY0ZDRkJLT3JyWElRdHVwcnd4ZUJHeUUwNFdqYmljR3NJNDFSaUtfc0d0U21BaHFqaGpqYTYwcHdvTEhLbnhjQlNINVV3aWJNeDhaWUF1T0ZwSFYzejB0emVsQ3F2V1U4bnpsZGoybXlyTkhyaGN0WDhSZzVqV1Z0THpQVWhycjRobG5uNEpHNkREZ2FJTnFJRnJRSHg4ekV5bjRZTDRWZ9IB_gFBVV95cUxPeldxeHJCSU04UnBtVUdYcW5ybkItcWdDM09Yc2tWZVptbzl0SF9VR1loaGpqd0x3MFB1NlVDRms4QUR3aTFJNFdXS09RQ2hoQS11VjhLY242TjFxcV8wOXR0MWpwd2lmTE5IYnQtaWhEZHpyejlYQnllWWxkdGxyUDRNdTRtNzZDQXBFX1VSZ244LTB2T0dIcE1XMWczTjcxZzB4Z1lBMHc3U09sb0ZJRHBlTG5ZTXVzcmlwY3VKeWZjTFZpZVFVRzFzMEtOOHdJRGVCMTJsZ1dFbzBIaVdyUUNVRVl0WEF1d2I5UTdWREhIVXlqTlZmM05aRU5UQQ?oc=5",
+        "resumo": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, representando um crescimento expressivo em relação ao ano anterior e intensificando o alerta sanitário.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSFVCMzVpdGQySDZtN1BRRVJwV0FBb05hWjZ4TlZ2TWhZdVV0aEVHMFlZYTZTZC1IRWMxV25JUkVuWUh6NU0zRnF2VG9hS0tjY0ZDRkJLT3JyWElRdHVwcnd4ZUJHeUUwNFdqYmljR3NJNDFSaUtfc0d0U21BaHFqaGpqYTYwcHdvTEhLbnhjQlNINVV3aWJNeDhaWUF1T0ZwSFYzejB0emVsQ3F2V1U4bnpsZGoybXlyTkhyaGN0WDhSZzVqV1Z0THpQVWhycjRobG5uNEpHNkREZ2FJTnFJRnJRSHg4ekV5bjRZTDRWZ9IB_gFBVV95cUxPeldxeHJCSU04UnBtVUdYcW5ybkItcWdDM09Yc2tWZVptbzl0SF9VR1loaGpqd0x3MFB1NlVDRms4QUR3aTFJNFdXS09RQ2hoQS11VjhLY242TjFxcV8wOXR0MWpwd2lmTE5IYnQtaWhEZHpyejlYQnllWWxkdGxyUDRNdTRtNzZDQXBFX1VSZ244LTB2T0dIcE1XMWczTjcxZzB4Z1lBMHc3U09sb0ZJRHBlTG5ZTXVzcmlwY3VKeWZqTFZpZVFVRzFzMEtOOHdJRGVCMTJsZ1dFbzBIaVdyUUNVRVl0WEF1d2I5UTdWREhIVXlqTlZmM05aRU5UQQ?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-ms-recebe-lote-vacinacao-2026-12-20",
+        "id": "alert-rio-15mil-doses-2026-12-20",
         "dataPublicacao": "2026-12-20",
-        "orgaoEmissor": "Campo Grande News",
-        "ufRelacionada": "MS",
-        "titulo": "MS recebe doses contra mpox e terá vacinação em 11 cidades",
+        "orgaoEmissor": "O GLOBO",
+        "ufRelacionada": "RJ",
+        "titulo": "Rio recebe 15 mil doses de vacina contra mpox, com previsão de novo lote em janeiro",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Mato Grosso do Sul recebeu novos lotes de vacinas contra a mpox para atender grupos prioritários em 11 municípios do estado.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlFxTWdPSmR1OEtwU3c2bjNDbGF2S0xVTUhOY3hOVW45dXU0dWV6YzR5d1JoWWxEQmJ5RXlOT0NKa0hXUlBkSWZwWjl5VTBWekhSWFRjb0tLUGtvUkY5Qy05U3RYcy1TOFNfOGsxYzg0U2d6bVB4bjFsaG16MU0tdUdrTTZEWF8zZWZZTFN6bVFsWTE5alZfYjBhMGQ1VDgwRDZNb0xBOWNPNC1VZktpNTdvY1BBZw?oc=5",
+        "resumo": "O estado do Rio de Janeiro recebeu um lote de 15 mil doses da vacina contra a mpox para atender aos grupos prioritários, com expectativa de nova remessa no início de janeiro.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNZHlVZkp0cm9DbGxZLUZ4XzlvYi14ckRyZmpwSEx6akVXLTJvNmVCZXdOTnZIUUlZbnZhR3F3eWR0MGtLajJXOElKaDZhc0F6bXR4cUhaV3pEVmhWWTZRdkJYTHFiV2pMaWpMa0t0TDU4OXVrQXhBeV9yOWFieENqNGQ3SEg1d1hMT1JiVFYxc2lJdGJmLUw4QmpILWgxaThvT3lQUnRyR2E5UTZ2by05NWpHMWIydGZJek90RDhKaHVyRjNKcjdMSWVOdUpjVjVudVHSAeABQVVfeXFMTW5VVWFTNTdvMHhEUll5UDVzcjJha1Q5alpTTHRJUmxwUDJ5OXFOemQzQ2pXMnNWZmJ4ejJkbEx6X3I2NHRrRU1menZvbmlpVmwyWEduc2hHSjF5NVY5RURmb0xwZkU1Qi12RWRBVEpzWkd2YW5fX1NlSk5Sa0l6WHhwOWcwUkhiQ2dnY2l5bjIweUhUaHlubTZ1RUtBbnVfSTB2aE0tNGdYTUJpUlZpQ3paSExkTVFBOEJ4bnFYLXE5S1RlUm9oNVBRNWw3TG5KeFpmYjdGUC1maUU0cThvTDg?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ms-saude-distribuicao-25mil-2026-12-17",
-        "dataPublicacao": "2026-12-17",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde inicia distribuição de 25 mil doses contra mpox e pede compra de mais 127 mil",
+        "id": "alert-df-500-frascos-2026-12-19",
+        "dataPublicacao": "2026-12-19",
+        "orgaoEmissor": "Agência Brasília",
+        "ufRelacionada": "DF",
+        "titulo": "Distrito Federal recebe 500 frascos da vacina contra mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O Ministério da Saúde iniciou a distribuição de 25 mil doses da vacina MVA-BN para 18 estados e o DF, além de solicitar aquisição de mais 127 mil unidades ao fundo estratégico da OPAS.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNcjlIQ3l0WDBvWkxWSVNyRHJSWUpBX1dBZG9lZVBuMGZIazZYSmxrbEhGNnFaQmNHUWFiWUcxMU0yQ255NS1PSzRvVEpueS1YT0ZXYVRIeUIwRWlPbVR0TTlBZFF6aTBxVmV5VGNHRy11TURLU3A4RU9qcDRHMF9vRzRGWC1rLTV5TGxRTlViM3BRRXBranpPZVRjbzJRNENOYXhycTVQNTd4NVVnSHY3WTBBVWd2V09PalIzTVlrVHdnTlBQSlZFUE9UUUM3SzRGUWVuZUJia1R1RkNDUGVHdXhJdmxKQXRiLVpSRlRBbw?oc=5",
+        "resumo": "O Distrito Federal recebeu 500 frascos da vacina contra a mpox para ampliar a imunização da população elegível nos postos de referência.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNN0NvZ3lWSTdEYWpHRDdaSE9qY1FOS0t3VXJ1TmlsdGZ5Z0FXcnFMQlFFaHZDenhMbnFqSW14OXBCUlhXQnFBYmdQWndBeURsdEtRYzBEb0YweVRvclZFUWZzTnhZTG1zcWEtSkF6bXdGZDVWQUlsSkhSUTR3M1hHUDloVFV5dmJSS2ZKbGNDbEJ1eWsxTXh4cw?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-sp-3mil-frascos-2026-12-18",
+        "dataPublicacao": "2026-12-18",
+        "orgaoEmissor": "Agência Brasil",
+        "ufRelacionada": "SP",
+        "titulo": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "O Ministério da Saúde entregou 3 mil frascos da vacina contra a mpox ao estado de São Paulo. Utilizando a via intradérmica, o quantitativo permite ampliar as aplicações nos grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOWVN6cExKTk92YURGT2piZmtKVWlMazZhY29rWXJEWllwZS1jM0ZmSlZ4dDlQajliNFdwM2kyWUgxeldUR2NScjJWUU5HNW00WlFXZm9vZlptNHhUWTZIMjZXVjlvLUZuLUF5c1pHN21LUGZ4MG51ZXpkakF1Z09Mdzh5c2U3SjNCR2VWb1FRSFZBNkd5Tk14cVBBTXBqOEI2MFFxV25COTlwcHF3QWtrRm5MWlRzUWNTUTZ3VkN3?oc=5",
         "categoria": "Imunização"
       }
     ]
