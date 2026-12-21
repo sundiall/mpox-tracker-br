@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-sp-emilio-ribas-sem-doses-2026-12-21",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SP",
+    "titulo": "Fila por vacina contra mpox no Emílio Ribas, em SP, mas hospital está sem doses",
+    "tipo": "alerta_urgente",
+    "resumo": "Cerca de 200 pessoas formaram fila no Instituto Emílio Ribas em São Paulo em busca da vacina contra a mpox, mas o local encontra-se sem doses disponíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd2hpN1l4eUs0WU9RWEhXcDFOUzk3QjJJNGxzdkduaHgyam5VQUxPeXhJMURxa2o4X053Z0pxeDFrUmVuQU1PQVZwX0xZWjUwZWx6bERWZ0hPTGo2NV80UENReGwtLVBzMHV1T29Za1p0MGRDYzJjZmRORGNJZlNvY1lYOWxPOFUyN3lSWXNwc3o4cERVNzQ1d19NaTlWQXVqOEM0a2ItbV9SYWtHak0tTU1BTHJlQV82dHBlLVM4Z2Z1X2dlMGg2NS1uejFDWHM3MDRMR2ZKNVFTbGlxMEdXNjY5V3JrclhqMEHSAfgBQVVfeXFMT1NpNkxPay1sZWROeklwdkVKd1Y4MnphQWw5Yk5BZDlvZnJjLTJkZlR5NkpFSnVpbWFKaHhEQU9vc0REWHhicjR2LU45VWlOaTZhMWxOTHo3X0NiODNmSncwSnczdTNVaW54TmxZS3BqZjhiVjY4a3dKRlhTZ1oxSEYyMmxJNHVYVnFxR3AyUnoxdEgxb1hlYm4wS012dEFWNzJuOU5zMFFXeGEtcXJaRGJmTndMOWNUVUw5a2sxM2o5X3F0c2k4N3BNZFJGdldOOXRWdzdGSk5CRENjYkNfLTFTOWdRZUIxU2xvdE9GVWNlS0VxbEZvc3A?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-sp-emilio-ribas-sem-vacina-2026-12-21",
     "dataPublicacao": "2026-12-21",
     "orgaoEmissor": "G1",
@@ -20,6 +31,17 @@
     "resumo": "O Brasil registrou mais de 3 mil casos confirmados de mpox em 2026, representando um aumento expressivo no número de ocorrências e gerando alta demanda por imunizantes.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNSFVCMzVpdGQySDZtN1BRRVJwV0FBb05hWjZ4TlZ2TWhZdVV0aEVHMFlZYTZTZC1IRWMxV25JUkVuWUh6NU0zRnF2VG9hS0tjY0ZDRkJLT3JyWElRdHVwcnd4ZUJHeUUwNFdqYmljR3NJNDFSaUtfc0d0U21BaHFqaGpqYTYwcHdvTEhLbnhjQlNINVV3aWJNeDhaWUF1T0ZwSFYzejB0emVsQ3F2V1U4bnpsZGoybXlyTkhyaGN0WDhSZzVqV1Z0THpQVWhycjRobG5uNEpHNkREZ2FJTnFJRnJRSHg4ekV5bjRZTDRWZ9IB_gFBVV95cUxPeldxeHJCSU04UnBtVUdYcW5ybkItcWdDM09Yc2tWZVptbzl0SF9VR1loaGpqd0x3MFB1NlVDRms4QUR3aTFJNFdXS09RQ2hoQS11VjhLY242TjFxcV8wOXR0MWpwd2lmTE5IYnQtaWhEZHpyejlYQnllWWxkdGxyUDRNdTRtNzZDQXBFX1VSZ244LTB2T0dIcE1XMWczTjcxZzB4Z1lBMHc3U09sb0ZJRHBlTG5ZTXVzcmlwY3VKeWZqTFZpZVFVRzFzMEtOOHdJRGVCMTJsZ1dFbzBIaVdyUUNVRVl0WEF1d2I5UTdWREhIVXlqTlZmM05aRU5UQQ?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ms-recebe-lote-vacinacao-2026-12-20",
+    "dataPublicacao": "2026-12-20",
+    "orgaoEmissor": "Campo Grande News",
+    "ufRelacionada": "MS",
+    "titulo": "MS recebe doses contra mpox e terá vacinação em 11 cidades",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Mato Grosso do Sul recebeu novos lotes de vacinas contra a mpox para atender grupos prioritários em 11 municípios do estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlFxTWdPSmR1OEtwU3c2bjNDbGF2S0xVTUhOY3hOVW45dXU0dWV6YzR5d1JoWWxEQmJ5RXlOT0NKa0hXUlBkSWZwWjl5VTBWekhSWFRjb0tLUGtvUkY5Qy05U3RYcy1TOFNfOGsxYzg0U2d6bVB4bjFsaG16MU0tdUdrTTZEWF8zZWZZTFN6bVFsWTE5alZfYjBhMGQ1VDgwRDZNb0xBOWNPNC1VZktpNTdvY1BBZw?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-ms-vacinacao-11-cidades-2026-12-20",
