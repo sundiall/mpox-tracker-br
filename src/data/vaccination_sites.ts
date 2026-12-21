@@ -38,13 +38,13 @@ export const vaccinationSites: VaccinationSite[] = [
     telefone: '(21) 3865-9595',
     horarioFuncionamento: 'Segunda a sexta, das 08h às 17h',
     agendamento: 'Livre Demanda',
-    observacoes: 'Centro nacional de referência em infectologia. Aplicação para usuários de PrEP, PVHA (CD4 < 200), pós-exposição e trabalhadores expostos.',
-    requisitos: 'Documento oficial com foto, cartão SUS e laudo/receita de PrEP (até 6 meses), exame CD4 ou comprovação de contato.',
-    statusEstoque: 'esgotado',
-    dataAtualizacaoStatus: '2026-11-23',
-    notaStatus: 'Estoque de vacinas contra mpox esgotado na unidade. Atendimento de vacinação suspenso até novo repasse federal.',
-    fonteStatus: 'https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/',
-    previsaoFutura: 'Aguardando liberação e envio de novo lote de imunizantes pelo Ministério da Saúde.'
+    observacoes: 'Centro nacional de referência em infectologia. Aplicação para PVHA (prioridade CD4 < 200 / < 100 céls/mm³, 0,5 mL SC), usuários de PrEP (0,1 mL ID), pós-exposição e trabalhadores expostos.',
+    requisitos: 'Documento oficial com foto, cartão SUS e laudo/receita de PrEP (até 6 meses), exame CD4 / registro SIMC ou comprovação de contato.',
+    statusEstoque: 'em_abastecimento',
+    dataAtualizacaoStatus: '2026-12-19',
+    notaStatus: 'Novo lote de 3.000 frascos entregue pelo Ministério da Saúde ao estado do RJ em 19/12/2026 (até 15 mil doses via ID). Unidade em fase de reabastecimento/retomada conforme cronograma da SES-RJ e SMS-Rio.',
+    fonteStatus: 'https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox',
+    previsaoFutura: 'Novas remessas complementares previstas via Fundo Rotatório da OPAS a partir de janeiro.'
   },
   {
     id: 'rj-2',
@@ -59,13 +59,13 @@ export const vaccinationSites: VaccinationSite[] = [
     telefone: '(21) 2295-8855',
     horarioFuncionamento: 'Domingo a domingo, das 08h às 22h (Horário Estendido)',
     agendamento: 'Livre Demanda',
-    observacoes: 'Polo principal de vacinação ampliada contra Mpox no Rio de Janeiro. Aplicação para usuários de PrEP e trabalhadores expostos.',
-    requisitos: 'Documento com foto, CPF, cartão SUS e receita médica ou laudo comprobatório de uso de PrEP emitido nos últimos 6 meses.',
-    statusEstoque: 'esgotado',
-    dataAtualizacaoStatus: '2026-11-23',
-    notaStatus: 'Estoque de vacinas contra mpox esgotado no polo após aplicação de cerca de 8 mil doses na capital fluminense.',
-    fonteStatus: 'https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/',
-    previsaoFutura: 'Aguardando envio e liberação de nova remessa de doses pelo Ministério da Saúde.'
+    observacoes: 'Polo principal de vacinação contra Mpox no Rio de Janeiro. Aplicação para PVHA (0,5 mL SC), usuários de PrEP (0,1 mL ID) e trabalhadores expostos.',
+    requisitos: 'Documento com foto, CPF, cartão SUS e laudo/registro SIMC (PVHA) ou receita/laudo de PrEP emitido nos últimos 6 meses.',
+    statusEstoque: 'em_abastecimento',
+    dataAtualizacaoStatus: '2026-12-19',
+    notaStatus: 'Ministério da Saúde entregou 3.000 frascos ao estado do RJ em 19/12/2026 para reposição dos polos municipais. Consultar canais da SMS-Rio (prefeitura.rio) para confirmação do início da aplicação na unidade.',
+    fonteStatus: 'https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox',
+    previsaoFutura: 'Distribuição estadual em andamento; novos lotes via OPAS programados a partir de janeiro.'
   },
   {
     id: 'rj-3',
@@ -82,11 +82,11 @@ export const vaccinationSites: VaccinationSite[] = [
     agendamento: 'Livre Demanda',
     observacoes: 'Ponto estratégico de vacinação na Zona Norte carioca para PrEP e populações prioritárias.',
     requisitos: 'Documento de identidade com foto, CPF e receita/laudo de PrEP recente (até 6 meses).',
-    statusEstoque: 'esgotado',
-    dataAtualizacaoStatus: '2026-11-23',
-    notaStatus: 'Aplicação temporariamente descontinuada na unidade, com doses restantes centralizadas no Super Centro de Botafogo.',
-    fonteStatus: 'https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/',
-    previsaoFutura: 'Reabertura e descentralização dependem do repasse de novos lotes pelo Ministério da Saúde.'
+    statusEstoque: 'em_abastecimento',
+    dataAtualizacaoStatus: '2026-12-19',
+    notaStatus: 'Estado do RJ recebeu 3.000 frascos em 19/12/2026. Reabertura do polo da Zona Norte sujeita à distribuição pela SMS-Rio (conferir prefeitura.rio).',
+    fonteStatus: 'https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox',
+    previsaoFutura: 'Repasse municipal em curso após remessa federal de 19/12/2026.'
   },
   {
     id: 'rj-4',
@@ -103,11 +103,11 @@ export const vaccinationSites: VaccinationSite[] = [
     agendamento: 'Livre Demanda',
     observacoes: 'Ponto de referência para a Zona Oeste para vacinação contra Mpox.',
     requisitos: 'Documento oficial com foto, cartão SUS e comprovação de PrEP (receita até 6 meses) ou indicação médica.',
-    statusEstoque: 'esgotado',
-    dataAtualizacaoStatus: '2026-11-23',
-    notaStatus: 'Serviço suspenso no polo regional, com imunização restrita à unidade de Botafogo.',
-    fonteStatus: 'https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/',
-    previsaoFutura: 'Aguardando envio de quantitativo adicional de doses para retomada do ponto na Zona Oeste.'
+    statusEstoque: 'em_abastecimento',
+    dataAtualizacaoStatus: '2026-12-19',
+    notaStatus: 'Estado do RJ recebeu 3.000 frascos em 19/12/2026. Reabertura do polo da Zona Oeste sujeita à distribuição pela SMS-Rio (conferir prefeitura.rio).',
+    fonteStatus: 'https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox',
+    previsaoFutura: 'Repasse municipal em curso após remessa federal de 19/12/2026.'
   },
   {
     id: 'rj-5',
@@ -124,11 +124,11 @@ export const vaccinationSites: VaccinationSite[] = [
     agendamento: 'Livre Demanda',
     observacoes: 'Centro histórico especializado em imunobiológicos especiais no Centro do Rio de Janeiro.',
     requisitos: 'Documento com foto, CPF, cartão SUS e laudo/receita de PrEP emitido nos últimos 6 meses.',
-    statusEstoque: 'esgotado',
-    dataAtualizacaoStatus: '2026-11-23',
-    notaStatus: 'Doses esgotadas no polo central da Cinelândia. Atendimento suspenso temporariamente por falta de vacinas.',
-    fonteStatus: 'https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/',
-    previsaoFutura: 'Aguardando recebimento e distribuição de novas remessas federais pelo município do Rio.'
+    statusEstoque: 'em_abastecimento',
+    dataAtualizacaoStatus: '2026-12-19',
+    notaStatus: 'Estado do RJ recebeu 3.000 frascos em 19/12/2026. Retomada da aplicação no CEVAA sujeita à programação da SMS-Rio (conferir prefeitura.rio).',
+    fonteStatus: 'https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox',
+    previsaoFutura: 'Repasse municipal em curso após remessa federal de 19/12/2026.'
   },
 
   // São Paulo

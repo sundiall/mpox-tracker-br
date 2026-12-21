@@ -206,6 +206,24 @@
     "detalhes": "O Ministério da Saúde enviou 1.000 frascos adicionais ao município do Rio de Janeiro (retomando a imunização nos 3 Super Centros Cariocas) e 1.000 doses a São Paulo. Em Belo Horizonte, a Prefeitura anunciou a vacinação imediata em 5 unidades de referência e a expansão geral para todas as pessoas vivendo com HIV a partir de 30/11.",
     "fonteOficial": "Correio Braziliense / Ministério da Saúde, SMS-Rio e PBH",
     "urlFonte": "https://www.correiobraziliense.com.br/brasil/2026/11/7540667-governo-envia-mil-frascos-de-vacina-contra-mpox-ao-rio-de-janeiro.html",
+    "status": "concluido"
+  },
+  {
+    "id": "milestone-10",
+    "data": "2026-12-19",
+    "titulo": "Nova Remessa Nacional de 25 Mil Frascos: Reforço no RJ (3 mil), SP (3 mil) e CE (1,5 mil)",
+    "tipo": "distribuicao",
+    "quantidadeDoses": 25000,
+    "publicoAlvo": "PVHA (prioridade CD4 < 100 e < 200 céls/mm³), usuários de PrEP (0,1 mL ID) e profissionais de laboratório",
+    "estadosEnvolvidos": [
+      "RJ",
+      "SP",
+      "CE",
+      "Nacional"
+    ],
+    "detalhes": "Em 19/12/2026, o Ministério da Saúde entregou novos lotes do pacote de 25 mil frascos disponibilizados pelo fabricante internacional: 3.000 frascos ao Rio de Janeiro (rendimento de até 15 mil doses pela via intradérmica), 3.000 frascos a São Paulo e 1.500 ao Ceará, com novas remessas via Fundo Rotatório da OPAS previstas a partir de janeiro.",
+    "fonteOficial": "Ministério da Saúde / Agência Brasil (Dez/2026)",
+    "urlFonte": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
     "status": "em_andamento"
   }
 ]

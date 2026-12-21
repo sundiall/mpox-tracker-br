@@ -172,6 +172,19 @@ export const vaccineMilestones: VaccineMilestone[] = [
     detalhes: 'O Ministério da Saúde enviou 1.000 frascos adicionais ao município do Rio de Janeiro (retomando a imunização nos 3 Super Centros Cariocas) e 1.000 doses a São Paulo. Em Belo Horizonte, a Prefeitura anunciou a vacinação imediata em 5 unidades de referência e a expansão geral para todas as pessoas vivendo com HIV a partir de 30/11.',
     fonteOficial: 'Correio Braziliense / Ministério da Saúde, SMS-Rio e PBH',
     urlFonte: 'https://www.correiobraziliense.com.br/brasil/2026/11/7540667-governo-envia-mil-frascos-de-vacina-contra-mpox-ao-rio-de-janeiro.html',
+    status: 'concluido'
+  },
+  {
+    id: 'milestone-10',
+    data: '2026-12-19',
+    titulo: 'Nova Remessa Nacional de 25 Mil Frascos: Reforço no RJ (3 mil), SP (3 mil) e CE (1,5 mil)',
+    tipo: 'distribuicao',
+    quantidadeDoses: 25000,
+    publicoAlvo: 'PVHA (prioridade CD4 < 100 e < 200 céls/mm³), usuários de PrEP (0,1 mL ID) e profissionais de laboratório',
+    estadosEnvolvidos: ['RJ', 'SP', 'CE', 'Nacional'],
+    detalhes: 'Em 19/12/2026, o Ministério da Saúde entregou novos lotes do pacote de 25 mil frascos disponibilizados pelo fabricante internacional: 3.000 frascos ao Rio de Janeiro (rendimento de até 15 mil doses pela via intradérmica), 3.000 frascos a São Paulo e 1.500 ao Ceará, com novas remessas via Fundo Rotatório da OPAS previstas a partir de janeiro.',
+    fonteOficial: 'Ministério da Saúde / Agência Brasil (Dez/2026)',
+    urlFonte: 'https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox',
     status: 'em_andamento'
   }
 ];
@@ -204,11 +217,11 @@ export const vaccinePopulationsRelease: PopulationReleaseCriteria[] = [
       'Receita médica válida ou laudo comprobatório de uso de PrEP emitido nos últimos 6 meses',
       'Cartão do SUS e caderneta de vacinação (se houver)'
     ],
-    estadosComDisponibilidade: ['SP', 'DF'],
-    esquemaVacinal: '2 doses (0,1 mL via intradérmica ou 0,5 mL subcutânea) com intervalo de 28 dias.',
-    locaisAtendimento: 'RJ: Super Centros Cariocas (doses esgotadas temporariamente, aguardando novo lote da SMS-Rio). SP: Serviços de Atenção Especializada (SAE) e CRIEs. DF: Unidades Básicas de Saúde de referência.',
+    estadosComDisponibilidade: ['RJ', 'SP', 'DF', 'CE'],
+    esquemaVacinal: '2 doses de 0,1 mL via intradérmica (ID) com intervalo de 28 dias (NT Conjunta nº 403/2026, para pessoas sem HIV nem imunodeficiência; 0,5 mL SC caso haja imunossupressão).',
+    locaisAtendimento: 'RJ: Super Centros Cariocas (Botafogo, Del Castilho e Campo Grande), CEVAA e CRIE/INI/Fiocruz (novo lote de 3 mil frascos entregue ao estado em 19/12/2026; conferir abertura por unidade na SMS-Rio). SP: SAEs e CRIEs. DF: UBS de referência.',
     statusLiberacao: 'estoque_limitado',
-    detalhesAdicionais: 'AVISO URGENTE RJ (18/11/2026): Estoque esgotado temporariamente em todos os Super Centros Cariocas, CEVAA e Fiocruz após alta procura de usuários em PrEP. Em São Paulo e DF, a vacinação prossegue conforme disponibilidade dos lotes remanescentes.'
+    detalhesAdicionais: 'ATUALIZAÇÃO RJ (19/12/2026): O Ministério da Saúde entregou 3.000 frascos ao Rio de Janeiro (potencial de até 15 mil doses por via intradérmica) para repor os estoques após o esgotamento de novembro. A liberação ocorre conforme distribuição estadual/SMS-Rio nos polos de referência.'
   },
   {
     id: 'pop-pvha',
@@ -216,7 +229,7 @@ export const vaccinePopulationsRelease: PopulationReleaseCriteria[] = [
     categoria: 'pre_exposicao',
     dataLiberacao: '2023-03-13 (Campanha Nacional PNI) • NT 403/2026',
     marcoTemporal: 'Grupo prioritário permanente — dose cheia 0,5 mL SC obrigatória',
-    criteriosElegibilidade: 'Pessoas vivendo com HIV com idade igual ou superior a 18 anos (campanhas iniciais priorizaram CD4 < 200 céls/mm³ por limitação de estoque; a via intradérmica de 0,1 mL é contraindicada em TODAS as PVHIV, independentemente do CD4).',
+    criteriosElegibilidade: 'Pessoas vivendo com HIV com 18 anos ou mais. Pela NT Conjunta nº 403/2026-DPNI/SVSA/MS, há foco prioritário inicial em PVHIV com maior comprometimento imunológico (CD4 < 100 e < 200 céls/mm³ conforme estoque local), e a via intradérmica de 0,1 mL é contraindicada em TODAS as PVHIV, independentemente do CD4.',
     documentosExigidos: [
       'Documento de identificação oficial com foto e CPF',
       'Comprovante de acompanhamento no SAE/CTA ou relatório médico (e exame de CD4 quando exigido na etapa local)',

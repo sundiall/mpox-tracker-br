@@ -12,12 +12,12 @@
     "telefone": "(21) 3865-9595",
     "horarioFuncionamento": "Segunda a sexta, das 08h às 17h",
     "agendamento": "Livre Demanda",
-    "observacoes": "Centro nacional de referência em infectologia. Aplicação para usuários de PrEP, PVHA (CD4 < 200), pós-exposição e trabalhadores expostos.",
-    "requisitos": "Documento oficial com foto, cartão SUS e laudo/receita de PrEP (até 6 meses), exame CD4 ou comprovação de contato.",
+    "observacoes": "Centro nacional de referência em infectologia. Aplicação para PVHA (prioridade CD4 < 200 / < 100 céls/mm³, 0,5 mL SC), usuários de PrEP (0,1 mL ID), pós-exposição e trabalhadores expostos.",
+    "requisitos": "Documento oficial com foto, cartão SUS e laudo/receita de PrEP (até 6 meses), exame CD4 / registro SIMC ou comprovação de contato.",
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Prefeitura do Rio e SMS iniciam a aplicação da segunda dose da vacina contra a Mpox em 4 de dezembro de 2026.",
-    "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
     "previsaoFutura": "Liberada segunda dose para grupos prioritários e continuidade da vacinação com novos lotes."
   },
   {
@@ -33,12 +33,12 @@
     "telefone": "(21) 2295-8855",
     "horarioFuncionamento": "Domingo a domingo, das 08h às 22h (Horário Estendido)",
     "agendamento": "Livre Demanda",
-    "observacoes": "Polo principal de vacinação ampliada contra Mpox no Rio de Janeiro. Aplicação para usuários de PrEP e trabalhadores expostos.",
-    "requisitos": "Documento com foto, CPF, cartão SUS e receita médica ou laudo comprobatório de uso de PrEP emitido nos últimos 6 meses.",
+    "observacoes": "Polo principal de vacinação contra Mpox no Rio de Janeiro. Aplicação para PVHA (0,5 mL SC), usuários de PrEP (0,1 mL ID) e trabalhadores expostos.",
+    "requisitos": "Documento com foto, CPF, cartão SUS e laudo/registro SIMC (PVHA) ou receita/laudo de PrEP emitido nos últimos 6 meses.",
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Prefeitura do Rio inicia a aplicação da segunda dose da vacina contra Mpox na rede municipal de saúde.",
-    "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
     "previsaoFutura": "Liberada segunda dose para grupos prioritários."
   },
   {
@@ -59,7 +59,7 @@
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Início da aplicação da segunda dose da vacina contra Mpox na rede municipal do Rio de Janeiro.",
-    "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
     "previsaoFutura": "Liberada segunda dose para grupos prioritários."
   },
   {
@@ -80,7 +80,7 @@
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "SMS-Rio inicia a vacinação com a segunda dose da vacina contra Mpox.",
-    "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
     "previsaoFutura": "Liberada segunda dose para grupos prioritários."
   },
   {
@@ -101,7 +101,7 @@
     "statusEstoque": "disponivel",
     "dataAtualizacaoStatus": "2026-12-04",
     "notaStatus": "Início da aplicação da segunda dose da vacina contra Mpox na rede da capital fluminense.",
-    "fonteStatus": "https://prefeitura.rio/saude/vacina-contra-mpox-segue-disponivel-apenas-no-super-centro-de-botafogo/",
+    "fonteStatus": "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox",
     "previsaoFutura": "Liberada segunda dose para grupos prioritários."
   },
   {
