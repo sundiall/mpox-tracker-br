@@ -12,6 +12,116 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "rn-retoma-vacinacao-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "Blog do BG",
+    "ufRelacionada": "RN",
+    "titulo": "RN recebe 300 doses da vacina contra mpox e retoma imunização nesta quarta (23)",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Rio Grande do Norte recebeu um novo lote com 300 doses da vacina contra a mpox e retomará a imunização dos grupos prioritários nesta quarta-feira (23).",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPS1NiUHY2YXhXXzBYcjRhR0kwT1NHVEFVbHdvcWdhclpmQW1DcHFXMGNFNDM0Q1ZXSHkwZTJWbjIyNzNxSjlSVjRuNDVrYkF5Ykl3aUZCamlqS3ZLX19yU0lJcEZxSVBVb2lhTnpQY0JkT3UzNjRDQ19JLW5YZ0xGcGtHNHJ5WHZIYmhDejBLZkdzVGR4VVc1RGpXMklXWGVfY3RNSndwV2g4QQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "acre-recebe-doses-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "Agência de Notícias do Acre",
+    "ufRelacionada": "AC",
+    "titulo": "Acre recebe doses de vacina contra a mpox destinadas a pacientes de grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado do Acre recebeu nova remessa de vacinas contra a mpox direcionada aos pacientes pertencentes aos grupos prioritários definidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNckNadV96cWZDakVsTG1hU2w0NE9MRFpLczdiTmxlUUZ4a1FTODVWdk9FWmNabXZmaF9DWUZvaXhXWGFLVVBnTU5tLTJEN052WjhrbVBWZF9kNGtNRmVtQmhfeWVsU1NIdXp4UlB5TzNrN1J0cU5QU0E0NlllVzZqRHVoTkNfMUVrZTNITUhvM2UxckdLMDhBY29RYy1PdENDTWVWZWowTmFRRkloUk11d1NadUtBZEVZd2pBdEw4Zw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "bahia-reforca-vigilancia-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "BA",
+    "titulo": "Bahia reforça vigilância contra Mpox para festas de verão",
+    "tipo": "nota_tecnica",
+    "resumo": "A Secretaria de Saúde da Bahia intensificou as ações de vigilância epidemiológica e orientações voltadas para o período de festas de verão, visando o monitoramento de casos de mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOckMyWWo3LW5kdFhTNTc1aG1KSlhqNWtKUUNRVVhEQnB2OWEzUVV3WWRGSzF0MXZ4NmpPMldwM0VabEdPbnZGdkluV3FfZ01JYm4yZFRHYUtVTDI4WWs0RmZDQ3llamNNMjEwMWNHUmVOcWxPYmROZDFibFlWQ3pnY2pzVTBNdEktVWlxbHVnV2V0RWJWV3pJLUY2eXZOODc0bGp1dzNSNUp6SDhhcm5ESVB30gHAAUFVX3lxTE5TQUlDYzJ3ck1qSWg0XzVBQlU2VnYyZXlyNzFXbUlmWW1oUWRwMU9uWWo1SkpYRU1ic0lBdFF5NHh4TWU4bGFrMlQ4TXQzNzl2SE5veDlJUmJrWS1CX2lZTXVibG9VMUllTEFYWk5VdGtNS29PRktxRURpYzZVSHR5dlVVUEd2NGZOOG1remlxaUZKUXc5ckNhM2lSNkNFV3AxN285eEpRZzNyTmh4VU1hVkVZS2lfUWQxVUEwYVZGVw?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "sao-paulo-distribui-vacinas-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo distribui 3 mil frascos de vacina para mpox entre as regiões",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Secretaria de Estado da Saúde de São Paulo iniciou a distribuição dos 3 mil frascos recebidos do Ministério da Saúde para diferentes regiões paulistas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPRUg1RE1xdDcyak96c0JVNGp3dW52RmwzeXpVVGlaRXNFbE96cnFMQnBuNXl0VUY3cTZ6bzNoQkNmLXNPRmhFdHB0QmtKdS1yY2dzcVZ4cXJhTFZYb3E3c2JWWWZjQTlyR0s5Q3hHVjNtRDVCZ0ZhUV81VmNTTDFPcFE5MmJmcTV2T3IyQzVYTm5SSXBuaWduOHZmOVowM0NSc1NyUS0wNDRoOThqZ1Y5RmlNX2RkZmRmZ3A3dFpvMDNScWFTeGJpMEdGRQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "ms-recebe-lote-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "Campo Grande News",
+    "ufRelacionada": "MS",
+    "titulo": "Mato Grosso do Sul recebe 350 doses contra mpox e terá vacinação em 11 cidades",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Mato Grosso do Sul recebeu 350 doses da vacina contra a mpox, ampliando a estratégia de imunização que abrangerá 11 municípios do estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTlFxTWdPSmR1OEtwU3c2bjNDbGF2S0xVTUhOY3hOVW45dXU0dWV6YzR5d1JoWWxEQmJ5RXlOT0NKa0hXUlBkSWZwWjl5VTBWekhSWFRjb0tLUGtvUkY5Qy05U3RYcy1TOFNfOGsxYzg0U2d6bVB4bjFsaG16MU0tdUdrTTZEWF8zZWZZTFN6bVFsWTE5alZfYjBhMGQ1VDgwRDZNb0xBOWNPNC1VZktpNTdvY1BBZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "amazonas-recebe-lote-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "AM",
+    "titulo": "Amazonas recebe novo lote com 500 doses da vacina contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado do Amazonas foi contemplado com mais um lote contendo 500 doses da vacina contra a mpox para reforçar a proteção dos grupos elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQN3dnNVNoNlo3ZmpOUEN3V0lGODBDSHh6MFpzQ0Raa1BqSVlpM2tONl9SUDBWRzVoZ0VRUnVXMktFTlVCN0l5bHlNTUoyV2RGTWtTVTBnUWM0TnZUbjBzOHRIdll1V0xvOHEwUXpqZVZNQUs4UDNTMTQ5N2tRVFEydVAtOXhQY0IteUVSeHpTV0xzd3kwRUQ1X01JX1c2b2dYQjFQclktcVFfX1FCeURtQTJlOEhQWWE0eDF30gHKAUFVX3lxTE03SWhxY2lfQ1ZDdC1TVFl2cVQ2SHNnRjM5WHVkdk9JbWoweTA4OUtGeGI3SmNsenlNVlFGWmRaOXpzRGwzRkFkd0s3X3Z6LUhOQUd6R01LY3FUU2tndWZwNmJlYnBPQUhyM1hQT0FDdFF2UTZjSDhIenUtdmZEeXR4aDlWZVM5enhacDBUNFNVaTRHR3Y5aXRtbWxyamJMNW5GMm1KbFlHdVlIUWJpTC1NOHBnSXAwTUI3NTZNRGhKSEF6ZmwtQjFETHc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "sergipe-recebe-primeiras-doses-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SE",
+    "titulo": "Sergipe registra nove casos de mpox e recebe primeiras vacinas",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Sergipe, que contabiliza nove casos confirmados de mpox, recebeu as primeiras doses da vacina enviadas pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZmtTeE1FeFhtLWp0YTRqNUNNMWwyMm5QcmU5dm9yNUliRDBMcldYUUZySWtSOGU2em80bXRrb1EzUTN4TENoREUzcS1nWm4xbFZ6VVhGdnVLV3J3aW9lY0lNM2JhUGZsLWZSWWJDMzlSNnpyNVdDZjdlODlwODNhRnprMUtRVU9yeDZBX2ZPcDZpbExlMi0xemNVZDZPZ2EyVUlIZlJKOGVMeEFmN2lzRXVoc0FEb2tWWEpHNHZublVqenlaUTVpWmZEa9IB2gFBVV95cUxPWmpBbzYtX0t6cUhrQ3JBb24waU5MV092dUNvY20xVlpDTS1BOEVseXV1ZzdnRVU3RDBCNU0yc21URVg2OU5XRDBzQmt5MW1rUGxreWp0cTl3a01fSHM0RVBNc2tINE9MV2FqQ0hmemc0aVRuWmZ5NHdOX3ZGbXdSQXdJOWx0NEtNNWs4YWs3cnRNUE5YMW0xTXhtRmRlT1QxX0NVeU13ZXROc3hZX3BTRWQxOFRfX2EzdDhOVkJER3RKZWRfdlR1SlJWdk5SLU55MUZ5WmRxWm9aUQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "piaui-recebe-doses-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "180graus",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí recebe 200 novas doses de vacina contra a Mpox e amplia acesso",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Piauí recebeu 200 novas doses da vacina contra a mpox, acompanhadas de nota técnica que amplia o acesso aos grupos elegíveis.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNbC1kLXJHWTdCR09FYWFMWm5FaGZVajluZkVHVmJWN0N0ZWNockxqaXBGSEhQRWxUbHNMTm1xQlpLSkRqTzNQbFNTRXN3aVdweWVucGdtbnNpalVnMUZCMEJDWWx6MDZaWHhLV1pXNUM5TXVqOVcxUENvaEg3VG0xQVZSZW51cF9BaXJ4Wkh0a1dySlAxNV93bHQ5RF90SngtNTFBV2Q5ZjhOSFF5RXlVV1g3VU0zdEtodlc3OXlGTjFuZ1Ay?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "senado-brasil-casos-mpox-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "Senado Federal",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox ultrapassa 3 mil casos no Brasil, e vacina chega a grupos prioritários",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço institucional aponta que o Brasil superou a marca de 3 mil casos confirmados de mpox em 2026, com o avanço da distribuição de imunizantes para os estados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdjRtOUpNWEdrOTJYcnVEOHBwN3E3dVFndzhocXEtOXJhR1pCTmRvUllVSDJjckNqb0RLRkJURHhremN6eHE0UmlzNFRDbGNNV1lIRjN0SEQ3YVd2WGxqZXQzZEptSlUxOHR0TW53d1Bkb2pUdTVYUGdFVUk0VVBleE5IaGx2VHNhNWt1VHpzME9oTnJ1SEFHbzJib1JxMFlYMDdPOExKN0dTaDEyUDhFWkJJblRnZzA1Tlo2YlM4RUlCMmltRFRENA?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "emilio-ribas-fila-vacinacao-sp-dez-2026",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SP",
+    "titulo": "Centenas de pessoas formam fila no Instituto Emílio Ribas, em SP, mas hospital está sem doses",
+    "tipo": "alerta_urgente",
+    "resumo": "Fila com cerca de 200 pessoas se formou no Instituto Emílio Ribas em busca da vacina contra a mpox, mas o local encontrava-se temporariamente sem doses disponíveis, gerando busca por informações.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPd2hpN1l4eUs0WU9RWEhXcDFOUzk3QjJJNGxzdkduaHgyam5VQUxPeXhJMURxa2o4X053Z0pxeDFrUmVuQU1PQVZwX0xZWjUwZWx6bERWZ0hPTGo2NV80UENReGwtLVBzMHV1T29Za1p0MGRDYzJjZmRORGNJZlNvY1lYOWxPOFUyN3lSWXNwc3o4cERVNzQ1d19NaTlWQXVqOEM0a2ItbV9SYWtHak0tTU1BTHJlQV82dHBlLVM4Z2Z1X2dlMGg2NS1uejFDWHM3MDRMR2ZKNVFTbGlxMEdXNjY5V3JrclhqMEE?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-sergipe-vacinas-mpox-2026-12-21",
     "dataPublicacao": "2026-12-21",
     "orgaoEmissor": "G1",
