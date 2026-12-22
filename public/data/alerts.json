@@ -1,5 +1,60 @@
 [
   {
+    "id": "alert-br-casos-queda-alerta-ne-rs-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde aponta queda nos casos de mpox nos cinco estados mais afetados, mas alerta para crescimento de registros no Nordeste e no Rio Grande do Sul.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVERsZmZva2loVzg5U3NkMW9DTjBOLUI1dGVGQUh0dlp6aElFWW5sSzF4VV9kb0ZXVlhKdDVuaDNIbVNuSVNiQUNFMFFENEIyalpsTDdnUzdpc2RERTR4THBUT1IzZ0oxNE5JdE1NZUhoTTdNZ1pab01pOUJVRnVTMWxxTkdNZkp0cG05SEVtay1Pc0FGemVuMUdkRmRPN3VFQkI0OWZrYmhMczF0bkpfemdibkVhVkFucEMyWmlMQUVkVWdqNTlBYUtwWGgyS2PSAd4BQVVfeXFMT3lpM094TlpBVnhoSGlqeTExdmhQOHZCYzhyenI3bzVDQzgzVGtXUmtLbE5pbXgtRk0tQlRZM3NoWFU1dE15cVdCU2xXUGthZU92NjFXTjVaZ25vMDBjU3VCcmYxeHh2eWxwMmNnRWNWeTV2azhfOENhTUg2UVNBRWQ5d0hIMUg4ZThuX054QkstZzF1cmc0eGlBeXFCSkdJdGpFRmF4NGh0VmRKeWI1MVRtczl2cE1oYXM5ZllTeUdsM09jbjNPTUY2VG5BY0VMMWNaUEwza3BFaUVjYUhB?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-sp-distribuicao-lote-vacinacao-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado de São Paulo realizou a distribuição de novos frascos de vacina contra mpox, com foco na capital para grupos elegíveis como pessoas vivendo com HIV/aids e profissionais de saúde.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rs-recebe-lote-vacinas-mpox-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "SES-RS",
+    "ufRelacionada": "RS",
+    "titulo": "Com 45 casos confirmados, o RS recebe 500 frascos da vacina contra a mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Rio Grande do Sul recebeu novo lote com 500 frascos de vacina para reforçar a imunização frente ao aumento de casos no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaU9lRzBtWkJ6MW5xRXI2OFM2QVpDWkloczhKOG9LN0J1aVhZMVBlQnB1ZlRIMmFNTVBzekYyekdidjc0TEVIcWlzajlqM2t1R2p3cnBUY1FmUkZGZGNQbmduVl9IVzhPaTk1di1zT3g4T292UGY5bV9scjd6XzM0d3lSRUVzZkJsM29KVlM5aEl0UFBRLWstVXRzeXFmaTJLMDZzemQtRUk3RWhydXfSAbMBQVVfeXFMUFJpVUp2N3NJUEpSZXZzWWItZUo0Zm1UalVIdTAteHNiWUJ1YndEdWFuV1JwUl9VLWNpYlIzOVVGbllRTWc0N2EzZVViYl9fQ1RMSzBkd0lpZjRiaUczei1OUkV0dWt4MjdGZjQ0cExDV0JVYVYzSEZVLVd1T2FkUHVJRTBHRFd1Q3h2TXZxeVFyTFQxVGROWXJHdHFWQVEtTy1IcWlQRElqMGlQX25BMWVNU1E?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-retoma-vacinacao-mpox-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "RN recebe novo lote de vacinas contra mpox e prevê retomada da imunização",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após período sem doses e postos desabastecidos, o Rio Grande do Norte recebeu novo lote de vacinas e retomou a aplicação para os grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEJXRlV6SEZWNjUzQ3BmZlRzdXVfajdMbkZXdEFDeWpaOGFEZGpiWFRyTnJzRTlveTdtOWgyWDZvcmRuekRxelU0VW1JNVFXVTY1SkprYzV2Z1ExOG05Smdlb0NiLTlPcFEtaFhBVUFrb19tT2dYY1Q3WjN0WlNhMVJIT2pZeElIWFJiTzF2TTlZMXMzZnhTV1RpT0duclZrQWdNOUw4MXRRYmZwdGUzUUdJT1Y1Sk5ZUHJNX3pn?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ms-recebe-lotes-vacinas-mpox-2026-12-21",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "SES-MS",
+    "ufRelacionada": "MS",
+    "titulo": "Mato Grosso do Sul recebe 350 doses da vacina contra mpox e amplia estratégia",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "MS recebeu lote com 350 doses da vacina contra mpox, ampliando a oferta de imunização para municípios estratégicos do estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN0k4dFd0bVAtbnF0QUowcjVGZzdsVEx2NWp0d2dJV3JRdGwtQllGbmNjdjlwMUVFY21hTVFIamc1U05ScFY0eGx2MGZ2N0QzWGZhWWdpMkhncTdMQmppbjk3OUNUUjNxdW9vTnk5ODhFUDVzdy13SXh6WndsRHMyQUk1ODdyNjM0MTVmelFIbjZvQ3JkYWdMM2VGZGVhVzRvdm9vbF9USVZYeFp6M3BQYktZMVo0ZmZLNDdSMUFocHg2Sm1s?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "rn-retoma-vacinacao-mpox-dez-2026",
     "dataPublicacao": "2026-12-21",
     "orgaoEmissor": "Blog do BG",

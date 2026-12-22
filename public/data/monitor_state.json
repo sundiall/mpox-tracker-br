@@ -1,12 +1,12 @@
 {
   "modo": "CAMPANHA_ATIVA",
   "motivo": "Campanha de vacinação ativa e alterações recentes detectadas nos postos",
-  "ultimaAlteracaoCritica": "2026-12-21T22:45:54.893583-03:00",
+  "ultimaAlteracaoCritica": "2026-12-22T14:05:07.871423-03:00",
   "horarioAberturaDiaUtilBRT": 7,
   "horarioFechamentoDiaUtilBRT": 22,
   "horarioAberturaFimSemanaBRT": 8,
   "horarioFechamentoFimSemanaBRT": 22,
   "frequenciaSugeridaMinutos": 60,
   "diasSemNovidades": 0,
-  "ultimaChecagem": "2026-12-21T22:45:54.893583-03:00"
+  "ultimaChecagem": "2026-12-22T14:05:07.871423-03:00"
 }
