@@ -1,6 +1,6 @@
 {
   "schema_version": "1.1.0",
-  "national_distinct_vintages": 15,
+  "national_distinct_vintages": 16,
   "uf_panel_distinct_vintages": 11,
   "uf_distinct_epi_weeks": 3,
   "latest_uf_vintage": {

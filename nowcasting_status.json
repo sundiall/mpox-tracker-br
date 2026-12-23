@@ -9,13 +9,13 @@
   "ready_for_primary_timesfm_input": false,
   "dirichlet_alpha_posterior": [
     0.8,
-    70.333,
-    26.667,
-    10.733
+    72.533,
+    27.133,
+    10.933
   ],
   "estimated_cumulative_completeness_by_lag_week": {
     "d=0": 0.007,
-    "d=1": 0.655,
+    "d=1": 0.658,
     "d=2": 0.901,
     "d=3": 1.0
   },
