@@ -33,6 +33,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-go-2026-12-22-goi-s-registra-primeira-morte-por-m",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Agência Brasil",
+    "ufRelacionada": "GO",
+    "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde de Goiás confirma a primeira morte por mpox no estado. País contabiliza seis óbitos no total.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-nacional-2026-12-22-brasil-registra-3-379-casos-e-seis",
     "dataPublicacao": "2026-12-22",
     "orgaoEmissor": "EBC / Agência Brasil",
@@ -206,6 +217,17 @@
     "tipo": "disponibilidade_vacina",
     "resumo": "Após período sem doses e postos desabastecidos, o Rio Grande do Norte recebeu novo lote de vacinas e retomou a aplicação para os grupos prioritários.",
     "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEJXRlV6SEZWNjUzQ3BmZlRzdXVfajdMbkZXdEFDeWpaOGFEZGpiWFRyTnJzRTlveTdtOWgyWDZvcmRuekRxelU0VW1JNVFXVTY1SkprYzV2Z1ExOG05Smdlb0NiLTlPcFEtaFhBVUFrb19tT2dYY1Q3WjN0WlNhMVJIT2pZeElIWFJiTzF2TTlZMXMzZnhTV1RpT0duclZrQWdNOUw4MXRRYmZwdGUzUUdJT1Y1Sk5ZUHJNX3pn?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ms-reforco-vacinacao-2026-12-21",
+    "dataPublicacao": "2026-12-21",
+    "orgaoEmissor": "Governo Federal / SES",
+    "ufRelacionada": "MS",
+    "titulo": "Mato Grosso do Sul recebe novo lote de vacinas contra a mpox e amplia imunização",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "MS recebeu novas doses do imunizante para ampliar a cobertura em 11 cidades do estado como parte da estratégia nacional.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN0k4dFd0bVAtbnF0QUowcjVGZzdsVEx2NWp0d2dJV3JRdGwtQllGbmNjdjlwMUVFY21hTVFIamc1U05ScFY0eGx2MGZ2N0QzWGZhWWdpMkhncTdMQmppbjk3OUNUUjNxdW9vTnk5ODhFUDVzdy13SXh6WndsRHMyQUk1ODdyNjM0MTVmelFIbjZvQ3JkYWdMM2VGZGVhVzRvdm9vbF9USVZYeFp6M3BQYktZMVo0ZmZLNDdSMUFocHg2Sm1s?oc=5",
     "categoria": "Imunização"
   },
   {
