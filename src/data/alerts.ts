@@ -12,6 +12,50 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-go-2026-12-22-goi-s-confirma-primeira-morte-por-m",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Agência Brasil",
+    "ufRelacionada": "GO",
+    "titulo": "Goiás confirma primeira morte por Mpox e soma 41 casos no estado",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Saúde de Goiás confirmou a primeira morte por mpox no estado, referente a um homem jovem não vacinado que vivia com HIV e estava internado em Goiânia. O estado soma 41 casos confirmados e 26 em investigação.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-nacional-2026-12-22-brasil-atinge-3-379-casos-e-seis-bi",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil atinge 3.379 casos e seis óbitos por mpox em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "O Ministério da Saúde divulgou atualização informando 3.379 casos de mpox, 351 hospitalizações e seis óbitos no país em 2026, reforçando a importância da vacinação para os grupos prioritários e prevenção para as festas de fim de ano.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-12-22-s-o-paulo-distribui-2-8-mil-frascos",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra o vírus Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado de São Paulo distribuiu novos frascos de vacina contra mpox, com 2 mil unidades destinadas à capital paulista para imunização de grupos elegíveis, como pessoas que vivem com HIV/aids e profissionais de saúde.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-2026-12-22-rio-grande-do-norte-recebe-novo-lot",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Rio Grande do Norte recebe novo lote de 300 doses e retoma vacinação contra mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após registro de desabastecimento temporário e 26 casos no estado, o Rio Grande do Norte recebeu 300 doses de vacina contra mpox e prevê a retomada da imunização nos postos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEJXRlV6SEZWNjUzQ3BmZlRzdXVfajdMbkZXdEFDeWpaOGFEZGpiWFRyTnJzRTlveTdtOWgyWDZvcmRuekRxelU0VW1JNVFXVTY1SkprYzV2Z1ExOG05Smdlb0NiLTlPcFEtaFhBVUFrb19tT2dYY1Q3WjN0WlNhMVJIT2pZeElIWFJiTzF2TTlYMXMzZnhTV1RpT0duclZrQWdNOUw4MXRRYmZwdGUzUUdJT1Y1Sk5ZUHJNX3pn?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-go-primeira-morte-2026-12-22",
     "dataPublicacao": "2026-12-22",
     "orgaoEmissor": "Fonte Oficial",

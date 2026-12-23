@@ -1,39 +1,5 @@
 {
-  "ultimaAtualizacao": "2026-12-22T22:17:29.393094",
-  "totalItens": 3,
-  "itens": [
-    {
-      "id": "rss-1",
-      "dataPublicacao": "2026-12-22",
-      "orgaoEmissor": "Fiocruz",
-      "ufRelacionada": "Nacional",
-      "titulo": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
-      "tipo": "disponibilidade_vacina",
-      "resumo": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050\nrenata.moehlecke\nTer, 22/12/2026 - 12:56",
-      "linkOficial": "https://agencia.fiocruz.br/novas-vacinas-contra-tuberculose-podem-evitar-15-milhao-de-casos-ate-2050",
-      "categoria": "Imunização"
-    },
-    {
-      "id": "rss-2",
-      "dataPublicacao": "2026-12-22",
-      "orgaoEmissor": "Fiocruz",
-      "ufRelacionada": "Nacional",
-      "titulo": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades",
-      "tipo": "disponibilidade_vacina",
-      "resumo": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal tem acendido alerta das autoridades\n\n            A alta de casos de mpox registrados em 2026 tem chamado a atenção da população e reforçado ações de vigilância das autoridades de saúde.Dados do Ministério ...",
-      "linkOficial": "https://agencia.fiocruz.br/mpox-alta-de-casos-no-rio-de-janeiro-sao-paulo-ceara-e-distrito-federal-tem-acendido-alerta-das",
-      "categoria": "Imunização"
-    },
-    {
-      "id": "rss-3",
-      "dataPublicacao": "2026-12-22",
-      "orgaoEmissor": "Fiocruz",
-      "ufRelacionada": "Nacional",
-      "titulo": "Nav. ed. pt Retrospectiva 2026 Vacina",
-      "tipo": "disponibilidade_vacina",
-      "resumo": "Nav. ed. pt Retrospectiva 2026 Vacina\nrenata.moehlecke\nSeg, 21/12/2026 - 16:31\n\n\n  \n    Tipo de caixa\n              Duplo horizontal\n          \n\n  \n    Título\n              Vacina RNAm brasileira\n          \n\n  \n    Imagem\n                \n\n\n          \n\n  \n    Chamada\n            ...",
-      "linkOficial": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-vacina",
-      "categoria": "Imunização"
-    }
-  ]
+  "ultimaAtualizacao": "2026-12-23T02:44:17.552126",
+  "totalItens": 0,
+  "itens": []
 }

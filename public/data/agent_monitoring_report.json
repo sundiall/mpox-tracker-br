@@ -1,25 +1,25 @@
 {
-  "timestamp": "2026-12-22T19:18:07.119430-03:00",
-  "totalItensVarredura": 53,
+  "timestamp": "2026-12-22T23:45:28.121454-03:00",
+  "totalItensVarredura": 52,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Balanço Nacional de Mpox 2026",
+        "titulo": "Balanço Nacional de Casos de Mpox em 2026",
         "dataEstimada": "2026-12",
         "categoria": "vigilancia",
-        "descricao": "O Ministério da Saúde divulgou que o Brasil registra 3.379 casos de Mpox e seis mortes confirmadas em 2026, com reforço na vacinação e campanhas de prevenção para festas de fim de ano e Carnaval."
+        "descricao": "O Brasil registrou 3.379 casos confirmados e seis mortes por mpox em 2026, com distribuição de novas remessas de vacinas para estados como Bahia, Rio Grande do Norte, Mato Grosso do Sul e Amazonas."
       }
     ],
     "alertasNoticias": [
       {
         "id": "alert-go-primeira-morte-2026-12-22",
         "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "Fonte Oficial",
+        "orgaoEmissor": "Agência Brasil",
         "ufRelacionada": "GO",
-        "titulo": "Goiás registra primeira morte por mpox e investiga 26 casos",
+        "titulo": "Goiás confirma primeira morte por Mpox e soma 41 casos no estado",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Estado da Saúde de Goiás confirmou a primeira morte por mpox no estado, referente a um homem jovem que vivia com HIV e não havia se vacinado. O estado soma 41 casos confirmados e 26 em investigação.",
+        "resumo": "A Secretaria de Saúde de Goiás confirmou a primeira morte por mpox no estado, referente a um homem jovem não vacinado que vivia com HIV e estava internado em Goiânia. O estado soma 41 casos confirmados e 26 em investigação.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
         "categoria": "Epidemiologia"
       },
@@ -28,43 +28,43 @@
         "dataPublicacao": "2026-12-22",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Brasil atinge 3.379 casos de mpox em 2026 com tendência de queda em grandes centros",
+        "titulo": "Brasil atinge 3.379 casos e seis óbitos por mpox em 2026",
         "tipo": "nota_tecnica",
-        "resumo": "Ministério da Saúde aponta que os casos de mpox caem nos cinco estados mais afetados, mas acende alerta para o aumento de registros no Nordeste e no Rio Grande do Sul.",
+        "resumo": "O Ministério da Saúde divulgou atualização informando 3.379 casos de mpox, 351 hospitalizações e seis óbitos no país em 2026, reforçando a importância da vacinação para os grupos prioritários e prevenção para as festas de fim de ano.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
         "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-ba-novas-doses-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "BA",
-        "titulo": "Bahia recebe novas doses de vacina contra mpox e reforça vigilância",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O estado da Bahia recebeu novas remessas de imunizantes contra a mpox para reforçar a imunização e a vigilância epidemiológica durante o período de grande circulação de pessoas.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOWTUtOWVGZ21YY0NuUDZYcTJQWHhJLTI0ZUt1R3pXUUc3cFN4bG1HcS1SakxvYmo2YmlhamNZYkNHeVl3bGRySFlJRlNTckNTanVPZUJQVnRhMHN6Y2JrVWRKVEV1OUF1RDFMOEIwcjczempJVXdNTXZMZ0FpcWZ6VWV2V0VWcjA1ZmhHWm5aaTl6Y2s5OG5RTEZQWEw3ZFhMZkxsdUZpa0JRRjl2QTBYYnIwM2ctRi1vNXJBQXpKQVhaVmZMdkZzRV80SQ?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rn-retomada-vacinacao-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "Fonte Oficial",
-        "ufRelacionada": "RN",
-        "titulo": "Rio Grande do Norte recebe novo lote de vacinas contra mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Após período sem estoques nos postos, o Rio Grande do Norte recebeu 300 doses da vacina contra mpox para retomar a imunização do público elegível.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEJXRlV6SEZWNjUzQ3BmZlRzdXVfajdMbkZXdEFDeWpaOGFEZGpiWFRyTnJzRTlveTdtOWgyWDZvcmRuekRxelU0VW1JNVFXVTY1SkprYzV2Z1ExOG05Smdlb0NiLTlPcFEtaFhBVUFrb19tT2dYY1Q3WjN0WlNhMVJIT2pZeElIWFJiTzF2TTlZMXMzZnhTV1RpT0duclZrQWdNOUw4MXRRYmZwdGUzUUdJT1Y1Sk5ZUHJNX3pn?oc=5",
-        "categoria": "Imunização"
       },
       {
         "id": "alert-sp-distribuicao-frascos-2026-12-22",
         "dataPublicacao": "2026-12-22",
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
-        "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra mpox",
+        "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra o vírus Mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "O estado de São Paulo distribuiu novos frascos da vacina contra mpox, com foco na capital paulista, onde há maior concentração de pessoas com indicação para receber o imunizante.",
+        "resumo": "O estado de São Paulo distribuiu novos frascos de vacina contra mpox, com 2 mil unidades destinadas à capital paulista para imunização de grupos elegíveis, como pessoas que vivem com HIV/aids e profissionais de saúde.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-rn-retomada-vacinacao-2026-12-22",
+        "dataPublicacao": "2026-12-22",
+        "orgaoEmissor": "SES-RN",
+        "ufRelacionada": "RN",
+        "titulo": "Rio Grande do Norte recebe novo lote de 300 doses e retoma vacinação contra mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Após registro de desabastecimento temporário e 26 casos no estado, o Rio Grande do Norte recebeu 300 doses de vacina contra mpox e prevê a retomada da imunização nos postos.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTEJXRlV6SEZWNjUzQ3BmZlRzdXVfajdMbkZXdEFDeWpaOGFEZGpiWFRyTnJzRTlveTdtOWgyWDZvcmRuekRxelU0VW1JNVFXVTY1SkprYzV2Z1ExOG05Smdlb0NiLTlPcFEtaFhBVUFrb19tT2dYY1Q3WjN0WlNhMVJIT2pZeElIWFJiTzF2TTlYMXMzZnhTV1RpT0duclZrQWdNOUw4MXRRYmZwdGUzUUdJT1Y1Sk5ZUHJNX3pn?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-ba-recebimento-doses-2026-12-22",
+        "dataPublicacao": "2026-12-22",
+        "orgaoEmissor": "SESAB",
+        "ufRelacionada": "BA",
+        "titulo": "Bahia recebe novas doses de vacina contra mpox e reforça vigilância",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A Secretaria da Saúde da Bahia recebeu novos lotes de vacinas contra mpox para reforçar a imunização e a vigilância epidemiológica durante o período de alta circulação de pessoas nas festas de fim de ano.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZlBsODdLeWM4ajRtZENFWEVOZmNSTlJqUnk5SmtTdkZla0kxTzNuQmwwazcwdHhySDU0UUt1dnc2MmdBUXZqUG90dTNCYmsza1o1NkF5a0duTXFuTFNtOEktMnZDZnFfNk9VbEtlX0tHeUVRc2VYaDA0aGxFQ1lqUFJwVHV5NGVEUUxUbnd6TGpvZDlBR2t0QjZ5NnRja0ZKWm5xT3ZtWGt3aDBCUDQ1ZlZMcUtfRVc4NlZLMkNNaw?oc=5",
         "categoria": "Imunização"
       }
     ]
