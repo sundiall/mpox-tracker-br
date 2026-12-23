@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-23T07:40:28.582940-03:00",
-  "totalItensVarredura": 54,
+  "timestamp": "2026-12-23T15:04:00.074542-03:00",
+  "totalItensVarredura": 52,
   "analiseAgente": {
     "alteracoesEstoque": [
       {
@@ -8,120 +8,107 @@
         "unidade": "Centro de Referência e Treinamento DST/Aids-SP (CRT DST/Aids)",
         "uf": "SP",
         "statusEstoque": "esgotado",
-        "motivo": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
-        "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde para reposição nos postos.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
+        "motivo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo e há dificuldades relatadas por grupos prioritários.",
+        "previsaoFutura": "Aguardando novos lotes federais distribuídos pelo Ministério da Saúde.",
+        "fonte": "https://www.folha.uol.com.br"
       },
       {
         "siteId": "sp-2",
         "unidade": "CTA Henfil (Centro de Testagem e Aconselhamento)",
         "uf": "SP",
         "statusEstoque": "esgotado",
-        "motivo": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
-        "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
+        "motivo": "Falta de vacina nos serviços públicos de São Paulo devido à alta procura.",
+        "previsaoFutura": "Aguardando distribuição de novas remessas.",
+        "fonte": "https://www.folha.uol.com.br"
       },
       {
         "siteId": "sp-3",
         "unidade": "SAE Campos Elíseos",
         "uf": "SP",
         "statusEstoque": "esgotado",
-        "motivo": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
-        "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
+        "motivo": "Falta de vacina nos serviços públicos de São Paulo devido à alta procura.",
+        "previsaoFutura": "Aguardando distribuição de novas remessas.",
+        "fonte": "https://www.folha.uol.com.br"
+      },
+      {
+        "siteId": "sp-4",
+        "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital das Clínicas / Emílio Ribas)",
+        "uf": "SP",
+        "statusEstoque": "esgotado",
+        "motivo": "Falta de vacina nos serviços públicos de São Paulo devido à alta procura.",
+        "previsaoFutura": "Aguardando distribuição de novas remessas.",
+        "fonte": "https://www.folha.uol.com.br"
       },
       {
         "siteId": "sp-5",
         "unidade": "SAE Lapa — Paulo César Bonfim",
         "uf": "SP",
         "statusEstoque": "esgotado",
-        "motivo": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
-        "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
+        "motivo": "Falta de vacina nos serviços públicos de São Paulo devido à alta procura.",
+        "previsaoFutura": "Aguardando distribuição de novas remessas.",
+        "fonte": "https://www.folha.uol.com.br"
       },
       {
         "siteId": "sp-6",
         "unidade": "Centro de Referência em IST/Aids de Campinas",
         "uf": "SP",
         "statusEstoque": "esgotado",
-        "motivo": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
-        "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
+        "motivo": "Falta de vacina nos serviços públicos de São Paulo devido à alta procura.",
+        "previsaoFutura": "Aguardando distribuição de novas remessas.",
+        "fonte": "https://www.folha.uol.com.br"
       }
     ],
     "novosMarcos": [
       {
-        "titulo": "Superação de 3.300 casos de Mpox no Brasil em 2026",
+        "titulo": "Distribuição de novas remessas e solicitação de 127 mil frascos à OPAS",
         "dataEstimada": "2026-12",
-        "categoria": "vigilancia",
-        "descricao": "O Brasil registra 3.379 casos confirmados e seis mortes por mpox em 2026, com reforço de medidas de vigilância para as festas de fim de ano e Carnaval."
+        "categoria": "vacina",
+        "descricao": "Ministério da Saúde iniciou a distribuição de 25 mil novas doses e solicitou mais 127 mil frascos ao fundo da OPAS para atender à alta procura no final de ano."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-surto-mpox-2026-12-23",
+        "id": "alert-br-balanco-casos-dez-2026",
         "dataPublicacao": "2026-12-23",
-        "orgaoEmissor": "VEJA",
+        "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "As respostas sobre o novo surto de mpox no Brasil, o pior desde 2022",
+        "titulo": "Mpox: Brasil registra 3.379 casos e seis mortes em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Análise aprofundada sobre o novo surto de mpox no Brasil em 2026, considerado o pior cenário epidemiológico desde o pico de 2022.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXptTzZFR1lvc2IwZWhzWXhnWEpRNnlwM1UyTlptNFFBM3VDWkNKdHpYeUl3LVN0WkJ5ZnlFVlRUX3jFdFZvLWhzLTJYZm1OdS0taTJDUGhMRWJtQnVQalRaVEljTVItdU8yMnVrU081Wk1SLUNKRG5GVjQtM0l0UzZQODZaWTZNYmk4Ynd6dFNXYzczY2s5bVVEZGhSUjhaMnc?oc=5",
+        "resumo": "O Ministério da Saúde atualizou os dados epidemiológicos da mpox em 2026, contabilizando 3.379 casos e seis mortes no país (incluindo a primeira morte registrada em Goiás). A pasta reforça orientações de prevenção e assistência para as festas de fim de ano e Carnaval.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-sp-falta-vacina-2026-12-23",
+        "id": "alert-sp-esgotamento-vacinacao-dez-2026",
         "dataPublicacao": "2026-12-23",
-        "orgaoEmissor": "Folha de S.Paulo",
+        "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
         "titulo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo",
         "tipo": "alerta_urgente",
-        "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
+        "resumo": "Usuários de grupos prioritários relatam dificuldades e falta de doses nos postos e centros de referência do estado de São Paulo, mesmo após a distribuição recente de frascos pelo Ministério da Saúde.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-br-balanco-casos-2026-12-22",
+        "id": "alert-go-primeira-morte-dez-2026",
         "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "EBC / Agência Brasil",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil registra 3.379 casos e seis mortes por Mpox em 2026",
+        "orgaoEmissor": "SES-GO",
+        "ufRelacionada": "GO",
+        "titulo": "Goiás registra primeira morte por Mpox e investiga 26 casos",
         "tipo": "alerta_urgente",
-        "resumo": "Ministério da Saúde atualiza dados epidemiológicos informando 3.379 casos, 351 hospitalizações e seis óbitos confirmados no país, com primeira morte registrada em Goiás.",
+        "resumo": "A Secretaria de Estado da Saúde de Goiás confirmou a primeira morte pela doença no estado, em um homem jovem que vivia com HIV e não havia se vacinado. O estado soma 41 casos confirmados.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-go-primeiro-obito-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "CNN Brasil",
-        "ufRelacionada": "GO",
-        "titulo": "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos",
-        "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde de Goiás confirma óbito de jovem que não havia se vacinado e vivia com HIV; estado monitora 26 casos suspeitos.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVhlZGVhRk9Od1IxR0l1T0ZtTVdUN3RaeDVrS1BpMWVITFR6S05ybXhJejZya1ZidVdvUHRiN29GdE1zYlVnOWxTSy1CSG5LOEhOYzhoRHdoeXo3RGlNUENycWQxU2dQREVidzZ4ZHQyU2NqanNrZ0FMalZ4dTBjR2U0dmFQSUFDdFNYTy1pTnZkS0Vab0U4aUhmbEtsenJQWDk1bHBITFY?oc=5",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-ba-novas-doses-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "ba.gov.br",
-        "ufRelacionada": "BA",
-        "titulo": "Bahia recebe novas doses de vacina contra mpox e reforça vigilância",
+        "id": "alert-br-distribuicao-lotes-dez-2026",
+        "dataPublicacao": "2026-12-17",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Ministério da Saúde inicia distribuição de 25 mil novas doses e solicita mais 127 mil frascos",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Governo da Bahia recebe nova remessa de imunizantes contra mpox para intensificar a proteção durante o período de grande circulação de pessoas nas festas.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZlBsODdLeWM4ajRtZENFWEVOZmNSTlJqUnk5SmtTdkZla0kxTzNuQmwwazcwdHhySDU0UUt1dnc2MmdBUXZqUG90dTNCYmsza1o1NkF5a0duTXFuTFNtOEktMnZDZnFfNk9VbEtlX0tHeUVRc2VYaDA0aGxFQ1lqUFJwVHV5NGVEUUxUbnd6TGpvZDlBR2t0QjZ5NnRja0ZKWm5xT3ZtWGt3aDBCUDQ1ZlZMcUtfRVc4NlZLMkNNaw?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-df-ampliacao-postos-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "Secretaria de Saúde do Distrito Federal",
-        "ufRelacionada": "DF",
-        "titulo": "Secretaria de Saúde do Distrito Federal amplia para seis os postos de Mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Distrito Federal expande a rede de atendimento e vacinação contra mpox para seis unidades estratégicas.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMnNIYTdBbmpic3Nhd0dTaVZYMjJ3ZzJjU3NXVG5waTVKTExGUzRJTWtEcVp6bG1CRXBFc01xNmdLbkM2VktXbk1PcGhDNkNjVzRSYVg2czFlN2dNY0xTMXhwU2taRXdvbjVhNWNQaXFpWHoyZkMwYjBldFUxbHY5S2ZkVjY4SUZOa1B5cGhabnJ0azVha2JaQW1tYVl2NkFvYl94bkxfMnZDa0xxNjdBN3RHQXJTeTMxWXc?oc=5",
+        "resumo": "Para conter a alta de casos e o esgotamento em centros estratégicos, o Ministério da Saúde iniciou a distribuição de um novo lote de 25 mil doses e formalizou o pedido de 127 mil novos frascos junto à OPAS.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZjBJMzk3X3IyQV93NGtNdEM0N2lYRi1BaF9HWE5pbUNvQVhQWUc0clVoYzVqZHdtUFc4X3BXV3VLenR0ODN0S2wtTEV5OENPYjloSk16T241ZlVkeFdma19mcTdDek04YUlUZ2JNbDB4Nlpnd0RTMzhqWFBhMjhQRlBYclFuTnN3ZVBHWi1PT0pqVXhaWVNkMWRFLXNxYnBmQndic1RVZ09ybUZsQkxiUDZpQ0RBS19xSEdnWTNaTUl1djdHX05zUnNCU0J2dTE1RVRpb29yV19SazY1QkF1SUNVYjFGQVNoeTUtbzhFSVNvUDdIQjN1bGRRc1NOeUZuSVhDVWE1UWdGRHo1TnJWSmlEY0JScXNjb2dMTGRKU1hDX0tHZ2N0MTE3aEFSR2RLWlZ6b19R?oc=5",
         "categoria": "Imunização"
       }
     ]

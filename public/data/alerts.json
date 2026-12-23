@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-br-balanco-casos-dez-2026",
+    "dataPublicacao": "2026-12-23",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Brasil registra 3.379 casos e seis mortes em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "O Ministério da Saúde atualizou os dados epidemiológicos da mpox em 2026, contabilizando 3.379 casos e seis mortes no país (incluindo a primeira morte registrada em Goiás). A pasta reforça orientações de prevenção e assistência para as festas de fim de ano e Carnaval.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-surto-mpox-2026-12-23",
     "dataPublicacao": "2026-12-23",
     "orgaoEmissor": "VEJA",
@@ -757,6 +768,17 @@
     "resumo": "O Brasil ultrapassou a marca de 3 mil casos confirmados de mpox em 2026, com novos registros de óbitos em São Paulo e no Rio de Janeiro, intensificando o alerta sanitário e a cobrança por ampliação da vacinação.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeTFtSHNnMjIzYmFEbThic3RQQS1YOXFsTFVWeTNOUDBTSUliZlpodXhlSzRFTTR3ZklHekZqOGhwREJ5UGxrSlVWSEdVaTlEc2tjc1NlMlh3U2JPVFU1bGRkVl80Vkl3SnRQT2pDWmRsb2pRYmdvSGMwSUJ3bHZvQ05hTVotbzlJaWpfd3BnLUNzbDJZRnN6WmtLTmltd211a2ZaMjB6bU81Tmc?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-br-distribuicao-lotes-dez-2026",
+    "dataPublicacao": "2026-12-17",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde inicia distribuição de 25 mil novas doses e solicita mais 127 mil frascos",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Para conter a alta de casos e o esgotamento em centros estratégicos, o Ministério da Saúde iniciou a distribuição de um novo lote de 25 mil doses e formalizou o pedido de 127 mil novos frascos junto à OPAS.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgJBVV95cUxOZjBJMzk3X3IyQV93NGtNdEM0N2lYRi1BaF9HWE5pbUNvQVhQWUc0clVoYzVqZHdtUFc4X3BXV3VLenR0ODN0S2wtTEV5OENPYjloSk16T241ZlVkeFdma19mcTdDek04YUlUZ2JNbDB4Nlpnd0RTMzhqWFBhMjhQRlBYclFuTnN3ZVBHWi1PT0pqVXhaWVNkMWRFLXNxYnBmQndic1RVZ09ybUZsQkxiUDZpQ0RBS19xSEdnWTNaTUl1djdHX05zUnNCU0J2dTE1RVRpb29yV19SazY1QkF1SUNVYjFGQVNoeTUtbzhFSVNvUDdIQjN1bGRRc1NOeUZuSVhDVWE1UWdGRHo1TnJWSmlEY0JScXNjb2dMTGRKU1hDX0tHZ2N0MTE3aEFSR2RLWlZ6b19R?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-ms-distribuicao-25mil-2026-12-17",
