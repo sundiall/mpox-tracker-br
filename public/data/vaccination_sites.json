@@ -119,11 +119,11 @@
     "agendamento": "Livre Demanda",
     "observacoes": "Maior centro especializado de SP. Aplicação de dose fracionada e plena. Abastecido com novo lote de 1.000 doses.",
     "requisitos": "Documento oficial com foto, cartão SUS e comprovante de critério clínico (PrEP ou PVHA).",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-11-24",
-    "notaStatus": "Recebimento e distribuição de novo lote de doses da vacina MVA-BN aos SAEs e CRIEs.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2026-12-23",
+    "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Distribuição contínua para polos definidos."
+    "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde para reposição nos postos."
   },
   {
     "id": "sp-2",
@@ -140,11 +140,11 @@
     "agendamento": "Livre Demanda",
     "observacoes": "Polo de testagem rápida, acompanhamento de profilaxias e vacinação no centro paulistano.",
     "requisitos": "Documento com foto e cartão SUS.",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-11-23",
-    "notaStatus": "Novo lote estadual de 1.000 doses recebido pelo Estado de SP em 18/11/2026, com 600 doses destinadas à capital. Distribuição aos SAEs iniciada em 23/11.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2026-12-23",
+    "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Vacinação voltada aos públicos elegíveis."
+    "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde."
   },
   {
     "id": "sp-3",
@@ -161,11 +161,11 @@
     "agendamento": "Livre Demanda",
     "observacoes": "Serviço de Atenção Especializada na região central de São Paulo com oferta de vacinação contra Mpox.",
     "requisitos": "Documento com foto, cartão SUS e laudo/receita de PrEP recente.",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-11-23",
-    "notaStatus": "Novo lote estadual de 1.000 doses recebido pelo Estado de SP em 18/11/2026, com 600 doses destinadas à capital. Distribuição aos SAEs iniciada em 23/11.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2026-12-23",
+    "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Vacinação voltada aos públicos elegíveis."
+    "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde."
   },
   {
     "id": "sp-4",
@@ -203,11 +203,11 @@
     "agendamento": "Livre Demanda",
     "observacoes": "Unidade de referência na Zona Oeste paulistana para acompanhamento de PrEP e imunização contra Mpox.",
     "requisitos": "Documento oficial com foto, cartão SUS e comprovação de PrEP.",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-11-23",
-    "notaStatus": "Novo lote estadual de 1.000 doses recebido pelo Estado de SP em 18/11/2026, com 600 doses destinadas à capital. Distribuição aos SAEs iniciada em 23/11.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2026-12-23",
+    "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Vacinação voltada aos públicos elegíveis."
+    "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde."
   },
   {
     "id": "sp-6",
@@ -224,11 +224,11 @@
     "agendamento": "Agendamento Prévio",
     "observacoes": "Atendimento da Região Metropolitana de Campinas.",
     "requisitos": "Cartão SUS, comprovante de residência e documento com foto.",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-11-23",
-    "notaStatus": "Distribuição regional da nova cota da SES-SP aos GVEs do interior (incluindo Região de Campinas) iniciada em 23/11/2026.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2026-12-23",
+    "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Atendimento conforme diretrizes da campanha paulista."
+    "previsaoFutura": "Aguardando novas remessas do Ministério da Saúde."
   },
   {
     "id": "mg-1",

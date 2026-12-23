@@ -12,6 +12,61 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-surto-mpox-2026-12-23",
+    "dataPublicacao": "2026-12-23",
+    "orgaoEmissor": "VEJA",
+    "ufRelacionada": "Nacional",
+    "titulo": "As respostas sobre o novo surto de mpox no Brasil, o pior desde 2022",
+    "tipo": "alerta_urgente",
+    "resumo": "Análise aprofundada sobre o novo surto de mpox no Brasil em 2026, considerado o pior cenário epidemiológico desde o pico de 2022.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUXptTzZFR1lvc2IwZWhzWXhnWEpRNnlwM1UyTlptNFFBM3VDWkNKdHpYeUl3LVN0WkJ5ZnlFVlRUX3jFdFZvLWhzLTJYZm1OdS0taTJDUGhMRWJtQnVQalRaVEljTVItdU8yMnVrU081Wk1SLUNKRG5GVjQtM0l0UzZQODZaWTZNYmk4Ynd6dFNXYzczY2s5bVVEZGhSUjhaMnc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-sp-falta-vacina-2026-12-23",
+    "dataPublicacao": "2026-12-23",
+    "orgaoEmissor": "Folha de S.Paulo",
+    "ufRelacionada": "SP",
+    "titulo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo",
+    "tipo": "alerta_urgente",
+    "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-12-22-brasil-registra-3-379-casos-e-seis",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra 3.379 casos e seis mortes por Mpox em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Ministério da Saúde atualiza dados epidemiológicos informando 3.379 casos, 351 hospitalizações e seis óbitos confirmados no país, com primeira morte registrada em Goiás.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-go-primeiro-obito-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "CNN Brasil",
+    "ufRelacionada": "GO",
+    "titulo": "Goiás confirma a primeira morte por Mpox e Brasil já chega a 6 óbitos",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde de Goiás confirma óbito de jovem que não havia se vacinado e vivia com HIV; estado monitora 26 casos suspeitos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaVhlZGVhRk9Od1IxR0l1T0ZtTVdUN3RaeDVrS1BpMWVITFR6S05ybXhJejZya1ZidVdvUHRiN29GdE1zYlVnOWxTSy1CSG5LOEhOYzhoRHdoeXo3RGlNUENycWQxU2dQREVidzZ4ZHQyU2NqanNrZ0FMalZ4dTBjR2U0dmFQSUFDdFNYTy1pTnZkS0Vab0U4aUhmbEtsenJQWDk1bHBITFY?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-df-ampliacao-postos-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Secretaria de Saúde do Distrito Federal",
+    "ufRelacionada": "DF",
+    "titulo": "Secretaria de Saúde do Distrito Federal amplia para seis os postos de Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Distrito Federal expande a rede de atendimento e vacinação contra mpox para seis unidades estratégicas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMnNIYTdBbmpic3Nhd0dTaVZYMjJ3ZzJjU3NXVG5waTVKTExGUzRJTWtEcVp6bG1CRXBFc01xNmdLbkM2VktXbk1PcGhDNkNjVzRSYVg2czFlN2dNY0xTMXhwU2taRXdvbjVhNWNQaXFpWHoyZkMwYjBldFUxbHY5S2ZkVjY4SUZOa1B5cGhabnJ0azVha2JaQW1tYVl2NkFvYl94bkxfMnZDa0xxNjdBN3RHQXJTeTMxWXc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-go-2026-12-22-goi-s-confirma-primeira-morte-por-m",
     "dataPublicacao": "2026-12-22",
     "orgaoEmissor": "Agência Brasil",
