@@ -249,7 +249,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação iniciada pela Prefeitura de BH. Doses disponíveis das 08h às 16h.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
+    "previsaoFutura": "Vacinação iniciada a partir de 28 de dezembro de 2026 para moradores e pessoas em tratamento na capital."
   },
   {
     "id": "mg-2",
@@ -270,7 +270,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para retirada/aplicação na região Centro-Sul de BH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
+    "previsaoFutura": "Retomada da vacinação na próxima segunda-feira (28) para grupos prioritários."
   },
   {
     "id": "mg-3",
@@ -291,7 +291,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação em andamento para grupos prioritários da PBH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
+    "previsaoFutura": "Início da imunização em 28 de dezembro de 2026."
   },
   {
     "id": "mg-4",
@@ -312,7 +312,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para grupos prioritários.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
+    "previsaoFutura": "Retomada da aplicação das doses em 28 de dezembro."
   },
   {
     "id": "mg-5",
@@ -333,7 +333,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Referência especial da PBH ativa para laboratoristas e rede privada.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
+    "previsaoFutura": "Campanha de vacinação retomada em 28/12/2026."
   },
   {
     "id": "ce-1",
@@ -375,7 +375,7 @@
     "dataAtualizacaoStatus": "2026-11-24",
     "notaStatus": "Vacinação ativa/reabastecida segundo comunicado oficial.",
     "fonteStatus": "https://www.saude.df.gov.br/w/vacina-contra-mpox-chega-a-rede-publica-de-saude-do-df",
-    "previsaoFutura": "Aplicação conforme diretrizes locais de imunização."
+    "previsaoFutura": "Manutenção do atendimento estendido na rede do DF."
   },
   {
     "id": "df-2",
@@ -392,11 +392,11 @@
     "agendamento": "Regulação SUS / Encaminhamento",
     "observacoes": "Serviço de Atenção Especializada para acompanhamento clínico de HIV, PrEP e imunização orientada.",
     "requisitos": "Documento com foto, cartão SUS e prontuário no serviço de IST.",
-    "statusEstoque": "em_abastecimento",
-    "dataAtualizacaoStatus": "2026-11-19",
-    "notaStatus": "Polo ambulatorial prioritário para dispensação da SES-DF.",
+    "statusEstoque": "disponivel",
+    "dataAtualizacaoStatus": "2026-12-24",
+    "notaStatus": "Ampliação para seis postos de vacinação e entrega de 500 frascos ao Distrito Federal.",
     "fonteStatus": "https://www.saude.df.gov.br/w/vacina-contra-mpox-chega-a-rede-publica-de-saude-do-df",
-    "previsaoFutura": "Polo prioritário para distribuição das novas remessas de vacina intradérmica (0,1 mL) da SES-DF."
+    "previsaoFutura": "Disponibilidade reforçada para a rede distrital."
   },
   {
     "id": "sc-1",
@@ -476,11 +476,11 @@
     "agendamento": "Regulação SUS / Encaminhamento",
     "observacoes": "Referência estadual gaúcha para HIV/AIDS, imunobiológicos especiais e atendimento com equipe multidisciplinar.",
     "requisitos": "Documento com foto, cartão SUS e laudo médico de CD4 ou comprovação de contato.",
-    "statusEstoque": "em_abastecimento",
-    "dataAtualizacaoStatus": "2026-11-19",
-    "notaStatus": "Polo estadual do CEVS/RS para distribuição de imunobiológicos.",
+    "statusEstoque": "disponivel",
+    "dataAtualizacaoStatus": "2026-12-24",
+    "notaStatus": "Prefeitura de Porto Alegre amplia o público apto a receber a vacina contra Mpox na capital.",
     "fonteStatus": "https://www.estado.rs.gov.br/secretaria-estadual-da-saude-confirma-primeiro-caso-de-mpox-em-2026-e-reforca-importancia-da-prevencao",
-    "previsaoFutura": "Previsão de abastecimento prioritário pelo CEVS/RS com fracionamento de doses da remessa federal."
+    "previsaoFutura": "Ampliação contínua da vacinação para novos grupos elegíveis."
   },
   {
     "id": "rs-2",
@@ -497,11 +497,11 @@
     "agendamento": "Agendamento Prévio",
     "observacoes": "Unidade tradicional do Centro Histórico para atendimento especializado em ISTs e usuários em PrEP.",
     "requisitos": "Documento oficial, cartão SUS e receita/acompanhamento de PrEP.",
-    "statusEstoque": "em_abastecimento",
-    "dataAtualizacaoStatus": "2026-11-19",
-    "notaStatus": "Polo de apoio na capital gaúcha.",
+    "statusEstoque": "disponivel",
+    "dataAtualizacaoStatus": "2026-12-24",
+    "notaStatus": "Ampliação do público apto a receber a vacina contra Mpox na Capital.",
     "fonteStatus": "https://www.estado.rs.gov.br/secretaria-estadual-da-saude-confirma-primeiro-caso-de-mpox-em-2026-e-reforca-importancia-da-prevencao",
-    "previsaoFutura": "Unidade de referência na capital gaúcha para administração de doses a pacientes em acompanhamento."
+    "previsaoFutura": "Atendimento aos novos grupos prioritários estabelecidos pela Secretaria Municipal de Saúde."
   },
   {
     "id": "pe-1",

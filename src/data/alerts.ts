@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-mg-retomada-vacinacao-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Prefeitura de BH",
+    "ufRelacionada": "MG",
+    "titulo": "Belo Horizonte retoma vacinação contra mpox com novo lote de 83 frascos",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A PBH recebeu 83 frascos enviados pelo Ministério da Saúde e retoma a imunização para grupos prioritários na próxima segunda-feira (28).",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdW0yUzU3UzJ4S2FGbk1zX1ZabDR4ckhVdFlONzlicVNlcDRzTWE4cjROLUNnckZ2ODhZRFltYkFfR2kyQ2hHX3RENmNIaFoyV3VON0xJa3ZwUXcydHJXbjNfUGhOQWprRnN4VHpwQlk1anNjWU1sd0VYeDFXN1F6UmxVYzd5TU9QVjRqcjByaVNGdFNSZnVyQzJxNWtMTGJzRTZDZEdQYVQySmRTY2xDbW0xUXNHZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-mpox-acoes-uol-2026-12-24",
     "dataPublicacao": "2026-12-24",
     "orgaoEmissor": "Ministério da Saúde",
@@ -43,6 +54,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "O Ministério da Saúde divulgou que o Brasil contabiliza 3.379 casos de mpox em 2026, reforçando a importância da vacinação para os grupos prioritários e os cuidados durante as festas de fim de ano e Carnaval.",
     "linkOficial": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlZrdFV3NGdlMzludTJhUzlMRS1ycG1qczQ0VFhnTWlRa1NtWmdCWF9ncVZRSWJKODV5eExXdTZzZzZuanhBU1NqdjdwVURGZ2NsVTZOUkRFTGlRa3lVSWwxLWZZRnU2ZnpoeWVDYWZPV2ZpWTZpQWYzRm9ZQXMtVnBNNENlaENXcW1QcWhFc2txem1vMGF0VkdZak1Zc24zRnQzdG1sOEVuclFEZVE?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-rs-ampliacao-vacinacao-2026-12-23",
+    "dataPublicacao": "2026-12-23",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "RS",
+    "titulo": "Saúde amplia público apto a receber a vacina contra Mpox na Capital",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura de Porto Alegre amplia as diretrizes de elegibilidade para a vacinação contra mpox na rede municipal.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-am-vacinacao-2026-12-23",
