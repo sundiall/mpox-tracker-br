@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-br-casos-vacinacao-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Com 3.379 casos de mpox em 2026, Brasil reforça importância da vacinação",
+    "tipo": "nota_tecnica",
+    "resumo": "O Ministério da Saúde divulgou que o Brasil contabiliza 3.379 casos de mpox em 2026, reforçando a importância da vacinação para os grupos prioritários e os cuidados durante as festas de fim de ano e Carnaval.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlZrdFV3NGdlMzludTJhUzlMRS1ycG1qczQ0VFhnTWlRa1NtWmdCWF9ncVZRSWJKODV5eExXdTZzZzZuanhBU1NqdjdwVURGZ2NsVTZOUkRFTGlRa3lVSWwxLWZZRnU2ZnpoeWVDYWZPV2ZpWTZpQWYzRm9ZQXMtVnBNNENlaENXcW1QcWhFc2txem1vMGF0VkdZak1Zc24zRnQzdG1sOEVuclFEZVE?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-am-vacinacao-2026-12-23",
+    "dataPublicacao": "2026-12-23",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "AM",
+    "titulo": "Vacinação contra mpox no AM: quem pode receber o imunizante e como ter acesso",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Secretaria de Estado de Saúde detalha os critérios de elegibilidade e os postos de atendimento para a vacinação contra mpox no Amazonas após o recebimento de novos lotes.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQmtJdVYyUjUwdU9zeTdydGJWRDkwTDBabVRqbG9nbm91bWpvTVFrUnYwVzVpbTBsdWh2YmZqMGR4NEptcWRySWtsY1dSOTI4VDluQ0dCLWFiczZwakZtS2JOb0MyRXZjVXRRcUcxdUp5ZUl5NVRpdjF0WlZYeDFfZ3VhOVdZTlVGaEN3bE16ZmNTU05ha3ZYV1F3anhweTJSTEllNkdsTmIzbXp3STYyblNldUpJM2xpemJCMzNlcGx6VkR6QUVTRkMwa0o5emZrUWUtU081ZlN1eGJwNkHSAewBQVVfeXFMTnlpb2FuUlZweU0tSmZsbDZBWklTUWlQMWpKQnE2dHBhSjluUXkyZTNtOS1meXIwbzZMcl9ldHRJNENsX2o3Rnh6NVBucGU1RkJjVHNDMzZoRUJmZXBkM3dwaUhDSTBqd1JwNURIanBwTG5iTGktRHpjRVBzRFFGVlJoUnplUWthRXBZYnAzTVAyWDJDTWV3T18yY1k5MUhGa0lNV2V1cW95Nml0WWVtd3U1NjYxSURsQ045Rk53anI2X1AtRTFIOFh1enlkaGtCMEp3dmpQNUZRbk1JNUxRejdCVXU1dkFrVWZQYWU?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-balanco-casos-dez-2026",
     "dataPublicacao": "2026-12-23",
     "orgaoEmissor": "Ministério da Saúde",

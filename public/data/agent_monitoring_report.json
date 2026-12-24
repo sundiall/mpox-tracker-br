@@ -1,105 +1,70 @@
 {
-  "timestamp": "2026-12-23T20:23:27.065566-03:00",
-  "totalItensVarredura": 49,
+  "timestamp": "2026-12-24T08:50:05.342290-03:00",
+  "totalItensVarredura": 50,
   "analiseAgente": {
-    "alteracoesEstoque": [
-      {
-        "siteId": "sp-1",
-        "unidade": "Centro de Referência e Treinamento DST/Aids-SP (CRT DST/Aids)",
-        "uf": "SP",
-        "statusEstoque": "esgotado",
-        "motivo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo.",
-        "previsaoFutura": "Aguardando nova distribuição de lotes federais ou estaduais.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
-      },
-      {
-        "siteId": "sp-2",
-        "unidade": "CTA Henfil (Centro de Testagem e Aconselhamento)",
-        "uf": "SP",
-        "statusEstoque": "esgotado",
-        "motivo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo.",
-        "previsaoFutura": "Aguardando nova distribuição de lotes federais ou estaduais.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
-      },
-      {
-        "siteId": "sp-3",
-        "unidade": "SAE Campos Elíseos",
-        "uf": "SP",
-        "statusEstoque": "esgotado",
-        "motivo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo.",
-        "previsaoFutura": "Aguardando nova distribuição de lotes federais ou estaduais.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
-      },
-      {
-        "siteId": "sp-4",
-        "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital das Clínicas / Emílio Ribas)",
-        "uf": "SP",
-        "statusEstoque": "esgotado",
-        "motivo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo.",
-        "previsaoFutura": "Aguardando nova distribuição de lotes federais ou estaduais.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
-      },
-      {
-        "siteId": "sp-5",
-        "unidade": "SAE Lapa — Paulo César Bonfim",
-        "uf": "SP",
-        "statusEstoque": "esgotado",
-        "motivo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo.",
-        "previsaoFutura": "Aguardando nova distribuição de lotes federais ou estaduais.",
-        "fonte": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5"
-      }
-    ],
+    "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Ministério da Saúde amplia distribuição e solicita novos lotes à OPAS",
+        "titulo": "Campanha Nacional de Vacinação contra Mpox 2026",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "O Ministério da Saúde iniciou a distribuição de 25 mil novas doses e solicitou mais 127 mil frascos ao fundo da OPAS para reforçar a imunização nos estados."
+        "descricao": "O Brasil ultrapassou a marca de 3.379 casos de mpox em 2026, com distribuição contínua de lotes de vacinas para estados prioritários como São Paulo, Rio de Janeiro, Rio Grande do Norte, Mato Grosso do Sul e Amazonas."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-casos-queda-alerta-ne-rs-2026-12-23",
-        "dataPublicacao": "2026-12-23",
-        "orgaoEmissor": "G1",
+        "id": "alert-br-casos-vacinacao-2026-12-24",
+        "dataPublicacao": "2026-12-24",
+        "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Casos de Mpox no Brasil estão em tendência de queda, mas há alerta para NE e RS",
+        "titulo": "Com 3.379 casos de mpox em 2026, Brasil reforça importância da vacinação",
         "tipo": "nota_tecnica",
-        "resumo": "Ministério da Saúde aponta queda de casos em cinco estados, mas reforça alerta para a alta observada na região Nordeste e no Rio Grande do Sul.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUdsVFRfZ3hNSHRINnFiejZoVGJTXzEzMTh1bF95VHQxRnRZck5COUxJNGNUMlpzMEtaNFJWazNxRDIxbTBXX2ozalNIMWdLXzFnZGk1dFpvbVYtMkpyRjZObUJoeGZyM010UTZZTDJWcV84QjFBbHNRTDZxbmthWDVuRHBSXzNSWklITFF4bnpHNUI2S3JZQXd0OURsbWFtRFF6Y0VqcGMzbDJUSU1fWDkyZ2NxaFlRNDRVMTFUbFVObHVZOHRTRkFR0gHYAUFVX3lxTE1xTEdpVnNUaTBKZTl1WGNUSUxycWI5bUczZldKSXR4bTdqSkE5RU9KVW5VZVFmeHlDaHFQNFUtWTJ4LTJUckt6MUtZeDZEUXNEWDJjNUVheUdfZFVUTTFmYjJWZkVWd3hoS1hUS1NuWTUtXzBEZThQNWhNbDByek5FaVBpVW5BQmh1Ri1ock1wY01MVjN0bU1HVjAwNmtQRk54WldJd25ERU9QVFlYT0ZsTzZHdWdLbzFiTzJva3E0VUc4UWFhSG9McjV5dmxyb0hRWE1sSFpROA?oc=5",
+        "resumo": "O Ministério da Saúde divulgou que o Brasil contabiliza 3.379 casos de mpox em 2026, reforçando a importância da vacinação para os grupos prioritários e os cuidados durante as festas de fim de ano e Carnaval.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlZrdFV3NGdlMzludTJhUzlMRS1ycG1qczQ0VFhnTWlRa1NtWmdCWF9ncVZRSWJKODV5eExXdTZzZzZuanhBU1NqdjdwVURGZ2NsVTZOUkRFTGlRa3lVSWwxLWZZRnU2ZnpoeWVDYWZPV2ZpWTZpQWYzRm9ZQXMtVnBNNENlaENXcW1QcWhFc2txem1vMGF0VkdZak1Zc24zRnQzdG1sOEVuclFEZVE?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-sp-falta-vacina-publico-2026-12-23",
+        "id": "alert-am-vacinacao-2026-12-23",
         "dataPublicacao": "2026-12-23",
-        "orgaoEmissor": "Folha de S.Paulo",
-        "ufRelacionada": "SP",
-        "titulo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo",
-        "tipo": "alerta_urgente",
-        "resumo": "Alta demanda nos serviços públicos de São Paulo gera escassez temporária de doses de vacina contra mpox para os grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "AM",
+        "titulo": "Vacinação contra mpox no AM: quem pode receber o imunizante e como ter acesso",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Secretaria de Estado de Saúde detalha os critérios de elegibilidade e os postos de atendimento para a vacinação contra mpox no Amazonas após o recebimento de novos lotes.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQmtJdVYyUjUwdU9zeTdydGJWRDkwTDBabVRqbG9nbm91bWpvTVFrUnYwVzVpbTBsdWh2YmZqMGR4NEptcWRySWtsY1dSOTI4VDluQ0dCLWFiczZwakZtS2JOb0MyRXZjVXRRcUcxdUp5ZUl5NVRpdjF0WlZYeDFfZ3VhOVdZTlVGaEN3bE16ZmNTU05ha3ZYV1F3anhweTJSTEllNkdsTmIzbXp3STYyblNldUpJM2xpemJCMzNlcGx6VkR6QUVTRkMwa0o5emZrUWUtU081ZlN1eGJwNkHSAewBQVVfeXFMTnlpb2FuUlZweU0tSmZsbDZBWklTUWlQMWpKQnE2dHBhSjluUXkyZTNtOS1meXIwbzZMcl9ldHRJNENsX2o3Rnh6NVBucGU1RkJjVHNDMzZoRUJmZXBkM3dwaUhDSTBqd1JwNURIanBwTG5iTGktRHpjRVBzRFFGVlJoUnplUWthRXBZYnAzTVAyWDJDTWV3T18yY1k5MUhGa0lNV2V1cW95Nml0WWVtd3U1NjYxSURsQ045Rk53anI2X1AtRTFIOFh1enlkaGtCMEp3dmpQNUZRbk1JNUxRejdCVXU1dkFrVWZQYWU?oc=5",
         "categoria": "Imunização"
       },
       {
         "id": "alert-go-primeira-morte-2026-12-22",
         "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "Agência Brasil",
+        "orgaoEmissor": "EBC / Agência Brasil",
         "ufRelacionada": "GO",
         "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
         "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde de Goiás confirma a primeira morte por mpox no estado. País contabiliza seis óbitos no total.",
+        "resumo": "A Secretaria de Saúde de Goiás confirmou a primeira morte por Mpox no estado. O país soma seis óbitos no total, com 41 casos confirmados em Goiás e 26 em investigação.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-ms-reforco-vacinacao-2026-12-21",
-        "dataPublicacao": "2026-12-21",
-        "orgaoEmissor": "Governo Federal / SES",
-        "ufRelacionada": "MS",
-        "titulo": "Mato Grosso do Sul recebe novo lote de vacinas contra a mpox e amplia imunização",
+        "id": "alert-ba-novas-doses-2026-12-22",
+        "dataPublicacao": "2026-12-22",
+        "orgaoEmissor": "ba.gov.br",
+        "ufRelacionada": "BA",
+        "titulo": "Bahia recebe novas doses de vacina contra mpox e reforça vigilância",
         "tipo": "disponibilidade_vacina",
-        "resumo": "MS recebeu novas doses do imunizante para ampliar a cobertura em 11 cidades do estado como parte da estratégia nacional.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQN0k4dFd0bVAtbnF0QUowcjVGZzdsVEx2NWp0d2dJV3JRdGwtQllGbmNjdjlwMUVFY21hTVFIamc1U05ScFY0eGx2MGZ2N0QzWGZhWWdpMkhncTdMQmppbjk3OUNUUjNxdW9vTnk5ODhFUDVzdy13SXh6WndsRHMyQUk1ODdyNjM0MTVmelFIbjZvQ3JkYWdMM2VGZGVhVzRvdm9vbF9USVZYeFp6M3BQYktZMVo0ZmZLNDdSMUFocHg2Sm1s?oc=5",
+        "resumo": "Governo do Estado da Bahia recebeu novo lote de imunizantes para intensificar a proteção de grupos prioritários durante o período de grande circulação de pessoas.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZlBsODdLeWM4ajRtZENFWEVOZmNSTlJqUnk5SmtTdkZla0kxTzNuQmwwazcwdHhySDU0UUt1dnc2MmdBUXZqUG90dTNCYmsza1o1NkF5a0duTXFuTFNtOEktMnZDZnFfNk9VbEtlX0tHeUVRc2VYaDA0aGxFQ1lqUFJwVHV5NGVEUUxUbnd6TGpvZDlBR2t0QjZ5NnRja0ZKWm5xT3ZtWGt3aDBCUDQ1ZlZMcUtfRVc4NlZLMkNNaw?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-sp-distribuicao-2026-12-22",
+        "dataPublicacao": "2026-12-22",
+        "orgaoEmissor": "EBC / Agência Brasil",
+        "ufRelacionada": "SP",
+        "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A Secretaria de Estado da Saúde de São Paulo iniciou a distribuição de 2,8 mil frascos da vacina contra mpox, com foco principal na capital para atender pessoas que vivem com HIV/aids e profissionais elegíveis.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
         "categoria": "Imunização"
       }
     ]
