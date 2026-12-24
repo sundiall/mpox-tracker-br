@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-mpox-acoes-uol-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Saúde fecha ações com Anvisa, aeroportos e app de encontros",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde articula novas medidas estratégicas e preventivas em conjunto com a Anvisa, terminais aeroportuários e plataformas digitais para o monitoramento e controle da mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUW00bmpjblVQOHBYcXJsMXM2dHpMUmhjZkdfeUtJM0YwN0tneDNvQnU4X2FFaGJseTkwWDRNNVVvWHpIa0xKVzJCVjYtQTZmOFhwTmQwYkQ1UEo5UmNfOWJESTRzWHN5bmZZYll4RHRDa1phclBmbEJ4TUNiY1BBVGdpbnV6d3p2bUx6RjV2aWpFdklHT1ZlRW9feF9TTFFlLWhwSXJuc1p5R1FzUHhtLWpXbFRnQlFOZUkwcERaQ3JxLVlVbDd2T0w1bUFaanJNTERqTXFCSHg1UQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-bh-retoma-vacinacao-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Prefeitura de BH",
+    "ufRelacionada": "MG",
+    "titulo": "Belo Horizonte retoma a vacinação contra a mpox após recebimento de lote",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O município recebeu 83 frascos do imunizante enviados pelo Ministério da Saúde e retoma a vacinação voltada a moradores e pacientes em tratamento na capital mineira.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-br-casos-vacinacao-2026-12-24",
     "dataPublicacao": "2026-12-24",
     "orgaoEmissor": "Ministério da Saúde",
@@ -53,6 +75,17 @@
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-brasil-3379-casos-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço divulgado pelo Ministério da Saúde aponta o panorama nacional com 3.379 casos confirmados e 351 hospitalizações no ano de 2026, reforçando a estratégia de imunização dos grupos prioritários.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-go-2026-12-22-goi-s-registra-primeira-morte-por-m",

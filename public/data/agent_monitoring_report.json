@@ -1,71 +1,106 @@
 {
-  "timestamp": "2026-12-24T08:50:05.342290-03:00",
-  "totalItensVarredura": 50,
+  "timestamp": "2026-12-24T16:06:23.415042-03:00",
+  "totalItensVarredura": 48,
   "analiseAgente": {
-    "alteracoesEstoque": [],
+    "alteracoesEstoque": [
+      {
+        "siteId": "mg-1",
+        "unidade": "Hospital Eduardo de Menezes",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Belo Horizonte retoma a vacinação contra a mpox na próxima segunda-feira após receber 83 frascos enviados pelo Ministério da Saúde.",
+        "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH.",
+        "fonte": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5"
+      },
+      {
+        "siteId": "mg-2",
+        "unidade": "URS Centro-Sul / Serviço de Saúde do Viajante",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Belo Horizonte retoma a vacinação contra a mpox na próxima segunda-feira após receber 83 frascos enviados pelo Ministério da Saúde.",
+        "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH.",
+        "fonte": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5"
+      },
+      {
+        "siteId": "mg-3",
+        "unidade": "CTA / SAE Sagrada Família",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Belo Horizonte retoma a vacinação contra a mpox na próxima segunda-feira após receber 83 frascos enviados pelo Ministério da Saúde.",
+        "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH.",
+        "fonte": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5"
+      },
+      {
+        "siteId": "mg-4",
+        "unidade": "CTR Orestes Diniz",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Belo Horizonte retoma a vacinação contra a mpox na próxima segunda-feira após receber 83 frascos enviados pelo Ministério da Saúde.",
+        "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH.",
+        "fonte": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5"
+      },
+      {
+        "siteId": "mg-5",
+        "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital Odilon Behrens)",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Belo Horizonte retoma a vacinação contra a mpox na próxima segunda-feira após receber 83 frascos enviados pelo Ministério da Saúde.",
+        "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH.",
+        "fonte": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5"
+      }
+    ],
     "novosMarcos": [
       {
-        "titulo": "Campanha Nacional de Vacinação contra Mpox 2026",
+        "titulo": "Articulação nacional do Ministério da Saúde com Anvisa e aeroportos",
         "dataEstimada": "2026-12",
-        "categoria": "vacina",
-        "descricao": "O Brasil ultrapassou a marca de 3.379 casos de mpox em 2026, com distribuição contínua de lotes de vacinas para estados prioritários como São Paulo, Rio de Janeiro, Rio Grande do Norte, Mato Grosso do Sul e Amazonas."
+        "categoria": "vigilancia",
+        "descricao": "Ministério da Saúde intensifica ações integradas com Anvisa, aeroportos e aplicativos de encontros para prevenção e resposta à mpox nas festas de fim de ano e Carnaval."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-br-casos-vacinacao-2026-12-24",
+        "id": "alert-mpox-acoes-uol-2026-12-24",
         "dataPublicacao": "2026-12-24",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Com 3.379 casos de mpox em 2026, Brasil reforça importância da vacinação",
+        "titulo": "Mpox: Saúde fecha ações com Anvisa, aeroportos e app de encontros",
         "tipo": "nota_tecnica",
-        "resumo": "O Ministério da Saúde divulgou que o Brasil contabiliza 3.379 casos de mpox em 2026, reforçando a importância da vacinação para os grupos prioritários e os cuidados durante as festas de fim de ano e Carnaval.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPVlZrdFV3NGdlMzludTJhUzlMRS1ycG1qczQ0VFhnTWlRa1NtWmdCWF9ncVZRSWJKODV5eExXdTZzZzZuanhBU1NqdjdwVURGZ2NsVTZOUkRFTGlRa3lVSWwxLWZZRnU2ZnpoeWVDYWZPV2ZpWTZpQWYzRm9ZQXMtVnBNNENlaENXcW1QcWhFc2txem1vMGF0VkdZak1Zc24zRnQzdG1sOEVuclFEZVE?oc=5",
+        "resumo": "Ministério da Saúde articula novas medidas estratégicas e preventivas em conjunto com a Anvisa, terminais aeroportuários e plataformas digitais para o monitoramento e controle da mpox.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUW00bmpjblVQOHBYcXJsMXM2dHpMUmhjZkdfeUtJM0YwN0tneDNvQnU4X2FFaGJseTkwWDRNNVVvWHpIa0xKVzJCVjYtQTZmOFhwTmQwYkQ1UEo5UmNfOWJESTRzWHN5bmZZYll4RHRDa1phclBmbEJ4TUNiY1BBVGdpbnV6d3p2bUx6RjV2aWpFdklHT1ZlRW9feF9TTFFlLWhwSXJuc1p5R1FzUHhtLWpXbFRnQlFOZUkwcERaQ3JxLVlVbDd2T0w1bUFaanJNTERqTXFCSHg1UQ?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-am-vacinacao-2026-12-23",
-        "dataPublicacao": "2026-12-23",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "AM",
-        "titulo": "Vacinação contra mpox no AM: quem pode receber o imunizante e como ter acesso",
+        "id": "alert-bh-retoma-vacinacao-2026-12-24",
+        "dataPublicacao": "2026-12-24",
+        "orgaoEmissor": "Prefeitura de BH",
+        "ufRelacionada": "MG",
+        "titulo": "Belo Horizonte retoma a vacinação contra a mpox após recebimento de lote",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Secretaria de Estado de Saúde detalha os critérios de elegibilidade e os postos de atendimento para a vacinação contra mpox no Amazonas após o recebimento de novos lotes.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNQmtJdVYyUjUwdU9zeTdydGJWRDkwTDBabVRqbG9nbm91bWpvTVFrUnYwVzVpbTBsdWh2YmZqMGR4NEptcWRySWtsY1dSOTI4VDluQ0dCLWFiczZwakZtS2JOb0MyRXZjVXRRcUcxdUp5ZUl5NVRpdjF0WlZYeDFfZ3VhOVdZTlVGaEN3bE16ZmNTU05ha3ZYV1F3anhweTJSTEllNkdsTmIzbXp3STYyblNldUpJM2xpemJCMzNlcGx6VkR6QUVTRkMwa0o5emZrUWUtU081ZlN1eGJwNkHSAewBQVVfeXFMTnlpb2FuUlZweU0tSmZsbDZBWklTUWlQMWpKQnE2dHBhSjluUXkyZTNtOS1meXIwbzZMcl9ldHRJNENsX2o3Rnh6NVBucGU1RkJjVHNDMzZoRUJmZXBkM3dwaUhDSTBqd1JwNURIanBwTG5iTGktRHpjRVBzRFFGVlJoUnplUWthRXBZYnAzTVAyWDJDTWV3T18yY1k5MUhGa0lNV2V1cW95Nml0WWVtd3U1NjYxSURsQ045Rk53anI2X1AtRTFIOFh1enlkaGtCMEp3dmpQNUZRbk1JNUxRejdCVXU1dkFrVWZQYWU?oc=5",
+        "resumo": "O município recebeu 83 frascos do imunizante enviados pelo Ministério da Saúde e retoma a vacinação voltada a moradores e pacientes em tratamento na capital mineira.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-go-primeira-morte-2026-12-22",
+        "id": "alert-goias-primeira-morte-2026-12-22",
         "dataPublicacao": "2026-12-22",
         "orgaoEmissor": "EBC / Agência Brasil",
         "ufRelacionada": "GO",
         "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Saúde de Goiás confirmou a primeira morte por Mpox no estado. O país soma seis óbitos no total, com 41 casos confirmados em Goiás e 26 em investigação.",
+        "resumo": "Secretaria de Saúde de Goiás confirma primeira morte pela doença no estado. O país totaliza 3.379 casos e seis óbitos registrados em 2026.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-ba-novas-doses-2026-12-22",
+        "id": "alert-brasil-3379-casos-2026-12-22",
         "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "ba.gov.br",
-        "ufRelacionada": "BA",
-        "titulo": "Bahia recebe novas doses de vacina contra mpox e reforça vigilância",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Governo do Estado da Bahia recebeu novo lote de imunizantes para intensificar a proteção de grupos prioritários durante o período de grande circulação de pessoas.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZlBsODdLeWM4ajRtZENFWEVOZmNSTlJqUnk5SmtTdkZla0kxTzNuQmwwazcwdHhySDU0UUt1dnc2MmdBUXZqUG90dTNCYmsza1o1NkF5a0duTXFuTFNtOEktMnZDZnFfNk9VbEtlX0tHeUVRc2VYaDA0aGxFQ1lqUFJwVHV5NGVEUUxUbnd6TGpvZDlBR2t0QjZ5NnRja0ZKWm5xT3ZtWGt3aDBCUDQ1ZlZMcUtfRVc4NlZLMkNNaw?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-sp-distribuicao-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "EBC / Agência Brasil",
-        "ufRelacionada": "SP",
-        "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "A Secretaria de Estado da Saúde de São Paulo iniciou a distribuição de 2,8 mil frascos da vacina contra mpox, com foco principal na capital para atender pessoas que vivem com HIV/aids e profissionais elegíveis.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
-        "categoria": "Imunização"
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+        "tipo": "nota_tecnica",
+        "resumo": "Balanço divulgado pelo Ministério da Saúde aponta o panorama nacional com 3.379 casos confirmados e 351 hospitalizações no ano de 2026, reforçando a estratégia de imunização dos grupos prioritários.",
+        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+        "categoria": "Epidemiologia"
       }
     ]
   }

@@ -249,7 +249,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação iniciada pela Prefeitura de BH. Doses disponíveis das 08h às 16h.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Ampliação para todas as PVHA independente de contagem de CD4."
+    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
   },
   {
     "id": "mg-2",
@@ -270,7 +270,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para retirada/aplicação na região Centro-Sul de BH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Ampliação para todas as PVHA independente de contagem de CD4."
+    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
   },
   {
     "id": "mg-3",
@@ -291,7 +291,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação em andamento para grupos prioritários da PBH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Ampliação para todas as PVHA independente de contagem de CD4."
+    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
   },
   {
     "id": "mg-4",
@@ -312,7 +312,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para grupos prioritários.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Ampliação para todas as PVHA independente de contagem de CD4."
+    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
   },
   {
     "id": "mg-5",
@@ -333,7 +333,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Referência especial da PBH ativa para laboratoristas e rede privada.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Ampliação para todas as PVHA independente de contagem de CD4."
+    "previsaoFutura": "Doses destinadas a moradores da capital ou pessoas que fazem tratamento em BH."
   },
   {
     "id": "ce-1",
