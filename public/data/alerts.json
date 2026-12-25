@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-ms-prev-carnaval-125mil-2026-12-25",
+    "dataPublicacao": "2026-12-25",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde reforça prevenção contra mpox antes do Carnaval e anuncia 125 mil doses",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Governo federal anuncia ações preventivas direcionadas para as festas de fim de ano e Carnaval, incluindo a chegada de 125 mil doses de vacina.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPVV9iM0I3dVFQd3d6QzBvTWhrQ3V2WDRFajh3U3JvV0VjV3Z3Mkx0OGVtdk12U0F2d3dFcV9rV3B4N2dDQlJ3TldpSlh3RlpNMDV3b0lqVkp3QndwM1hCV09MRzhsQ0xmTi1ub0NKay1KS00xdmlmdXZuTmxvQWhaR0htN3VzRUh1Rnc0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-aeroportos-avisos-mpox-2026-12-25",
+    "dataPublicacao": "2026-12-25",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: aeroportos terão avisos sobre a doença em ação do Ministério da Saúde",
+    "tipo": "alerta_urgente",
+    "resumo": "Aeroportos brasileiros passam a exibir avisos e orientações sobre a mpox como parte da estratégia de vigilância e prevenção para o fim de ano e Carnaval.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVdXSm9jcU9MSkNIV3JORUV3TVZlRmdtTGt5U1M3VFJhUy12d1JCNHNoMmZyQlB1NXJKRks4aERxdWRVU2NsSnBxRkFiT25xYUtxYjFxMmg0VW85QjZoTzUxY2dfZ2JtTmVDWDJDYzBTWTNrNVpPY2JKNTB3NUZYR3VjQ1YzTEJmMUlMdDNQRDFJRWd5UjlveFE5T1c1ZlF0bmh5elIwbHhxM0tNdTAybm9hX010UzRYREFGWUp3NGxtYkh0SWVET0VOM2l0QUxEaWJLVEdScjlhNWM0VWZjV1ZQWF9panM?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-mg-2026-12-24-belo-horizonte-retoma-a-vacina-o-co",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Prefeitura de Belo Horizonte",
+    "ufRelacionada": "MG",
+    "titulo": "Belo Horizonte retoma a vacinação contra a mpox na próxima segunda-feira (28)",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com o recebimento de 83 frascos do imunizante enviados pelo Ministério da Saúde, BH retoma a vacinação para moradores e pacientes em tratamento na capital.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ms-parceria-grindr-aeroportos-2026-12-24",
     "dataPublicacao": "2026-12-24",
     "orgaoEmissor": "Ministério da Saúde",
@@ -108,6 +141,17 @@
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-12-22-brasil-contabiliza-3-379-casos-de-m",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil contabiliza 3.379 casos de mpox e cinco mortes em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço oficial do Ministério da Saúde aponta 3.379 casos e 5 óbitos acumulados no país em 2026, reforçando a importância da vacinação.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-nacional-2026-12-22-goi-s-registra-primeira-morte-por-m",
