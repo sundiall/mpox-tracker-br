@@ -249,7 +249,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação iniciada pela Prefeitura de BH. Doses disponíveis das 08h às 16h.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Vacinação iniciada a partir de 28 de dezembro de 2026 para moradores e pessoas em tratamento na capital."
+    "previsaoFutura": "Vacinação retomada em 28/12/2026."
   },
   {
     "id": "mg-2",
@@ -270,7 +270,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para retirada/aplicação na região Centro-Sul de BH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Retomada da vacinação na próxima segunda-feira (28) para grupos prioritários."
+    "previsaoFutura": "Vacinação retomada em 28/12/2026."
   },
   {
     "id": "mg-3",
@@ -291,7 +291,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação em andamento para grupos prioritários da PBH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Início da imunização em 28 de dezembro de 2026."
+    "previsaoFutura": "Vacinação retomada em 28/12/2026."
   },
   {
     "id": "mg-4",
@@ -312,7 +312,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para grupos prioritários.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Retomada da aplicação das doses em 28 de dezembro."
+    "previsaoFutura": "Vacinação retomada em 28/12/2026."
   },
   {
     "id": "mg-5",
@@ -333,7 +333,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Referência especial da PBH ativa para laboratoristas e rede privada.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Campanha de vacinação retomada em 28/12/2026."
+    "previsaoFutura": "Vacinação retomada em 28/12/2026."
   },
   {
     "id": "ce-1",
@@ -375,7 +375,7 @@
     "dataAtualizacaoStatus": "2026-11-24",
     "notaStatus": "Vacinação ativa/reabastecida segundo comunicado oficial.",
     "fonteStatus": "https://www.saude.df.gov.br/w/vacina-contra-mpox-chega-a-rede-publica-de-saude-do-df",
-    "previsaoFutura": "Manutenção do atendimento estendido na rede do DF."
+    "previsaoFutura": "Postos ampliados na rede distrital."
   },
   {
     "id": "df-2",
@@ -396,7 +396,7 @@
     "dataAtualizacaoStatus": "2026-12-24",
     "notaStatus": "Ampliação para seis postos de vacinação e entrega de 500 frascos ao Distrito Federal.",
     "fonteStatus": "https://www.saude.df.gov.br/w/vacina-contra-mpox-chega-a-rede-publica-de-saude-do-df",
-    "previsaoFutura": "Disponibilidade reforçada para a rede distrital."
+    "previsaoFutura": "Postos ampliados na rede distrital."
   },
   {
     "id": "sc-1",
@@ -480,7 +480,7 @@
     "dataAtualizacaoStatus": "2026-12-24",
     "notaStatus": "Prefeitura de Porto Alegre amplia o público apto a receber a vacina contra Mpox na capital.",
     "fonteStatus": "https://www.estado.rs.gov.br/secretaria-estadual-da-saude-confirma-primeiro-caso-de-mpox-em-2026-e-reforca-importancia-da-prevencao",
-    "previsaoFutura": "Ampliação contínua da vacinação para novos grupos elegíveis."
+    "previsaoFutura": "Ampliação contínua para grupos elegíveis."
   },
   {
     "id": "rs-2",
@@ -501,7 +501,7 @@
     "dataAtualizacaoStatus": "2026-12-24",
     "notaStatus": "Ampliação do público apto a receber a vacina contra Mpox na Capital.",
     "fonteStatus": "https://www.estado.rs.gov.br/secretaria-estadual-da-saude-confirma-primeiro-caso-de-mpox-em-2026-e-reforca-importancia-da-prevencao",
-    "previsaoFutura": "Atendimento aos novos grupos prioritários estabelecidos pela Secretaria Municipal de Saúde."
+    "previsaoFutura": "Ampliação contínua para grupos elegíveis."
   },
   {
     "id": "pe-1",

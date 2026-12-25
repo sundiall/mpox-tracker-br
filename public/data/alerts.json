@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-ms-parceria-grindr-aeroportos-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Ministério da Saúde articula avisos em aeroportos e no aplicativo Grindr",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde firma parcerias com Anvisa, administradores de aeroportos e o aplicativo de encontros Grindr para intensificar alertas de prevenção à mpox durante o período de grande circulação de pessoas.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qV29uUi05WW1nWWlzMXIxbmRtS3phWXk1Yklydy1mWUtXaEtpWHZ1cGVMM3Q1SzFzTXhJLUpqTG02TmR6THk5bjI2QmQ4dDJlWGpsSnU2V0FTZWVOSktvUWMzbG8wSm02dkNfRFJRT2xFckl2dFVLaA?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-mg-retomada-vacinacao-2026-12-24",
     "dataPublicacao": "2026-12-24",
     "orgaoEmissor": "Prefeitura de BH",
@@ -97,6 +108,17 @@
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-12-22-goi-s-registra-primeira-morte-por-m",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "EBC / Agência Brasil",
+    "ufRelacionada": "Nacional",
+    "titulo": "Goiás registra primeira morte por Mpox; país chega a 3.379 casos em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde de Goiás confirma o primeiro óbito por mpox no estado. O Brasil soma 3.379 casos confirmados e seis mortes no total acumulado do ano.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-brasil-3379-casos-2026-12-22",
