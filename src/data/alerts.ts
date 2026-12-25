@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-fim-de-ano-carnaval-2026-12-25",
+    "dataPublicacao": "2026-12-25",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Ministério da Saúde amplia ações de prevenção para festas de fim de ano e Carnaval",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde intensifica articulações com Anvisa, aeroportos, secretarias estaduais e aplicativos de encontros para reforçar a prevenção e a vigilância da mpox durante as festas de fim de ano e o Carnaval.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNlpkRVhqcTFNdGZ0SFFpc1kyTHozSDI3MmVmX2FOWk9WWFdhV0k3WjF3WXExRE1hbjAySHNxX09pUjlkb2xkWV84UDdyWWVtTWNZeER2Wmgyekp4X0I1SjJESkZwdjA4Y01KQmpEZUFxN0s1R2FROHFLZW5QY0dIRUxyRm55b1VZdDRWSFBnT0lVak9udk1LVGk5MnhzNWRUalJSU1V0NXdTdDJ3X2ZkTDJPTVlzd0dlN3lfOW12UFBXLUI4RmRhRg?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-ms-prev-carnaval-125mil-2026-12-25",
     "dataPublicacao": "2026-12-25",
     "orgaoEmissor": "Ministério da Saúde",
@@ -32,6 +43,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Aeroportos brasileiros passam a exibir avisos e orientações sobre a mpox como parte da estratégia de vigilância e prevenção para o fim de ano e Carnaval.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVdXSm9jcU9MSkNIV3JORUV3TVZlRmdtTGt5U1M3VFJhUy12d1JCNHNoMmZyQlB1NXJKRks4aERxdWRVU2NsSnBxRkFiT25xYUtxYjFxMmg0VW85QjZoTzUxY2dfZ2JtTmVDWDJDYzBTWTNrNVpPY2JKNTB3NUZYR3VjQ1YzTEJmMUlMdDNQRDFJRWd5UjlveFE5T1c1ZlF0bmh5elIwbHhxM0tNdTAybm9hX010UzRYREFGWUp3NGxtYkh0SWVET0VOM2l0QUxEaWJLVEdScjlhNWM0VWZjV1ZQWF9panM?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-bh-retomada-vacinacao-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Prefeitura de Belo Horizonte",
+    "ufRelacionada": "MG",
+    "titulo": "BH retoma vacinação contra mpox com novo lote enviado pelo Ministério da Saúde",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura de Belo Horizonte recebe novo lote de 83 frascos enviado pelo Ministério da Saúde e retoma a vacinação contra a mpox na próxima segunda-feira (28) para moradores e pacientes em tratamento na capital.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1UOFdKbzVyQlJqcHcwSzZBVmFTekNWNjNPNDlMR3gtaEFoMGRWUFNac2dFY0JjX2pvaFBhOGtwTjNaWFNNQ2N5azNRMzd5WXhzTWc?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-mg-2026-12-24-belo-horizonte-retoma-a-vacina-o-co",
