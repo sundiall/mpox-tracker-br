@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ms-festas-carnaval-2026-12",
+    "dataPublicacao": "2026-12-26",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde articula ações para prevenir mpox durante festas de fim de ano e Carnaval",
+    "tipo": "alerta_urgente",
+    "resumo": "O Ministério da Saúde intensificou articulações com a Anvisa, aeroportos e plataformas digitais de relacionamento para reforçar a vigilância epidemiológica e a prevenção da mpox diante da alta circulação de pessoas nas festas de fim de ano e no Carnaval.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcFlrRXdwWDhWaU03RnJLc0NKSWZVWmRjc05TVVhldUdPbVNvWXRFMXl6TWZrdEdkcFI3N1pwSFNPekVPVWlyQWtfVWJXTVRDa000YlNEcllRNmNPdnAwYVg4ZmVGMVhRR0lxamhPUnRLSXJ4UjBPWEJpVE9BdHNnUDlhVFFiZ3RtMmRleVlEQXlhdEduMTJISUZ2eENvWnYxNHAzNlV4LTd6Y3N2UUNYZzJkVC1mazVBNGNNbQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-brasil-43mil-casos-2026-12",
+    "dataPublicacao": "2026-12-26",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra cerca de 4,3 mil casos de Mpox em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço atualizado aponta que o Brasil contabiliza cerca de 4,3 mil casos de mpox em 2026, com reforço nas campanhas de vacinação e assistência nos estados afetados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUm5BSVhNMlBPbTJldmFJeHRmVHdtRkFJX2ZXZFY4VkNrRWpQNm9hbmFybnk0Y3dWd19EZTZVdHI2bW82Q0cxR0tGdWgwTTlFcjBOcl9wNFJHYmRPaWl6WnIyQlczUUVHMTBBYzVheHF2UldYcWpxQXRnRVJCcUQ5MmZudFZtUlY2T3pXVzJ1cktBUDFhZHl2bzNjYkU1djNXaGZDNEJQNFlLY2tWTS1tRW5ONUzSAcMBQVVfeXFMUDNERHhaeUc2RHpaY1NrNmQtVERFT0xVdXhjOGl4WDRIMkpTaGgtOG1QT3FCRUV5UGFXSk9Xak9sQUgzVlpQUVRybnpPQXpfeWhRZnRnMEd0cXp2UlFJLXN0c3E2eElEZFBJR3pFazN1U182Ty1ETzFMQkNlSW5rR1JJbFhLRTl4LWV0V2RoVV9LOUhrbDM1YUR2ajc1RWFldnNaakQ3R29mZWNJWk5rYmhvTno5NU1MRzVMRS1FNTl2cUtR?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-br-infomoney-carnaval-2026-12-26",
     "dataPublicacao": "2026-12-26",
     "orgaoEmissor": "InfoMoney",
@@ -252,6 +274,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-fiocruz-alta-casos-2026-12",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Fiocruz",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: alta de casos no Rio de Janeiro, São Paulo, Ceará e Distrito Federal acende alerta",
+    "tipo": "nota_tecnica",
+    "resumo": "Nota da Agência Fiocruz destaca o aumento de diagnósticos de mpox em grandes centros urbanos como RJ, SP, CE e DF, reforçando a necessidade de adesão à vacinação e medidas preventivas.",
+    "linkOficial": "https://agencia.fiocruz.br/mpox-alta-de-casos-no-rio-de-janeiro-sao-paulo-ceara-e-distrito-federal-tem-acendido-alerta-das",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-brasil-balanco-casos-2026-12-22",
