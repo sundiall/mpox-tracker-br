@@ -249,7 +249,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação iniciada pela Prefeitura de BH. Doses disponíveis das 08h às 16h.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Vacinação em andamento para grupos prioritários elegíveis."
+    "previsaoFutura": "Imunização iniciada para grupos prioritários."
   },
   {
     "id": "mg-2",
@@ -270,7 +270,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para retirada/aplicação na região Centro-Sul de BH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Doses aplicadas conforme cronograma municipal."
+    "previsaoFutura": "Imunização iniciada para grupos prioritários."
   },
   {
     "id": "mg-3",
@@ -291,7 +291,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação em andamento para grupos prioritários da PBH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Atendimento contínuo enquanto durarem os estoques do lote."
+    "previsaoFutura": "Imunização em andamento."
   },
   {
     "id": "mg-4",
@@ -312,7 +312,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para grupos prioritários.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Manutenção da imunização para o público-alvo."
+    "previsaoFutura": "Imunização em andamento."
   },
   {
     "id": "mg-5",
@@ -333,7 +333,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Referência especial da PBH ativa para laboratoristas e rede privada.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Distribuição estratégica para postos de referência."
+    "previsaoFutura": "Imunização em andamento."
   },
   {
     "id": "ce-1",
@@ -375,7 +375,7 @@
     "dataAtualizacaoStatus": "2026-11-24",
     "notaStatus": "Vacinação ativa/reabastecida segundo comunicado oficial.",
     "fonteStatus": "https://www.saude.df.gov.br/w/vacina-contra-mpox-chega-a-rede-publica-de-saude-do-df",
-    "previsaoFutura": "Postos ampliados na rede distrital."
+    "previsaoFutura": "Atendimento expandido para 6 postos."
   },
   {
     "id": "df-2",
@@ -480,7 +480,7 @@
     "dataAtualizacaoStatus": "2026-12-24",
     "notaStatus": "Prefeitura de Porto Alegre amplia o público apto a receber a vacina contra Mpox na capital.",
     "fonteStatus": "https://www.estado.rs.gov.br/secretaria-estadual-da-saude-confirma-primeiro-caso-de-mpox-em-2026-e-reforca-importancia-da-prevencao",
-    "previsaoFutura": "Ampliação contínua para grupos elegíveis."
+    "previsaoFutura": "Ampliação contínua para grupos prioritários."
   },
   {
     "id": "rs-2",
@@ -501,7 +501,7 @@
     "dataAtualizacaoStatus": "2026-12-24",
     "notaStatus": "Ampliação do público apto a receber a vacina contra Mpox na Capital.",
     "fonteStatus": "https://www.estado.rs.gov.br/secretaria-estadual-da-saude-confirma-primeiro-caso-de-mpox-em-2026-e-reforca-importancia-da-prevencao",
-    "previsaoFutura": "Ampliação contínua para grupos elegíveis."
+    "previsaoFutura": "Ampliação contínua para grupos prioritários."
   },
   {
     "id": "pe-1",

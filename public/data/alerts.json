@@ -66,6 +66,17 @@
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-mg-2026-12-24-pbh-recebe-doses-da-vacina-contra-m",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Prefeitura de Belo Horizonte",
+    "ufRelacionada": "MG",
+    "titulo": "PBH recebe doses da vacina contra mpox e retoma imunização",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura de Belo Horizonte inicia nova etapa de vacinação para grupos prioritários após recebimento de novo lote de imunizantes.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEh3NDc2QUVhcjd4aEVxU0JEWHpsaEtSdGRXSzVTT0hFOHFFVEw3YnoyQjh3N0pTNjQ5OUE3dGs5dW1VU0VjTDBTVS1LUHJuc29CbTJkbWJDdzgxb216a3NSYVM5OWpEdXhENGlwUGRNdFZRTGJ3RmhfWGY3UXJtZEZxRDAzRWloeWpUS29ZaWFKZThhU3d4WE5mT2Fkd243OTRsRlN3SUJPR0tYTVVpaXR4Um40WVVvNE5kS0w2Ti1pOXc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-mg-bh-retoma-vacinacao-2026-12-24",
     "dataPublicacao": "2026-12-24",
     "orgaoEmissor": "Prefeitura de Belo Horizonte",
@@ -229,6 +240,17 @@
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-brasil-balanco-casos-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil registra 3.379 casos de mpox e reforça importância da vacinação",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço epidemiológico aponta mais de 3,3 mil casos confirmados e 351 hospitalizações em 2026, com queda de casos em alguns grandes centros mas alerta contínuo no Nordeste e Sul.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-nacional-2026-12-22-brasil-tem-3-379-casos-de-mpox-e-ci",
