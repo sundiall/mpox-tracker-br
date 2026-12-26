@@ -1,5 +1,27 @@
 [
   {
+    "id": "alert-ma-aumento-casos-2026-12-25",
+    "dataPublicacao": "2026-12-25",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "MA",
+    "titulo": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Maranhão registrou um aumento de 35% nas notificações de mpox em apenas cinco dias, totalizando 65 casos confirmados, o que acendeu o alerta das autoridades sanitárias locais.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd29FYlBNeEUxS3ZjbkxyTE4tWDQtNmZGSklaQWQ1UUJBYjJlRlN0NG0zTkFReHRaMF9ab2ZzRHJNSXJfb0tpVllZTHRCT0dfa1J4OGhKZ0hqdTFkWVcwN3FPeGxydDdFTVQxYmVOeUwwS29FdkFSbGxDRG5xZVVqQmxwTGZPdlJvamRSSlZ1OHk0MGh6ZExUaUFteHRqSExjNzg4X0ViSDB3Si1rTWliSlRlcmtlRWdlWUpVQUFBbzk5U0c1NGxNdGVHckx0TFpMaE14ZG1iZi1UdkZyd0VIb3FWaDBxcUdHY0dR0gH6AUFVX3lxTE5NZkdScEtiSW9ZSXZIbVpJVmhUVHZlSnRzWTFBLUo0VTdfMFdVQmI0aFFqUjRrWk83cWxSSFBUeUJWa3pka19GVUp2aEVtc2RRX1R4YnJCdFZ1QmdFb2xKbHRISGlhUVc2MDdiRU9SYjEzS0JlRUV6WWd3TEFxcW1MSF9lUE1nbDN5MFcxNlN3ZkxSaEhjOWgzeUxHbVlzYWN5aGZvVTBBTjg2Z3BiZ2EwZWFLSE14U3gyMV9pYk9fWHNnNjJTdnVrM09pTlppcjBOdGljWG96SGt1SmRBV0tEdFZ2R3lyUEFIZkN5SVNUOFBzeWphZ2hMZFE?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-ms-reforco-prevencao-2026-12-25",
+    "dataPublicacao": "2026-12-25",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde reforça medidas de prevenção à mpox",
+    "tipo": "nota_tecnica",
+    "resumo": "O Ministério da Saúde emitiu novas orientações e reforçou as medidas de prevenção, vigilância e assistência à mpox em todo o território nacional para o período de festas de fim de ano e grandes eventos.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVVkNFpNczVjWWFsa2JRam05TzRtRWVveGxDb3BiaThJVnAwczhQRGk2R2ZtN1ZvdlpDckl1ZDYwX0VBdF9vcVEwZy13T2l2M1M1MGxYTFF3bDllR0Q3anJVekU0clhycHVMOWI2RUphS1dlRTZHZmdQQjJLR2p6MmdXNVhBWDBOTFhrRmRLSWhFcHBHNll4NnliRmQyak9QMHVTRXhxQTB1SENPNlNHUkl6aHlRQkVmcmlCQ3p5d2toYmx5SGs4?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ms-fim-de-ano-carnaval-2026-12-25",
     "dataPublicacao": "2026-12-25",
     "orgaoEmissor": "Ministério da Saúde",
@@ -30,6 +52,28 @@
     "tipo": "alerta_urgente",
     "resumo": "Aeroportos brasileiros passam a exibir avisos e orientações sobre a mpox como parte da estratégia de vigilância e prevenção para o fim de ano e Carnaval.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVdXSm9jcU9MSkNIV3JORUV3TVZlRmdtTGt5U1M3VFJhUy12d1JCNHNoMmZyQlB1NXJKRks4aERxdWRVU2NsSnBxRkFiT25xYUtxYjFxMmg0VW85QjZoTzUxY2dfZ2JtTmVDWDJDYzBTWTNrNVpPY2JKNTB3NUZYR3VjQ1YzTEJmMUlMdDNQRDFJRWd5UjlveFE5T1c1ZlF0bmh5elIwbHhxM0tNdTAybm9hX010UzRYREFGWUp3NGxtYkh0SWVET0VOM2l0QUxEaWJLVEdScjlhNWM0VWZjV1ZQWF9panM?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-mg-2026-12-24-bh-retoma-vacina-o-contra-mpox-com",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Prefeitura de Belo Horizonte",
+    "ufRelacionada": "MG",
+    "titulo": "BH retoma vacinação contra mpox com novo lote de 83 frascos a partir de segunda (28)",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura de Belo Horizonte confirmou o recebimento de um novo lote com 83 frascos de vacina contra a mpox enviados pelo Ministério da Saúde. A imunização será retomada na próxima segunda-feira (28) para moradores e pessoas em tratamento na capital.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdW0yUzU3UzJ4S2FGbk1zX1ZabDR4ckhVdFlONzlicVNlcDRzTWE4cjROLUNnckZ2ODhZRFltYkFfR2kyQ2hHX3RENmNIaFoyV3VON0xJa3ZwUXcydHJXbjNfUGhOQWprRnN4VHpwQlk1anNjWU1sd0VYeDFXN1F6UmxVYzd5TU9QVjRqcjByaVNGdFNSZnVyQzJxNWtMTGJzRTZDZEdQYVQySmRTY2xDbW0xUXNHZw?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ms-parcerias-aplicativos-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros",
+    "tipo": "nota_tecnica",
+    "resumo": "O Ministério da Saúde intensificou a articulação interinstitucional com a Anvisa, aeroportos e plataformas digitais de relacionamento para campanhas de conscientização e prevenção direcionadas à mpox.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSXFRWUtBNTRoSjRyeUdOQWt4a0wxdjdIUUM5R0dFenFjSk5TdGJiOEhmZjMyNXpIVFBwbGF6a3gtVFR1ak1TTjdBc0YwOFladlc0TUZJT1NsMGZ4S0JFM3d2NVRwMHBPUWpTRU1oN2NZRmJmRkk5V1hmYlMtaHZuOXBuaVBBY1lQd3pTZlhOVWs1VENoakhzRnZMWVVhNUlRMV9EbjlnR1VLeW5NMl9BRDZ0QXZLbUEtcWhxTmJ3Y2RNZUlFQnk5WGM3Q1JGRWp6OXF3M0JFbVFvOG_SAeoBQVVfeXFMUDZUUlNjaDZfeVZCSEVzaDBJUUVDR1pmMmp6M1dkNkptenF4ZGJodUJ3NWFJT1NCenZjSTBxWWdySVRndnQtV3JFTlV2OVVDd2tNamMxOGZOUzJrYnZmSmFqOHFPcGlTemQ5QjlublB3WUJON0VXNHhxMWN1Zkp0cVRfbF9XVWJvbVNPaG1UZGdlQ05OUmt6Mk5XMnBOQzB6U2RudV9ZUzZDSnhUeFU3SmRaMnYwVGRzOFVaSml4bXl4RXFObFlPNmRLU0tpYy1uVFFWcXZmSERIaHM2aEQ5Q1JYbDA1MmlDWnJB?oc=5",
     "categoria": "Vigilância"
   },
   {
@@ -163,6 +207,17 @@
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-12-22-brasil-tem-3-379-casos-de-mpox-e-ci",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil tem 3.379 casos de mpox e cinco mortes em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Dados consolidados pelo Ministério da Saúde indicam que o Brasil registrou 3.379 casos de mpox e cinco óbitos ao longo de 2026, com 351 hospitalizações. O governo reforça a importância da vacinação dos grupos elegíveis.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-nacional-2026-12-22-brasil-contabiliza-3-379-casos-de-m",
