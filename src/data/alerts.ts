@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-br-infomoney-carnaval-2026-12-26",
+    "dataPublicacao": "2026-12-26",
+    "orgaoEmissor": "InfoMoney",
+    "ufRelacionada": "Nacional",
+    "titulo": "Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas",
+    "tipo": "alerta_urgente",
+    "resumo": "Reportagem aponta desafios na imunização e riscos associados à circulação do vírus com a proximidade do Carnaval.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmFsbXVGN05rM1dLU2dVclU1Y1hFOWo3OG5nLXQxVHJwalpnZGoyczBFVEdrb3o4eEoxeXNzS0ZZYzJRLVZJZ0l2OGdGV25NZzRidDFzUmp1Z0Y2bU8zek53OVo4dVJ2ZnZNVmFIRW1SSHdYMHB1WnVZcFJLTFV4bUdJb2ZRLUJDV20tNXE5REdBREoxMWNYeUhydHNzcnVhN09WWDB2FjFFYld0WEZtZWNvMXBfVmdm0gG-AUFVX3lxTE1DWWJyZVVxVTBKSmEzdWdTaW5rTkdBLTlocHQwdGhWaFRPdkhpQTAwUzFObE1OYm9yUFlydUgydnZfYXQ1dzVQTGJ3TGN0Um5XaERFZ1pfVU1vR0kxbkl0TTJPQXFzcVIzY19wNXkxRVFJeTZ4ZEd6MHpVVU0yQ0NaeWdvUlZfZUhCekZpTGk2Tm4wSDNmYkJ1T3Y1R2dCQ0s5dDlyNDF4WW5PY2gtOVk0emtBMFliUEswWHgtcHc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ma-aumento-casos-2026-12-25",
     "dataPublicacao": "2026-12-25",
     "orgaoEmissor": "G1",
@@ -65,6 +76,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Aeroportos brasileiros passam a exibir avisos e orientações sobre a mpox como parte da estratégia de vigilância e prevenção para o fim de ano e Carnaval.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVdXSm9jcU9MSkNIV3JORUV3TVZlRmdtTGt5U1M3VFJhUy12d1JCNHNoMmZyQlB1NXJKRks4aERxdWRVU2NsSnBxRkFiT25xYUtxYjFxMmg0VW85QjZoTzUxY2dfZ2JtTmVDWDJDYzBTWTNrNVpPY2JKNTB3NUZYR3VjQ1YzTEJmMUlMdDNQRDFJRWd5UjlveFE5T1c1ZlF0bmh5elIwbHhxM0tNdTAybm9hX010UzRYREFGWUp3NGxtYkh0SWVET0VOM2l0QUxEaWJLVEdScjlhNWM0VWZjV1ZQWF9panM?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-mg-bh-retoma-vacinacao-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Prefeitura de Belo Horizonte",
+    "ufRelacionada": "MG",
+    "titulo": "PBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Belo Horizonte retoma a vacinação com novo lote de frascos para o público prioritário a partir da próxima segunda-feira.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEh3NDc2QUVhcjd4aEVxU0JEWHpsaEtSdGRXSzVTT0hFOHFFVEw3YnoyQjh3N0pTNjQ5OUE3dGs5dW1VU0VjTDBTVS1LUHJuc29CbTJkbWJDdzgxb216a3NSYVM5OWpEdXhENGlwUGRNdFZRTGJ3RmhfWGY3UXJtZEZxRDAzRWloeWpUS29ZaWFKZThhU3d4WE5mT2Fkd243OTRsRlN3SUJPR0tYTVVpaXR4Um40WVVvNE5kS0w2Ti1pOXc?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-mg-2026-12-24-bh-retoma-vacina-o-contra-mpox-com",

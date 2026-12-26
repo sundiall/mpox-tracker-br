@@ -1,110 +1,145 @@
 {
-  "timestamp": "2026-12-25T22:29:06.746889-03:00",
-  "totalItensVarredura": 47,
+  "timestamp": "2026-12-26T12:04:47.039229-03:00",
+  "totalItensVarredura": 46,
   "analiseAgente": {
-    "alteracoesEstoque": [],
+    "alteracoesEstoque": [
+      {
+        "siteId": "mg-1",
+        "unidade": "Hospital Eduardo de Menezes",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Recebimento de novos frascos de vacina contra mpox e início da imunização para grupos prioritários.",
+        "previsaoFutura": "Vacinação em andamento para grupos prioritários elegíveis.",
+        "fonte": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados"
+      },
+      {
+        "siteId": "mg-2",
+        "unidade": "URS Centro-Sul / Serviço de Saúde do Viajante",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Prefeitura de Belo Horizonte recebeu novas doses e retomou a vacinação.",
+        "previsaoFutura": "Doses aplicadas conforme cronograma municipal.",
+        "fonte": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados"
+      },
+      {
+        "siteId": "mg-3",
+        "unidade": "CTA / SAE Sagrada Família",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Recebimento de lote de vacinas para grupos prioritários em Belo Horizonte.",
+        "previsaoFutura": "Atendimento contínuo enquanto durarem os estoques do lote.",
+        "fonte": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados"
+      },
+      {
+        "siteId": "mg-4",
+        "unidade": "CTR Orestes Diniz",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Retomada da vacinação contra mpox com novo lote em Belo Horizonte.",
+        "previsaoFutura": "Manutenção da imunização para o público-alvo.",
+        "fonte": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados"
+      },
+      {
+        "siteId": "mg-5",
+        "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital Odilon Behrens)",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Entrega de 1.000 frascos da vacina contra a mpox a Minas Gerais.",
+        "previsaoFutura": "Distribuição estratégica para postos de referência.",
+        "fonte": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados"
+      }
+    ],
     "novosMarcos": [
       {
         "titulo": "Ampliação da Vacinação contra Mpox em Porto Alegre",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Prefeitura de Porto Alegre amplia o público apto a receber a vacina contra Mpox na capital, fortalecendo a imunização dos grupos prioritários."
+        "descricao": "Prefeitura de Porto Alegre amplia o público apto a receber a vacina contra Mpox na capital."
       },
       {
-        "titulo": "Retomada da Vacinação em Belo Horizonte",
+        "titulo": "Articulação Nacional para Festas de Fim de Ano e Carnaval",
         "dataEstimada": "2026-12",
-        "categoria": "vacina",
-        "descricao": "PBH recebe novo lote com 83 frascos enviado pelo Ministério da Saúde e retoma a imunização para grupos prioritários e moradores da capital a partir de 28 de dezembro."
+        "categoria": "vigilancia",
+        "descricao": "Ministério da Saúde articula ações conjuntas com Anvisa, aeroportos e aplicativos de encontros para prevenção à mpox."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-poa-ampliacao-vacinacao-2026-12-25",
-        "dataPublicacao": "2026-12-25",
+        "id": "alert-br-infomoney-carnaval-2026-12-26",
+        "dataPublicacao": "2026-12-26",
+        "orgaoEmissor": "InfoMoney",
+        "ufRelacionada": "Nacional",
+        "titulo": "Carnaval no Brasil enfrenta ameaça da mpox em meio a falhas no acesso às vacinas",
+        "tipo": "alerta_urgente",
+        "resumo": "Reportagem aponta desafios na imunização e riscos associados à circulação do vírus com a proximidade do Carnaval.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmFsbXVGN05rM1dLU2dVclU1Y1hFOWo3OG5nLXQxVHJwalpnZGoyczBFVEdrb3o4eEoxeXNzS0ZZYzJRLVZJZ0l2OGdGV25NZzRidDFzUmp1Z0Y2bU8zek53OVo4dVJ2ZnZNVmFIRW1SSHdYMHB1WnVZcFJLTFV4bUdJb2ZRLUJDV20tNXE5REdBREoxMWNYeUhydHNzcnVhN09WWDB2FjFFYld0WEZtZWNvMXBfVmdm0gG-AUFVX3lxTE1DWWJyZVVxVTBKSmEzdWdTaW5rTkdBLTlocHQwdGhWaFRPdkhpQTAwUzFObE1OYm9yUFlydUgydnZfYXQ1dzVQTGJ3TGN0Um5XaERFZ1pfVU1vR0kxbkl0TTJPQXFzcVIzY19wNXkxRVFJeTZ4ZEd6MHpVVU0yQ0NaeWdvUlZfZUhCekZpTGk2Tm4wSDNmYkJ1T3Y1R2dCQ0s5dDlyNDF4WW5PY2gtOVk0emtBMFliUEswWHgtcHc?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-rs-poa-ampliacao-2026-12-26",
+        "dataPublicacao": "2026-12-26",
         "orgaoEmissor": "Prefeitura de Porto Alegre",
         "ufRelacionada": "RS",
         "titulo": "Saúde amplia público apto a receber a vacina contra Mpox na Capital",
         "tipo": "disponibilidade_vacina",
-        "resumo": "A Prefeitura de Porto Alegre anunciou a ampliação do público apto a receber a vacina contra Mpox na capital, contemplando novos grupos prioritários com o objetivo de conter a circulação do vírus.",
+        "resumo": "Prefeitura de Porto Alegre amplia as diretrizes de elegibilidade para a vacinação contra Mpox.",
         "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ma-aumento-casos-2026-12-25",
-        "dataPublicacao": "2026-12-25",
-        "orgaoEmissor": "G1",
-        "ufRelacionada": "MA",
-        "titulo": "Notificações de mpox aumentam 35% em cinco dias no Maranhão; estado tem 65 casos confirmados",
-        "tipo": "alerta_urgente",
-        "resumo": "O estado do Maranhão registrou um aumento de 35% nas notificações de mpox em apenas cinco dias, totalizando 65 casos confirmados, o que acendeu o alerta das autoridades sanitárias locais.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQd29FYlBNeEUxS3ZjbkxyTE4tWDQtNmZGSklaQWQ1UUJBYjJlRlN0NG0zTkFReHRaMF9ab2ZzRHJNSXJfb0tpVllZTHRCT0dfa1J4OGhKZ0hqdTFkWVcwN3FPeGxydDdFTVQxYmVOeUwwS29FdkFSbGxDRG5xZVVqQmxwTGZPdlJvamRSSlZ1OHk0MGh6ZExUaUFteHRqSExjNzg4X0ViSDB3Si1rTWliSlRlcmtlRWdlWUpVQUFBbzk5U0c1NGxNdGVHckx0TFpMaE14ZG1iZi1UdkZyd0VIb3FWaDBxcUdHY0dR0gH6AUFVX3lxTE5NZkdScEtiSW9ZSXZIbVpJVmhUVHZlSnRzWTFBLUo0VTdfMFdVQmI0aFFqUjRrWk83cWxSSFBUeUJWa3pka19GVUp2aEVtc2RRX1R4YnJCdFZ1QmdFb2xKbHRISGlhUVc2MDdiRU9SYjEzS0JlRUV6WWd3TEFxcW1MSF9lUE1nbDN5MFcxNlN3ZkxSaEhjOWgzeUxHbVlzYWN5aGZvVTBBTjg2Z3BiZ2EwZWFLSE14U3gyMV9pYk9fWHNnNjJTdnVrM09pTlppcjBOdGljWG96SGt1SmRBV0tEdFZ2R3lyUEFIZkN5SVNUOFBzeWphZ2hMZFE?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-ms-reforco-prevencao-2026-12-25",
+        "id": "alert-br-ms-prevencao-2026-12-25",
         "dataPublicacao": "2026-12-25",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Ministério da Saúde reforça medidas de prevenção à mpox",
         "tipo": "nota_tecnica",
-        "resumo": "O Ministério da Saúde emitiu novas orientações e reforçou as medidas de prevenção, vigilância e assistência à mpox em todo o território nacional para o período de festas de fim de ano e grandes eventos.",
+        "resumo": "Governo federal intensifica recomendações de vigilância e prevenção em todo o território nacional.",
         "linkOficial": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVVkNFpNczVjWWFsa2JRam05TzRtRWVveGxDb3BiaThJVnAwczhQRGk2R2ZtN1ZvdlpDckl1ZDYwX0VBdF9vcVEwZy13T2l2M1M1MGxYTFF3bDllR0Q3anJVekU0clhycHVMOWI2RUphS1dlRTZHZmdQQjJLR2p6MmdXNVhBWDBOTFhrRmRLSWhFcHBHNll4NnliRmQyak9QMHVTRXhxQTB1SENPNlNHUkl6aHlRQkVmcmlCQ3p5d2toYmx5SGs4?oc=5",
-        "categoria": "Epidemiologia"
+        "categoria": "Vigilância"
       },
       {
-        "id": "alert-bh-retomada-vacinacao-2026-12-24",
+        "id": "alert-mg-bh-retoma-vacinacao-2026-12-24",
         "dataPublicacao": "2026-12-24",
         "orgaoEmissor": "Prefeitura de Belo Horizonte",
         "ufRelacionada": "MG",
-        "titulo": "BH retoma vacinação contra mpox com novo lote de 83 frascos a partir de segunda (28)",
+        "titulo": "PBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários",
         "tipo": "disponibilidade_vacina",
-        "resumo": "A Prefeitura de Belo Horizonte confirmou o recebimento de um novo lote com 83 frascos de vacina contra a mpox enviados pelo Ministério da Saúde. A imunização será retomada na próxima segunda-feira (28) para moradores e pessoas em tratamento na capital.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdW0yUzU3UzJ4S2FGbk1zX1ZabDR4ckhVdFlONzlicVNlcDRzTWE4cjROLUNnckZ2ODhZRFltYkFfR2kyQ2hHX3RENmNIaFoyV3VON0xJa3ZwUXcydHJXbjNfUGhOQWprRnN4VHpwQlk1anNjWU1sd0VYeDFXN1F6UmxVYzd5TU9QVjRqcjByaVNGdFNSZnVyQzJxNWtMTGJzRTZDZEdQYVQySmRTY2xDbW0xUXNHZw?oc=5",
+        "resumo": "Belo Horizonte retoma a vacinação com novo lote de frascos para o público prioritário a partir da próxima segunda-feira.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEh3NDc2QUVhcjd4aEVxU0JEWHpsaEtSdGRXSzVTT0hFOHFFVEw3YnoyQjh3N0pTNjQ5OUE3dGs5dW1VU0VjTDBTVS1LUHJuc29CbTJkbWJDdzgxb216a3NSYVM5OWpEdXhENGlwUGRNdFZRTGJ3RmhfWGY3UXJtZEZxRDAzRWloeWpUS29ZaWFKZThhU3d4WE5mT2Fkd243OTRsRlN3SUJPR0tYTVVpaXR4Um40WVVvNE5kS0w2Ti1pOXc?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ms-parcerias-aplicativos-2026-12-24",
+        "id": "alert-br-acoes-anvisa-aplicativos-2026-12-24",
         "dataPublicacao": "2026-12-24",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros",
         "tipo": "nota_tecnica",
-        "resumo": "O Ministério da Saúde intensificou a articulação interinstitucional com a Anvisa, aeroportos e plataformas digitais de relacionamento para campanhas de conscientização e prevenção direcionadas à mpox.",
+        "resumo": "Estratégia multissetorial busca ampliar campanhas de conscientização e controle sanitário em pontos de entrada e plataformas digitais.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSXFRWUtBNTRoSjRyeUdOQWt4a0wxdjdIUUM5R0dFenFjSk5TdGJiOEhmZjMyNXpIVFBwbGF6a3gtVFR1ak1TTjdBc0YwOFladlc0TUZJT1NsMGZ4S0JFM3d2NVRwMHBPUWpTRU1oN2NZRmJmRkk5V1hmYlMtaHZuOXBuaVBBY1lQd3pTZlhOVWs1VENoakhzRnZMWVVhNUlRMV9EbjlnR1VLeW5NMl9BRDZ0QXZLbUEtcWhxTmJ3Y2RNZUlFQnk5WGM3Q1JGRWp6OXF3M0JFbVFvOG_SAeoBQVVfeXFMUDZUUlNjaDZfeVZCSEVzaDBJUUVDR1pmMmp6M1dkNkptenF4ZGJodUJ3NWFJT1NCenZjSTBxWWdySVRndnQtV3JFTlV2OVVDd2tNamMxOGZOUzJrYnZmSmFqOHFPcGlTemQ5QjlublB3WUJON0VXNHhxMWN1Zkp0cVRfbF9XVWJvbVNPaG1UZGdlQ05OUmt6Mk5XMnBOQzB6U2RudV9ZUzZDSnhUeFU3SmRaMnYwVGRzOFVaSml4bXl4RXFObFlPNmRLU0tpYy1uVFFWcXZmSERIaHM2aEQ5Q1JYbDA1MmlDWnJB?oc=5",
         "categoria": "Vigilância"
       },
       {
         "id": "alert-go-primeira-morte-2026-12-22",
         "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "Secretaria de Saúde de Goiás",
+        "orgaoEmissor": "SES-GO / Agência Brasil",
         "ufRelacionada": "GO",
         "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
         "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Saúde de Goiás confirmou a primeira morte decorrente de mpox no estado. O boletim aponta 41 casos confirmados e outros 26 em investigação, elevando o total de óbitos no país para seis.",
+        "resumo": "Secretaria de Saúde de Goiás confirma óbito e destaca monitoramento de 26 casos suspeitos no estado.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-br-balanco-casos-2026-12-22",
+        "id": "alert-br-balanco-geral-2026-12-22",
         "dataPublicacao": "2026-12-22",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
         "titulo": "Brasil tem 3.379 casos de mpox e cinco mortes em 2026",
         "tipo": "nota_tecnica",
-        "resumo": "Dados consolidados pelo Ministério da Saúde indicam que o Brasil registrou 3.379 casos de mpox e cinco óbitos ao longo de 2026, com 351 hospitalizações. O governo reforça a importância da vacinação dos grupos elegíveis.",
+        "resumo": "Balanço oficial aponta 3.379 casos confirmados, 351 internações e cinco óbitos acumulados no país ao longo de 2026.",
         "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
         "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-sp-distribuicao-vacinacao-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "São Paulo distribui 2,8 mil frascos de vacina contra vírus Mpox",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "O Governo do Estado de São Paulo distribuiu 2.800 frascos do imunizante contra a mpox, sendo 2 mil destinados à capital para atendimento a pessoas vivendo com HIV/aids e profissionais de saúde elegíveis.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/sao-paulo-distribui-2800-frascos-de-vacina-contra-virus-mpox",
-        "categoria": "Imunização"
       }
     ]
   }
