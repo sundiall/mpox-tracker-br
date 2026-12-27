@@ -264,6 +264,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-brasil-3380-casos-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil tem quase 3.380 casos de mpox e Saúde reforça alerta",
+    "tipo": "nota_tecnica",
+    "resumo": "Balanço epidemiológico nacional aponta 3.379 a 3.380 casos confirmados de mpox em 2026, com 351 hospitalizações e reforço na importância da vacinação.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-fiocruz-alta-casos-2026-12",
     "dataPublicacao": "2026-12-22",
     "orgaoEmissor": "Fiocruz",
