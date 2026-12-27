@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-ro-casos-2026-12-27",
+    "dataPublicacao": "2026-12-27",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "RO",
+    "titulo": "Rondônia registra 19 casos confirmados de mpox em 2026",
+    "tipo": "nota_tecnica",
+    "resumo": "Levantamento aponta que o estado de Rondônia contabiliza 19 casos confirmados de mpox ao longo de 2026, com monitoramento ativo pela Secretaria de Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFpCQjJ4eUdGeENTV3RVWDNoQkdIa1hZUk9MLXpXeS05aTBfblQxVnBybjFWbUQxcEFMWFRxVUdRekdlRDkxU19ra3VsTzVqTnNZMVdiVmE4U0ZsR0NXWHUwa1Z6eDRfcWdyby1PbEVNRDBGbnhLUTRlamxSMjdnYVcyZE1qc1hYYTlr0gGaAUFVX3lxTE44WmxseFQ5RW5NM3RuVVF2bWNYcVFVQzRCTjRLczVtZ25rU1VwOUFFNE94eHdlcjBZUWxaNEwyV21zaDNMME0xVG8xVlNjbnpiLW1JNHdjYkR4LUdKa1piaTlXaGJsYUFNTGlxTEVJaW11ZlZBc1Rhb2NqSFJqN19ucnJRWFhOUHZGcDBUODkzSzI2dVk3RTUxWHc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-rs-ampliacao-vacinacao-2026-12-27",
+    "dataPublicacao": "2026-12-27",
+    "orgaoEmissor": "Prefeitura de Porto Alegre",
+    "ufRelacionada": "RS",
+    "titulo": "Porto Alegre amplia público apto a receber a vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Secretaria Municipal de Saúde de Porto Alegre ampliou o escopo do público prioritário elegível para a imunização contra mpox na capital gaúcha.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-ms-festas-carnaval-2026-12",
     "dataPublicacao": "2026-12-26",
     "orgaoEmissor": "Ministério da Saúde",
@@ -97,6 +119,28 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "alerta_urgente",
     "resumo": "Aeroportos brasileiros passam a exibir avisos e orientações sobre a mpox como parte da estratégia de vigilância e prevenção para o fim de ano e Carnaval.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOOVdXSm9jcU9MSkNIV3JORUV3TVZlRmdtTGt5U1M3VFJhUy12d1JCNHNoMmZyQlB1NXJKRks4aERxdWRVU2NsSnBxRkFiT25xYUtxYjFxMmg0VW85QjZoTzUxY2dfZ2JtTmVDWDJDYzBTWTNrNVpPY2JKNTB3NUZYR3VjQ1YzTEJmMUlMdDNQRDFJRWd5UjlveFE5T1c1ZlF0bmh5elIwbHhxM0tNdTAybm9hX010UzRYREFGWUp3NGxtYkh0SWVET0VOM2l0QUxEaWJLVEdScjlhNWM0VWZjV1ZQWF9panM?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-mg-2026-12-24-belo-horizonte-recebe-novas-doses-e",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Prefeitura de Belo Horizonte",
+    "ufRelacionada": "MG",
+    "titulo": "Belo Horizonte recebe novas doses e retoma vacinação para grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Prefeitura de Belo Horizonte confirmou o recebimento de novo lote de imunizantes e o início da aplicação para os grupos prioritários definidos pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEh3NDc2QUVhcjd4aEVxU0JEWHpsaEtSdGRXSzVTT0hFOHFFVEw3YnoyQjh3N0pTNjQ5OUE3dGs5dW1VU0VjTDBTVS1LUHJuc29CbTJkbWJDdzgxb216a3NSYVM5OWpEdXhENGlwUGRNdFZRTGJ3RmhfWGY3UXJtZEZxRDAzRWloeWpUS29ZaWFKZThhU3d4WE5mT2Fkd243OTRsRlN3SUJPR0tYTVVpaXR4Um40WVVvNE5kS0w2Ti1pOXc?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-acoes-fim-de-ano-2026-12-24",
+    "dataPublicacao": "2026-12-24",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Ministério da Saúde articula ações conjuntas com Anvisa, aeroportos e aplicativos de encontros",
+    "tipo": "nota_tecnica",
+    "resumo": "Em esforço de vigilância intensificada para as festas de fim de ano e Carnaval, o Ministério da Saúde articula parcerias estratégicas com aeroportos, Anvisa e plataformas digitais.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSXFRWUtBNTRoSjRyeUdOQWt4a0wxdjdIUUM5R0dFenFjSk5TdGJiOEhmZjMyNXpIVFBwbGF6a3gtVFR1ak1TTjdBc0YwOFladlc0TUZJT1NsMGZ4S0JFM3d2NVRwMHBPUWpTRU1oN2NZRmJmRkk5V1hmYlMtaHZuOXBuaVBBY1lQd3pTZlhOVWs1VENoakhzRnZMWVVhNUlRMV9EbjlnR1VLeW5NMl9BRDZ0QXZLbUEtcWhxTmJ3Y2RNZUlFQnk5WGM3Q1JGRWp6OXF3M0JFbVFvOG_SAeoBQVVfeXFMUDZUUlNjaDZfeVZCSEVzaDBJUUVDR1pmMmp6M1dkNkptenF4ZGJodUJ3NWFJT1NCenZjSTBxWWdySVRndnQtV3JFTlV2OVVDd2tNamMxOGZOUzJrYnZmSmFqOHFPcGlTemQ5QjlublB3WUJON0VXNHhxMWN1Zkp0cVRfbF9XVWjvbVNPaG1UZGdlQ05OUmt6Mk5XMnBOQzB6U2RudV9ZUzZDSnhUeFU3SmRaMnYwVGRzOFVaSml4bXl4RXFObFlPNmRLU0tpYy1uVFFWcXZmSERIaHM2aEQ5Q1JYbDA1MmlDWnJB?oc=5",
     "categoria": "Vigilância"
   },
   {
@@ -274,6 +318,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-go-2026-12-22-goi-s-registra-a-primeira-morte-por",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "SES-GO",
+    "ufRelacionada": "GO",
+    "titulo": "Goiás registra a primeira morte por mpox e investiga 26 casos",
+    "tipo": "alerta_urgente",
+    "resumo": "A Secretaria de Saúde de Goiás confirmou o primeiro óbito por mpox no estado. O país acumula 6 óbitos e 3.379 casos confirmados no ano de 2026.",
+    "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-brasil-3380-casos-2026-12-22",
