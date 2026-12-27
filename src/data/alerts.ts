@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rondonia-casos-2026-12-27",
+    "dataPublicacao": "2026-12-27",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "RO",
+    "titulo": "Mpox: Rondônia registra 19 casos confirmados em 2026; veja cenário da doença",
+    "tipo": "nota_tecnica",
+    "resumo": "Levantamento aponta que o estado de Rondônia contabiliza 19 casos confirmados de mpox ao longo de 2026, mantendo vigilância ativa.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaFpCQjJ4eUdGeENTV3RVWDNoQkdIa1hZUk9MLXpXeS05aTBfblQxVnBybjFWbUQxcEFMWFRxVUdRekdlRDkxU19ra3VsTzVqTnNZMVdiVmE4U0ZsR0NXWHUwa1Z6eDRfcWdyby1PbEVNRDBGbnhLUTRlamxSMjdnYVcyZE1qc1hYYTlr0gGaAUFVX3lxTE44WmxseFQ5RW5NM3RuVVF2bWNYcVFVQzRCTjRLczVtZ25rU1VwOUFFNE94eHdlcjBZUWxaNEwyV21zaDNMME0xVG8xVlNjbnpiLW1JNHdjYkR4LUdKa1piaTlXaGJsYUFNTGlxTEVJaW11ZlZBc1Rhb2NqSFJqN19ucnJRWFhOUHZGcDBUODkzSzI2dVk3RTUxWHc?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ro-casos-2026-12-27",
     "dataPublicacao": "2026-12-27",
     "orgaoEmissor": "G1",
