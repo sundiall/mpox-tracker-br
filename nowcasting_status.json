@@ -1,23 +1,23 @@
 {
-  "latest_uf_vintage_as_of_utc": "2026-12-15T22:06:45Z",
-  "uf_weekly_periods_collected": 3,
+  "latest_uf_vintage_as_of_utc": "2026-12-28T22:53:08Z",
+  "uf_weekly_periods_collected": 4,
   "min_periods_for_pooled_nowcast": 4,
   "recommended_periods_for_hierarchical_nowcast": 8,
-  "periods_remaining_for_min_operational": 1,
-  "periods_remaining_for_full_hierarchical": 5,
-  "maturity_tier": "Fase 1: Semilla Transicional (Prior Dirichlet + Revisiones Nacionales)",
-  "ready_for_primary_timesfm_input": false,
+  "periods_remaining_for_min_operational": 0,
+  "periods_remaining_for_full_hierarchical": 4,
+  "maturity_tier": "Fase 2: Operativo Pooled (4-7 cortes semanales UF)",
+  "ready_for_primary_timesfm_input": true,
   "dirichlet_alpha_posterior": [
     0.8,
-    72.533,
-    27.133,
-    10.933
+    76.133,
+    32.6,
+    11.533
   ],
   "estimated_cumulative_completeness_by_lag_week": {
     "d=0": 0.007,
-    "d=1": 0.658,
-    "d=2": 0.901,
+    "d=1": 0.635,
+    "d=2": 0.904,
     "d=3": 1.0
   },
-  "national_cohort_transitions_used": 12
+  "national_cohort_transitions_used": 15
 }

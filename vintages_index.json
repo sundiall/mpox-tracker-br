@@ -1,20 +1,20 @@
 {
   "schema_version": "1.1.0",
-  "national_distinct_vintages": 16,
-  "uf_panel_distinct_vintages": 11,
-  "uf_distinct_epi_weeks": 3,
+  "national_distinct_vintages": 17,
+  "uf_panel_distinct_vintages": 12,
+  "uf_distinct_epi_weeks": 4,
   "latest_uf_vintage": {
-    "vintage_id": "uf_vintage_2026-12-15_623f464",
-    "file": "vintages/uf_panel/vintage_uf_20261215T220645Z_623f464.csv",
-    "as_of_utc": "2026-12-15T22:06:45Z",
-    "as_of_date": "2026-12-15",
-    "as_of_epi_week": "2026-SE50",
-    "source_main_commit": "623f464ca88b3e6d146ffd908407eab2feab6cd8",
-    "time_series_blob_sha256": "40bdf54f2250fb77e7ce9c5601d0750b4009b1dcd38ef854e6041d139f23bdb7",
-    "canonical_panel_sha256": "7f93fdb5a7d7791fe74b91cbf6200c095fc38a558247e0eed1cc9ef50d7a56bb",
-    "total_confirmados_27ufs": 17381,
-    "total_provaveis_27ufs": 507,
-    "max_consolidated_week": "2026-SE49"
+    "vintage_id": "uf_vintage_2026-12-28_ae36d3c",
+    "file": "vintages/uf_panel/vintage_uf_20261228T225308Z_ae36d3c.csv",
+    "as_of_utc": "2026-12-28T22:53:08Z",
+    "as_of_date": "2026-12-28",
+    "as_of_epi_week": "2026-SE52",
+    "source_main_commit": "ae36d3c084dd510baf4b1280f1fd502ff07d1770",
+    "time_series_blob_sha256": "79ccb2a94df64280d4f3e432b985e2342a39af3c83b48a7075caad870b96e7ae",
+    "canonical_panel_sha256": "64997586580e2d629afaf81f91acb7c323698db50d4eaa51650bed2e38bb584d",
+    "total_confirmados_27ufs": 18013,
+    "total_provaveis_27ufs": 531,
+    "max_consolidated_week": "2026-SE50"
   },
   "uf_vintages": [
     {
@@ -159,6 +159,19 @@
       "total_confirmados_27ufs": 17381,
       "total_provaveis_27ufs": 507,
       "max_consolidated_week": "2026-SE49"
+    },
+    {
+      "vintage_id": "uf_vintage_2026-12-28_ae36d3c",
+      "file": "vintages/uf_panel/vintage_uf_20261228T225308Z_ae36d3c.csv",
+      "as_of_utc": "2026-12-28T22:53:08Z",
+      "as_of_date": "2026-12-28",
+      "as_of_epi_week": "2026-SE52",
+      "source_main_commit": "ae36d3c084dd510baf4b1280f1fd502ff07d1770",
+      "time_series_blob_sha256": "79ccb2a94df64280d4f3e432b985e2342a39af3c83b48a7075caad870b96e7ae",
+      "canonical_panel_sha256": "64997586580e2d629afaf81f91acb7c323698db50d4eaa51650bed2e38bb584d",
+      "total_confirmados_27ufs": 18013,
+      "total_provaveis_27ufs": 531,
+      "max_consolidated_week": "2026-SE50"
     }
   ]
 }
