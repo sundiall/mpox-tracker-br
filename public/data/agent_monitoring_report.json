@@ -1,99 +1,141 @@
 {
-  "timestamp": "2026-12-28T09:08:03.773598-03:00",
-  "totalItensVarredura": 47,
+  "timestamp": "2026-12-28T19:52:31.295942-03:00",
+  "totalItensVarredura": 45,
   "analiseAgente": {
-    "alteracoesEstoque": [],
-    "novosMarcos": [
+    "alteracoesEstoque": [
       {
-        "titulo": "Ampliação da Vacinação em Porto Alegre",
-        "dataEstimada": "2026-12",
-        "categoria": "vacina",
-        "descricao": "Prefeitura de Porto Alegre amplia o público apto a receber a vacina contra Mpox na capital."
+        "siteId": "mg-1",
+        "unidade": "Hospital Eduardo de Menezes",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Prefeitura de Belo Horizonte retomou a vacinação contra mpox de grupos prioritários com novo lote de doses.",
+        "previsaoFutura": "Vans e postos abertos para grupos prioritários elegíveis.",
+        "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5"
       },
       {
-        "titulo": "Retomada da Vacinação em Belo Horizonte",
+        "siteId": "mg-2",
+        "unidade": "URS Centro-Sul / Serviço de Saúde do Viajante",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Retomada da vacinação contra mpox em Belo Horizonte com novo lote.",
+        "previsaoFutura": "Atendimento aos grupos prioritários.",
+        "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5"
+      },
+      {
+        "siteId": "mg-3",
+        "unidade": "CTA / SAE Sagrada Família",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Retomada da vacinação em BH.",
+        "previsaoFutura": "Doses aplicadas conforme diretrizes do Ministério da Saúde.",
+        "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5"
+      },
+      {
+        "siteId": "mg-4",
+        "unidade": "CTR Orestes Diniz",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Retomada da vacinação em Belo Horizonte.",
+        "previsaoFutura": "Atendimento regular aos grupos prioritários.",
+        "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5"
+      },
+      {
+        "siteId": "mg-5",
+        "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital Odilon Behrens)",
+        "uf": "MG",
+        "statusEstoque": "disponivel",
+        "motivo": "Retomada da vacinação em Belo Horizonte com novo lote.",
+        "previsaoFutura": "Doses disponíveis para imunização.",
+        "fonte": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5"
+      },
+      {
+        "siteId": "rs-1",
+        "unidade": "CRIE Rio Grande do Sul — Hospital Sanatório Partenon (HSP / SES-RS)",
+        "uf": "RS",
+        "statusEstoque": "disponivel",
+        "motivo": "Prefeitura de Porto Alegre amplia público apto a receber a vacina contra Mpox na capital.",
+        "previsaoFutura": "Ampliação contínua da cobertura para novos grupos prioritários.",
+        "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5"
+      },
+      {
+        "siteId": "rs-2",
+        "unidade": "Centro de Saúde Santa Marta (CTA/SAE Porto Alegre)",
+        "uf": "RS",
+        "statusEstoque": "disponivel",
+        "motivo": "Ampliação da vacinação contra mpox na capital gaúcha.",
+        "previsaoFutura": "Atendimento a grupos ampliados.",
+        "fonte": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5"
+      }
+    ],
+    "novosMarcos": [
+      {
+        "titulo": "Ampliação da Vacinação contra Mpox em Porto Alegre",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "PBH recebe novo lote de doses e inicia a imunização para grupos prioritários."
+        "descricao": "Prefeitura de Porto Alegre amplia o público elegível para receber doses da vacina contra mpox no SUS."
+      },
+      {
+        "titulo": "Retomada da Imunização em Belo Horizonte",
+        "dataEstimada": "2026-12",
+        "categoria": "vacina",
+        "descricao": "PBH recebe novo lote de doses e retoma a vacinação de grupos prioritários."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-porto-alegre-ampliacao-2026-12-27",
+        "id": "alert-acre-isolamento-2026-12-28",
+        "dataPublicacao": "2026-12-28",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "AC",
+        "titulo": "Paciente diagnosticado com mpox após chegar ao Acre segue em isolamento domiciliar",
+        "tipo": "alerta_urgente",
+        "resumo": "Secretaria de Saúde do Acre confirma paciente com diagnóstico de mpox em isolamento domiciliar após chegada ao estado.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUlWY0V3LTNxMmZnMFhyTlU1Tld5eTBhQ1JqR0VadFBNV2RkQ1dtejNrX1otcDNScWhBZTZZLWtWVkk2X3BIWFVyUXRReFNqNnJ0emNHMk1QR2ZyMjJ1WjlYa2czTXUwQ09YSGtCOVNUT3hta1NiVjN1VE1pcjg5MU93eEhrUE5YaDNjanZYUlFoT3laNlJWLXVYZTNpWVc0SlFNUUxsYnN2aVhaMS1vX1JrTGhIMXFlbEVYWVJ5SWx4Yk84VmYtZ3pGUkJQS1Exd2RnZzBLRGZ6LU1ETzl30gHuAUFVX3lxTFBwVmNGQUFEbzVUSmtQODlNTjRENzNPaVV1Ui1ubFJWR1FJQk0ydERRdEozMVJjbTJaZ1A3eTlXNGl3LXhzZWk1a2NWWFc2bGFTZWNGM3Y0M1lQYXhpTGx1UDFvYWZsSlB4dS1tRFJhbmFhcTI4allzaUhZMUhTVmlfWFR1dVdZcG5zcG8zLUwzN19LMEU1TUxtT254Y2YwaW85UmpWdHZudERtV2FXc3NHN3JGdzZES3p5U205TEVGM2ZpOG9ETlh6TVU4cjNPRUs5OWtMSFFVcjk4UU9DUlBxV2wwcUY3FnFnLVRqdkE?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-belem-casos-2026-12-28",
+        "dataPublicacao": "2026-12-28",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "PA",
+        "titulo": "Belém registra 15 casos de mpox em 2026; veja onde buscar atendimento",
+        "tipo": "nota_tecnica",
+        "resumo": "Município de Belém acumula 15 confirmações de mpox ao longo de 2026, com orientações sobre locais de atendimento para a população.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzB2cDdERTBaWnpHX2ctX2J2c05IZTZJQ1RGS2NqOHlVemo0aFhNR2g2dk1tNi0zVkY5OXltZW1JNjRtLXFpaDlIdWRWZjdpSF9xY1pGQ2hvVmJQS3N3M2dXX1p2Tno4bjhBUkVUQkNSQzRXU2tId3BRXzNNbTh1a2lacGgtV1ctOGJMYTlKNGVIejdMU2RDMzg0bndwNlJpU2dfN0hNRFBmekw5a0JFVnFwZy1LWmI2MkFZTkswRdIBzgFBVV95cUxPdlUzeGFDQnNGZnAzR1dDZTRfMEUxQjFxZHpqb3c4YVlselZ3ZWVFZ1luWWtRczNZLU5mZFBKcHJ3MnJyeWJRR21ETlQ2OEpCZkJNdkhzQW5zdkU2YU1UdzV5SmhfeG1tR0wxZnBnZURLa1ZVYVV0OFphQXE3Z1JOeDhCaG1KMmlyWmUyWXJ5UTM3Mm05WktYS19YWGo5Qkg1aFRPOXpHYmVTbVFoLXdaXzdwUFZXUTRjbVFINzdPNzlIRGZHazFPWTdSa0hudw?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-piaui-alerta-2026-12-28",
+        "dataPublicacao": "2026-12-28",
+        "orgaoEmissor": "UFPI",
+        "ufRelacionada": "PI",
+        "titulo": "CIATEN emite alerta epidemiológico sobre Mpox e aponta 30 casos confirmados no Piauí em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Centro de Informações Estratégicas em Vigilância em Saúde do Piauí (CIATEN) emite alerta epidemiológico após registrar 30 casos confirmados da doença no estado em 2026.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSXdYN3E5S19EWmRMX3A2b1JTbk5qakNfWlhDQmhRYW1aWjRYbmRwVmt1RE04MmhoRFQwSEtHRXVpZG4wdVZGaHhkNXd6ZEUtcFZkYnBRMDR3Ym1ZOXJCcTZ0aHBWbkp2cVQ1SkhaSi1ENjhGcXdyUURucXpfNENsLUpTeWhPZlp0YVRHeE9hWW1QSGtKakVoQktMX2ltcFJUZnFDZjV3WUlfZEtSU3U5WWdXeEl1ME1FaHVoSVdFWnhfQmh4bVRHSHpDcVVYbHcxZXc?oc=5",
+        "categoria": "Vigilância"
+      },
+      {
+        "id": "alert-bh-retomada-vacinacao-2026-12-28",
+        "dataPublicacao": "2026-12-28",
+        "orgaoEmissor": "Prefeitura de Belo Horizonte",
+        "ufRelacionada": "MG",
+        "titulo": "BH retoma vacinação contra mpox de grupos prioritários",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Prefeitura de Belo Horizonte retoma a imunização contra mpox direcionada aos grupos prioritários com lote recente de doses.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-poa-ampliacao-vacinacao-2026-12-27",
         "dataPublicacao": "2026-12-27",
         "orgaoEmissor": "Prefeitura de Porto Alegre",
         "ufRelacionada": "RS",
         "titulo": "Saúde amplia público apto a receber a vacina contra Mpox na Capital",
         "tipo": "disponibilidade_vacina",
-        "resumo": "A Prefeitura de Porto Alegre anunciou a ampliação do público apto a receber a vacina contra a mpox na capital gaúcha, visando proteger os grupos com maior vulnerabilidade.",
+        "resumo": "Prefeitura de Porto Alegre amplia os critérios de elegibilidade para a vacinação contra mpox na rede municipal de saúde.",
         "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5",
         "categoria": "Imunização"
-      },
-      {
-        "id": "alert-ministerio-saude-prevencao-2026-12-25",
-        "dataPublicacao": "2026-12-25",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Ministério da Saúde reforça medidas de prevenção à mpox",
-        "tipo": "nota_tecnica",
-        "resumo": "Radioagência Nacional destaca o reforço nas diretrizes de prevenção e assistência divulgadas pelo Ministério da Saúde para o período de festas.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMVVkNFpNczVjWWFsa2JRam05TzRtRWVveGxDb3BiaThJVnAwczhQRGk2R2ZtN1ZvdlpDckl1ZDYwX0VBdF9vcVEwZy13T2l2M1M1MGxYTFF3bDllR0Q3anJVekU0clhycHVMOWI2RUphS1dlRTZHZmdQQjJLR2p6MmdXNVhBWDBOTFhrRmRLSWhFcHBHNll4NnliRmQyak9QMHVTRXhxQTB1SENPNlNHUkl6aHlRQkVmcmlCQ3p5d2toYmx5SGs4?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-bh-retomada-vacinacao-2026-12-24",
-        "dataPublicacao": "2026-12-24",
-        "orgaoEmissor": "Prefeitura de Belo Horizonte",
-        "ufRelacionada": "MG",
-        "titulo": "PBH recebe doses da vacina contra mpox e inicia imunização para grupos prioritários",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "A Prefeitura de Belo Horizonte recebeu novo lote de vacinas contra mpox e retomou a imunização para os grupos prioritários definidos pelo Ministério da Saúde.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOEh3NDc2QUVhcjd4aEVxU0JEWHpsaEtSdGRXSzVTT0hFOHFFVEw3YnoyQjh3N0pTNjQ5OUE3dGs5dW1VU0VjTDBTVS1LUHJuc29CbTJkbWJDdzgxb216a3NSYVM5OWpEdXhENGlwUGRNdFZRTGJ3RmhfWGY3UXJtZEZxRDAzRWloeWpUS29ZaWFKZThhU3d4WE5mT2Fkd243OTRsRlN3SUJPR0tYTVVpaXR4Um40WVVvNE5kS0w2Ti1pOXc?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-ms-articulacao-anvisa-2026-12-24",
-        "dataPublicacao": "2026-12-24",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Mpox: Ministério da Saúde articula ações com Anvisa, aeroportos e aplicativo de encontros",
-        "tipo": "nota_tecnica",
-        "resumo": "Governo federal articula estratégias de vigilância sanitária em portos e aeroportos com a Anvisa e parcerias com plataformas digitais para conter a circulação do vírus.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQSXFRWUtBNTRoSjRyeUdOQWt4a0wxdjdIUUM5R0dFenFjSk5TdGJiOEhmZjMyNXpIVFBwbGF6a3gtVFR1ak1TTjdBc0YwOFladlc0TUZJT1NsMGZ4S0JFM3d2NVRwMHBPUWpTRU1oN2NZRmJmRkk5V1hmYlMtaHZuOXBuaVBBY1lQd3pTZlhOVWs1VENoakhzRnZMWVVhNUlRMV9EbjlnR1VLeW5NMl9BRDZ0QXZLbUEtcWhxTmJ3Y2RNZUlFQnk5WGM3Q1JGRWp6OXF3M0JFbVFvOG_SAeoBQVVfeXFMUDZUUlNjaDZfeVZCSEVzaDBJUUVDR1pmMmp6M1dkNkptenF4ZGJodUJ3NWFJT1NCenZjSTBxWWdySVRndnQtV3JFTlV2OVVDd2tNamMxOGZOUzJrYnZmSmFqOHFPcGlTemQ5QjlublB3WUJON0VXNHhxMWN1Zkp0cVRfbF9XVWJvbVNPaG1UZGdlQ05OUmt6Mk5XMnBOQzB6U2RudV9ZUzZDSnhUeFU3SmRaMnYwVGRzOFVaSml4bXl4RXFObFlPNmRLU0tpYy1uVFFWcXZmSERIaHM2aEQ5Q1JYbDA1MmlDWnJB?oc=5",
-        "categoria": "Vigilância"
-      },
-      {
-        "id": "alert-sp-falta-vacina-2026-12-23",
-        "dataPublicacao": "2026-12-23",
-        "orgaoEmissor": "SES-SP",
-        "ufRelacionada": "SP",
-        "titulo": "Com alta procura, falta vacina contra mpox nos serviços públicos de São Paulo",
-        "tipo": "alerta_urgente",
-        "resumo": "A alta demanda e o esgotamento temporário de doses nos postos de referência de São Paulo têm gerado filas e dificuldades de acesso para os grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-goias-primeira-morte-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "SES-GO",
-        "ufRelacionada": "GO",
-        "titulo": "Goiás registra primeira morte por Mpox; 26 casos são investigados",
-        "tipo": "alerta_urgente",
-        "resumo": "A Secretaria de Saúde de Goiás confirmou o primeiro óbito por mpox no estado, elevando o total de mortes no Brasil para seis, em meio a dezenas de casos sob investigação.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/goias-registra-primeira-morte-por-mpox-26-casos-sao-investigados",
-        "categoria": "Epidemiologia"
-      },
-      {
-        "id": "alert-brasil-balanco-casos-2026-12-22",
-        "dataPublicacao": "2026-12-22",
-        "orgaoEmissor": "Ministério da Saúde",
-        "ufRelacionada": "Nacional",
-        "titulo": "Brasil tem 3.379 casos de mpox e cinco mortes em 2026",
-        "tipo": "nota_tecnica",
-        "resumo": "Balanço oficial do Ministério da Saúde aponta quase 3.380 casos confirmados da doença no país ao longo de 2026, com alertas focados nas regiões de maior incidência.",
-        "linkOficial": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/brasil-com-3379-casos-de--mpox-em-2026-brasil-reforca-importancia-vacinacao",
-        "categoria": "Epidemiologia"
       }
     ]
   }

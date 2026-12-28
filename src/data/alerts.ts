@@ -12,6 +12,50 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-acre-isolamento-2026-12-28",
+    "dataPublicacao": "2026-12-28",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "AC",
+    "titulo": "Paciente diagnosticado com mpox após chegar ao Acre segue em isolamento domiciliar",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde do Acre confirma paciente com diagnóstico de mpox em isolamento domiciliar após chegada ao estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQbUlWY0V3LTNxMmZnMFhyTlU1Tld5eTBhQ1JqR0VadFBNV2RkQ1dtejNrX1otcDNScWhBZTZZLWtWVkk2X3BIWFVyUXRReFNqNnJ0emNHMk1QR2ZyMjJ1WjlYa2czTXUwQ09YSGtCOVNUT3hta1NiVjN1VE1pcjg5MU93eEhrUE5YaDNjanZYUlFoT3laNlJWLXVYZTNpWVc0SlFNUUxsYnN2aVhaMS1vX1JrTGhIMXFlbEVYWVJ5SWx4Yk84VmYtZ3pGUkJQS1Exd2RnZzBLRGZ6LU1ETzl30gHuAUFVX3lxTFBwVmNGQUFEbzVUSmtQODlNTjRENzNPaVV1Ui1ubFJWR1FJQk0ydERRdEozMVJjbTJaZ1A3eTlXNGl3LXhzZWk1a2NWWFc2bGFTZWNGM3Y0M1lQYXhpTGx1UDFvYWZsSlB4dS1tRFJhbmFhcTI4allzaUhZMUhTVmlfWFR1dVdZcG5zcG8zLUwzN19LMEU1TUxtT254Y2YwaW85UmpWdHZudERtV2FXc3NHN3JGdzZES3p5U205TEVGM2ZpOG9ETlh6TVU4cjNPRUs5OWtMSFFVcjk4UU9DUlBxV2wwcUY3FnFnLVRqdkE?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-belem-casos-2026-12-28",
+    "dataPublicacao": "2026-12-28",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PA",
+    "titulo": "Belém registra 15 casos de mpox em 2026; veja onde buscar atendimento",
+    "tipo": "nota_tecnica",
+    "resumo": "Município de Belém acumula 15 confirmações de mpox ao longo de 2026, com orientações sobre locais de atendimento para a população.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUzB2cDdERTBaWnpHX2ctX2J2c05IZTZJQ1RGS2NqOHlVemo0aFhNR2g2dk1tNi0zVkY5OXltZW1JNjRtLXFpaDlIdWRWZjdpSF9xY1pGQ2hvVmJQS3N3M2dXX1p2Tno4bjhBUkVUQkNSQzRXU2tId3BRXzNNbTh1a2lacGgtV1ctOGJMYTlKNGVIejdMU2RDMzg0bndwNlJpU2dfN0hNRFBmekw5a0JFVnFwZy1LWmI2MkFZTkswRdIBzgFBVV95cUxPdlUzeGFDQnNGZnAzR1dDZTRfMEUxQjFxZHpqb3c4YVlselZ3ZWVFZ1luWWtRczNZLU5mZFBKcHJ3MnJyeWJRR21ETlQ2OEpCZkJNdkhzQW5zdkU2YU1UdzV5SmhfeG1tR0wxZnBnZURLa1ZVYVV0OFphQXE3Z1JOeDhCaG1KMmlyWmUyWXJ5UTM3Mm05WktYS19YWGo5Qkg1aFRPOXpHYmVTbVFoLXdaXzdwUFZXUTRjbVFINzdPNzlIRGZHazFPWTdSa0hudw?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-piaui-alerta-2026-12-28",
+    "dataPublicacao": "2026-12-28",
+    "orgaoEmissor": "UFPI",
+    "ufRelacionada": "PI",
+    "titulo": "CIATEN emite alerta epidemiológico sobre Mpox e aponta 30 casos confirmados no Piauí em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Centro de Informações Estratégicas em Vigilância em Saúde do Piauí (CIATEN) emite alerta epidemiológico após registrar 30 casos confirmados da doença no estado em 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOSXdYN3E5S19EWmRMX3A2b1JTbk5qakNfWlhDQmhRYW1aWjRYbmRwVmt1RE04MmhoRFQwSEtHRXVpZG4wdVZGaHhkNXd6ZEUtcFZkYnBRMDR3Ym1ZOXJCcTZ0aHBWbkp2cVQ1SkhaSi1ENjhGcXdyUURucXpfNENsLUpTeWhPZlp0YVRHeE9hWW1QSGtKakVoQktMX2ltcFJUZnFDZjV3WUlfZEtSU3U5WWdXeEl1ME1FaHVoSVdFWnhfQmh4bVRHSHpDcVVYbHcxZXc?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-bh-retomada-vacinacao-2026-12-28",
+    "dataPublicacao": "2026-12-28",
+    "orgaoEmissor": "Prefeitura de Belo Horizonte",
+    "ufRelacionada": "MG",
+    "titulo": "BH retoma vacinação contra mpox de grupos prioritários",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura de Belo Horizonte retoma a imunização contra mpox direcionada aos grupos prioritários com lote recente de doses.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rondonia-casos-2026-12-27",
     "dataPublicacao": "2026-12-27",
     "orgaoEmissor": "G1",
