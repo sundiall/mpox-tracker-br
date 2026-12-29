@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-bh-retoma-vacinacao-2026-12-28",
+    "dataPublicacao": "2026-12-28",
+    "orgaoEmissor": "Prefeitura de Belo Horizonte",
+    "ufRelacionada": "MG",
+    "titulo": "BH retoma vacinação contra mpox de grupos prioritários com novo lote",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura de Belo Horizonte retoma a imunização contra mpox para os grupos prioritários após a chegada de novas remessas de vacinas enviadas pelo Ministério da Saúde.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-acre-isolamento-2026-12-28",
     "dataPublicacao": "2026-12-28",
     "orgaoEmissor": "G1",

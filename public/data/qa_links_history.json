@@ -1,50 +1,50 @@
 {
   "https://www.nejm.org/doi/full/10.1056/NEJMoa2412439": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 403,
     "lastSuccessAt": null,
     "lastSuccessStatus": null,
     "note": "Academic publisher bot-protection (DOI/domain verified)"
   },
   "https://www.nejm.org/doi/full/10.1056/NEJMoa2506495": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 403,
     "lastSuccessAt": null,
     "lastSuccessStatus": null,
     "note": "Academic publisher bot-protection (DOI/domain verified)"
   },
   "https://pubmed.ncbi.nlm.nih.gov/26143613/": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 203,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 203,
     "note": "OK"
   },
   "https://www.nejm.org/doi/full/10.1056/NEJMoa2207323": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 403,
     "lastSuccessAt": null,
     "lastSuccessStatus": null,
     "note": "Academic publisher bot-protection (DOI/domain verified)"
   },
   "https://www.who.int/news-room/fact-sheets/detail/monkeypox": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
   "https://www.thelancet.com/journals/lancet/article/PIIS0140-6736(22)01436-2/fulltext": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 403,
     "lastSuccessAt": null,
     "lastSuccessStatus": null,
     "note": "Academic publisher bot-protection (DOI/domain verified)"
   },
   "https://www.gov.br/saude/pt-br/centrais-de-conteudo/publicacoes/notas-tecnicas/2026/nota-tecnica-conjunta-no-4032026-dpni-svsa-ms.pdf": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
@@ -56,30 +56,30 @@
     "note": "OK"
   },
   "https://www.gov.br/aids/pt-br": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
   "https://www.gov.br/anvisa/pt-br/assuntos/noticias-anvisa/2023/anvisa-prorroga-liberacao-de-vacina-contra-monkeypox-para-uso-pelo-ministerio-da-saude": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
   "https://www.correiobraziliense.com.br/brasil/2026/11/7540667-governo-envia-mil-frascos-de-vacina-contra-mpox-ao-rio-de-janeiro.html": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
   "https://prefeitura.rio/saude/rio-amplia-vacinacao-contra-mpox/": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
@@ -217,9 +217,9 @@
     "note": "OK"
   },
   "https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/m/mpox": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   },
@@ -308,9 +308,9 @@
     "note": "OK"
   },
   "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRlh3bTNSXzNnYUZUWTJMbWlWSWpmc1FUck1VXzBWaFhrNFllYWJoc0FCVWUxX1k3ajBtR2dob2tpZEZHSFRxRmU4SkFmc0NjQWJDblR0SU9wOGpTTGVJcGlwQXFPcHgtdUhnNHo4ZW1zRG5ib0ZtNzJZMTg0MzZLNWpFR00wX0NDVFA5bDI0YUxCcG1tMXdvVlFWUFVOQl90dTVPdy1TTkFPTmNRU2NBUmx1YmIxMHQtYkZLTmF3X1lMQS1Pa0FPTUo5Uy1jRzBZRHfSAeABQVVfeXFMTXBoSGNrVTMxQ0NSWmZaWHNTTVlQeVRucENtYVRkZ3RhMVlraWNXdFB4M2lTSnVMS2RfNlVpRWhwVUFwWDEwdUVIOGE3V3c1eHFzbnlfeEM2Vmg3cHZYZUV1NGFsaG5jb1J3UGdRd3lFcmZFMXQ3OTRISGVjRnBiaEU1ZTYwRzl6Rl90WDEyM1RpVWNHaXZ3eUliQ24xQkllOUtqeXpmdFoyVFNvamxabFRIdDdkTWxLSHkyUFN3dWJ5dmVfdVFLU04yb2Zoa1NWeEdKaHZ6QVVfYVVkczZ2Ymg?oc=5": {
-    "lastCheckedAt": "2026-12-28T22:52:48.092Z",
+    "lastCheckedAt": "2026-12-29T13:51:42.729Z",
     "lastStatus": 200,
-    "lastSuccessAt": "2026-12-28T22:52:48.092Z",
+    "lastSuccessAt": "2026-12-29T13:51:42.729Z",
     "lastSuccessStatus": 200,
     "note": "OK"
   }

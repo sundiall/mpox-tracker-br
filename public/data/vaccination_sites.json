@@ -249,7 +249,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação iniciada pela Prefeitura de BH. Doses disponíveis das 08h às 16h.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Vans e postos abertos para grupos prioritários elegíveis."
+    "previsaoFutura": "Vacinação ativa para grupos prioritários elegíveis."
   },
   {
     "id": "mg-2",
@@ -270,7 +270,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para retirada/aplicação na região Centro-Sul de BH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Atendimento aos grupos prioritários."
+    "previsaoFutura": "Vacinação ativa para grupos prioritários elegíveis."
   },
   {
     "id": "mg-3",
@@ -291,7 +291,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Vacinação em andamento para grupos prioritários da PBH.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Doses aplicadas conforme diretrizes do Ministério da Saúde."
+    "previsaoFutura": "Vacinação ativa para grupos prioritários elegíveis."
   },
   {
     "id": "mg-4",
@@ -312,7 +312,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Doses disponíveis para grupos prioritários.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Atendimento regular aos grupos prioritários."
+    "previsaoFutura": "Vacinação ativa para grupos prioritários elegíveis."
   },
   {
     "id": "mg-5",
@@ -333,7 +333,7 @@
     "dataAtualizacaoStatus": "2026-11-19",
     "notaStatus": "Referência especial da PBH ativa para laboratoristas e rede privada.",
     "fonteStatus": "https://www.saude.mg.gov.br/mpox/materiais/",
-    "previsaoFutura": "Doses disponíveis para imunização."
+    "previsaoFutura": "Vacinação ativa para grupos prioritários elegíveis."
   },
   {
     "id": "ce-1",
