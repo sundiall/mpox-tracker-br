@@ -3,7 +3,7 @@
     "firstWeek": "2022-SE22",
     "latestWeek": "2026-SE52",
     "totalWeeks": 239,
-    "totalConfirmed": 18544,
+    "totalConfirmed": 18756,
     "method": "Granger causality on diff(log1p) with Benjamini-Hochberg FDR q < 0.05"
   },
   "waves": [
@@ -65,7 +65,7 @@
       "lat": -9.6658,
       "lon": -35.7353,
       "pop": 3220104,
-      "totalCases": 40,
+      "totalCases": 50,
       "netRole": 0.0,
       "lagFromAxis": 4,
       "ignition": {
@@ -86,9 +86,9 @@
         "rebrote_2026": {
           "firstWeek": "2026-SE49",
           "offsetWeeks": 12,
-          "peakWeek": "2026-SE51",
-          "peakCases": 3,
-          "totalCases": 6
+          "peakWeek": "2026-SE52",
+          "peakCases": 7,
+          "totalCases": 16
         }
       }
     },
@@ -163,7 +163,7 @@
       "lat": -12.9714,
       "lon": -38.5014,
       "pop": 14850513,
-      "totalCases": 376,
+      "totalCases": 402,
       "netRole": -8.89,
       "lagFromAxis": 2,
       "ignition": {
@@ -185,8 +185,8 @@
           "firstWeek": "2026-SE43",
           "offsetWeeks": 6,
           "peakWeek": "2026-SE49",
-          "peakCases": 30,
-          "totalCases": 75
+          "peakCases": 31,
+          "totalCases": 101
         }
       }
     },
@@ -198,7 +198,7 @@
       "lat": -3.7172,
       "lon": -38.5433,
       "pop": 9233656,
-      "totalCases": 1049,
+      "totalCases": 1098,
       "netRole": 38.6,
       "lagFromAxis": 2,
       "ignition": {
@@ -220,8 +220,8 @@
           "firstWeek": "2026-SE41",
           "offsetWeeks": 4,
           "peakWeek": "2026-SE47",
-          "peakCases": 98,
-          "totalCases": 499
+          "peakCases": 99,
+          "totalCases": 548
         }
       }
     },
@@ -233,7 +233,7 @@
       "lat": -15.7801,
       "lon": -47.9292,
       "pop": 2982818,
-      "totalCases": 568,
+      "totalCases": 578,
       "netRole": 19.85,
       "lagFromAxis": 3,
       "ignition": {
@@ -256,7 +256,7 @@
           "offsetWeeks": 3,
           "peakWeek": "2026-SE47",
           "peakCases": 29,
-          "totalCases": 150
+          "totalCases": 160
         }
       }
     },
@@ -303,7 +303,7 @@
       "lat": -16.6869,
       "lon": -49.2648,
       "pop": 7350483,
-      "totalCases": 837,
+      "totalCases": 836,
       "netRole": 25.21,
       "lagFromAxis": 4,
       "ignition": {
@@ -326,7 +326,7 @@
           "offsetWeeks": 7,
           "peakWeek": "2026-SE49",
           "peakCases": 10,
-          "totalCases": 54
+          "totalCases": 53
         }
       }
     },
@@ -338,7 +338,7 @@
       "lat": -2.5307,
       "lon": -44.3068,
       "pop": 7010960,
-      "totalCases": 218,
+      "totalCases": 224,
       "netRole": -7.28,
       "lagFromAxis": 3,
       "ignition": {
@@ -361,7 +361,7 @@
           "offsetWeeks": 5,
           "peakWeek": "2026-SE46",
           "peakCases": 15,
-          "totalCases": 78
+          "totalCases": 84
         }
       }
     },
@@ -373,7 +373,7 @@
       "lat": -19.9167,
       "lon": -43.9345,
       "pop": 21322691,
-      "totalCases": 1053,
+      "totalCases": 1059,
       "netRole": 17.13,
       "lagFromAxis": 1,
       "ignition": {
@@ -396,7 +396,7 @@
           "offsetWeeks": 2,
           "peakWeek": "2026-SE46",
           "peakCases": 24,
-          "totalCases": 125
+          "totalCases": 131
         }
       }
     },
@@ -408,7 +408,7 @@
       "lat": -20.4697,
       "lon": -54.6201,
       "pop": 2901895,
-      "totalCases": 243,
+      "totalCases": 247,
       "netRole": -41.96,
       "lagFromAxis": 5,
       "ignition": {
@@ -431,7 +431,7 @@
           "offsetWeeks": 1,
           "peakWeek": "2026-SE49",
           "peakCases": 17,
-          "totalCases": 57
+          "totalCases": 61
         }
       }
     },
@@ -478,7 +478,7 @@
       "lat": -1.4558,
       "lon": -48.4902,
       "pop": 8664306,
-      "totalCases": 260,
+      "totalCases": 263,
       "netRole": 5.75,
       "lagFromAxis": 3,
       "ignition": {
@@ -501,7 +501,7 @@
           "offsetWeeks": 3,
           "peakWeek": "2026-SE49",
           "peakCases": 6,
-          "totalCases": 27
+          "totalCases": 30
         }
       }
     },
@@ -513,7 +513,7 @@
       "lat": -7.1195,
       "lon": -34.845,
       "pop": 4145040,
-      "totalCases": 240,
+      "totalCases": 255,
       "netRole": -59.0,
       "lagFromAxis": 3,
       "ignition": {
@@ -534,9 +534,9 @@
         "rebrote_2026": {
           "firstWeek": "2026-SE39",
           "offsetWeeks": 2,
-          "peakWeek": "2026-SE49",
+          "peakWeek": "2026-SE51",
           "peakCases": 27,
-          "totalCases": 116
+          "totalCases": 131
         }
       }
     },
@@ -548,7 +548,7 @@
       "lat": -8.0476,
       "lon": -34.877,
       "pop": 9539029,
-      "totalCases": 469,
+      "totalCases": 484,
       "netRole": -25.16,
       "lagFromAxis": 2,
       "ignition": {
@@ -569,9 +569,9 @@
         "rebrote_2026": {
           "firstWeek": "2026-SE41",
           "offsetWeeks": 4,
-          "peakWeek": "2026-SE49",
-          "peakCases": 17,
-          "totalCases": 60
+          "peakWeek": "2026-SE50",
+          "peakCases": 20,
+          "totalCases": 75
         }
       }
     },
@@ -583,7 +583,7 @@
       "lat": -5.0892,
       "lon": -42.8016,
       "pop": 3375646,
-      "totalCases": 75,
+      "totalCases": 80,
       "netRole": 0.0,
       "lagFromAxis": 2,
       "ignition": {
@@ -605,8 +605,8 @@
           "firstWeek": "2026-SE40",
           "offsetWeeks": 3,
           "peakWeek": "2026-SE49",
-          "peakCases": 14,
-          "totalCases": 38
+          "peakCases": 15,
+          "totalCases": 43
         }
       }
     },
@@ -618,7 +618,7 @@
       "lat": -25.4284,
       "lon": -49.2733,
       "pop": 11824665,
-      "totalCases": 663,
+      "totalCases": 664,
       "netRole": 0.5,
       "lagFromAxis": 2,
       "ignition": {
@@ -641,7 +641,7 @@
           "offsetWeeks": 6,
           "peakWeek": "2026-SE49",
           "peakCases": 6,
-          "totalCases": 24
+          "totalCases": 25
         }
       }
     },
@@ -653,7 +653,7 @@
       "lat": -22.9068,
       "lon": -43.1729,
       "pop": 17219679,
-      "totalCases": 2951,
+      "totalCases": 2966,
       "netRole": 10.35,
       "lagFromAxis": 0,
       "ignition": {
@@ -676,7 +676,7 @@
           "offsetWeeks": 0,
           "peakWeek": "2026-SE47",
           "peakCases": 134,
-          "totalCases": 810
+          "totalCases": 824
         }
       }
     },
@@ -711,7 +711,7 @@
           "offsetWeeks": 1,
           "peakWeek": "2026-SE48",
           "peakCases": 5,
-          "totalCases": 21
+          "totalCases": 22
         }
       }
     },
@@ -793,7 +793,7 @@
       "lat": -30.0346,
       "lon": -51.2177,
       "pop": 11229915,
-      "totalCases": 473,
+      "totalCases": 479,
       "netRole": 22.58,
       "lagFromAxis": 4,
       "ignition": {
@@ -816,7 +816,7 @@
           "offsetWeeks": 2,
           "peakWeek": "2026-SE49",
           "peakCases": 14,
-          "totalCases": 61
+          "totalCases": 68
         }
       }
     },
@@ -828,7 +828,7 @@
       "lat": -27.5954,
       "lon": -48.548,
       "pop": 8058441,
-      "totalCases": 711,
+      "totalCases": 721,
       "netRole": -26.78,
       "lagFromAxis": 5,
       "ignition": {
@@ -850,8 +850,8 @@
           "firstWeek": "2026-SE38",
           "offsetWeeks": 1,
           "peakWeek": "2026-SE50",
-          "peakCases": 18,
-          "totalCases": 63
+          "peakCases": 20,
+          "totalCases": 73
         }
       }
     },
@@ -898,7 +898,7 @@
       "lat": -23.5505,
       "lon": -46.6333,
       "pop": 45973194,
-      "totalCases": 6982,
+      "totalCases": 7013,
       "netRole": 42.65,
       "lagFromAxis": 0,
       "ignition": {
@@ -921,7 +921,7 @@
           "offsetWeeks": 0,
           "peakWeek": "2026-SE47",
           "peakCases": 168,
-          "totalCases": 889
+          "totalCases": 920
         }
       }
     },
@@ -933,7 +933,7 @@
       "lat": -10.184,
       "lon": -48.3336,
       "pop": 1577342,
-      "totalCases": 22,
+      "totalCases": 23,
       "netRole": 0.0,
       "lagFromAxis": 5,
       "ignition": {
@@ -949,7 +949,7 @@
           "offsetWeeks": 12,
           "peakWeek": "2026-SE49",
           "peakCases": 1,
-          "totalCases": 2
+          "totalCases": 3
         }
       }
     }
@@ -4146,14 +4146,14 @@
     {
       "semana": "2026-SE08",
       "waveId": "interwave",
-      "total": 38,
+      "total": 37,
       "byUf": {
         "BA": 1,
         "CE": 1,
         "MG": 7,
         "PR": 1,
         "RJ": 4,
-        "RN": 2,
+        "RN": 1,
         "RO": 4,
         "SP": 18
       }
@@ -4423,8 +4423,7 @@
       "waveId": "interwave",
       "total": 9,
       "byUf": {
-        "RJ": 6,
-        "RS": 1,
+        "RJ": 7,
         "SP": 2
       }
     },
@@ -4643,15 +4642,15 @@
     {
       "semana": "2026-SE47",
       "waveId": "rebrote_2026",
-      "total": 535,
+      "total": 538,
       "byUf": {
         "AM": 1,
         "BA": 5,
-        "CE": 98,
+        "CE": 99,
         "DF": 29,
         "GO": 6,
         "MA": 12,
-        "MG": 18,
+        "MG": 20,
         "MS": 13,
         "MT": 3,
         "PA": 3,
@@ -4669,7 +4668,7 @@
     {
       "semana": "2026-SE48",
       "waveId": "rebrote_2026",
-      "total": 391,
+      "total": 393,
       "byUf": {
         "BA": 11,
         "CE": 72,
@@ -4681,9 +4680,9 @@
         "MT": 2,
         "PA": 1,
         "PB": 19,
-        "PE": 9,
+        "PE": 10,
         "PI": 3,
-        "PR": 3,
+        "PR": 4,
         "RJ": 76,
         "RN": 5,
         "RS": 8,
@@ -4695,86 +4694,99 @@
     {
       "semana": "2026-SE49",
       "waveId": "rebrote_2026",
-      "total": 419,
+      "total": 422,
       "byUf": {
         "AL": 1,
-        "BA": 30,
+        "BA": 31,
         "CE": 58,
         "DF": 13,
         "GO": 10,
         "MA": 9,
-        "MG": 11,
+        "MG": 13,
         "MS": 17,
         "MT": 2,
         "PA": 6,
-        "PB": 27,
+        "PB": 25,
         "PE": 17,
-        "PI": 14,
+        "PI": 15,
         "PR": 6,
-        "RJ": 52,
+        "RJ": 54,
         "RN": 2,
         "RS": 14,
         "SC": 17,
         "SE": 1,
-        "SP": 111,
+        "SP": 110,
         "TO": 1
       }
     },
     {
       "semana": "2026-SE50",
       "waveId": "rebrote_2026",
-      "total": 322,
+      "total": 389,
       "byUf": {
         "AL": 2,
-        "BA": 12,
-        "CE": 47,
+        "BA": 23,
+        "CE": 65,
         "DF": 17,
         "GO": 7,
-        "MA": 8,
-        "MG": 10,
+        "MA": 9,
+        "MG": 12,
         "MS": 9,
         "MT": 2,
         "PA": 6,
-        "PB": 16,
-        "PE": 15,
-        "PI": 8,
+        "PB": 19,
+        "PE": 20,
+        "PI": 7,
         "PR": 4,
-        "RJ": 47,
-        "RN": 3,
+        "RJ": 53,
+        "RN": 4,
         "RR": 1,
-        "RS": 12,
-        "SC": 18,
+        "RS": 13,
+        "SC": 20,
         "SE": 1,
-        "SP": 77
+        "SP": 95
       }
     },
     {
       "semana": "2026-SE51",
       "waveId": "rebrote_2026",
-      "total": 89,
+      "total": 201,
       "byUf": {
-        "AL": 3,
-        "BA": 2,
-        "CE": 2,
-        "DF": 5,
-        "GO": 9,
-        "MA": 10,
-        "MG": 3,
-        "MS": 2,
-        "PB": 13,
-        "PI": 7,
-        "RJ": 3,
-        "RS": 6,
-        "SC": 4,
-        "SP": 19,
+        "AL": 6,
+        "BA": 11,
+        "CE": 32,
+        "DF": 10,
+        "GO": 8,
+        "MA": 15,
+        "MG": 2,
+        "MS": 5,
+        "PA": 3,
+        "PB": 27,
+        "PE": 9,
+        "PI": 10,
+        "RJ": 9,
+        "RS": 11,
+        "SC": 11,
+        "SP": 31,
         "TO": 1
       }
     },
     {
       "semana": "2026-SE52",
       "waveId": "rebrote_2026",
-      "total": 0,
-      "byUf": {}
+      "total": 26,
+      "byUf": {
+        "AL": 7,
+        "BA": 5,
+        "DF": 5,
+        "MG": 1,
+        "MS": 1,
+        "PI": 2,
+        "RS": 1,
+        "SC": 1,
+        "SP": 2,
+        "TO": 1
+      }
     }
   ]
 }

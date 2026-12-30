@@ -1,5 +1,38 @@
 [
   {
+    "id": "alert-br-lula-vacina-mpox-2026-12-30",
+    "dataPublicacao": "2026-12-30",
+    "orgaoEmissor": "Governo Federal",
+    "ufRelacionada": "Nacional",
+    "titulo": "Lula diz que não faltará vacina contra a mpox e que doença não é covid",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Presidente Lula afirmou que o governo garantiu o abastecimento e que não faltará vacina contra a mpox no país, pontuando as diferenças de gravidade e transmissão em relação à COVID-19.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObmlNenptaVhVNW9FY25XWkVIOHJha0dBOFN2emVhalZPZTNmMFd5NmNJV00yUWRObjdQY2ZSbTB5MFZ3TS1Weng4Rkg5UTZveEFwdUdDS096Ymc4T1BHYS1pVHFyNFhvaFZHTjJBbEFGeDd5T0l0RDVTeUtuSGtEVFdaZXBHYUJrZFY5Q0FtaUVqSU5FRWxLeExoTGgtV1VodS0wdA?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-se-casos-mpox-2026-12-30",
+    "dataPublicacao": "2026-12-30",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SE",
+    "titulo": "Mpox em Sergipe: sobe para 16 o número de casos confirmados e 18 em investigação",
+    "tipo": "alerta_urgente",
+    "resumo": "Secretaria de Saúde atualiza boletim epidemiológico informando alta para 16 casos confirmados de mpox no estado de Sergipe, com outros 18 casos sob investigação clínica e laboratorial.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzVuMGE1Qjc2ZlE0azZxREpqR3F1N1pQZ2hXN25aTy1yRDlaRWgyazdtaXpLZ2dxWnc1WDFCSmFTNHlHbjljbENYVWR6dE1CeFlyWVdoTDBUNVozSU0ySFNQdWdVTXhCZWNYdEpxU3RQb1dQbDcyNlBhQXhFTV8tQkhmSFJCcUdwQll2ekVDRk8ybmNwTFpOc29SdmNSTm1LQWhVeHJqdGxNNTloZk1obUc0MGk2SURxUm5peV9UZnpXZ0VFT1pvOEhDYmtfUHJGU1HSAeABQVVfeXFMTWwzVjQ3YWswREVmUjNUdEZEWTZjVTVENkowRWVIYXlpeUJXaUtoSG1fYmdTT2Q4d2xCMWZlY0QyS0xaVWxyTkpQZWd6WWpEMkRVOHhJSTR2OElEU3NZOHdReXA0TnY2SktaVnZnTmpzVmM4Ty1jZHpPLWxONTNfV1VfX3pna2hQR2JjcnpuM3NvSE01cEJLVC1sVGRjdy00X1pZcjJfWjdva2JkQ3R4aVJMZllZTlhaRGhZem5KcndiODZBYkpiV3dpZU1CZDV5QVBsR0NYQTBSUXZMYWZTRHU?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-pe-vacina-mpox-2026-12-30",
+    "dataPublicacao": "2026-12-30",
+    "orgaoEmissor": "Folha de Pernambuco",
+    "ufRelacionada": "PE",
+    "titulo": "Ministério da Saúde envia doses da vacina contra a Mpox para Pernambuco",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Pernambuco recebe nova remessa de imunizantes contra a mpox enviada pelo Ministério da Saúde para continuidade da vacinação dos grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDlveVdKOHVzZFRnWjNXMmF3cGtwMUQ4RXVUYVJfeHJrWjB0SmtpaXhqRlJZMndDVGlocUtpeW5LMFZPXzdZczVfM2ZTdUhiNW9xOVcyUVJDVC1hSDE1ck5TYTF4RVVmWGNzLTdveXJaTEZ0MHNuWC02S1hZUjdKWUlxS3JESnQxbGc0V3ZZS0hWQlE4X1dVYUFoeDRxUXhtSzN0NkZINDhLTmg20gGwAUFVX3lxTE41Y0swS3BRalU5ZVJ3R3NnN3ZPbHQ5Slg5bk9oLTlPVXJNaERGTHFrOTA3bkNfM1NMTUlfbTVXZWRyX2RjazUwcWNZRWkyalFWMnlRQ0J1S3hBTTF2Tjk0ZzJkZXB0OWtrWVZVcmxuc2Z1eko1MGMyUGJwM1gxUVpfeTBPVlNEWmdNWTVNQWQzNlFvMnNOcFFTeGFTcnI1cXNEdHVkb2dCUDJXQzZ6YTJt?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-rj-segunda-dose-2026-12-30",
     "dataPublicacao": "2026-12-30",
     "orgaoEmissor": "SMS-Rio",
@@ -20,6 +53,17 @@
     "resumo": "Análise laboratorial descarta suspeitas recentes de mpox em mulheres e crianças no estado de Mato Grosso do Sul, mantendo o monitoramento epidemiológico ativo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXpmUzhEOW1kcUVKbjB1SXBrelNIbjFXSElpQUd1MFJSVF9mVFNaN2lBdjNpSEd3Q00wbWdvaGFjZ3NZTnhwRTdKWGQ2UWlUU3Z5NEVrb2FSN0F4T3VsRDh6N2oxbVZRN3dkSENEM3YzeVBnU2VJdlV0YkF1b3NDSmMxZ00wVW9aU1lOZndmTktDOHdxRTlkdlBRXzJfR1Bhd3AyTFdTS0thQnRRYTZjQVlTeWV1QQ?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-12-29-governo-de-sp-libera-novas-doses-de",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Governo de SP libera novas doses de vacina contra mpox após escassez na capital",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após registro de desabastecimento temporário de primeiras doses na rede municipal da capital paulista, o governo estadual realizou nova liberação de frascos para normalizar os postos de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUd6OWFYQ2ZjM1JfcnNIYTRqNjJwMlJwRlVLNV9DcW1WZjJQYmxSZUo5SkxjZWR6czZlbEJkS2hCMnVTYjZKX1gydVhrS29JalItUXhuLXNBWU9qNGFlME5ES19VNm1WM3NrQUhmOEsyVFJ1d1pxRVktSEw4RnFyaGEtQndZT0hxeWtjOEgyWkg4czd3Q1NrVFVrUmZDMlVLZzE3eUJ0Z2hwVnct0gGyAUFVX3lxTE1qVXZKWkFPQUt6X05SMERLOVI5OFc0SHBsdlZ0WVo3X2xSOExrZGFORExJWnVWd0wtWFRCUGNYY09vN1UtVTA1bXVGb2ozNHJCWkpRWTRXZVZtVHNsV3BaZlQ3REl5UzVHaWJRV3p5M2hQR2JCdlFyV0Z5bEo0eHBVT3U2clZ0eTZmbU5sajVDSUs5ZHQ3Mm5aMTYxbGlOSDI2S25HYjU3WFc3YWpjQ0dYVEE?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-sp-liberacao-doses-2026-12-29",

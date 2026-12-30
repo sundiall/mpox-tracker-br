@@ -3435,8 +3435,8 @@
       "ano": 2026,
       "semanaNum": 4,
       "casosNovos": 18,
-      "casosConfirmados": 15,
-      "casosProvaveis": 3,
+      "casosConfirmados": 16,
+      "casosProvaveis": 2,
       "casosSuspeitos": 0,
       "casosAcumulados": 14949,
       "obitosNovos": 0,
@@ -3506,18 +3506,18 @@
       "semana": "2026-SE08",
       "ano": 2026,
       "semanaNum": 8,
-      "casosNovos": 38,
+      "casosNovos": 37,
       "casosConfirmados": 34,
-      "casosProvaveis": 4,
+      "casosProvaveis": 3,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15030,
+      "casosAcumulados": 15029,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 80,
       "dosesAcumuladas": 45687,
-      "mediaMovel7d": 23,
-      "tendencia3s": 22,
-      "tendencia5s": 21,
+      "mediaMovel7d": 22,
+      "tendencia3s": 21,
+      "tendencia5s": 20,
       "statusConsolidacao": "consolidado"
     },
     {
@@ -3528,7 +3528,7 @@
       "casosConfirmados": 27,
       "casosProvaveis": 4,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15061,
+      "casosAcumulados": 15060,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 68,
@@ -3546,7 +3546,7 @@
       "casosConfirmados": 17,
       "casosProvaveis": 2,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15080,
+      "casosAcumulados": 15079,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 49,
@@ -3564,7 +3564,7 @@
       "casosConfirmados": 15,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15095,
+      "casosAcumulados": 15094,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 40,
@@ -3582,7 +3582,7 @@
       "casosConfirmados": 15,
       "casosProvaveis": 2,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15112,
+      "casosAcumulados": 15111,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 49,
@@ -3600,7 +3600,7 @@
       "casosConfirmados": 12,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15125,
+      "casosAcumulados": 15124,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 68,
@@ -3618,7 +3618,7 @@
       "casosConfirmados": 19,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15145,
+      "casosAcumulados": 15144,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 80,
@@ -3636,7 +3636,7 @@
       "casosConfirmados": 16,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15162,
+      "casosAcumulados": 15161,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 73,
@@ -3654,7 +3654,7 @@
       "casosConfirmados": 4,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15166,
+      "casosAcumulados": 15165,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 54,
@@ -3672,7 +3672,7 @@
       "casosConfirmados": 13,
       "casosProvaveis": 2,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15181,
+      "casosAcumulados": 15180,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 41,
@@ -3690,7 +3690,7 @@
       "casosConfirmados": 13,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15194,
+      "casosAcumulados": 15193,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 45,
@@ -3708,7 +3708,7 @@
       "casosConfirmados": 18,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15212,
+      "casosAcumulados": 15211,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 63,
@@ -3726,7 +3726,7 @@
       "casosConfirmados": 17,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15229,
+      "casosAcumulados": 15228,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 78,
@@ -3744,7 +3744,7 @@
       "casosConfirmados": 12,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15242,
+      "casosAcumulados": 15241,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 77,
@@ -3762,7 +3762,7 @@
       "casosConfirmados": 4,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15246,
+      "casosAcumulados": 15245,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 60,
@@ -3780,7 +3780,7 @@
       "casosConfirmados": 8,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15254,
+      "casosAcumulados": 15253,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 43,
@@ -3798,7 +3798,7 @@
       "casosConfirmados": 14,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15268,
+      "casosAcumulados": 15267,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 42,
@@ -3816,7 +3816,7 @@
       "casosConfirmados": 6,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15274,
+      "casosAcumulados": 15273,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 57,
@@ -3834,7 +3834,7 @@
       "casosConfirmados": 6,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15281,
+      "casosAcumulados": 15280,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 75,
@@ -3852,7 +3852,7 @@
       "casosConfirmados": 2,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15283,
+      "casosAcumulados": 15282,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 79,
@@ -3870,7 +3870,7 @@
       "casosConfirmados": 9,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15293,
+      "casosAcumulados": 15292,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 65,
@@ -3888,7 +3888,7 @@
       "casosConfirmados": 5,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15298,
+      "casosAcumulados": 15297,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 47,
@@ -3906,7 +3906,7 @@
       "casosConfirmados": 14,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15312,
+      "casosAcumulados": 15311,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 40,
@@ -3924,7 +3924,7 @@
       "casosConfirmados": 7,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15319,
+      "casosAcumulados": 15318,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 52,
@@ -3942,7 +3942,7 @@
       "casosConfirmados": 9,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15329,
+      "casosAcumulados": 15328,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 71,
@@ -3960,7 +3960,7 @@
       "casosConfirmados": 16,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15346,
+      "casosAcumulados": 15345,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 80,
@@ -3978,7 +3978,7 @@
       "casosConfirmados": 10,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15356,
+      "casosAcumulados": 15355,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 71,
@@ -3996,7 +3996,7 @@
       "casosConfirmados": 8,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15364,
+      "casosAcumulados": 15363,
       "obitosNovos": 0,
       "obitosAcumulados": 18,
       "dosesNovas": 51,
@@ -4014,7 +4014,7 @@
       "casosConfirmados": 13,
       "casosProvaveis": 1,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15378,
+      "casosAcumulados": 15377,
       "obitosNovos": 1,
       "obitosAcumulados": 19,
       "dosesNovas": 40,
@@ -4032,7 +4032,7 @@
       "casosConfirmados": 9,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15387,
+      "casosAcumulados": 15386,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 47,
@@ -4050,7 +4050,7 @@
       "casosConfirmados": 31,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15418,
+      "casosAcumulados": 15417,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 66,
@@ -4068,7 +4068,7 @@
       "casosConfirmados": 30,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15448,
+      "casosAcumulados": 15447,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 79,
@@ -4086,7 +4086,7 @@
       "casosConfirmados": 54,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15502,
+      "casosAcumulados": 15501,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 75,
@@ -4104,7 +4104,7 @@
       "casosConfirmados": 55,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15557,
+      "casosAcumulados": 15556,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 57,
@@ -4122,7 +4122,7 @@
       "casosConfirmados": 82,
       "casosProvaveis": 0,
       "casosSuspeitos": 0,
-      "casosAcumulados": 15639,
+      "casosAcumulados": 15638,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 42,
@@ -4139,8 +4139,8 @@
       "casosNovos": 131,
       "casosConfirmados": 128,
       "casosProvaveis": 3,
-      "casosSuspeitos": 8,
-      "casosAcumulados": 15770,
+      "casosSuspeitos": 1,
+      "casosAcumulados": 15769,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 43,
@@ -4158,7 +4158,7 @@
       "casosConfirmados": 228,
       "casosProvaveis": 6,
       "casosSuspeitos": 23,
-      "casosAcumulados": 16004,
+      "casosAcumulados": 16003,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 60,
@@ -4176,7 +4176,7 @@
       "casosConfirmados": 338,
       "casosProvaveis": 8,
       "casosSuspeitos": 59,
-      "casosAcumulados": 16350,
+      "casosAcumulados": 16349,
       "obitosNovos": 0,
       "obitosAcumulados": 19,
       "dosesNovas": 77,
@@ -4193,8 +4193,8 @@
       "casosNovos": 452,
       "casosConfirmados": 440,
       "casosProvaveis": 12,
-      "casosSuspeitos": 140,
-      "casosAcumulados": 16802,
+      "casosSuspeitos": 139,
+      "casosAcumulados": 16801,
       "obitosNovos": 1,
       "obitosAcumulados": 20,
       "dosesNovas": 78,
@@ -4208,108 +4208,108 @@
       "semana": "2026-SE47",
       "ano": 2026,
       "semanaNum": 47,
-      "casosNovos": 535,
-      "casosConfirmados": 521,
+      "casosNovos": 538,
+      "casosConfirmados": 524,
       "casosProvaveis": 14,
-      "casosSuspeitos": 308,
-      "casosAcumulados": 17337,
+      "casosSuspeitos": 304,
+      "casosAcumulados": 17339,
       "obitosNovos": 2,
       "obitosAcumulados": 22,
       "dosesNovas": 0,
       "dosesAcumuladas": 47969,
-      "mediaMovel7d": 444,
-      "tendencia3s": 422,
-      "tendencia5s": 408,
+      "mediaMovel7d": 445,
+      "tendencia3s": 423,
+      "tendencia5s": 409,
       "statusConsolidacao": "consolidado"
     },
     {
       "semana": "2026-SE48",
       "ano": 2026,
       "semanaNum": 48,
-      "casosNovos": 392,
-      "casosConfirmados": 387,
+      "casosNovos": 394,
+      "casosConfirmados": 389,
       "casosProvaveis": 5,
-      "casosSuspeitos": 347,
-      "casosAcumulados": 17729,
+      "casosSuspeitos": 331,
+      "casosAcumulados": 17733,
       "obitosNovos": 1,
       "obitosAcumulados": 23,
       "dosesNovas": 0,
       "dosesAcumuladas": 47969,
-      "mediaMovel7d": 460,
-      "tendencia3s": 437,
-      "tendencia5s": 423,
+      "mediaMovel7d": 461,
+      "tendencia3s": 438,
+      "tendencia5s": 424,
       "statusConsolidacao": "consolidado"
     },
     {
       "semana": "2026-SE49",
       "ano": 2026,
       "semanaNum": 49,
-      "casosNovos": 422,
-      "casosConfirmados": 404,
-      "casosProvaveis": 18,
-      "casosSuspeitos": 425,
-      "casosAcumulados": 18151,
+      "casosNovos": 425,
+      "casosConfirmados": 406,
+      "casosProvaveis": 19,
+      "casosSuspeitos": 385,
+      "casosAcumulados": 18158,
       "obitosNovos": 1,
       "obitosAcumulados": 24,
       "dosesNovas": 0,
       "dosesAcumuladas": 47969,
-      "mediaMovel7d": 450,
-      "tendencia3s": 428,
-      "tendencia5s": 414,
+      "mediaMovel7d": 452,
+      "tendencia3s": 429,
+      "tendencia5s": 416,
       "statusConsolidacao": "consolidado"
     },
     {
       "semana": "2026-SE50",
       "ano": 2026,
       "semanaNum": 50,
-      "casosNovos": 324,
-      "casosConfirmados": 312,
-      "casosProvaveis": 12,
-      "casosSuspeitos": 1264,
-      "casosAcumulados": 18475,
+      "casosNovos": 391,
+      "casosConfirmados": 381,
+      "casosProvaveis": 10,
+      "casosSuspeitos": 931,
+      "casosAcumulados": 18549,
       "obitosNovos": 0,
       "obitosAcumulados": 24,
       "dosesNovas": 0,
       "dosesAcumuladas": 47969,
-      "mediaMovel7d": 379,
-      "tendencia3s": 360,
-      "tendencia5s": 349,
+      "mediaMovel7d": 403,
+      "tendencia3s": 383,
+      "tendencia5s": 371,
       "statusConsolidacao": "consolidado"
     },
     {
       "semana": "2026-SE51",
       "ano": 2026,
       "semanaNum": 51,
-      "casosNovos": 90,
-      "casosConfirmados": 76,
+      "casosNovos": 203,
+      "casosConfirmados": 189,
       "casosProvaveis": 14,
-      "casosSuspeitos": 2083,
-      "casosAcumulados": 18565,
+      "casosSuspeitos": 2004,
+      "casosAcumulados": 18752,
       "obitosNovos": 0,
       "obitosAcumulados": 24,
       "dosesNovas": 0,
       "dosesAcumuladas": 47969,
-      "mediaMovel7d": 279,
-      "tendencia3s": 265,
-      "tendencia5s": 257,
+      "mediaMovel7d": 340,
+      "tendencia3s": 323,
+      "tendencia5s": 313,
       "statusConsolidacao": "consolidado"
     },
     {
       "semana": "2026-SE52",
       "ano": 2026,
       "semanaNum": 52,
-      "casosNovos": 0,
-      "casosConfirmados": 0,
-      "casosProvaveis": 0,
-      "casosSuspeitos": 150,
-      "casosAcumulados": 18565,
+      "casosNovos": 28,
+      "casosConfirmados": 22,
+      "casosProvaveis": 6,
+      "casosSuspeitos": 1395,
+      "casosAcumulados": 18780,
       "obitosNovos": 0,
       "obitosAcumulados": 24,
       "dosesNovas": 0,
       "dosesAcumuladas": 47969,
-      "mediaMovel7d": 138,
-      "tendencia3s": 131,
-      "tendencia5s": 127,
+      "mediaMovel7d": 207,
+      "tendencia3s": 197,
+      "tendencia5s": 190,
       "statusConsolidacao": "preliminar_em_curso",
       "dadosTempoReal": {
         "notaVigilancia": "Semana epidemiológica aberta em monitoramento contínuo. Sujeito à consolidação oficial pelo Ministério da Saúde."
@@ -4378,7 +4378,7 @@
       "2023": 7,
       "2024": 39,
       "2025": 29,
-      "2026": 38,
+      "2026": 37,
       "semana": 8
     },
     {
@@ -4690,7 +4690,7 @@
       "2023": 26,
       "2024": 53,
       "2025": 8,
-      "2026": 535,
+      "2026": 538,
       "semana": 47
     },
     {
@@ -4698,7 +4698,7 @@
       "2023": 27,
       "2024": 51,
       "2025": 12,
-      "2026": 392,
+      "2026": 394,
       "semana": 48
     },
     {
@@ -4706,7 +4706,7 @@
       "2023": 20,
       "2024": 53,
       "2025": 13,
-      "2026": 422,
+      "2026": 425,
       "semana": 49
     },
     {
@@ -4714,7 +4714,7 @@
       "2023": 23,
       "2024": 44,
       "2025": 19,
-      "2026": 324,
+      "2026": 391,
       "semana": 50
     },
     {
@@ -4722,7 +4722,7 @@
       "2023": 24,
       "2024": 36,
       "2025": 16,
-      "2026": 90,
+      "2026": 203,
       "semana": 51
     },
     {
@@ -4730,7 +4730,7 @@
       "2023": 20,
       "2024": 33,
       "2025": 11,
-      "2026": 0,
+      "2026": 28,
       "semana": 52
     },
     {
@@ -4773,7 +4773,8 @@
       "2025-SE09": 1,
       "2026-SE49": 1,
       "2026-SE50": 2,
-      "2026-SE51": 3
+      "2026-SE51": 6,
+      "2026-SE52": 7
     },
     "AM": {
       "2022-SE29": 1,
@@ -4978,9 +4979,10 @@
       "2026-SE46": 9,
       "2026-SE47": 5,
       "2026-SE48": 11,
-      "2026-SE49": 30,
-      "2026-SE50": 12,
-      "2026-SE51": 2
+      "2026-SE49": 31,
+      "2026-SE50": 23,
+      "2026-SE51": 11,
+      "2026-SE52": 5
     },
     "CE": {
       "2022-SE24": 1,
@@ -5057,11 +5059,11 @@
       "2026-SE44": 35,
       "2026-SE45": 74,
       "2026-SE46": 94,
-      "2026-SE47": 98,
+      "2026-SE47": 99,
       "2026-SE48": 72,
       "2026-SE49": 58,
-      "2026-SE50": 47,
-      "2026-SE51": 2
+      "2026-SE50": 65,
+      "2026-SE51": 32
     },
     "DF": {
       "2022-SE26": 1,
@@ -5162,7 +5164,8 @@
       "2026-SE48": 20,
       "2026-SE49": 13,
       "2026-SE50": 17,
-      "2026-SE51": 5
+      "2026-SE51": 10,
+      "2026-SE52": 5
     },
     "ES": {
       "2022-SE27": 4,
@@ -5351,7 +5354,7 @@
       "2026-SE48": 8,
       "2026-SE49": 10,
       "2026-SE50": 7,
-      "2026-SE51": 9
+      "2026-SE51": 8
     },
     "MA": {
       "2022-SE31": 1,
@@ -5399,8 +5402,8 @@
       "2026-SE47": 12,
       "2026-SE48": 12,
       "2026-SE49": 9,
-      "2026-SE50": 8,
-      "2026-SE51": 10
+      "2026-SE50": 9,
+      "2026-SE51": 15
     },
     "MG": {
       "2022-SE26": 9,
@@ -5559,11 +5562,12 @@
       "2026-SE44": 7,
       "2026-SE45": 19,
       "2026-SE46": 24,
-      "2026-SE47": 18,
+      "2026-SE47": 20,
       "2026-SE48": 18,
-      "2026-SE49": 11,
-      "2026-SE50": 10,
-      "2026-SE51": 3
+      "2026-SE49": 13,
+      "2026-SE50": 12,
+      "2026-SE51": 2,
+      "2026-SE52": 1
     },
     "MS": {
       "2022-SE27": 1,
@@ -5613,7 +5617,8 @@
       "2026-SE48": 12,
       "2026-SE49": 17,
       "2026-SE50": 9,
-      "2026-SE51": 2
+      "2026-SE51": 5,
+      "2026-SE52": 1
     },
     "MT": {
       "2022-SE30": 2,
@@ -5739,7 +5744,8 @@
       "2026-SE47": 3,
       "2026-SE48": 1,
       "2026-SE49": 6,
-      "2026-SE50": 6
+      "2026-SE50": 6,
+      "2026-SE51": 3
     },
     "PB": {
       "2022-SE31": 1,
@@ -5781,9 +5787,9 @@
       "2026-SE46": 11,
       "2026-SE47": 19,
       "2026-SE48": 19,
-      "2026-SE49": 27,
-      "2026-SE50": 16,
-      "2026-SE51": 13
+      "2026-SE49": 25,
+      "2026-SE50": 19,
+      "2026-SE51": 27
     },
     "PE": {
       "2022-SE28": 2,
@@ -5864,9 +5870,10 @@
       "2026-SE45": 3,
       "2026-SE46": 6,
       "2026-SE47": 6,
-      "2026-SE48": 9,
+      "2026-SE48": 10,
       "2026-SE49": 17,
-      "2026-SE50": 15
+      "2026-SE50": 20,
+      "2026-SE51": 9
     },
     "PI": {
       "2022-SE29": 1,
@@ -5890,9 +5897,10 @@
       "2026-SE46": 1,
       "2026-SE47": 3,
       "2026-SE48": 3,
-      "2026-SE49": 14,
-      "2026-SE50": 8,
-      "2026-SE51": 7
+      "2026-SE49": 15,
+      "2026-SE50": 7,
+      "2026-SE51": 10,
+      "2026-SE52": 2
     },
     "PR": {
       "2022-SE25": 1,
@@ -6014,7 +6022,7 @@
       "2026-SE45": 2,
       "2026-SE46": 4,
       "2026-SE47": 3,
-      "2026-SE48": 3,
+      "2026-SE48": 4,
       "2026-SE49": 6,
       "2026-SE50": 4
     },
@@ -6201,7 +6209,7 @@
       "2026-SE29": 2,
       "2026-SE30": 4,
       "2026-SE31": 2,
-      "2026-SE32": 6,
+      "2026-SE32": 7,
       "2026-SE33": 5,
       "2026-SE34": 1,
       "2026-SE35": 4,
@@ -6218,9 +6226,9 @@
       "2026-SE46": 85,
       "2026-SE47": 134,
       "2026-SE48": 76,
-      "2026-SE49": 52,
-      "2026-SE50": 47,
-      "2026-SE51": 3
+      "2026-SE49": 54,
+      "2026-SE50": 53,
+      "2026-SE51": 9
     },
     "RN": {
       "2022-SE25": 1,
@@ -6258,7 +6266,7 @@
       "2024-SE49": 2,
       "2025-SE47": 2,
       "2026-SE06": 1,
-      "2026-SE08": 2,
+      "2026-SE08": 1,
       "2026-SE10": 1,
       "2026-SE11": 1,
       "2026-SE12": 1,
@@ -6273,7 +6281,7 @@
       "2026-SE47": 2,
       "2026-SE48": 5,
       "2026-SE49": 2,
-      "2026-SE50": 3
+      "2026-SE50": 4
     },
     "RO": {
       "2022-SE35": 2,
@@ -6384,7 +6392,6 @@
       "2026-SE07": 2,
       "2026-SE09": 2,
       "2026-SE19": 1,
-      "2026-SE32": 1,
       "2026-SE36": 1,
       "2026-SE39": 1,
       "2026-SE43": 3,
@@ -6394,8 +6401,9 @@
       "2026-SE47": 7,
       "2026-SE48": 8,
       "2026-SE49": 14,
-      "2026-SE50": 12,
-      "2026-SE51": 6
+      "2026-SE50": 13,
+      "2026-SE51": 11,
+      "2026-SE52": 1
     },
     "SC": {
       "2022-SE28": 2,
@@ -6522,8 +6530,9 @@
       "2026-SE47": 5,
       "2026-SE48": 11,
       "2026-SE49": 17,
-      "2026-SE50": 18,
-      "2026-SE51": 4
+      "2026-SE50": 20,
+      "2026-SE51": 11,
+      "2026-SE52": 1
     },
     "SE": {
       "2022-SE33": 1,
@@ -6784,9 +6793,10 @@
       "2026-SE46": 151,
       "2026-SE47": 168,
       "2026-SE48": 100,
-      "2026-SE49": 111,
-      "2026-SE50": 77,
-      "2026-SE51": 19
+      "2026-SE49": 110,
+      "2026-SE50": 95,
+      "2026-SE51": 31,
+      "2026-SE52": 2
     },
     "TO": {
       "2022-SE28": 1,
@@ -6803,7 +6813,8 @@
       "2023-SE13": 1,
       "2023-SE50": 1,
       "2026-SE49": 1,
-      "2026-SE51": 1
+      "2026-SE51": 1,
+      "2026-SE52": 1
     }
   },
   "ufWeeklyProvaveis": {
@@ -6848,7 +6859,7 @@
       "2025-SE40": 1,
       "2026-SE45": 1,
       "2026-SE49": 2,
-      "2026-SE50": 1
+      "2026-SE52": 1
     },
     "CE": {
       "2022-SE29": 1,
@@ -6862,7 +6873,8 @@
       "2026-SE44": 1,
       "2026-SE46": 2,
       "2026-SE47": 1,
-      "2026-SE49": 3
+      "2026-SE49": 3,
+      "2026-SE50": 1
     },
     "DF": {
       "2022-SE30": 1,
@@ -6927,8 +6939,8 @@
       "2026-SE44": 1,
       "2026-SE45": 1,
       "2026-SE46": 3,
-      "2026-SE50": 2,
-      "2026-SE51": 2
+      "2026-SE50": 3,
+      "2026-SE51": 3
     },
     "MG": {
       "2022-SE33": 1,
@@ -6967,7 +6979,8 @@
       "2026-SE48": 1,
       "2026-SE49": 1,
       "2026-SE50": 1,
-      "2026-SE51": 2
+      "2026-SE51": 2,
+      "2026-SE52": 1
     },
     "MS": {
       "2022-SE36": 1,
@@ -7004,7 +7017,7 @@
     "PI": {
       "2022-SE35": 1,
       "2022-SE41": 1,
-      "2026-SE50": 1
+      "2026-SE52": 2
     },
     "PR": {
       "2022-SE26": 1,
@@ -7060,13 +7073,12 @@
       "2026-SE45": 2,
       "2026-SE46": 2,
       "2026-SE47": 5,
-      "2026-SE49": 4,
+      "2026-SE49": 5,
       "2026-SE50": 2
     },
     "RN": {
       "2022-SE31": 1,
       "2022-SE42": 1,
-      "2026-SE08": 1,
       "2026-SE14": 1
     },
     "RO": {
@@ -7098,8 +7110,7 @@
       "2025-SE43": 1,
       "2026-SE45": 1,
       "2026-SE48": 1,
-      "2026-SE49": 1,
-      "2026-SE50": 2
+      "2026-SE49": 1
     },
     "SC": {
       "2022-SE30": 2,
@@ -7131,7 +7142,8 @@
       "2026-SE10": 1,
       "2026-SE17": 1,
       "2026-SE50": 1,
-      "2026-SE51": 2
+      "2026-SE51": 2,
+      "2026-SE52": 1
     },
     "SE": {
       "2024-SE35": 1,
@@ -7189,7 +7201,7 @@
       "2025-SE34": 1,
       "2025-SE47": 1,
       "2025-SE49": 2,
-      "2026-SE04": 3,
+      "2026-SE04": 2,
       "2026-SE07": 1,
       "2026-SE08": 2,
       "2026-SE09": 1,
@@ -7204,65 +7216,68 @@
       "2026-SE48": 1,
       "2026-SE49": 3,
       "2026-SE50": 1,
-      "2026-SE51": 4
+      "2026-SE51": 3
     },
     "TO": {
       "2022-SE34": 1,
       "2022-SE43": 2,
       "2022-SE44": 1,
       "2023-SE10": 1,
-      "2023-SE13": 1
+      "2023-SE13": 1,
+      "2026-SE52": 1
     }
   },
   "ufWeeklySuspeitos": {
     "AC": {
-      "2026-SE47": 1,
-      "2026-SE49": 1,
-      "2026-SE51": 1
+      "2026-SE47": 1
     },
     "AL": {
       "2026-SE46": 1,
       "2026-SE49": 1,
-      "2026-SE50": 8,
-      "2026-SE51": 27
+      "2026-SE50": 7,
+      "2026-SE51": 32,
+      "2026-SE52": 31
     },
     "AM": {
       "2026-SE44": 1,
-      "2026-SE50": 6,
-      "2026-SE51": 13
+      "2026-SE50": 1,
+      "2026-SE51": 10,
+      "2026-SE52": 3
     },
     "AP": {
       "2026-SE51": 1
     },
     "BA": {
-      "2026-SE43": 1,
       "2026-SE44": 5,
       "2026-SE45": 4,
       "2026-SE46": 2,
       "2026-SE47": 14,
       "2026-SE48": 14,
-      "2026-SE49": 28,
-      "2026-SE50": 77,
-      "2026-SE51": 136
+      "2026-SE49": 27,
+      "2026-SE50": 65,
+      "2026-SE51": 138,
+      "2026-SE52": 72
     },
     "CE": {
       "2026-SE44": 3,
       "2026-SE45": 7,
       "2026-SE46": 34,
-      "2026-SE47": 113,
-      "2026-SE48": 137,
-      "2026-SE49": 144,
-      "2026-SE50": 195,
-      "2026-SE51": 219
+      "2026-SE47": 112,
+      "2026-SE48": 135,
+      "2026-SE49": 139,
+      "2026-SE50": 120,
+      "2026-SE51": 190,
+      "2026-SE52": 134
     },
     "DF": {
       "2026-SE45": 2,
       "2026-SE46": 1,
       "2026-SE47": 2,
-      "2026-SE48": 5,
-      "2026-SE49": 5,
-      "2026-SE50": 6,
-      "2026-SE51": 53
+      "2026-SE48": 4,
+      "2026-SE49": 4,
+      "2026-SE50": 5,
+      "2026-SE51": 27,
+      "2026-SE52": 31
     },
     "ES": {
       "2026-SE50": 1,
@@ -7272,149 +7287,161 @@
       "2026-SE45": 2,
       "2026-SE46": 3,
       "2026-SE47": 8,
-      "2026-SE48": 5,
+      "2026-SE48": 4,
       "2026-SE49": 6,
-      "2026-SE50": 41,
-      "2026-SE51": 43
+      "2026-SE50": 37,
+      "2026-SE51": 70,
+      "2026-SE52": 33
     },
     "MA": {
       "2026-SE48": 4,
       "2026-SE49": 2,
-      "2026-SE50": 25,
-      "2026-SE51": 41
+      "2026-SE50": 21,
+      "2026-SE51": 45,
+      "2026-SE52": 37
     },
     "MG": {
-      "2026-SE43": 4,
+      "2026-SE43": 1,
       "2026-SE44": 2,
       "2026-SE45": 6,
       "2026-SE46": 21,
-      "2026-SE47": 30,
-      "2026-SE48": 25,
-      "2026-SE49": 27,
-      "2026-SE50": 67,
-      "2026-SE51": 83
+      "2026-SE47": 28,
+      "2026-SE48": 26,
+      "2026-SE49": 24,
+      "2026-SE50": 56,
+      "2026-SE51": 109,
+      "2026-SE52": 37
     },
     "MS": {
       "2026-SE47": 4,
-      "2026-SE50": 2,
-      "2026-SE51": 11
+      "2026-SE50": 3,
+      "2026-SE51": 5,
+      "2026-SE52": 11
     },
     "MT": {
       "2026-SE45": 1,
       "2026-SE48": 1,
-      "2026-SE50": 5,
-      "2026-SE51": 3
+      "2026-SE50": 3,
+      "2026-SE51": 4,
+      "2026-SE52": 5
     },
     "PA": {
       "2026-SE46": 3,
+      "2026-SE49": 1,
       "2026-SE50": 3,
-      "2026-SE51": 13
+      "2026-SE51": 20,
+      "2026-SE52": 8
     },
     "PB": {
       "2026-SE47": 6,
-      "2026-SE48": 37,
-      "2026-SE49": 60,
-      "2026-SE50": 120,
-      "2026-SE51": 124
+      "2026-SE48": 34,
+      "2026-SE49": 47,
+      "2026-SE50": 92,
+      "2026-SE51": 104,
+      "2026-SE52": 86
     },
     "PE": {
       "2026-SE45": 2,
       "2026-SE47": 2,
-      "2026-SE48": 5,
+      "2026-SE48": 3,
       "2026-SE49": 6,
-      "2026-SE50": 42,
-      "2026-SE51": 113
+      "2026-SE50": 27,
+      "2026-SE51": 118,
+      "2026-SE52": 172
     },
     "PI": {
       "2026-SE47": 5,
       "2026-SE48": 12,
-      "2026-SE49": 24,
-      "2026-SE50": 35,
-      "2026-SE51": 31
+      "2026-SE49": 13,
+      "2026-SE50": 20,
+      "2026-SE51": 22,
+      "2026-SE52": 18
     },
     "PR": {
       "2026-SE44": 1,
       "2026-SE45": 1,
       "2026-SE46": 2,
-      "2026-SE47": 2,
-      "2026-SE48": 3,
+      "2026-SE47": 1,
       "2026-SE49": 3,
-      "2026-SE50": 27,
-      "2026-SE51": 21
+      "2026-SE50": 28,
+      "2026-SE51": 26,
+      "2026-SE52": 19
     },
     "RJ": {
       "2026-SE44": 5,
       "2026-SE45": 17,
-      "2026-SE46": 40,
+      "2026-SE46": 39,
       "2026-SE47": 57,
-      "2026-SE48": 33,
-      "2026-SE49": 47,
-      "2026-SE50": 213,
-      "2026-SE51": 214
+      "2026-SE48": 29,
+      "2026-SE49": 44,
+      "2026-SE50": 171,
+      "2026-SE51": 225,
+      "2026-SE52": 90
     },
     "RN": {
-      "2026-SE43": 1,
       "2026-SE44": 1,
       "2026-SE45": 1,
       "2026-SE46": 2,
       "2026-SE47": 13,
       "2026-SE48": 26,
       "2026-SE49": 31,
-      "2026-SE50": 49,
-      "2026-SE51": 45
+      "2026-SE50": 43,
+      "2026-SE51": 55,
+      "2026-SE52": 33
     },
     "RO": {
       "2026-SE44": 1,
       "2026-SE45": 1,
       "2026-SE47": 1,
       "2026-SE48": 1,
-      "2026-SE49": 1,
-      "2026-SE51": 2
+      "2026-SE51": 2,
+      "2026-SE52": 3
     },
     "RR": {
-      "2026-SE49": 1,
       "2026-SE51": 1
     },
     "RS": {
-      "2026-SE43": 1,
       "2026-SE45": 1,
       "2026-SE47": 1,
       "2026-SE48": 4,
       "2026-SE49": 2,
-      "2026-SE50": 10,
-      "2026-SE51": 74
+      "2026-SE50": 8,
+      "2026-SE51": 77,
+      "2026-SE52": 35
     },
     "SC": {
       "2026-SE45": 1,
       "2026-SE48": 2,
       "2026-SE49": 5,
-      "2026-SE50": 48,
-      "2026-SE51": 78
+      "2026-SE50": 44,
+      "2026-SE51": 78,
+      "2026-SE52": 35
     },
     "SE": {
       "2026-SE46": 4,
       "2026-SE47": 7,
       "2026-SE48": 4,
       "2026-SE49": 4,
-      "2026-SE50": 21,
-      "2026-SE51": 22
+      "2026-SE50": 19,
+      "2026-SE51": 19,
+      "2026-SE52": 6
     },
     "SP": {
-      "2026-SE43": 1,
       "2026-SE44": 4,
       "2026-SE45": 13,
       "2026-SE46": 27,
       "2026-SE47": 37,
-      "2026-SE48": 29,
-      "2026-SE49": 26,
-      "2026-SE50": 257,
-      "2026-SE51": 698,
-      "2026-SE52": 147
+      "2026-SE48": 28,
+      "2026-SE49": 25,
+      "2026-SE50": 153,
+      "2026-SE51": 614,
+      "2026-SE52": 488
     },
     "TO": {
       "2026-SE47": 1,
       "2026-SE50": 1,
-      "2026-SE51": 2
+      "2026-SE51": 2,
+      "2026-SE52": 3
     }
   },
   "ufWeeklyObitos": {
@@ -8049,5 +8076,5 @@
       "marcoCategoria": "distribuicao"
     }
   ],
-  "ultimaAtualizacao": "2026-12-30T17:54:03.083Z"
+  "ultimaAtualizacao": "2026-12-30T23:53:50.279Z"
 }
