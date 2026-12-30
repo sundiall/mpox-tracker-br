@@ -9,18 +9,18 @@
   "ready_for_primary_timesfm_input": true,
   "dirichlet_alpha_posterior": [
     1.2,
-    73.333,
-    34.0,
-    11.333,
-    2.667,
-    1.267
+    80.867,
+    38.467,
+    11.533,
+    2.8,
+    1.467
   ],
   "estimated_cumulative_completeness_by_lag_week": {
-    "d=0": 0.01,
+    "d=0": 0.009,
     "d=1": 0.601,
-    "d=2": 0.876,
-    "d=3": 0.968,
-    "d=4": 0.99,
+    "d=2": 0.884,
+    "d=3": 0.969,
+    "d=4": 0.989,
     "d=5": 1.0
   },
   "national_cohort_transitions_used": 25
