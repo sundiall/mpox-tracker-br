@@ -28,6 +28,7 @@ import { syncMetadata } from '../data/sync_status';
 import { formatWeekToCommonDate } from '../utils/date_converters';
 import { PropagationRoutesMap } from './PropagationRoutesMap';
 import {
+  buildDelayAxisTicks,
   buildReportingDelaySeries,
   computeAdaptiveNowcastSeries,
   DEFAULT_POSTERIOR_COMPLETENESS,
@@ -141,12 +142,10 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
     () => buildReportingDelaySeries(triangleObs, 6, 3),
     [triangleObs]
   );
-  const delayTicks = useMemo(() => {
-    const maxD = reportingDelaySeries.data.reduce((mx, row) => Math.max(mx, Number(row.delayDays) || 0), 28);
-    const ticks: number[] = [];
-    for (let d = 0; d <= Math.ceil(maxD / 7) * 7; d += 7) ticks.push(d);
-    return ticks;
-  }, [reportingDelaySeries]);
+  const delayTicks = useMemo(
+    () => buildDelayAxisTicks(reportingDelaySeries.data, 28),
+    [reportingDelaySeries]
+  );
   const delayLinePalette = ['#06b6d4', '#f59e0b', '#10b981', '#f43f5e', '#a855f7', '#38bdf8', '#fb923c', '#4ade80', '#e879f9', '#facc15'];
 
   const latestWeekLabel = liveTimeSeries.length > 0 ? liveTimeSeries[liveTimeSeries.length - 1].semana : syncMetadata.semanaEpidemiologica;

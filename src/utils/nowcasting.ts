@@ -286,3 +286,18 @@ export function buildReportingDelaySeries(
   const data = Array.from(byDelay.values()).sort((a, b) => Number(a.delayDays) - Number(b.delayDays));
   return { weeks: selectedWeeks, data };
 }
+
+/**
+ * Generates 7-day interval X-axis ticks (0, 7, 14, ...) covering the reporting delay curve.
+ */
+export function buildDelayAxisTicks(
+  data: Array<Record<string, number | string>>,
+  minMaxDays = 28
+): number[] {
+  const maxD = data.reduce((mx, row) => Math.max(mx, Number(row.delayDays) || 0), minMaxDays);
+  const ticks: number[] = [];
+  for (let d = 0; d <= Math.ceil(maxD / 7) * 7; d += 7) {
+    ticks.push(d);
+  }
+  return ticks;
+}

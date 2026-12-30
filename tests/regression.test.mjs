@@ -27,6 +27,7 @@ import {
 } from '../src/data/vaccines_patent_timeline.ts';
 import { mpoxClades, faqList } from '../src/data/clinical_guide.ts';
 import {
+  buildDelayAxisTicks,
   buildReportingDelaySeries,
   computeAdaptiveNowcastSeries,
   parseBayesianNowcastCsv,
@@ -398,6 +399,8 @@ test('adaptive nowcasting covers 6 weeks, prevents upward d=0 explosion on decli
   // 4th consecutive equal value (494 at delayDays=22) is truncated
   assert.equal(delaySeries.data.some((r) => r.delayDays === 21 && r['2026-SE47'] === 494), true);
   assert.equal(delaySeries.data.some((r) => r.delayDays === 22), false);
+  assert.deepEqual(buildDelayAxisTicks(delaySeries.data, 28), [0, 7, 14, 21, 28]);
+  assert.deepEqual(buildDelayAxisTicks([{ delayDays: 36 }], 28), [0, 7, 14, 21, 28, 35, 42]);
 });
 
 test('URL deep-linking parses and builds tab, UF, and section anchors safely', () => {

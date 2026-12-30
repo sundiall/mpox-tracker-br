@@ -308,8 +308,8 @@ class TestNowcastingWindowLogic(unittest.TestCase):
             ("2026-SE46", 2026, 46, "2026-11-15", "consolidado", 400),
             ("2026-SE47", 2026, 47, "2026-11-22", "consolidado", 500),
             ("2026-SE48", 2026, 48, "2026-11-29", "consolidado", 350),
-            ("2026-SE49", 2026, 49, "2026-12-06", "consolidado", 230),
-            ("2026-SE50", 2026, 50, "2026-12-13", "preliminar_em_curso", 4),
+            ("2026-SE49", 2026, 49, "2026-12-06", "consolidado", 120),
+            ("2026-SE50", 2026, 50, "2026-12-13", "preliminar_em_curso", 0),
         ]
         df_nat = pd.DataFrame([
             {
@@ -334,12 +334,18 @@ class TestNowcastingWindowLogic(unittest.TestCase):
             }
             for s, y, wn, ws, st, c in weeks
         ])
-        df_nc, _ = anv.compute_bayesian_delay_nowcast(df_nat, df_uf, n_uf_epi_weeks=3, display_weeks=6)
+        df_nc, status_info = anv.compute_bayesian_delay_nowcast(df_nat, df_uf, n_uf_epi_weeks=3, display_weeks=6)
         br = df_nc[df_nc["uf"] == "BR_NACIONAL"].sort_values("semana")
         self.assertEqual(len(br), 6)
         consolidated = br[br["delay_weeks_d"] >= 5]
         self.assertEqual(len(consolidated), 1)
         self.assertTrue((consolidated["nowcast_mediana"] == consolidated["confirmados_observados"]).all())
+        comp = status_info["estimated_cumulative_completeness_by_lag_week"]
+        self.assertEqual(set(comp.keys()), {"d=0", "d=1", "d=2", "d=3", "d=4", "d=5"})
+        self.assertEqual(comp["d=5"], 1.0)
+        d0_med = float(br[br["delay_weeks_d"] == 0]["nowcast_mediana"].iloc[0])
+        d1_med = float(br[br["delay_weeks_d"] == 1]["nowcast_mediana"].iloc[0])
+        self.assertLessEqual(d0_med, d1_med, f"Expected declining d=0 ({d0_med}) <= d=1 ({d1_med})")
 
     def test_update_propagation_routes_and_current_epi_week_inclusion(self):
         with tempfile.TemporaryDirectory() as tmp:
