@@ -211,6 +211,7 @@ def compute_bayesian_delay_nowcast(
 
         recent_baseline = max(0.5, float(sub["casos_confirmados"].iloc[-6:-2].mean()))
         val_map = dict(zip(sub["semana"], sub["casos_confirmados"]))
+        prev_meds: list[float] = []
 
         for r in weeks_sorted.itertuples():
             obs_n = int(val_map.get(r.semana, 0))
@@ -220,12 +221,19 @@ def compute_bayesian_delay_nowcast(
             if d_idx >= max_delay:
                 tot_draws = np.full(len(f_draws), float(obs_n))
             elif d_idx == 0:
-                unobs = rng.poisson(np.maximum(0.5, recent_baseline * 0.75 * (1.0 - f_draws)))
+                nc1 = prev_meds[-1] if len(prev_meds) >= 1 else recent_baseline
+                nc2 = prev_meds[-2] if len(prev_meds) >= 2 else nc1
+                trend_ratio = min(1.02, max(0.45, nc1 / nc2)) if nc2 > 0 else 0.75
+                expected_d0 = max(0.5, nc1 * trend_ratio)
+                unobs = rng.poisson(np.maximum(0.5, (expected_d0 - obs_n) * (1.0 - f_draws)) if expected_d0 > obs_n else np.full(len(f_draws), 0.5))
                 tot_draws = obs_n + unobs
             else:
                 r_prior = 1.5
                 unobs = rng.negative_binomial(obs_n + r_prior, f_draws)
                 tot_draws = obs_n + unobs
+
+            med_val = float(np.median(tot_draws))
+            prev_meds.append(med_val)
 
             nowcast_rows.append({
                 "uf": uf,
