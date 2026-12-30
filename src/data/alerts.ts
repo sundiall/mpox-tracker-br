@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-sp-falta-vacina-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "SP",
+    "titulo": "Falta de vacina contra mpox deixa rede municipal de São Paulo sem primeiras doses",
+    "tipo": "alerta_urgente",
+    "resumo": "A rede municipal de São Paulo ficou sem primeiras doses da vacina contra mpox, levando a Secretaria de Estado da Saúde a liberar 200 frascos adicionais para a capital.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNFZpZ3dMeGJHSkNYbW02T1J2MzNYam4xbTFoVHhkTXN1c2UwRlhPZnJIT3l3ZEsxcnVxMHNWcmhyQ1N2WXp6WFFfdFU5dEIyRVZqX3M1dXFXQ3lsU2ROTnp4ODBSMWtFcUtheUJIUWh1cng5c1FnUXl6bzd4V2NqbGtBd2EtQUJuYlctbmdJcnZmWXZaX1UwTW9lbXRjdmhzcXczbjZYbi1DRWdMNXEwZHR1VlV0OV9Gclc4bG4xZGdQbzJQTURrMlNoMU5CVVQyMDYtcXV3YzFMUQ?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-pi-recebe-lote-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí recebe 400 doses da vacina contra mpox com 45 casos confirmados",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O estado do Piauí recebeu um novo lote com 400 doses da vacina contra mpox, somando 45 casos confirmados da doença no ano de 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZ0VHQ2JrRTRlTklycENkekdfRkhZUWlCZ01BSHpmNF9CaEtTem1zeXhEazRRVU85eVVtNHpCSUNHZW0zcDZQMkZURndvOHE0enJuVlV1MVpOd3F5LUdMa2t6ejNITVY2Yk45R0pQR2ZHbXVETEhfMlg4a1pkN3Q5OVNPMk3SAZMBQVVfeXFMTU1HVTBnMk91WEhaMlN5TXN2cmhRRUFXNGM3bzlXQ1pfOHFMUjZFanItMG9ONWJTeVZYbEpLOWJubmlTcGJqK1Rac1M3QXJ3TzlxM0JZQ3BnV3lxV01JYlZrM3N5X09qX21iVl9IbDM3bEN4Qld2QU9SMlRJS09qcDg3YVVJTDJ0bjMzZXZxenJvZERj?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alerta-pb-vacina-mpox-2026-12-29",
     "dataPublicacao": "2026-12-29",
     "orgaoEmissor": "G1",
