@@ -48,10 +48,12 @@ interface NowcastingFindingsViewProps {
 const VINTAGES_RAW_BASE = 'https://raw.githubusercontent.com/sundiall/mpox-tracker-br/nowcasting-vintages';
 
 const LAG_META = [
-  { lag: 0, label: 'd = 0 (Em curso)', note: 'Semana aberta; subregistro severo por atraso de digitação (projeção amortecida pela tendência observada).' },
-  { lag: 1, label: 'd = 1 (1º fechamento)', note: 'Fechamento preliminar; fração residual de notificações ainda pendentes de digitação.' },
+  { lag: 0, label: 'd = 0 (Em curso)', note: 'Semana aberta; subregistro severo por atraso de digitação (projeção ancorada na tendência recente).' },
+  { lag: 1, label: 'd = 1 (1º fechamento)', note: 'Fechamento preliminar; fração expressiva de notificações ainda pendentes de digitação.' },
   { lag: 2, label: 'd = 2 (2º fechamento)', note: 'Aproximação da consolidação; parcela minoritária ainda em processamento.' },
-  { lag: 3, label: 'd ≥ 3 (Consolidado)', note: 'Patamar de referência consolidado no SINAN.' }
+  { lag: 3, label: 'd = 3 (3º fechamento)', note: 'Quase consolidado (~95–98%); entradas tardias residuais ainda podem ocorrer.' },
+  { lag: 4, label: 'd = 4 (4º fechamento)', note: 'Estabilização quase plena (~99%); raras correções tardias.' },
+  { lag: 5, label: 'd ≥ 5 (Consolidado)', note: 'Patamar de referência consolidado no SINAN (≥ 35 dias).' }
 ];
 
 export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
@@ -122,7 +124,9 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
       d0: typeof est['d=0'] === 'number' && est['d=0'] > 0 ? est['d=0'] : DEFAULT_POSTERIOR_COMPLETENESS.d0,
       d1: typeof est['d=1'] === 'number' && est['d=1'] > 0 ? est['d=1'] : DEFAULT_POSTERIOR_COMPLETENESS.d1,
       d2: typeof est['d=2'] === 'number' && est['d=2'] > 0 ? est['d=2'] : DEFAULT_POSTERIOR_COMPLETENESS.d2,
-      d3: typeof est['d=3'] === 'number' && est['d=3'] > 0 ? est['d=3'] : DEFAULT_POSTERIOR_COMPLETENESS.d3
+      d3: typeof est['d=3'] === 'number' && est['d=3'] > 0 && est['d=3'] < 1 ? est['d=3'] : DEFAULT_POSTERIOR_COMPLETENESS.d3,
+      d4: typeof est['d=4'] === 'number' && est['d=4'] > 0 ? est['d=4'] : DEFAULT_POSTERIOR_COMPLETENESS.d4,
+      d5: typeof est['d=5'] === 'number' && est['d=5'] > 0 ? est['d=5'] : DEFAULT_POSTERIOR_COMPLETENESS.d5
     };
   }, [nowcastStatus]);
 
@@ -357,7 +361,11 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
                     ? posteriorCompleteness.d1 * 100
                     : row.lag === 2
                     ? posteriorCompleteness.d2 * 100
-                    : posteriorCompleteness.d3 * 100;
+                    : row.lag === 3
+                    ? posteriorCompleteness.d3 * 100
+                    : row.lag === 4
+                    ? (posteriorCompleteness.d4 ?? 0.99) * 100
+                    : (posteriorCompleteness.d5 ?? 1.0) * 100;
                 const pctText = `${(dyn ? dyn.completitudPct : fallbackPct).toFixed(1).replace('.', ',')}%`;
                 return (
                   <tr key={row.lag} className="hover:bg-slate-800/30">

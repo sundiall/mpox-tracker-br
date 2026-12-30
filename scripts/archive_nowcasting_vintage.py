@@ -155,11 +155,11 @@ def compute_bayesian_delay_nowcast(
     df_nat_tri: pd.DataFrame,
     df_uf_latest: pd.DataFrame,
     n_uf_epi_weeks: int,
-    max_delay: int = 3,
+    max_delay: int = 5,
     display_weeks: int = 6,
     seed: int = 42,
 ) -> tuple[pd.DataFrame, dict]:
-    alpha_prior = np.array([0.8, 13.6, 4.0, 1.6], dtype=float)
+    alpha_prior = np.array([1.2, 10.8, 5.4, 1.4, 0.8, 0.4], dtype=float)
     alpha_post = alpha_prior.copy()
 
     nat_by_epi = (
@@ -216,14 +216,15 @@ def compute_bayesian_delay_nowcast(
             obs_n = int(val_map.get(r.semana, 0))
             d_idx = int(r.delay_d)
             d_capped = min(d_idx, max_delay)
-            f_draws = np.clip(cum_completeness_draws[:, d_capped], 0.02, 0.9999)
+            f_draws = np.clip(cum_completeness_draws[:, d_capped], 0.05, 0.9999)
             if d_idx >= max_delay:
                 tot_draws = np.full(len(f_draws), float(obs_n))
+            elif d_idx == 0:
+                unobs = rng.poisson(np.maximum(0.5, recent_baseline * 0.75 * (1.0 - f_draws)))
+                tot_draws = obs_n + unobs
             else:
                 r_prior = 1.5
                 unobs = rng.negative_binomial(obs_n + r_prior, f_draws)
-                if obs_n == 0 and d_idx == 0:
-                    unobs = rng.poisson(recent_baseline * (1.0 - f_draws))
                 tot_draws = obs_n + unobs
 
             nowcast_rows.append({

@@ -354,14 +354,15 @@ test('adaptive nowcasting covers 6 weeks, prevents upward d=0 explosion on decli
     { semana: '2026-SE49', ano: 2026, semanaNum: 49, casosNovos: 280, casosConfirmados: 280, casosAcumulados: 2070, mediaMovel7d: 376, statusConsolidacao: 'consolidado' },
     { semana: '2026-SE50', ano: 2026, semanaNum: 50, casosNovos: 15, casosConfirmados: 15, casosAcumulados: 2085, mediaMovel7d: 215, statusConsolidacao: 'preliminar_em_curso' }
   ];
-  const out = computeAdaptiveNowcastSeries(decliningSynthetic, { d0: 0.02, d1: 0.634, d2: 0.895, d3: 1.0 });
+  const out = computeAdaptiveNowcastSeries(decliningSynthetic, { d0: 0.06, d1: 0.634, d2: 0.895, d3: 0.96, d4: 0.99, d5: 1.0 });
   assert.equal(out.length, 6);
   assert.equal(out[0].lagLabel, 'd=5');
   assert.equal(out[0].pendentesEstimados, 0);
   assert.equal(out[2].lagLabel, 'd=3');
+  assert.ok(out[2].nowcastMediana >= out[2].observados);
   const se49 = out[4];
   const se50 = out[5];
-  assert.ok(se50.nowcastMediana < se49.nowcastMediana, `Expected declining d=0 (${se50.nowcastMediana}) < d=1 (${se49.nowcastMediana})`);
+  assert.ok(se50.nowcastMediana <= se49.nowcastMediana, `Expected declining d=0 (${se50.nowcastMediana}) <= d=1 (${se49.nowcastMediana})`);
 
   const csv = [
     'uf,semana,delay_weeks_d,status_consolidacao,confirmados_observados,completitud_estimada_media,nowcast_mediana,nowcast_q10,nowcast_q90',

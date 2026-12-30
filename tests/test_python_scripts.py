@@ -337,8 +337,8 @@ class TestNowcastingWindowLogic(unittest.TestCase):
         df_nc, _ = anv.compute_bayesian_delay_nowcast(df_nat, df_uf, n_uf_epi_weeks=3, display_weeks=6)
         br = df_nc[df_nc["uf"] == "BR_NACIONAL"].sort_values("semana")
         self.assertEqual(len(br), 6)
-        consolidated = br[br["delay_weeks_d"] >= 3]
-        self.assertEqual(len(consolidated), 3)
+        consolidated = br[br["delay_weeks_d"] >= 5]
+        self.assertEqual(len(consolidated), 1)
         self.assertTrue((consolidated["nowcast_mediana"] == consolidated["confirmados_observados"]).all())
 
     def test_update_propagation_routes_and_current_epi_week_inclusion(self):

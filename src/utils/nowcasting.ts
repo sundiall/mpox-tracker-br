@@ -6,6 +6,8 @@ export interface CompletenessPosterior {
   d1: number;
   d2: number;
   d3: number;
+  d4?: number;
+  d5?: number;
 }
 
 export interface NowcastingStatusMeta {
@@ -46,10 +48,12 @@ export interface NowcastPoint {
 }
 
 export const DEFAULT_POSTERIOR_COMPLETENESS: CompletenessPosterior = {
-  d0: 0.021,
+  d0: 0.06,
   d1: 0.634,
   d2: 0.895,
-  d3: 1.0
+  d3: 0.96,
+  d4: 0.99,
+  d5: 1.0
 };
 
 /**
@@ -111,7 +115,17 @@ export function computeAdaptiveNowcastSeries(
     const d = tail[idx];
     const lag = total - 1 - idx; // e.g. 5, 4, 3, 2, 1, 0
     const factor =
-      lag >= 3 ? posterior.d3 : lag === 2 ? posterior.d2 : lag === 1 ? posterior.d1 : posterior.d0;
+      lag >= 5
+        ? (posterior.d5 ?? 1.0)
+        : lag === 4
+        ? (posterior.d4 ?? 0.99)
+        : lag === 3
+        ? posterior.d3
+        : lag === 2
+        ? posterior.d2
+        : lag === 1
+        ? posterior.d1
+        : posterior.d0;
     const observados = d.casosConfirmados ?? d.casosNovos;
     const bayes = bayesianByWeek.get(d.semana);
 
@@ -145,23 +159,24 @@ export function computeAdaptiveNowcastSeries(
 
     let nowcastMediana: number;
     if (lag === 0) {
-      // Anchor d=0 using observed trend (d=1 vs d=2 raw cases) and 7d moving average
-      // to prevent artificial delay-factor inflation from projecting upward on a declining curve.
+      // Anchor d=0 directly to the recent nowcasted trajectory (prevRow1 / prevRow2)
+      // without blending lagging 3-week moving averages that pull d=0 upward on declining curves.
       const prevRow1 = rows.length >= 1 ? rows[rows.length - 1] : null;
       const prevRow2 = rows.length >= 2 ? rows[rows.length - 2] : null;
-      const obs1 = prevRow1 ? prevRow1.observados : observados;
-      const obs2 = prevRow2 ? prevRow2.observados : obs1;
-      const obsTrendRatio = obs2 > 0 ? Math.min(1.05, Math.max(0.6, obs1 / obs2)) : 0.85;
-      const prevNowcast = prevRow1 ? prevRow1.nowcastMediana : (d.mediaMovel7d || observados);
-      const trendProjection = prevNowcast * obsTrendRatio;
-      const maAnchor = d.mediaMovel7d && d.mediaMovel7d > 0 ? d.mediaMovel7d : trendProjection;
-      nowcastMediana = Math.max(observados, Math.round(0.6 * trendProjection + 0.4 * maAnchor));
+      const prevRow3 = rows.length >= 3 ? rows[rows.length - 3] : null;
+      const nc1 = prevRow1 ? prevRow1.nowcastMediana : (d.mediaMovel7d || observados);
+      const nc2 = prevRow2 ? prevRow2.nowcastMediana : nc1;
+      const nc3 = prevRow3 ? prevRow3.nowcastMediana : nc2;
+      const step1 = nc2 > 0 ? nc1 / nc2 : 0.85;
+      const step2 = nc3 > 0 ? nc2 / nc3 : step1;
+      const trendRatio = Math.min(1.02, Math.max(0.45, Math.min(step1, (step1 + step2) / 2)));
+      nowcastMediana = Math.max(observados, Math.round(nc1 * trendRatio));
     } else {
       const safeFactor = Math.min(1.0, Math.max(0.05, factor));
       nowcastMediana = Math.round(observados / safeFactor);
     }
 
-    const spreadPct = lag >= 3 ? 0 : lag === 2 ? 0.06 : lag === 1 ? 0.14 : 0.45;
+    const spreadPct = lag >= 5 ? 0 : lag === 4 ? 0.015 : lag === 3 ? 0.03 : lag === 2 ? 0.06 : lag === 1 ? 0.14 : 0.45;
     const nowcastQ10 = Math.max(observados, Math.round(nowcastMediana * (1 - spreadPct)));
     const nowcastQ90 = Math.max(nowcastMediana, Math.round(nowcastMediana * (1 + spreadPct)));
 
