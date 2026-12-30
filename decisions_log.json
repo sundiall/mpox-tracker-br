@@ -7,52 +7,53 @@
       "2026-SE49",
       "2026-SE50"
     ],
-    "evaluation_status": "evaluado_parcial",
+    "evaluation_status": "evaluado_completo",
     "evaluated_target_weeks": [
       "2026-SE48",
-      "2026-SE49"
+      "2026-SE49",
+      "2026-SE50"
     ],
     "metrics_summary_h1": {
       "naive_persistent": {
         "n_obs": 12,
-        "MAE": 8.667,
-        "RMSE": 14.445,
-        "Sesgo_Medio": -5.667,
+        "MAE": 9.583,
+        "RMSE": 15.408,
+        "Sesgo_Medio": -8.75,
         "Cobertura_PI80_pct": null
       },
       "timesfm_2p5_hybrid_ensemble": {
         "n_obs": 9,
-        "MAE": 10.615,
-        "RMSE": 15.308,
-        "Sesgo_Medio": -10.615,
-        "Cobertura_PI80_pct": 11.111
+        "MAE": 13.282,
+        "RMSE": 18.954,
+        "Sesgo_Medio": -13.282,
+        "Cobertura_PI80_pct": 0.0
       },
       "timesfm_2p5_univariate": {
         "n_obs": 12,
-        "MAE": 23.457,
-        "RMSE": 36.409,
-        "Sesgo_Medio": -23.026,
-        "Cobertura_PI80_pct": 8.333
+        "MAE": 26.541,
+        "RMSE": 40.426,
+        "Sesgo_Medio": -26.109,
+        "Cobertura_PI80_pct": 0.0
       },
       "timesfm_2p5_univariate_sens_prevweek": {
         "n_obs": 12,
-        "MAE": 23.077,
-        "RMSE": 35.475,
-        "Sesgo_Medio": -22.579,
-        "Cobertura_PI80_pct": 8.333
+        "MAE": 26.16,
+        "RMSE": 39.474,
+        "Sesgo_Medio": -25.662,
+        "Cobertura_PI80_pct": 0.0
       },
       "timesfm_2p5_xreg_sprj_cascadelag13": {
         "n_obs": 9,
-        "MAE": 7.072,
-        "RMSE": 8.46,
-        "Sesgo_Medio": -6.933,
-        "Cobertura_PI80_pct": 22.222
+        "MAE": 9.599,
+        "RMSE": 12.029,
+        "Sesgo_Medio": -9.599,
+        "Cobertura_PI80_pct": 0.0
       },
       "timesfm_2p5_xreg_sprj_obslag34": {
         "n_obs": 9,
-        "MAE": 7.246,
-        "RMSE": 8.883,
-        "Sesgo_Medio": -7.064,
+        "MAE": 9.731,
+        "RMSE": 12.475,
+        "Sesgo_Medio": -9.731,
         "Cobertura_PI80_pct": 0.0
       }
     },
@@ -74,52 +75,54 @@
       "2026-SE50",
       "2026-SE51"
     ],
-    "evaluation_status": "evaluado_parcial",
+    "evaluation_status": "evaluado_completo",
     "evaluated_target_weeks": [
-      "2026-SE49"
+      "2026-SE49",
+      "2026-SE50",
+      "2026-SE51"
     ],
     "metrics_summary_h1": {
       "naive_persistent": {
         "n_obs": 12,
-        "MAE": 6.333,
-        "RMSE": 9.0,
-        "Sesgo_Medio": -6.0,
+        "MAE": 18.167,
+        "RMSE": 24.31,
+        "Sesgo_Medio": -18.167,
         "Cobertura_PI80_pct": null
       },
       "timesfm_2p5_hybrid_ensemble": {
         "n_obs": 9,
-        "MAE": 7.495,
-        "RMSE": 11.119,
-        "Sesgo_Medio": -7.428,
-        "Cobertura_PI80_pct": 22.222
+        "MAE": 16.539,
+        "RMSE": 20.635,
+        "Sesgo_Medio": -16.539,
+        "Cobertura_PI80_pct": 0.0
       },
       "timesfm_2p5_univariate": {
         "n_obs": 12,
-        "MAE": 13.263,
-        "RMSE": 20.928,
-        "Sesgo_Medio": -12.999,
-        "Cobertura_PI80_pct": 16.667
+        "MAE": 25.43,
+        "RMSE": 36.014,
+        "Sesgo_Medio": -25.165,
+        "Cobertura_PI80_pct": 0.0
       },
       "timesfm_2p5_univariate_sens_prevweek": {
         "n_obs": 12,
-        "MAE": 13.716,
-        "RMSE": 21.673,
-        "Sesgo_Medio": -13.285,
-        "Cobertura_PI80_pct": 16.667
+        "MAE": 25.882,
+        "RMSE": 36.736,
+        "Sesgo_Medio": -25.451,
+        "Cobertura_PI80_pct": 0.0
       },
       "timesfm_2p5_xreg_sprj_cascadelag13": {
         "n_obs": 9,
-        "MAE": 6.102,
-        "RMSE": 8.672,
-        "Sesgo_Medio": -5.649,
-        "Cobertura_PI80_pct": 22.222
+        "MAE": 14.76,
+        "RMSE": 18.196,
+        "Sesgo_Medio": -14.76,
+        "Cobertura_PI80_pct": 0.0
       },
       "timesfm_2p5_xreg_sprj_obslag34": {
         "n_obs": 9,
-        "MAE": 5.663,
-        "RMSE": 8.035,
-        "Sesgo_Medio": -4.853,
-        "Cobertura_PI80_pct": 22.222
+        "MAE": 13.964,
+        "RMSE": 17.425,
+        "Sesgo_Medio": -13.964,
+        "Cobertura_PI80_pct": 0.0
       }
     },
     "decisiones": [
@@ -138,11 +141,103 @@
       "2026-SE51",
       "2026-SE52"
     ],
+    "evaluation_status": "evaluado_parcial",
+    "evaluated_target_weeks": [
+      "2026-SE50",
+      "2026-SE51"
+    ],
+    "metrics_summary_h1": {
+      "naive_persistent": {
+        "n_obs": 12,
+        "MAE": 7.167,
+        "RMSE": 9.941,
+        "Sesgo_Medio": -6.5,
+        "Cobertura_PI80_pct": null
+      },
+      "timesfm_2p5_hub_regime_blend": {
+        "n_obs": 12,
+        "MAE": 17.911,
+        "RMSE": 25.957,
+        "Sesgo_Medio": -17.684,
+        "Cobertura_PI80_pct": 0.0
+      },
+      "timesfm_2p5_hybrid_ensemble": {
+        "n_obs": 9,
+        "MAE": 11.395,
+        "RMSE": 14.165,
+        "Sesgo_Medio": -11.395,
+        "Cobertura_PI80_pct": 0.0
+      },
+      "timesfm_2p5_hybrid_nowcast_ensemble": {
+        "n_obs": 9,
+        "MAE": 9.178,
+        "RMSE": 10.806,
+        "Sesgo_Medio": -9.178,
+        "Cobertura_PI80_pct": 0.0
+      },
+      "timesfm_2p5_nowcast_corrected": {
+        "n_obs": 12,
+        "MAE": 19.515,
+        "RMSE": 26.468,
+        "Sesgo_Medio": -19.289,
+        "Cobertura_PI80_pct": 0.0
+      },
+      "timesfm_2p5_univariate": {
+        "n_obs": 12,
+        "MAE": 19.515,
+        "RMSE": 26.468,
+        "Sesgo_Medio": -19.289,
+        "Cobertura_PI80_pct": 0.0
+      },
+      "timesfm_2p5_univariate_sens_prevweek": {
+        "n_obs": 12,
+        "MAE": 19.808,
+        "RMSE": 27.142,
+        "Sesgo_Medio": -19.517,
+        "Cobertura_PI80_pct": 0.0
+      },
+      "timesfm_2p5_xreg_sprj_cascadelag13": {
+        "n_obs": 9,
+        "MAE": 8.036,
+        "RMSE": 9.509,
+        "Sesgo_Medio": -8.036,
+        "Cobertura_PI80_pct": 11.111
+      },
+      "timesfm_2p5_xreg_sprj_nowcast": {
+        "n_obs": 9,
+        "MAE": 4.475,
+        "RMSE": 5.55,
+        "Sesgo_Medio": -3.603,
+        "Cobertura_PI80_pct": 55.556
+      },
+      "timesfm_2p5_xreg_sprj_obslag34": {
+        "n_obs": 9,
+        "MAE": 7.281,
+        "RMSE": 8.769,
+        "Sesgo_Medio": -7.281,
+        "Cobertura_PI80_pct": 11.111
+      }
+    },
+    "decisiones": [
+      "Corte prospectivo sellado (submissions/origin-2026-SE49_asof-2026-12-15_7f93fdb5.csv) tras consolidación oficial MS."
+    ],
+    "conclusiones": [
+      "Actualización automática (2026-SE50, 2026-SE51): menor MAE h=1 = `timesfm_2p5_xreg_sprj_nowcast` (4.475)."
+    ]
+  },
+  {
+    "origin_week": "2026-SE51",
+    "issued_at_utc": "2026-12-30T13:48:07Z",
+    "target_weeks": [
+      "2026-SE52",
+      "2027-SE01",
+      "2027-SE02"
+    ],
     "evaluation_status": "pendiente_consolidacion",
     "evaluated_target_weeks": [],
     "metrics_summary_h1": {},
     "decisiones": [
-      "Corte prospectivo sellado (submissions/origin-2026-SE49_asof-2026-12-15_7f93fdb5.csv) tras consolidación oficial MS."
+      "Corte prospectivo sellado (submissions/origin-2026-SE51_asof-2026-12-30_103343fe.csv) tras consolidación oficial MS."
     ],
     "conclusiones": [
       "Pendiente de evaluación contra real consolidado."
