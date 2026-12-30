@@ -12,6 +12,17 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-pi-lote-vacina-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí recebe lote com 400 novas doses da vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "O Piauí recebeu uma nova remessa com 400 doses da vacina contra mpox, somando 45 casos confirmados da doença no estado em 2026.",
+    "linkOficial": "https://g1.globo.com/pi/piaui/noticia/2026/12/29/piaui-recebe-400-doses-da-vacina-contra-mpox-estado-soma-45-casos-confirmados.ghtml",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-pe-solicita-vacinacao-2026-12-29",
     "dataPublicacao": "2026-12-29",
     "orgaoEmissor": "Fonte Oficial",
