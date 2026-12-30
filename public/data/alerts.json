@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-pe-solicita-vacinacao-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "Fonte Oficial",
+    "ufRelacionada": "PE",
+    "titulo": "Pernambuco registra 62 casos de mpox e solicita 10 mil frascos de vacina ao Ministério da Saúde",
+    "tipo": "nota_tecnica",
+    "resumo": "Diante da confirmação de 62 casos da doença, Pernambuco oficiou o Ministério da Saúde solicitando o envio de 10 mil frascos de vacinas para reforçar o combate ao surto.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNWHJtdi1peWV5MGtLOU40MlY4WHM5Xy1faDdmdHJtdk43NU1rZDNoQWM3T05Lc2N4aW02ci12d2JKOGtQbHdIVU4ySVNiUDd6ajFERHI0WWNINGNyV0NWdG9WeGNTMkR6cjJqVVdaZFhTLWQ4MmZxcTlabnNHUDF4UFRZdG9Ed2dFdDlXX0tvV1ZtRjJsakprMlBoNm4wclBuQ1JHN2c5YXBiQmQ2LXF2WEFFN250OV9Sd2tv?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-sp-2026-12-29-governo-de-sp-libera-200-frascos-de",
     "dataPublicacao": "2026-12-29",
     "orgaoEmissor": "SES-SP",
