@@ -11,6 +11,7 @@ import {
   Legend, 
   CartesianGrid, 
   Area, 
+  ErrorBar,
   ReferenceLine,
   Cell
 } from 'recharts';
@@ -19,6 +20,17 @@ import type { EpidemiologicalWeekData } from '../data/time_series';
 import { syncMetadata } from '../data/sync_status';
 import { statesData } from '../data/epidemiology';
 import { formatWeekToCommonDate, getEpidemiologicalWeekDateRange } from '../utils/date_converters';
+import {
+  computeAdaptiveNowcastSeries,
+  DEFAULT_POSTERIOR_COMPLETENESS,
+  parseBayesianNowcastCsv
+} from '../utils/nowcasting';
+import type {
+  BayesianCsvRow,
+  CompletenessPosterior,
+  NowcastingStatusMeta,
+  NowcastPoint
+} from '../utils/nowcasting';
 import { 
   BarChart3, 
   TrendingUp, 
@@ -157,6 +169,48 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
   const canShowVaccines = hasVaccineData && showVaccines;
   const [isMilestonesExpanded, setIsMilestonesExpanded] = useState(false);
   const [compareAllYears, setCompareAllYears] = useState(false);
+  const [nowcastStatus, setNowcastStatus] = useState<NowcastingStatusMeta | null>(null);
+  const [bayesianRows, setBayesianRows] = useState<BayesianCsvRow[]>([]);
+
+  useEffect(() => {
+    const VINTAGES_RAW_BASE = 'https://raw.githubusercontent.com/sundiall/mpox-tracker-br/nowcasting-vintages';
+    fetch(`${VINTAGES_RAW_BASE}/nowcasting_status.json`)
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (data && typeof data === 'object') setNowcastStatus(data as NowcastingStatusMeta);
+      })
+      .catch(() => {});
+
+    fetch(`${VINTAGES_RAW_BASE}/triangles/bayesian_nowcast_latest.csv`)
+      .then((res) => (res.ok ? res.text() : ''))
+      .then((text) => {
+        if (text) setBayesianRows(parseBayesianNowcastCsv(text));
+      })
+      .catch(() => {});
+  }, []);
+
+  const posteriorCompleteness = useMemo<CompletenessPosterior>(() => {
+    const est = nowcastStatus?.estimated_cumulative_completeness_by_lag_week;
+    if (!est) return DEFAULT_POSTERIOR_COMPLETENESS;
+    return {
+      d0: typeof est['d=0'] === 'number' && est['d=0'] > 0 ? est['d=0'] : DEFAULT_POSTERIOR_COMPLETENESS.d0,
+      d1: typeof est['d=1'] === 'number' && est['d=1'] > 0 ? est['d=1'] : DEFAULT_POSTERIOR_COMPLETENESS.d1,
+      d2: typeof est['d=2'] === 'number' && est['d=2'] > 0 ? est['d=2'] : DEFAULT_POSTERIOR_COMPLETENESS.d2,
+      d3: typeof est['d=3'] === 'number' && est['d=3'] > 0 && est['d=3'] < 1 ? est['d=3'] : DEFAULT_POSTERIOR_COMPLETENESS.d3,
+      d4: typeof est['d=4'] === 'number' && est['d=4'] > 0 ? est['d=4'] : DEFAULT_POSTERIOR_COMPLETENESS.d4,
+      d5: typeof est['d=5'] === 'number' && est['d=5'] > 0 ? est['d=5'] : DEFAULT_POSTERIOR_COMPLETENESS.d5
+    };
+  }, [nowcastStatus]);
+
+  const recentNowcastMap = useMemo(() => {
+    const fullSeries = getEpidemicCurve(selectedUF, undefined, undefined, timeSeries, ufWeeklyCases, ufWeeklyProvaveis);
+    const targetUf = selectedUF ?? 'BR_NACIONAL';
+    const ufBayes = bayesianRows.filter((r) => r.uf === targetUf);
+    const pts = computeAdaptiveNowcastSeries(fullSeries, posteriorCompleteness, ufBayes, 6);
+    const map = new Map<string, NowcastPoint>();
+    for (const p of pts) map.set(p.semana, p);
+    return map;
+  }, [selectedUF, timeSeries, ufWeeklyCases, ufWeeklyProvaveis, posteriorCompleteness, bayesianRows]);
 
   // Estados em ordem alfabética estrita pelo nome
   const sortedStates = useMemo(() => {
@@ -165,8 +219,19 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
 
   // Recalcula dinamicamente a curva contínua com base no estado e período selecionados
   const chartData = useMemo(() => {
-    return getEpidemicCurve(selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases, ufWeeklyProvaveis);
-  }, [selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases, ufWeeklyProvaveis]);
+    const base = getEpidemicCurve(selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases, ufWeeklyProvaveis);
+    return base.map((pt) => {
+      const nc = recentNowcastMap.get(pt.semana);
+      if (!nc) return pt;
+      return {
+        ...pt,
+        nowcastMediana: nc.nowcastMediana,
+        nowcastQ10: nc.nowcastQ10,
+        nowcastQ90: nc.nowcastQ90,
+        nowcastError: nc.nowcastError
+      };
+    });
+  }, [selectedUF, startWeek, endWeek, timeSeries, ufWeeklyCases, ufWeeklyProvaveis, recentNowcastMap]);
 
   // Filtro temporal para o gráfico Oficial (semanas 1 a 52 por ano)
   const parsedStart = useMemo(() => parseWeekNumber(startWeek), [startWeek]);
@@ -199,8 +264,24 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
 
   // Recalcula dados semanais por ano (1 a 52) filtrados pelo período
   const weeklyByYearChartData = useMemo(() => {
-    return getWeeklyByYear(selectedUF, minWeekFilter, maxWeekFilter, ufWeeklyCases);
-  }, [selectedUF, minWeekFilter, maxWeekFilter, ufWeeklyCases]);
+    const base = getWeeklyByYear(selectedUF, minWeekFilter, maxWeekFilter, ufWeeklyCases);
+    const byWeekNum = new Map<number, NowcastPoint>();
+    for (const [sem, pt] of recentNowcastMap.entries()) {
+      const m = sem.match(/^2026-SE(\d{2})$/);
+      if (m) byWeekNum.set(parseInt(m[1], 10), pt);
+    }
+    return base.map((row: any) => {
+      const nc = byWeekNum.get(row.semana);
+      if (!nc) return row;
+      return {
+        ...row,
+        nowcast2026Mediana: nc.nowcastMediana,
+        nowcast2026Q10: nc.nowcastQ10,
+        nowcast2026Q90: nc.nowcastQ90,
+        nowcast2026Error: nc.nowcastError
+      };
+    });
+  }, [selectedUF, minWeekFilter, maxWeekFilter, ufWeeklyCases, recentNowcastMap]);
 
   // Verificação de fechamento da semana atual para o semáforo
   const lastPoint = chartData.length > 0 ? chartData[chartData.length - 1] : null;
@@ -297,6 +378,14 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
               <p className="text-cyan-400 flex justify-between">
                 <span>2026:</span> <strong>{(pt?.[2026] || 0).toLocaleString('pt-BR')} casos</strong>
               </p>
+              {typeof pt?.nowcast2026Mediana === 'number' && (
+                <p className="text-emerald-400 flex justify-between pt-0.5 border-t border-slate-800">
+                  <span>Nowcast 2026 (PI80):</span>{' '}
+                  <strong>
+                    {pt.nowcast2026Mediana.toLocaleString('pt-BR')} ({pt.nowcast2026Q10}–{pt.nowcast2026Q90})
+                  </strong>
+                </p>
+              )}
             </div>
           </div>
         );
@@ -331,6 +420,14 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                 <span className="text-slate-400">Média Móvel (3 Semanas / 21 Dias): </span>
                 {dataPoint?.mediaMovel7d} casos
               </p>
+              {typeof dataPoint?.nowcastMediana === 'number' && (
+                <p className="text-emerald-400 pt-0.5 border-t border-slate-800">
+                  <span className="text-slate-400">Nowcast Mediana (PI80): </span>
+                  <strong>
+                    {dataPoint.nowcastMediana.toLocaleString('pt-BR')} ({dataPoint.nowcastQ10?.toLocaleString('pt-BR')}–{dataPoint.nowcastQ90?.toLocaleString('pt-BR')})
+                  </strong>
+                </p>
+              )}
             </>
           ) : (
             <p className="text-indigo-300 font-semibold">
@@ -825,6 +922,20 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                 {displayedYears.includes(2024) && <Bar dataKey="2024" name="2024" fill="#94a3b8" radius={[2, 2, 0, 0]} />}
                 {displayedYears.includes(2025) && <Bar dataKey="2025" name="2025" fill="#eab308" radius={[2, 2, 0, 0]} />}
                 {displayedYears.includes(2026) && <Bar dataKey="2026" name="2026" fill="#06b6d4" radius={[2, 2, 0, 0]} />}
+                {displayedYears.includes(2026) && (
+                  <Line
+                    type="monotone"
+                    dataKey="nowcast2026Mediana"
+                    name="Nowcast 2026 (Últ. 6 sem. · PI80)"
+                    stroke="#10b981"
+                    strokeWidth={2}
+                    strokeDasharray="4 3"
+                    dot={{ r: 3, fill: '#10b981' }}
+                    connectNulls={false}
+                  >
+                    <ErrorBar dataKey="nowcast2026Error" width={4} strokeWidth={1.6} stroke="#34d399" />
+                  </Line>
+                )}
               </ComposedChart>
             ) : (
               <ComposedChart data={chartData} margin={{ top: 32, right: canShowVaccines ? (isMobile ? 0 : 20) : (isMobile ? 0 : 10), left: isMobile ? 0 : 5, bottom: 25 }}>
@@ -929,6 +1040,19 @@ export const EpidemicCurveChart: FC<EpidemicCurveChartProps> = ({
                       strokeWidth={2} 
                       dot={false} 
                     />
+                    <Line
+                      yAxisId="casos"
+                      type="monotone"
+                      dataKey="nowcastMediana"
+                      name="Nowcast (Últ. 6 sem. · PI80)"
+                      stroke="#10b981"
+                      strokeWidth={2}
+                      strokeDasharray="4 3"
+                      dot={{ r: 3, fill: '#10b981' }}
+                      connectNulls={false}
+                    >
+                      <ErrorBar dataKey="nowcastError" width={4} strokeWidth={1.6} stroke="#34d399" />
+                    </Line>
                   </>
                 ) : (
                   <Area 

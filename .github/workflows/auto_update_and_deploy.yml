@@ -13,6 +13,7 @@ permissions:
   contents: write
   pages: write
   id-token: write
+  issues: write
 
 jobs:
   update-and-deploy:
@@ -108,3 +109,18 @@ jobs:
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
+
+      - name: Notificar Devs via GitHub Issue em Caso de Falha
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          RUN_URL="${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          EXISTING=$(gh issue list --state open --label "alert/nowcasting" --json number --jq '.[0].number // empty' 2>/dev/null || true)
+          BODY="⚠️ Falha automática no pipeline/QA (**${{ github.workflow }}**).\n\n- Run: ${RUN_URL}\n- Commit: \`${{ github.sha }}\`\n- Evento: \`${{ github.event_name }}\`"
+          if [ -n "$EXISTING" ]; then
+            gh issue comment "$EXISTING" --body "$BODY"
+          else
+            gh label create "alert/nowcasting" --color "d93f0b" --description "Falha automática no pipeline ou nowcasting-vintages" 2>/dev/null || true
+            gh issue create --title "🚨 Falha automática no pipeline / Nowcasting (MPOX Brasil)" --label "alert/nowcasting" --body "$BODY"
+          fi

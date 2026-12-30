@@ -201,6 +201,32 @@ async function runQA() {
       els.map((a) => ({ href: a.href, text: a.innerText.trim() }))
     );
 
+    // Navigate to Nowcasting & Achados and verify live vintages without fallback
+    await page.locator('button:has-text("Nowcasting")').first().click();
+    await page.waitForTimeout(2500);
+    const nowcastCheck = await page.evaluate(() => {
+      const text = document.querySelector('main')?.innerText || '';
+      const hasErrorBanner = /Falha ao carregar vintages de nowcasting/i.test(text);
+      const h3 = Array.from(document.querySelectorAll('h3')).find((el) =>
+        el.textContent?.includes('Consolidação Nacional por Dias de Atraso')
+      );
+      const card = h3?.closest('.bg-slate-900');
+      const lines = card ? card.querySelectorAll('.recharts-line-curve').length : 0;
+      const ticks = card
+        ? Array.from(card.querySelectorAll('.recharts-cartesian-axis-tick-value')).map((e) => e.textContent)
+        : [];
+      return { hasErrorBanner, hasHeading: Boolean(h3), lines, ticks };
+    });
+    if (nowcastCheck.hasErrorBanner) {
+      failures.push('Nowcasting view displayed vintagesError banner (failed to load nowcasting-vintages).');
+    }
+    if (!nowcastCheck.hasHeading || nowcastCheck.lines < 1) {
+      failures.push(`SINAN delay curve missing or empty (hasHeading=${nowcastCheck.hasHeading}, lines=${nowcastCheck.lines}).`);
+    }
+    if (!nowcastCheck.ticks.includes('0d') || !nowcastCheck.ticks.includes('7d')) {
+      failures.push(`SINAN delay curve X-axis not aligned to 7-day ticks (ticks=${nowcastCheck.ticks.join(',')}).`);
+    }
+
     await browser.close();
 
     // 3. Check all unique external URLs and persist link validation history
