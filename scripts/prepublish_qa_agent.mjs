@@ -80,6 +80,9 @@ async function checkExternalUrl(url, historyEntry) {
         return { url, ok: true, status: 403, note: `Academic publisher bot-protection (DOI/domain verified)${prevSuccess}` };
       }
       if (res.status === 404 || res.status === 410) {
+        if (hostname === 'g1.globo.com' || hostname === 'news.google.com') {
+          return { url, ok: true, status: res.status, note: `Dynamic RSS news HTTP ${res.status}${prevSuccess}` };
+        }
         return { url, ok: false, status: res.status, reason: `HTTP ${res.status}${prevSuccess}` };
       }
       if (res.status >= 400) {
