@@ -61,6 +61,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
   const [nowcastStatus, setNowcastStatus] = useState<NowcastingStatusMeta | null>(null);
   const [bayesianRows, setBayesianRows] = useState<BayesianCsvRow[]>([]);
   const [triangleObs, setTriangleObs] = useState<TriangleObservation[]>([]);
+  const [vintagesError, setVintagesError] = useState<string | null>(null);
 
   useEffect(() => {
     fetch('/data/time_series.json')
@@ -72,54 +73,45 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
       })
       .catch(() => {});
 
-    const fetchTextWithFallback = async (remoteUrl: string, localUrl: string): Promise<string> => {
-      try {
-        const res = await fetch(remoteUrl);
-        if (res.ok) {
-          const txt = await res.text();
-          if (txt.trim().length > 0) return txt;
-        }
-      } catch {
-        // fallback to local bundled snapshot
-      }
-      try {
-        const localRes = await fetch(localUrl);
-        if (localRes.ok) return await localRes.text();
-      } catch {
-        // ignore
-      }
-      return '';
-    };
-
-    const fetchJsonWithFallback = async (remoteUrl: string, localUrl: string): Promise<unknown> => {
-      try {
-        const res = await fetch(remoteUrl);
-        if (res.ok) return await res.json();
-      } catch {
-        // fallback to local bundled snapshot
-      }
-      try {
-        const localRes = await fetch(localUrl);
-        if (localRes.ok) return await localRes.json();
-      } catch {
-        // ignore
-      }
-      return null;
-    };
-
-    fetchJsonWithFallback(`${VINTAGES_RAW_BASE}/nowcasting_status.json`, '/data/nowcasting_status.json')
+    const statusUrl = `${VINTAGES_RAW_BASE}/nowcasting_status.json`;
+    fetch(statusUrl)
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} ao carregar ${statusUrl}`);
+        return res.json();
+      })
       .then((data) => {
         if (data && typeof data === 'object') setNowcastStatus(data as NowcastingStatusMeta);
+      })
+      .catch((err) => {
+        setVintagesError((prev) => prev ?? (err instanceof Error ? err.message : String(err)));
       });
 
-    fetchTextWithFallback(`${VINTAGES_RAW_BASE}/triangles/bayesian_nowcast_latest.csv`, '/data/bayesian_nowcast_latest.csv')
+    const bayesUrl = `${VINTAGES_RAW_BASE}/triangles/bayesian_nowcast_latest.csv`;
+    fetch(bayesUrl)
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} ao carregar ${bayesUrl}`);
+        return res.text();
+      })
       .then((text) => {
-        if (text) setBayesianRows(parseBayesianNowcastCsv(text));
+        if (!text.trim()) throw new Error(`Arquivo vazio em ${bayesUrl}`);
+        setBayesianRows(parseBayesianNowcastCsv(text));
+      })
+      .catch((err) => {
+        setVintagesError((prev) => prev ?? (err instanceof Error ? err.message : String(err)));
       });
 
-    fetchTextWithFallback(`${VINTAGES_RAW_BASE}/triangles/national_reporting_triangle.csv`, '/data/national_reporting_triangle.csv')
+    const triUrl = `${VINTAGES_RAW_BASE}/triangles/national_reporting_triangle.csv`;
+    fetch(triUrl)
+      .then(async (res) => {
+        if (!res.ok) throw new Error(`HTTP ${res.status} ao carregar ${triUrl}`);
+        return res.text();
+      })
       .then((text) => {
-        if (text) setTriangleObs(parseNationalReportingTriangleCsv(text));
+        if (!text.trim()) throw new Error(`Arquivo vazio em ${triUrl}`);
+        setTriangleObs(parseNationalReportingTriangleCsv(text));
+      })
+      .catch((err) => {
+        setVintagesError((prev) => prev ?? (err instanceof Error ? err.message : String(err)));
       });
   }, []);
 
@@ -145,6 +137,12 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
     () => buildReportingDelaySeries(triangleObs, 6, 3),
     [triangleObs]
   );
+  const delayTicks = useMemo(() => {
+    const maxD = reportingDelaySeries.data.reduce((mx, row) => Math.max(mx, Number(row.delayDays) || 0), 28);
+    const ticks: number[] = [];
+    for (let d = 0; d <= Math.ceil(maxD / 7) * 7; d += 7) ticks.push(d);
+    return ticks;
+  }, [reportingDelaySeries]);
   const delayLinePalette = ['#06b6d4', '#f59e0b', '#10b981', '#f43f5e', '#a855f7', '#38bdf8', '#fb923c', '#4ade80', '#e879f9', '#facc15'];
 
   const latestWeekLabel = liveTimeSeries.length > 0 ? liveTimeSeries[liveTimeSeries.length - 1].semana : syncMetadata.semanaEpidemiologica;
@@ -180,6 +178,12 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
           <strong>casos suspeitos que permanecem em aberto sem baixa</strong> e a <strong>correção por Nowcasting Bayesiano</strong>{' '}
           aplicada para evitar interpretações falsas de queda nas semanas epidemiológicas mais recentes.
         </p>
+        {vintagesError && (
+          <div className="bg-rose-950/70 border border-rose-500/60 rounded-lg p-3 text-xs text-rose-200 flex items-center gap-2">
+            <AlertTriangle className="w-4 h-4 text-rose-400 shrink-0" />
+            <span>Falha ao carregar vintages de nowcasting: {vintagesError}</span>
+          </div>
+        )}
       </div>
 
       {/* Cards de Achados Principais */}
@@ -284,7 +288,8 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
                 <XAxis
                   dataKey="delayDays"
                   type="number"
-                  domain={['dataMin', 'dataMax']}
+                  domain={[0, delayTicks[delayTicks.length - 1] ?? 'dataMax']}
+                  ticks={delayTicks}
                   stroke="#94a3b8"
                   fontSize={10}
                   tickFormatter={(v) => `${v}d`}
