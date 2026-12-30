@@ -12,6 +12,39 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-rj-segunda-dose-2026-12-30",
+    "dataPublicacao": "2026-12-30",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "SMS reforça chamada para a segunda dose da vacina contra MPOX",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "A Secretaria Municipal de Saúde do Rio reforça a convocação para que as pessoas que tomaram a primeira dose completem o esquema vacinal com a segunda aplicação.",
+    "linkOficial": "https://prefeitura.rio/cidade/sms-reforca-chamada-para-a-segunda-dose-da-vacina-contra-mpox/",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-ms-descarte-casos-2026-12-30",
+    "dataPublicacao": "2026-12-30",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "MS",
+    "titulo": "Ministério descarta casos de mpox em crianças e mulheres de MS",
+    "tipo": "nota_tecnica",
+    "resumo": "Análise laboratorial descarta suspeitas recentes de mpox em mulheres e crianças no estado de Mato Grosso do Sul, mantendo o monitoramento epidemiológico ativo.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXpmUzhEOW1kcUVKbjB1SXBrelNIbjFXSElpQUd1MFJSVF9mVFNaN2lBdjNpSEd3Q00wbWdvaGFjZ3NZTnhwRTdKWGQ2UWlUU3Z5NEVrb2FSN0F4T3VsRDh6N2oxbVZRN3dkSENEM3YzeVBnU2VJdlV0YkF1b3NDSmMxZ00wVW9aU1lOZndmTktDOHdxRTlkdlBRXzJfR1Bhd3AyTFdTS0thQnRRYTZjQVlTeWV1QQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-liberacao-doses-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Governo de SP libera novos frascos de vacina contra a mpox para a capital",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Secretaria de Estado da Saúde de São Paulo libera novos frascos e lotes de vacina contra a mpox para normalizar o atendimento na rede municipal após dias de estoques zerados.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-pi-lote-vacina-2026-12-29",
     "dataPublicacao": "2026-12-29",
     "orgaoEmissor": "Fonte Oficial",
@@ -549,6 +582,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-alerta-prevencao-fim-ano-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
+    "tipo": "alerta_urgente",
+    "resumo": "Governo Federal intensifica campanhas de orientação, vigilância em aeroportos, articulação com aplicativos e distribuição de doses para festas de fim de ano e preparação para o Carnaval.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckJmMzNmVmY2ZkxCZFAyamIzcVg3V0gyTVFvWVdUWkhWZko1WENhSDBRb0Y2RzRZWjBCSTZGT1RfTnZVYm1PVnEtYW9jNTR5SG1YelNWZ3pia0wxTWJWbWVkd1pyQXg3ekNiaWhfdy02Z3EtV0RUN0lsc1ZpamdybzRsM3RQbElSdjJfYmZwWDJNRUlmTXVKWFlOalc4b0g5RVhkR0RuU0toTnNUY2g1b3NPc2lzUVU1d0JGVkQyeVFlcTluWS01c3FvRWJOY1NqMzNsRjEwTFFEcDZEZHVadHhpVjBrSlJRM2J0QQ?oc=5",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-go-2026-12-22-goi-s-registra-a-primeira-morte-por",
