@@ -1,5 +1,6 @@
 import json
 import os
+import shutil
 import sys
 import tempfile
 import unittest
@@ -339,6 +340,45 @@ class TestNowcastingWindowLogic(unittest.TestCase):
         consolidated = br[br["delay_weeks_d"] >= 3]
         self.assertEqual(len(consolidated), 3)
         self.assertTrue((consolidated["nowcast_mediana"] == consolidated["confirmados_observados"]).all())
+
+    def test_update_propagation_routes_and_current_epi_week_inclusion(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_root = Path(tmp)
+            (tmp_root / "scripts").mkdir(parents=True)
+            (tmp_root / "src" / "data").mkdir(parents=True)
+            (tmp_root / "public" / "data").mkdir(parents=True)
+
+            shutil.copy(ROOT / "src" / "data" / "time_series.ts", tmp_root / "src" / "data" / "time_series.ts")
+            shutil.copy(ROOT / "public" / "data" / "propagation_routes.json", tmp_root / "public" / "data" / "propagation_routes.json")
+
+            synth_pbi = {
+                "yearly_cases": {2022: {}, 2023: {}, 2024: {}, 2025: {}, 2026: {51: 42}},
+                "yearly_provaveis": {2022: {}, 2023: {}, 2024: {}, 2025: {}, 2026: {}},
+                "yearly_suspeitos": {2022: {}, 2023: {}, 2024: {}, 2025: {}, 2026: {}},
+                "yearly_obitos": {2022: {}, 2023: {}, 2024: {}, 2025: {}, 2026: {}},
+                "uf_weekly": {"SP": {"2026-SE51": 30}, "RJ": {"2026-SE51": 12}},
+                "uf_weekly_provaveis": {},
+                "uf_weekly_suspeitos": {},
+                "uf_weekly_obitos": {},
+            }
+            with (
+                mock.patch.object(update_data, "__file__", str(tmp_root / "scripts" / "update_data.py")),
+                mock.patch.object(update_data, "get_current_epi_week_brt", return_value=(2026, 52)),
+            ):
+                max_w = update_data.update_time_series_files(synth_pbi)
+                update_data.update_propagation_routes_file(synth_pbi, max_w)
+
+            self.assertEqual(max_w, 52)
+            ts_json = json.loads((tmp_root / "public" / "data" / "time_series.json").read_text(encoding="utf-8"))
+            self.assertEqual(ts_json["epidemicTimeSeries"][-1]["semana"], "2026-SE52")
+            self.assertEqual(ts_json["epidemicTimeSeries"][-1]["statusConsolidacao"], "preliminar_em_curso")
+
+            pr = json.loads((tmp_root / "public" / "data" / "propagation_routes.json").read_text(encoding="utf-8"))
+            self.assertEqual(pr["metadata"]["latestWeek"], "2026-SE52")
+            rebrote = next(w for w in pr["waves"] if w["id"] == "rebrote_2026")
+            self.assertEqual(rebrote["end"], "2026-SE52")
+            for frame in pr["weekly"]:
+                self.assertEqual(frame["total"], sum(frame["byUf"].values()))
 
 
 if __name__ == "__main__":

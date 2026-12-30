@@ -72,26 +72,55 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
       })
       .catch(() => {});
 
-    fetch(`${VINTAGES_RAW_BASE}/nowcasting_status.json`)
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data) => {
-        if (data && typeof data === 'object') setNowcastStatus(data);
-      })
-      .catch(() => {});
+    const fetchTextWithFallback = async (remoteUrl: string, localUrl: string): Promise<string> => {
+      try {
+        const res = await fetch(remoteUrl);
+        if (res.ok) {
+          const txt = await res.text();
+          if (txt.trim().length > 0) return txt;
+        }
+      } catch {
+        // fallback to local bundled snapshot
+      }
+      try {
+        const localRes = await fetch(localUrl);
+        if (localRes.ok) return await localRes.text();
+      } catch {
+        // ignore
+      }
+      return '';
+    };
 
-    fetch(`${VINTAGES_RAW_BASE}/triangles/bayesian_nowcast_latest.csv`)
-      .then((res) => (res.ok ? res.text() : ''))
+    const fetchJsonWithFallback = async (remoteUrl: string, localUrl: string): Promise<unknown> => {
+      try {
+        const res = await fetch(remoteUrl);
+        if (res.ok) return await res.json();
+      } catch {
+        // fallback to local bundled snapshot
+      }
+      try {
+        const localRes = await fetch(localUrl);
+        if (localRes.ok) return await localRes.json();
+      } catch {
+        // ignore
+      }
+      return null;
+    };
+
+    fetchJsonWithFallback(`${VINTAGES_RAW_BASE}/nowcasting_status.json`, '/data/nowcasting_status.json')
+      .then((data) => {
+        if (data && typeof data === 'object') setNowcastStatus(data as NowcastingStatusMeta);
+      });
+
+    fetchTextWithFallback(`${VINTAGES_RAW_BASE}/triangles/bayesian_nowcast_latest.csv`, '/data/bayesian_nowcast_latest.csv')
       .then((text) => {
         if (text) setBayesianRows(parseBayesianNowcastCsv(text));
-      })
-      .catch(() => {});
+      });
 
-    fetch(`${VINTAGES_RAW_BASE}/triangles/national_reporting_triangle.csv`)
-      .then((res) => (res.ok ? res.text() : ''))
+    fetchTextWithFallback(`${VINTAGES_RAW_BASE}/triangles/national_reporting_triangle.csv`, '/data/national_reporting_triangle.csv')
       .then((text) => {
         if (text) setTriangleObs(parseNationalReportingTriangleCsv(text));
-      })
-      .catch(() => {});
+      });
   }, []);
 
   const posteriorCompleteness = useMemo<CompletenessPosterior>(() => {
@@ -201,7 +230,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
       {/* Gráficos Atualizados Semanalmente */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
         {/* Gráfico 1: Observado SINAN vs Nowcast Estimado (6 Semanas) */}
-        <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+        <div className="min-w-0 bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
           <div className="flex items-center justify-between gap-2">
             <h3 className="text-sm font-bold text-white flex items-center gap-2">
               <BarChart3 className="w-4 h-4 text-cyan-400" />
@@ -211,8 +240,8 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
               Obs. SINAN vs Estimado
             </span>
           </div>
-          <div className="h-[250px] w-full">
-            <ResponsiveContainer width="100%" height="100%">
+          <div className="h-[250px] w-full min-w-0">
+            <ResponsiveContainer width="100%" height="100%" minWidth={0}>
               <ComposedChart data={recentNowcastData} margin={{ top: 10, right: 10, left: -15, bottom: 0 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
                 <XAxis dataKey="semana" stroke="#94a3b8" fontSize={10} />
@@ -238,7 +267,7 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
         </div>
 
         {/* Gráfico 2: Consolidação Nacional por Dias de Atraso (SINAN) - estilo Fig. 23 */}
-        <div className="bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
+        <div className="min-w-0 bg-slate-900 border border-slate-800 rounded-xl p-5 space-y-3">
           <div className="flex items-center justify-between gap-2">
             <h3 className="text-sm font-bold text-white flex items-center gap-2">
               <Activity className="w-4 h-4 text-emerald-400" />
@@ -248,8 +277,8 @@ export const NowcastingFindingsView: FC<NowcastingFindingsViewProps> = ({
               Triângulo de Vintages
             </span>
           </div>
-          <div className="h-[250px] w-full">
-            <ResponsiveContainer width="100%" height="100%">
+          <div className="h-[250px] w-full min-w-0">
+            <ResponsiveContainer width="100%" height="100%" minWidth={0}>
               <LineChart data={reportingDelaySeries.data} margin={{ top: 10, right: 10, left: -15, bottom: 0 }}>
                 <CartesianGrid strokeDasharray="3 3" stroke="#1e293b" />
                 <XAxis

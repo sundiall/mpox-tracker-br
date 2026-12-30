@@ -410,3 +410,19 @@ test('URL deep-linking parses and builds tab, UF, and section anchors safely', (
   assert.equal(buildAppUrl('/', 'nowcasting', null, null), '/?tab=nowcasting');
   assert.equal(buildAppUrl('/', 'guia', 'RJ', 'clados'), '/?tab=guia&uf=RJ#clados');
 });
+
+test('local nowcasting fallback files exist and parse into non-empty delay and bayesian series', () => {
+  const statusRaw = JSON.parse(fs.readFileSync(path.join(rootDir, 'public', 'data', 'nowcasting_status.json'), 'utf8'));
+  assert.ok(statusRaw.estimated_cumulative_completeness_by_lag_week);
+
+  const bayesianCsv = fs.readFileSync(path.join(rootDir, 'public', 'data', 'bayesian_nowcast_latest.csv'), 'utf8');
+  const bayesianRows = parseBayesianNowcastCsv(bayesianCsv);
+  assert.ok(bayesianRows.length > 0);
+
+  const triCsv = fs.readFileSync(path.join(rootDir, 'public', 'data', 'national_reporting_triangle.csv'), 'utf8');
+  const triObs = parseNationalReportingTriangleCsv(triCsv);
+  assert.ok(triObs.length > 0);
+  const series = buildReportingDelaySeries(triObs, 6, 3);
+  assert.ok(series.weeks.length > 0 && series.weeks.length <= 6);
+  assert.ok(series.data.length > 0);
+});

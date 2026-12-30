@@ -4899,6 +4899,24 @@ export const epidemicTimeSeries: EpidemiologicalWeekData[] = [
     "mediaMovel7d": 279,
     "tendencia3s": 265,
     "tendencia5s": 257,
+    "statusConsolidacao": "consolidado"
+  },
+  {
+    "semana": "2026-SE52",
+    "ano": 2026,
+    "semanaNum": 52,
+    "casosNovos": 0,
+    "casosConfirmados": 0,
+    "casosProvaveis": 0,
+    "casosSuspeitos": 150,
+    "casosAcumulados": 18565,
+    "obitosNovos": 0,
+    "obitosAcumulados": 24,
+    "dosesNovas": 0,
+    "dosesAcumuladas": 47969,
+    "mediaMovel7d": 138,
+    "tendencia3s": 131,
+    "tendencia5s": 127,
     "statusConsolidacao": "preliminar_em_curso",
     "dadosTempoReal": {
       "notaVigilancia": "Semana epidemiol\u00f3gica aberta em monitoramento cont\u00ednuo. Sujeito \u00e0 consolida\u00e7\u00e3o oficial pelo Minist\u00e9rio da Sa\u00fade."

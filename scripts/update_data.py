@@ -587,7 +587,13 @@ def update_time_series_files(pbi_data):
 
     # Determinar a última semana com dados ou em curso em 2026
     weeks_2026 = yearly_cases.get(2026, {})
-    active_weeks_2026 = [w for w, c in weeks_2026.items() if c > 0 or w <= 48]
+    susp_2026 = pbi_data.get("yearly_suspeitos", {}).get(2026, {})
+    cur_year, cur_week = get_current_epi_week_brt()
+    active_weeks_2026 = [w for w, c in weeks_2026.items() if c > 0 or w <= 48 or susp_2026.get(w, 0) > 0]
+    if cur_year == 2026:
+        active_weeks_2026.append(min(cur_week, 52))
+    elif cur_year > 2026:
+        active_weeks_2026.append(52)
     max_week_2026 = max(active_weeks_2026) if active_weeks_2026 else 48
 
     # 3. Construir a série contínua completa desde 2022-SE22 até a semana máxima de 2026
@@ -710,6 +716,7 @@ def update_time_series_files(pbi_data):
             "ultimaSemanaStr": ordered_weeks[-1]
         }, f, ensure_ascii=False, indent=2)
     print(f"✅ [Time Series] Snapshot público JSON salvo em: {json_path}")
+    return max_week_2026
 
 def update_epidemiology_files(pbi_data):
     """
@@ -879,16 +886,11 @@ def update_epidemiology_files(pbi_data):
         }, f, ensure_ascii=False, indent=2)
     print(f"✅ [Epidemiologia] Snapshot público JSON salvo em: {json_path}")
 
-def update_sync_status():
-    """
-    Atualiza dinamicamente os metadados de sincronização (src/data/sync_status.ts e public/data/sync_status.json)
-    com o timestamp real da execução e a agenda correta de vigilância em Brasília (BRT).
-    Configurado para checagens 30 minutos após as consolidações oficiais.
-    """
+def get_current_epi_week_brt(now=None):
+    """Retorna (ano_epi, semana_epi) em Brasília (BRT, UTC-3) no padrão domingo-sábado."""
     tz_brt = timezone(timedelta(hours=-3))
-    now = datetime.now(tz_brt)
-    
-    # Cálculo da Semana Epidemiológica (Padrão OMS/Brasil: domingo a sábado)
+    if now is None:
+        now = datetime.now(tz_brt)
     year = now.year
     jan4 = datetime(year, 1, 4, tzinfo=tz_brt)
     start_sunday = jan4 - timedelta(days=(jan4.weekday() + 1) % 7)
@@ -899,6 +901,94 @@ def update_sync_status():
         jan4_prev = datetime(year, 1, 4, tzinfo=tz_brt)
         start_sunday_prev = jan4_prev - timedelta(days=(jan4_prev.weekday() + 1) % 7)
         epi_week = int((current_sunday - start_sunday_prev).days / 7) + 1
+    return year, epi_week
+
+def update_propagation_routes_file(pbi_data, max_week_2026=None):
+    """Sincroniza public/data/propagation_routes.json com as séries semanais por UF até a semana atual."""
+    routes_path = os.path.join(os.path.dirname(__file__), "..", "public", "data", "propagation_routes.json")
+    if not os.path.exists(routes_path):
+        return
+    uf_weekly = pbi_data.get("uf_weekly", {})
+    if not uf_weekly:
+        return
+    with open(routes_path, "r", encoding="utf-8") as f:
+        routes_data = json.load(f)
+
+    if max_week_2026 is None:
+        cur_year, cur_week = get_current_epi_week_brt()
+        max_week_2026 = min(cur_week, 52) if cur_year == 2026 else 52
+
+    ordered_weeks = (
+        [f"2022-SE{w:02d}" for w in range(22, 53)]
+        + [f"{y}-SE{w:02d}" for y in (2023, 2024, 2025) for w in range(1, 53)]
+        + [f"2026-SE{w:02d}" for w in range(1, max_week_2026 + 1)]
+    )
+    uf_codes = [u["uf"] for u in routes_data.get("ufs", [])]
+
+    def _wave_for(sem):
+        if sem <= "2023-SE10":
+            return "ola_2022"
+        if "2024-SE25" <= sem <= "2025-SE15":
+            return "onda_2024"
+        if sem >= "2026-SE37":
+            return "rebrote_2026"
+        return "interwave"
+
+    new_weekly = []
+    for sem in ordered_weeks:
+        by_uf = {}
+        for uf in uf_codes:
+            val = int(uf_weekly.get(uf, {}).get(sem, 0) or 0)
+            if val > 0:
+                by_uf[uf] = val
+        new_weekly.append({
+            "semana": sem,
+            "waveId": _wave_for(sem),
+            "total": sum(by_uf.values()),
+            "byUf": by_uf,
+        })
+
+    latest_week = ordered_weeks[-1]
+    routes_data["weekly"] = new_weekly
+    for w in routes_data.get("waves", []):
+        if w.get("id") == "rebrote_2026":
+            w["end"] = latest_week
+
+    meta = routes_data.setdefault("metadata", {})
+    meta["latestWeek"] = latest_week
+    meta["totalWeeks"] = len(new_weekly)
+    meta["totalConfirmed"] = sum(f["total"] for f in new_weekly)
+
+    rebrote_weeks = [s for s in ordered_weeks if s >= "2026-SE37"]
+    for u in routes_data.get("ufs", []):
+        uf = u["uf"]
+        u_map = uf_weekly.get(uf, {})
+        u["totalCases"] = int(sum(int(u_map.get(s, 0) or 0) for s in ordered_weeks))
+        r_vals = [(s, int(u_map.get(s, 0) or 0)) for s in rebrote_weeks if int(u_map.get(s, 0) or 0) > 0]
+        if r_vals:
+            peak_sem, peak_val = max(r_vals, key=lambda x: x[1])
+            first_sem = r_vals[0][0]
+            u.setdefault("ignition", {})["rebrote_2026"] = {
+                "firstWeek": first_sem,
+                "offsetWeeks": rebrote_weeks.index(first_sem),
+                "peakWeek": peak_sem,
+                "peakCases": peak_val,
+                "totalCases": sum(v for _, v in r_vals),
+            }
+
+    with open(routes_path, "w", encoding="utf-8") as f:
+        json.dump(routes_data, f, ensure_ascii=False, indent=2)
+    print(f"✅ [Propagation Routes] Atualizado até {latest_week} ({len(new_weekly)} semanas).")
+
+def update_sync_status():
+    """
+    Atualiza dinamicamente os metadados de sincronização (src/data/sync_status.ts e public/data/sync_status.json)
+    com o timestamp real da execução e a agenda correta de vigilância em Brasília (BRT).
+    Configurado para checagens 30 minutos após as consolidações oficiais.
+    """
+    tz_brt = timezone(timedelta(hours=-3))
+    now = datetime.now(tz_brt)
+    year, epi_week = get_current_epi_week_brt(now)
     
     semana_formatada = f"SE {epi_week}/{year}"
     proxima_semana = f"SE {epi_week + 1}/{year}"
@@ -1016,7 +1106,10 @@ def main():
         print(f"💾 [PowerBI] Snapshot bruto salvo em: {pbi_file}")
 
         # Atualizar arquivos de séries temporais
-        update_time_series_files(pbi_data)
+        max_w2026 = update_time_series_files(pbi_data)
+
+        # Atualizar rotas de propagação (mapa por UF até a semana atual)
+        update_propagation_routes_file(pbi_data, max_w2026)
 
         # Atualizar arquivos de epidemiologia
         update_epidemiology_files(pbi_data)

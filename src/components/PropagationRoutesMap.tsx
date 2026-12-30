@@ -82,7 +82,7 @@ function getStateFillColor(cases: number, maxWaveCases: number): string {
 export const PropagationRoutesMap: FC = () => {
   const [data, setData] = useState<PropagationPayload | null>(null);
   const [shapes, setShapes] = useState<UfShapesPayload | null>(null);
-  const [selectedWaveId, setSelectedWaveId] = useState<string>('ola_2022');
+  const [selectedWaveId, setSelectedWaveId] = useState<string>('rebrote_2026');
   const [frameIdx, setFrameIdx] = useState<number>(0);
   const [isPlaying, setIsPlaying] = useState<boolean>(true);
   const [speedMs, setSpeedMs] = useState<number>(440);
