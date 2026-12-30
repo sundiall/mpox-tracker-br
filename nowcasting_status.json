@@ -8,16 +8,20 @@
   "maturity_tier": "Fase 2: Operativo Pooled (4-7 cortes semanales UF)",
   "ready_for_primary_timesfm_input": true,
   "dirichlet_alpha_posterior": [
-    0.8,
-    76.133,
-    32.6,
-    11.533
+    1.2,
+    73.333,
+    34.0,
+    11.333,
+    2.667,
+    1.267
   ],
   "estimated_cumulative_completeness_by_lag_week": {
-    "d=0": 0.007,
-    "d=1": 0.635,
-    "d=2": 0.904,
-    "d=3": 1.0
+    "d=0": 0.01,
+    "d=1": 0.601,
+    "d=2": 0.876,
+    "d=3": 0.968,
+    "d=4": 0.99,
+    "d=5": 1.0
   },
-  "national_cohort_transitions_used": 15
+  "national_cohort_transitions_used": 25
 }
