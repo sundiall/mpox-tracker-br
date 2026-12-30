@@ -123,7 +123,7 @@
     "dataAtualizacaoStatus": "2026-12-23",
     "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Governo de SP liberou novos frascos para a capital para recompor o estoque"
+    "previsaoFutura": "Governo estadual liberou novos frascos para a capital paulista, aguardando normalização total da rede."
   },
   {
     "id": "sp-2",
@@ -144,7 +144,7 @@
     "dataAtualizacaoStatus": "2026-12-23",
     "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Liberação de novas doses pelo governo estadual"
+    "previsaoFutura": "Reposição gradual com frascos liberados pelo governo estadual."
   },
   {
     "id": "sp-3",
@@ -165,7 +165,7 @@
     "dataAtualizacaoStatus": "2026-12-23",
     "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Reposição em andamento após liberação de frascos pelo governo estadual"
+    "previsaoFutura": "Aguardando distribuição de novas remessas liberadas pelo governo estadual."
   },
   {
     "id": "sp-4",
@@ -186,7 +186,7 @@
     "dataAtualizacaoStatus": "2026-12-21",
     "notaStatus": "Fila com cerca de 200 pessoas no Instituto Emílio Ribas em SP, mas o hospital encontra-se sem doses de vacina contra mpox no momento.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Novos lotes liberados pela Secretaria de Estado da Saúde"
+    "previsaoFutura": "Distribuição dos novos frascos liberados pelo estado."
   },
   {
     "id": "sp-5",
@@ -207,7 +207,7 @@
     "dataAtualizacaoStatus": "2026-12-23",
     "notaStatus": "Alta procura e falta de vacina contra mpox nos serviços públicos de São Paulo relatada pela imprensa.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Distribuição de novos frascos liberados pelo estado"
+    "previsaoFutura": "Reposição com os 200 frascos liberados pelo governo de SP para a capital."
   },
   {
     "id": "sp-6",
