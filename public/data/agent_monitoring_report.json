@@ -1,28 +1,17 @@
 {
-  "timestamp": "2026-12-30T20:53:44.751193-03:00",
+  "timestamp": "2026-12-31T04:03:48.116476-03:00",
   "totalItensVarredura": 46,
   "analiseAgente": {
     "alteracoesEstoque": [],
     "novosMarcos": [
       {
-        "titulo": "Distribuição de 25 mil novas doses pelo Ministério da Saúde",
+        "titulo": "Distribuição de Novo Lote de Vacinas pelo Ministério da Saúde",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Ministério da Saúde iniciou a distribuição de um lote de 25 mil doses da vacina contra a mpox para reforçar o estoque do SUS nos estados e capitais, além de solicitar nova remessa à OPAS."
+        "descricao": "Ministério da Saúde distribui novas remessas de vacinas contra mpox para estados e municípios prioritários no final de dezembro de 2026."
       }
     ],
     "alertasNoticias": [
-      {
-        "id": "alert-br-lula-vacina-mpox-2026-12-30",
-        "dataPublicacao": "2026-12-30",
-        "orgaoEmissor": "Governo Federal",
-        "ufRelacionada": "Nacional",
-        "titulo": "Lula diz que não faltará vacina contra a mpox e que doença não é covid",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Presidente Lula afirmou que o governo garantiu o abastecimento e que não faltará vacina contra a mpox no país, pontuando as diferenças de gravidade e transmissão em relação à COVID-19.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObmlNenptaVhVNW9FY25XWkVIOHJha0dBOFN2emVhalZPZTNmMFd5NmNJV00yUWRObjdQY2ZSbTB5MFZ3TS1Weng4Rkg5UTZveEFwdUdDS096Ymc4T1BHYS1pVHFyNFhvaFZHTjJBbEFGeDd5T0l0RDVTeUtuSGtEVFdaZXBHYUJrZFY5Q0FtaUVqSU5FRWxLeExoTGgtV1VodS0wdA?oc=5",
-        "categoria": "Imunização"
-      },
       {
         "id": "alert-se-casos-mpox-2026-12-30",
         "dataPublicacao": "2026-12-30",
@@ -30,38 +19,52 @@
         "ufRelacionada": "SE",
         "titulo": "Mpox em Sergipe: sobe para 16 o número de casos confirmados e 18 em investigação",
         "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde atualiza boletim epidemiológico informando alta para 16 casos confirmados de mpox no estado de Sergipe, com outros 18 casos sob investigação clínica e laboratorial.",
+        "resumo": "Secretaria de Saúde de Sergipe registra aumento para 16 casos confirmados de mpox e mantém 18 casos sob investigação no estado.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzVuMGE1Qjc2ZlE0azZxREpqR3F1N1pQZ2hXN25aTy1yRDlaRWgyazdtaXpLZ2dxWnc1WDFCSmFTNHlHbjljbENYVWR6dE1CeFlyWVdoTDBUNVozSU0ySFNQdWdVTXhCZWNYdEpxU3RQb1dQbDcyNlBhQXhFTV8tQkhmSFJCcUdwQll2ekVDRk8ybmNwTFpOc29SdmNSTm1LQWhVeHJqdGxNNTloZk1obUc0MGk2SURxUm5peV9UZnpXZ0VFT1pvOEhDYmtfUHJGU1HSAeABQVVfeXFMTWwzVjQ3YWswREVmUjNUdEZEWTZjVTVENkowRWVIYXlpeUJXaUtoSG1fYmdTT2Q4d2xCMWZlY0QyS0xaVWxyTkpQZWd6WWpEMkRVOHhJSTR2OElEU3NZOHdReXA0TnY2SktaVnZnTmpzVmM4Ty1jZHpPLWxONTNfV1VfX3pna2hQR2JjcnpuM3NvSE01cEJLVC1sVGRjdy00X1pZcjJfWjdva2JkQ3R4aVJMZllZTlhaRGhZem5KcndiODZBYkpiV3dpZU1CZDV5QVBsR0NYQTBSUXZMYWZTRHU?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-ms-descarta-casos-mpox-2026-12-30",
+        "id": "alert-ms-casos-descartados-2026-12-30",
         "dataPublicacao": "2026-12-30",
         "orgaoEmissor": "Campo Grande News",
         "ufRelacionada": "MS",
         "titulo": "Ministério descarta casos de mpox em crianças e mulheres de MS",
-        "resumo": "Autoridades de saúde esclarecem que investigações recentes descartaram suspeitas de infecção por mpox em mulheres e crianças no estado de Mato Grosso do Sul.",
+        "tipo": "nota_tecnica",
+        "resumo": "Autoridades de saúde descartam suspeitas de infecção por mpox em crianças e mulheres no Mato Grosso do Sul após investigação epidemiológica.",
         "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXpmUzhEOW1kcUVKbjB1SXBrelNIbjFXSElpQUd1MFJSVF9mVFNaN2lBdjNpSEd3Q00wbWdvaGFjZ3NZTnhwRTdKWGQ2UWlUU3Z5NEVrb2FSN0F4T3VsRDh6N2oxbVZRN3dkSENEM3YzeVBnU2VJdlV0YkF1b3NDSmMxZ00wVW9aU1lOZndmTktDOHdxRTlkdlBRXzJfR1Bhd3AyTFdTS0thQnRRYTZjQVlTeWV1QQ?oc=5",
         "categoria": "Vigilância"
       },
       {
-        "id": "alert-pe-vacina-mpox-2026-12-30",
+        "id": "alert-pe-vacinas-mpox-2026-12-30",
         "dataPublicacao": "2026-12-30",
-        "orgaoEmissor": "Folha de Pernambuco",
+        "orgaoEmissor": "Folha PE",
         "ufRelacionada": "PE",
-        "titulo": "Ministério da Saúde envia doses da vacina contra a Mpox para Pernambuco",
-        "resumo": "Pernambuco recebe nova remessa de imunizantes contra a mpox enviada pelo Ministério da Saúde para continuidade da vacinação dos grupos prioritários.",
+        "titulo": "Ministério da Saúde envia 180 doses da vacina contra a Mpox para Pernambuco",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Nova remessa com 180 doses da vacina contra mpox é enviada pelo Ministério da Saúde para reforçar a imunização no estado de Pernambuco.",
         "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDlveVdKOHVzZFRnWjNXMmF3cGtwMUQ4RXVUYVJfeHJrWjB0SmtpaXhqRlJZMndDVGlocUtpeW5LMFZPXzdZczVfM2ZTdUhiNW9xOVcyUVJDVC1hSDE1ck5TYTF4RVVmWGNzLTdveXJaTEZ0MHNuWC02S1hZUjdKWUlxS3JESnQxbGc0V3ZZS0hWQlE4X1dVYUFoeDRxUXhtSzN0NkZINDhLTmg20gGwAUFVX3lxTE41Y0swS3BRalU5ZVJ3R3NnN3ZPbHQ5Slg5bk9oLTlPVXJNaERGTHFrOTA3bkNfM1NMTUlfbTVXZWRyX2RjazUwcWNZRWkyalFWMnlRQ0J1S3hBTTF2Tjk0ZzJkZXB0OWtrWVZVcmxuc2Z1eko1MGMyUGJwM1gxUVpfeTBPVlNEWmdNWTVNQWQzNlFvMnNOcFFTeGFTcnI1cXNEdHVkb2dCUDJXQzZ6YTJt?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-rj-segunda-dose-sms-2026-12-30",
+        "id": "alert-rj-segunda-dose-2026-12-30",
         "dataPublicacao": "2026-12-30",
         "orgaoEmissor": "SMS-Rio",
         "ufRelacionada": "RJ",
         "titulo": "SMS reforça chamada para a segunda dose da vacina contra MPOX",
-        "resumo": "Prefeitura do Rio aponta que cerca de 1.701 pessoas ainda não retornaram para tomar a segunda dose do imunizante e reforça a convocação nos postos municipais e Super Centros.",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Secretaria Municipal de Saúde do Rio alerta que 1.701 pessoas ainda não retornaram para tomar a segunda dose da vacina contra a mpox até 28 de dezembro.",
         "linkOficial": "https://prefeitura.rio/cidade/sms-reforca-chamada-para-a-segunda-dose-da-vacina-contra-mpox/",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-rs-ampliacao-vacinacao-2026-12-30",
+        "dataPublicacao": "2026-12-30",
+        "orgaoEmissor": "Prefeitura de Porto Alegre",
+        "ufRelacionada": "RS",
+        "titulo": "Saúde amplia público apto a receber a vacina contra Mpox na Capital",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Prefeitura de Porto Alegre amplia os critérios de elegibilidade para a vacinação contra mpox na rede municipal de saúde.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5",
         "categoria": "Imunização"
       },
       {
@@ -69,10 +72,52 @@
         "dataPublicacao": "2026-12-29",
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
-        "titulo": "Governo de SP libera novas doses de vacina contra mpox após escassez na capital",
-        "resumo": "Após registro de desabastecimento temporário de primeiras doses na rede municipal da capital paulista, o governo estadual realizou nova liberação de frascos para normalizar os postos de referência.",
+        "titulo": "Governo de SP libera novos frascos de vacina contra mpox após escassez na capital",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Após registro de falta de primeiras doses na rede municipal da capital paulista, o governo estadual libera novos lotes para normalizar o atendimento.",
         "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUd6OWFYQ2ZjM1JfcnNIYTRqNjJwMlJwRlVLNV9DcW1WZjJQYmxSZUo5SkxjZWR6czZlbEJkS2hCMnVTYjZKX1gydVhrS29JalItUXhuLXNBWU9qNGFlME5ES19VNm1WM3NrQUhmOEsyVFJ1d1pxRVktSEw4RnFyaGEtQndZT0hxeWtjOEgyWkg4czd3Q1NrVFVrUmZDMlVLZzE3eUJ0Z2hwVnct0gGyAUFVX3lxTE1qVXZKWkFPQUt6X05SMERLOVI5OFc0SHBsdlZ0WVo3X2xSOExrZGFORExJWnVWd0wtWFRCUGNYY09vN1UtVTA1bXVGb2ozNHJCWkpRWTRXZVZtVHNsV3BaZlQ3REl5UzVHaWJRV3p5M2hQR2JCdlFyV0Z5bEo0eHBVT3U2clZ0eTZmbU5sajVDSUs5ZHQ3Mm5aMTYxbGlOSDI2S25HYjU3WFc3YWpjQ0dYVEE?oc=5",
         "categoria": "Imunização"
+      },
+      {
+        "id": "alert-pb-novo-lote-2026-12-29",
+        "dataPublicacao": "2026-12-29",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "PB",
+        "titulo": "Paraíba recebe nova remessa com 150 frascos da vacina contra Mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "Estado da Paraíba recebe novo lote contendo 150 frascos da vacina contra a mpox para continuidade da imunização dos grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZ3dl9McFJmc1daTmo0Qm9LcHl0aFEzRXNmN1dULWI1cEp3clVSNjBGNUR3d2NzbWtFaFZpYVB0OUVfMVVfaW5yMTUyWGtJdnFPN0dmZ2U5ZGY5Ui1wNDdoS3hSWW5RNWZfYnZpOXZNS0RBell3YWFhWkkxanlsQXdhSTVmYldBbGFfeXJJNnlFX1prWFFmLVpudUdUd0dybFFObEJ2UmF4UXdGSl9XUzJnT01Lenh3SW5PVGpkTdIBzgFBVV95cUxOSFl4QW9BZVpRMUgzMVp1b1JSSUNTMGpodll2dTFBNW5VQ05kMmRPRHduc0JpNFktanVTVEtndlcwbHhsTlZ2dGpXOGtXM180WjB6TjRjQ0pxai05a3lNLS1ydW1Sd2tERlp3UnFqVHk1M19BSXZfQmhMYUtSa0pMWklsMGc2QXpRalhnTTNiNVVGTXE2cHJNdXJVb2RNSmZaZ0lzY1IxYjNld3pUOGlYQWY5ZlNfQ3pZX1c0MmRQTl9aSzg3LXQyS3Vab2pRQQ?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-rn-retomada-vacina-2026-12-29",
+        "dataPublicacao": "2026-12-29",
+        "orgaoEmissor": "Portal do RN",
+        "ufRelacionada": "RN",
+        "titulo": "Mossoró retoma vacinação contra a Mpox com novo lote",
+        "resumo": "Município de Mossoró (RN) retoma a aplicação de doses da vacina contra mpox após recebimento de novo lote de imunizantes.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWjZ1cndKUFFRMkpNNG02TVlDOFFOZmFrUWJoR1dGck4tUVpQZXlwSkg3c0VrUFUxemgxa2lIbHR6dzAxM0Rub3RMaDFwSlBmQl92ZDI3WjdwUGl5dTBCNElQQWpCaGQ4a2E5bHBLMkVwSG1nNVlsdENidGI4RWpOSml3?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-pi-lote-vacinas-2026-12-29",
+        "dataPublicacao": "2026-12-29",
+        "orgaoEmissor": "Viagora",
+        "ufRelacionada": "PI",
+        "titulo": "Piauí recebe lote com 400 novas doses da vacina contra Mpox",
+        "resumo": "Secretaria de Saúde do Piauí recebe 400 novas doses da vacina contra mpox para suprir a demanda da rede estadual.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVczWi1wMDI4VXJpZ0ZFQXNoWmJDQ1BLdWNCLWlubnRtUldiXzBjd3AxeWhiM0FyLU9VRlIwVVAzRHBVOW5zOTJxck5iV2drZ25GWTNkZTl2TlkzbUhBQVktY0RFQjRWZnM0Z1Y3NVB3cFIzZXUxRkwzRk5NRkEtdWt3UnhWMU1RNWRTdlY1NnpidzlJR055bEdoRUJLQU5BT0hyUWUwYnliWmdMRWNPYnFEc29nLUp5WlR5ZlJYUkTSAcYBQVVfeXFMUGNJVzhaUWh2UlliTkMzOFBkcGU2UjRoS3UwcXRxaEwwVGV6QUF0dElWQWFuVmRWUnM4dEFOQS1tRFdoVERDU3ZWLWJna3NuMHJ0Zm5xMXJ1eFdpX3JOUEVUNExEV3hrb3RZMGNkLVVhWXd5RTQyY0JxaElRdEJUZWVCVmRIdzRBLUhSVEZrNDVlTFZWOEc2SV9hbGhUemM4c0FuUXNXNlQ3TWNaTVNyd3hTUGtCS3RHMXZNVERaT0lWYnJ5T2h3?oc=5",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-br-balanco-casos-2026-12-22",
+        "dataPublicacao": "2026-12-22",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
+        "resumo": "Ministério da Saúde divulga balanço epidemiológico com 3.379 casos confirmados de mpox no Brasil e reforça a importância da vacinação e prevenção para festas de fim de ano e Carnaval.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekVqMnBTUUhObEVzRTVnNTlzVWk1eDVSdXM2LWw3NzZuZktwQUJhbzJ3NWNfZFZpaVlYNFE0eHQwcm9UcXJ3VnhsWUtJSFREckV1SWZNdk5GNTYxU1hIQmFhVEMzTVU0bzFYbkZkQUlLQjBzOEVlUDRmZHZucVZKV2NTcFdUa05ka3pBUDY2TFRrWXdpNUhTOUtnaUN3VHdsV1pzZklsQ2IzTjlRM1RqdzZaTUlMVGQtS1BZMExXUEVrUTNUcXdCcjJ3?oc=5",
+        "categoria": "Epidemiologia"
       }
     ]
   }
