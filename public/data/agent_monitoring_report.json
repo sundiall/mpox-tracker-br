@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-31T12:37:19.762714-03:00",
-  "totalItensVarredura": 50,
+  "timestamp": "2026-12-31T19:03:36.609641-03:00",
+  "totalItensVarredura": 49,
   "analiseAgente": {
     "alteracoesEstoque": [
       {
@@ -8,53 +8,59 @@
         "unidade": "Centro de Referência e Treinamento DST/Aids-SP (CRT DST/Aids)",
         "uf": "SP",
         "statusEstoque": "disponivel",
-        "motivo": "Governo de SP libera 200 frascos de vacina após falta temporária na capital.",
-        "previsaoFutura": "Vacinação restrita a grupos prioritários com liberação de novos lotes.",
-        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5"
+        "motivo": "Governo de SP e governo estadual liberam novos frascos (200 a 1.000 doses) para normalizar a vacinação na capital após falta temporária de primeiras doses.",
+        "previsaoFutura": "Vacinação restrita a grupos prioritários conforme diretrizes do SUS.",
+        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053"
       },
       {
         "siteId": "sp-2",
         "unidade": "CTA Henfil (Centro de Testagem e Aconselhamento)",
         "uf": "SP",
         "statusEstoque": "disponivel",
-        "motivo": "Governo de SP libera 200 frascos de vacina após falta temporária na capital.",
-        "previsaoFutura": "Vacinação restrita a grupos prioritários com liberação de novos lotes.",
-        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5"
+        "motivo": "Governo de SP e governo estadual liberam novos frascos (200 a 1.000 doses) para normalizar a vacinação na capital após falta temporária de primeiras doses.",
+        "previsaoFutura": "Vacinação restrita a grupos prioritários conforme diretrizes do SUS.",
+        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053"
       },
       {
         "siteId": "sp-3",
         "unidade": "SAE Campos Elíseos",
         "uf": "SP",
         "statusEstoque": "disponivel",
-        "motivo": "Governo de SP libera 200 frascos de vacina após falta temporária na capital.",
-        "previsaoFutura": "Vacinação restrita a grupos prioritários com liberação de novos lotes.",
-        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5"
+        "motivo": "Governo de SP libera novos lotes de frascos para a capital após falta de primeiras doses.",
+        "previsaoFutura": "Disponível para grupos prioritários elegíveis.",
+        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053"
       },
       {
         "siteId": "sp-4",
         "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital das Clínicas / Emílio Ribas)",
         "uf": "SP",
         "statusEstoque": "disponivel",
-        "motivo": "Governo de SP libera 200 frascos de vacina após falta temporária na capital.",
-        "previsaoFutura": "Vacinação restrita a grupos prioritários com liberação de novos lotes.",
-        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5"
+        "motivo": "Governo de SP libera novos lotes de frascos para a capital após falta de primeiras doses.",
+        "previsaoFutura": "Disponível para grupos prioritários elegíveis.",
+        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053"
       },
       {
         "siteId": "sp-5",
         "unidade": "SAE Lapa — Paulo César Bonfim",
         "uf": "SP",
         "statusEstoque": "disponivel",
-        "motivo": "Governo de SP libera 200 frascos de vacina após falta temporária na capital.",
-        "previsaoFutura": "Vacinação restrita a grupos prioritários com liberação de novos lotes.",
-        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5"
+        "motivo": "Governo de SP libera novos lotes de frascos para a capital após falta de primeiras doses.",
+        "previsaoFutura": "Disponível para grupos prioritários elegíveis.",
+        "fonte": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053"
       }
     ],
     "novosMarcos": [
       {
-        "titulo": "Ampliação da Vacinação contra Mpox em Porto Alegre e Capitais",
+        "titulo": "Ampliação da Vacinação contra Mpox em Porto Alegre",
         "dataEstimada": "2026-12",
         "categoria": "vacina",
-        "descricao": "Prefeitura de Porto Alegre amplia público apto a receber a vacina contra Mpox, alinhado à distribuição nacional de novas doses pelo Ministério da Saúde."
+        "descricao": "Prefeitura de Porto Alegre amplia público apto a receber a vacina contra Mpox na Capital."
+      },
+      {
+        "titulo": "Campanha de Conscientização de Fim de Ano e Carnaval",
+        "dataEstimada": "2026-12",
+        "categoria": "vigilancia",
+        "descricao": "Ministério da Saúde reforça medidas de prevenção e assistência à mpox para as festas de fim de ano e Carnaval."
       }
     ],
     "alertasNoticias": [
@@ -65,7 +71,7 @@
         "ufRelacionada": "MA",
         "titulo": "Viana confirma caso de mpox; Maranhão chega a 74 casos da doença em 2026",
         "tipo": "alerta_urgente",
-        "resumo": "Município de Viana confirma novo caso de mpox, elevando o total de registros no estado do Maranhão para 74 casos ao longo de 2026.",
+        "resumo": "O município de Viana confirmou novo caso de mpox, elevando o total do estado do Maranhão para 74 casos confirmados ao longo de 2026.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZm9YWlpQb0Z0d2FWQU9yUzNWTU1zcUxzanJGak0xODl5TlZYbi1NZEpQTnQ0T21lLW5rcVZYNHBYLTFCbzN6ZU9iR3JaSGpJM3g0dllZcHNrYk9DN1pLMEJwMXF5eTVHMWhSNnkyTUZNNExCTk5IZDIwdy1NY2FWNHJXN21LTUVIdWFWQkhhM0kwTnRrZHY4WTVTV05fWnhqN0txZVVkN3dHTWRZaVhhR2pBU1FPZDlGV2V5UkR6RTlTNnpMUHl0S9IB1wFBVV95cUxQWl9OMFRxa1VacFA4R0Z3MXhZUlNLV3lPSkNqUGdOdEFIaGs4bF9KazNiNWpKTFlkZ1o0YnJKZ19OOXJmTkcxM2t0bTF2cXM4Y2hUMnBNNmw4MlBpOE80cEw1NnIydGlwMWkxUFhBc3l1UmRpakFPQlE0S041QzFFRkRvdFEwNWJMMWt5bGx4MndXbE14cGlISHlnRmhXNkpHeDAxTS1ibUNkSE1KT2d6QTZTSjlwVTZkRWxGdHN1QWlrTEJCd0gxNmZnLUtaZlpNQXJlR1pHSQ?oc=5",
         "categoria": "Epidemiologia"
       },
@@ -76,30 +82,30 @@
         "ufRelacionada": "SE",
         "titulo": "Mpox em Sergipe: sobe para 16 o número de casos confirmados e 18 em investigação",
         "tipo": "alerta_urgente",
-        "resumo": "Secretaria de Saúde de Sergipe atualiza boletim epidemiológico com 16 casos confirmados de mpox e 18 casos em investigação no estado.",
+        "resumo": "Secretaria de Saúde de Sergipe atualiza boletim epidemiológico informando 16 casos confirmados de mpox e outros 18 sob investigação no estado.",
         "linkOficial": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPRzVuMGE1Qjc2ZlE0azZxREpqR3F1N1pQZ2hXN25aTy1yRDlaRWgyazdtaXpLZ2dxWnc1WDFCSmFTNHlHbjljbENYVWR6dE1CeFlyWVdoTDBUNVozSU0ySFNQdWdVTXhCZWNYdEpxU3RQb1dQbDcyNlBhQXhFTV8tQkhmSFJCcUdwQll2ekVDRk8ybmNwTFpOc29SdmNSTm1LQWhVeHJqdGxNNTloZk1obUc0MGk2SURxUm5peV9UZnpXZ0VFT1pvOEhDYmtfUHJGU1HSAeABQVVfeXFMTWwzVjQ3YWswREVmUjNUdEZEWTZjVTVENkowRWVIYXlpeUJXaUtoSG1fYmdTT2Q4d2xCMWZlY0QyS0xaVWxyTkpQZWd6WWpEMkRVOHhJSTR2OElEU3NZOHdReXA0TnY2SktaVnZnTmpzVmM4Ty1jZHpPLWxONTNfV1VfX3pna2hQR2JjcnpuM3NvSE01cEJLVC1sVGRjdy00X1pZcjJfWjdva2JkQ3R4aVJMZllZTlhaRGhZem5KcndiODZBYkpiV3dpZU1CZDV5QVBsR0NYQTBSUXZMYWZTRHU?oc=5",
         "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-pernambuco-vacinas-2026-12-30",
-        "dataPublicacao": "2026-12-30",
-        "orgaoEmissor": "Ministério da Saúde / Folha PE",
-        "ufRelacionada": "PE",
-        "titulo": "Ministério da Saúde envia doses da vacina contra a Mpox para Pernambuco",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Ministério da Saúde realiza envio de novas doses do imunizante contra a mpox para reforçar a rede de proteção em Pernambuco.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNdDlveVdKOHVzZFRnWjNXMmF3cGtwMUQ4RXVUYVJfeHJrWjB0SmtpaXhqRlJZMndDVGlocUtpeW5LMFZPXzdZczVfM2ZTdUhiNW9xOVcyUVJDVC1hSDE1ck5TYTF4RVVmWGNzLTdveXJaTEZ0MHNuWC02S1hZUjdKWUlxS3JESnQxbGc0V3ZZS0hWQlE4X1dVYUFoeDRxUXhtSzN0NkZINDhLTmg20gGwAUFVX3lxTE41Y0swS3BRalU5ZVJ3R3NnN3ZPbHQ5Slg5bk9oLTlPVXJNaERGTHFrOTA3bkNfM1NMTUlfbTVXZWRyX2RjazUwcWNZRWkyalFWMnlRQ0J1S3hBTTF2Tjk0ZzJkZXB0OWtrWVZVcmxuc2Z1eko1MGMyUGJwM1gxUVpfeTBPVlNEWmdNWTVNQWQzNlFvMnNOcFFTeGFTcnI1cXNEdHVkb2dCUDJXQzZ6YTJt?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-rio-segunda-dose-2026-12-30",
+        "id": "alert-sms-rio-segunda-dose-2026-12-30",
         "dataPublicacao": "2026-12-30",
         "orgaoEmissor": "SMS-Rio",
         "ufRelacionada": "RJ",
         "titulo": "SMS reforça chamada para a segunda dose da vacina contra MPOX",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura do Rio de Janeiro reforça a convocação para que os cidadãos elegíveis completem o esquema vacinal com a segunda dose da vacina contra mpox.",
+        "resumo": "Prefeitura do Rio aponta que 1.701 pessoas ainda não retornaram para tomar a segunda dose da vacina contra a mpox, reforçando a convocação nos postos municipais.",
         "linkOficial": "https://prefeitura.rio/cidade/sms-reforca-chamada-para-a-segunda-dose-da-vacina-contra-mpox/",
+        "categoria": "Imunização"
+      },
+      {
+        "id": "alert-porto-alegre-ampliacao-2026-12-30",
+        "dataPublicacao": "2026-12-30",
+        "orgaoEmissor": "Prefeitura de Porto Alegre",
+        "ufRelacionada": "RS",
+        "titulo": "Saúde amplia público apto a receber a vacina contra Mpox na Capital",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "A Prefeitura de Porto Alegre anunciou a ampliação do público elegível para a vacinação contra mpox nos postos de referência da capital gaúcha.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5",
         "categoria": "Imunização"
       },
       {
@@ -107,63 +113,54 @@
         "dataPublicacao": "2026-12-29",
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
-        "titulo": "Governo de SP libera frascos de vacina contra mpox na capital após falta temporária",
+        "titulo": "Governo de SP libera frascos de vacina contra a mpox após falta na capital",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Secretaria de Estado da Saúde de São Paulo realiza liberação de novos frascos de vacina contra mpox para normalizar o atendimento nos postos da capital.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5",
+        "resumo": "Após registro de falta de primeiras doses na rede municipal da capital paulista, o governo estadual liberou novos lotes de frascos para normalizar o atendimento.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-pb-novo-lote-2026-12-29",
+        "id": "alert-paraiba-lote-vacinacao-2026-12-29",
         "dataPublicacao": "2026-12-29",
         "orgaoEmissor": "G1",
         "ufRelacionada": "PB",
-        "titulo": "Paraíba recebe nova remessa com frascos da vacina contra Mpox",
+        "titulo": "Paraíba recebe nova remessa com 150 frascos da vacina contra Mpox",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Estado da Paraíba recebe novo lote de vacinas contra mpox enviado pelo Ministério da Saúde para continuidade da imunização dos grupos prioritários.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGlYd1lTaktFbUlOTEZ5V1dzVHN2S3lIWWtsYWZuV1RxcWxjR01zYS1EblhfOWxGSHdKQWZaVjJuak5YSm56UGpIdGM5YVZOQ2lrRE0yUktnSHhDb0pPYWFIazBSQklvR09KZUU2dVo5dk1SMXJNMktxWGtsZURYX1pITTN2dVVuTVdBN0VYR1p1dVRy?oc=5",
+        "resumo": "A Paraíba recebeu um novo lote contendo 150 frascos da vacina contra mpox para continuidade da imunização dos grupos prioritários.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRjZ3dl9McFJmc1daTmo0Qm9LcHl0aFEzRXNmN1dULWI1cEp3clVSNjBGNUR3d2NzbWtFaFZpYVB0OUVfMVVfaW5yMTUyWGtJdnFPN0dmZ2U5ZGY5Ui1wNDdoS3hSWW5RNWZfYnZpOXZNS0RBell3YWFhWkkxanlsQXdhSTVmYldBbGFfeXJJNnlFX1prWFFmLVpudUdUd0dybFFObEJ2UmF4UXdGSl9XUzJnT01Lenh3SW5PVGpkTdIBzgFBVV95cUxOSFl4QW9BZVpRMUgzMVp1b1JSSUNTMGpodll2dTFBNW5VQ05kMmRPRHduc0JpNFktanVTVEtndlcwbHhsTlZ2dGpXOGtXM180WjB6TjRjQ0pxai05a3lNLS1ydW1Sd2tERlp3UnFqVHk1M19BSXZfQmhMYUtSa0pMWklsMGc2QXpRalhnTTNiNVVGTXE2cHJNdXJVb2RNSmZaZ0lzY1IxYjNld3pUOGlYQWY5ZlNfQ3pZX1c0MmRQTl9aSzg3LXQyS3Vab2pRQQ?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-rn-mossoro-2026-12-29",
-        "dataPublicacao": "2026-12-29",
-        "orgaoEmissor": "Portal do RN",
-        "ufRelacionada": "RN",
-        "titulo": "Mossoró retoma vacinação contra a Mpox com novo lote",
-        "resumo": "Município de Mossoró (RN) retoma a aplicação de vacinas contra mpox após a chegada de um novo lote de imunizantes.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWjZ1cndKUFFRMkpNNG02TVlDOFFOZmFrUWJoR1dGck4tUVpQZXlwSkg3c0VrUFUxemgxa2lIbHR6dzAxM0Rub3RMaDFwSlBmQl92ZDI3WjdwUGl5dTBCNElQQWpCaGQ4a2E5bHBLMkVwSG1nNVlsdENidGI4RWpOSml3?oc=5",
-        "categoria": "Imunização"
-      },
-      {
-        "id": "alert-pi-novo-lote-2026-12-29",
+        "id": "alert-piaui-lote-2026-12-29",
         "dataPublicacao": "2026-12-29",
         "orgaoEmissor": "Viagora",
         "ufRelacionada": "PI",
-        "titulo": "Piauí recebe lote com novas doses da vacina contra Mpox",
-        "resumo": "Secretaria de Saúde do Piauí recebe nova remessa de vacinas contra mpox para abastecer os pontos de imunização estaduais.",
+        "titulo": "Piauí recebe lote com 400 novas doses da vacina contra Mpox",
+        "tipo": "disponibilidade_vacina",
+        "resumo": "O estado do Piauí recebeu uma nova remessa com 400 doses da vacina contra mpox para fortalecer a imunização no estado.",
         "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVczWi1wMDI4VXJpZ0ZFQXNoWmJDQ1BLdWNCLWlubnRtUldiXzBjd3AxeWhiM0FyLU9VRlIwVVAzRHBVOW5zOTJxck5iV2drZ25GWTNkZTl2TlkzbUhBQVktY0RFQjRWZnM0Z1Y3NVB3cFIzZXUxRkwzRk5NRkEtdWt3UnhWMU1RNWRTdlY1NnpidzlJR055bEdoRUJLQU5BT0hyUWUwYnliWmdMRWNPYnFEc29nLUp5WlR5ZlJYUkTSAcYBQVVfeXFMUGNJVzhaUWh2UlliTkMzOFBkcGU2UjRoS3UwcXRxaEwwVGV6QUF0dElWQWFuVmRWUnM4dEFOQS1tRFdoVERDU3ZWLWJna3NuMHJ0Zm5xMXJ1eFdpX3JOUEVUNExEV3hrb3RZMGNkLVVhWXd5RTQyY0JxaElRdEJUZWVCVmRIdzRBLUhSVEZrNDVlTFZWOEc2SV9hbGhUemM4c0FuUXNXNlQ3TWNaTVNyd3hTUGtCS3RHMXZNVERaT0lWYnJ5T2h3?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-rs-porto-alegre-2026-12-29",
-        "dataPublicacao": "2026-12-29",
-        "orgaoEmissor": "Prefeitura de Porto Alegre",
-        "ufRelacionada": "RS",
-        "titulo": "Saúde amplia público apto a receber a vacina contra Mpox na Capital",
+        "id": "alert-rn-retoma-vacinacao-2026-12-22",
+        "dataPublicacao": "2026-12-22",
+        "orgaoEmissor": "SES-RN",
+        "ufRelacionada": "RN",
+        "titulo": "Rio Grande do Norte recebe 300 doses de vacina contra mpox e retoma imunização",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Prefeitura Municipal de Porto Alegre amplia os critérios de elegibilidade para a vacinação contra mpox na rede municipal.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbV90U3hXWmE1WTdyVWh5OHE3SFJndXBrQzNxUkFCNWM4MUV5ZUFaOGxrUEJydkpMTTJJeWpFbkU0UDBWdVNfNVV4VWhxZUF5b3JZNVlkSXhuQmltT1lwQ2pneXcwWnB0cGNVMi12QVZPN0lpNVhheVptaUE0MmxHZHpndGRfd2paTHlGdE14OC02Y0J1bUZOQ2ZTbjRfb2o2R2R3eA?oc=5",
+        "resumo": "Com 26 casos confirmados, o Rio Grande do Norte recebeu 300 doses da vacina contra mpox após período de escassez e retomou a imunização.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM3dzNWswWi1SRTlodEp2UlVGMUZYTHM4SzZvN1gxVTN2UWdReEtObmw1MXRYczFtM0w0VE1UazU0dDBJdm0yT2RGMUw5eTc2WTc3dlNaRG5zaV9ybHZ4Z0J1YWpzVnNqcjNQRHFPMlNjTXFRUFZDWDUtU0ZKTzVqOFkzWlNFUE4yVTJSeGlNazNsOXBNUEFhdGJTakhHZw?oc=5",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ministerio-reforco-2026-12-22",
+        "id": "alert-ministerio-saude-balanco-2026-12-22",
         "dataPublicacao": "2026-12-22",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Mpox: Ministério da Saúde reforça prevenção e assistência para festas de fim de ano e Carnaval",
+        "titulo": "Com 3.379 casos de Mpox, Brasil reforça importância da vacinação",
         "tipo": "nota_tecnica",
-        "resumo": "Governo Federal emite diretrizes e reforça medidas de vigilância, prevenção e assistência médica em todo o território nacional para os períodos festivos.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQckJmMzNmVmY2ZkxCZFAyamIzcVg3V0gyTVFvWVdUWkhWZko1WENhSDBRb0Y2RzRZWjBCSTZGT1RfTnZVYm1PVnEtYW9jNTR5SG1YelNWZ3pia0wxTWJWbWVkd1pyQXg3ekNiaWhfdy02Z3EtV0RUN0lsc1ZpamdybzRsM3RQbElSdjJfYmZwWDJNRUlmTXVKWFlOalc4b0g5RVhkR0RuU0toTnNUY2g1b3NPc2lzUVU1d0JGVkQyeVFlcTluWS01c3FvRWJOY1NqMzNsRjEwTFFEcDZEZHVadHhpVjBrSlJRM2J0QQ?oc=5",
+        "resumo": "Balanço do Ministério da Saúde aponta 3.379 casos confirmados de mpox no Brasil em 2026, com tendência de queda em âmbito nacional, mas mantendo alerta para as regiões Nordeste e Rio Grande do Sul.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekVqMnBTUUhObEVzRTVnNTlzVWk1eDVSdXM2LWw3NzZuZktwQUJhbzJ3NWNfZFZpaVlYNFE0eHQwcm9UcXJ3VnhsWUtJSFREckV1SWZNdk5GNTYxU1hIQmFhVEMzTVU0bzFYbkZkQUlLQjBzOEVlUDRmZHZucVZKV2NTcFdUa05ka3pBUDY2TFRrWXdpNUhTOUtnaUN3VHdsV1pzZklsQ2IzTjlRM1RqdzZaTUlMVTQtS1BZMExXUEVrUTNUcXdCcjJ3?oc=5",
         "categoria": "Vigilância"
       }
     ]

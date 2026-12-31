@@ -93,6 +93,17 @@ export const officialAlerts: OfficialAlert[] = [
     "dataPublicacao": "2026-12-29",
     "orgaoEmissor": "SES-SP",
     "ufRelacionada": "SP",
+    "titulo": "Governo de SP libera frascos de vacina contra a mpox após falta na capital",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após registro de falta de primeiras doses na rede municipal da capital paulista, o governo estadual liberou novos lotes de frascos para normalizar o atendimento.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-sp-2026-12-29-governo-de-sp-libera-frascos-de-vac",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
     "titulo": "Governo de SP libera frascos de vacina contra mpox na capital após falta temporária",
     "tipo": "disponibilidade_vacina",
     "resumo": "Secretaria de Estado da Saúde de São Paulo realiza liberação de novos frascos de vacina contra mpox para normalizar o atendimento nos postos da capital.",
@@ -702,6 +713,17 @@ export const officialAlerts: OfficialAlert[] = [
     "tipo": "alerta_urgente",
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-retoma-vacinacao-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Rio Grande do Norte recebe 300 doses de vacina contra mpox e retoma imunização",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com 26 casos confirmados, o Rio Grande do Norte recebeu 300 doses da vacina contra mpox após período de escassez e retomou a imunização.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMingFBVV95cUxNM3dzNWswWi1SRTlodEp2UlVGMUZYTHM4SzZvN1gxVTN2UWdReEtObmw1MXRYczFtM0w0VE1UazU0dDBJdm0yT2RGMUw5eTc2WTc3dlNaRG5zaV9ybHZ4Z0J1YWpzVnNqcjNQRHFPMlNjTXFRUFZDWDUtU0ZKTzVqOFkzWlNFUE4yVTJSeGlNazNsOXBNUEFhdGJTakhHZw?oc=5",
     "categoria": "Imunização"
   },
   {
