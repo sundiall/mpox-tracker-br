@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-viana-ma-casos-2026-12-31",
+    "dataPublicacao": "2026-12-31",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "MA",
+    "titulo": "Viana confirma caso de mpox; Maranhão chega a 74 casos da doença em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Município de Viana confirma novo caso de mpox, elevando o total de registros no estado do Maranhão para 74 casos ao longo de 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZm9YWlpQb0Z0d2FWQU9yUzNWTU1zcUxzanJGak0xODl5TlZYbi1NZEpQTnQ0T21lLW5rcVZYNHBYLTFCbzN6ZU9iR3JaSGpJM3g0dllZcHNrYk9DN1pLMEJwMXF5eTVHMWhSNnkyTUZNNExCTk5IZDIwdy1NY2FWNHJXN21LTUVIdWFWQkhhM0kwTnRrZHY4WTVTV05fWnhqN0txZVVkN3dHTWRZaVhhR2pBU1FPZDlGV2V5UkR6RTlTNnpMUHl0S9IB1wFBVV95cUxQWl9OMFRxa1VacFA4R0Z3MXhZUlNLV3lPSkNqUGdOdEFIaGs4bF9KazNiNWpKTFlkZ1o0YnJKZ19OOXJmTkcxM2t0bTF2cXM4Y2hUMnBNNmw4MlBpOE80cEw1NnIydGlwMWkxUFhBc3l1UmRpakFPQlE0S041QzFFRkRvdFEwNWJMMWt5bGx4MndXbE14cGlISHlnRmhXNkpHeDAxTS1ibUNkSE1KT2d6QTZTSjlwVTZkRWxGdHN1QWlrTEJCd0gxNmZnLUtaZlpNQXJlR1pHSQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-pe-vacinas-mpox-2026-12-30",
     "dataPublicacao": "2026-12-30",
     "orgaoEmissor": "Folha PE",
@@ -64,6 +75,39 @@
     "resumo": "Análise laboratorial descarta suspeitas recentes de mpox em mulheres e crianças no estado de Mato Grosso do Sul, mantendo o monitoramento epidemiológico ativo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXpmUzhEOW1kcUVKbjB1SXBrelNIbjFXSElpQUd1MFJSVF9mVFNaN2lBdjNpSEd3Q00wbWdvaGFjZ3NZTnhwRTdKWGQ2UWlUU3Z5NEVrb2FSN0F4T3VsRDh6N2oxbVZRN3dkSENEM3YzeVBnU2VJdlV0YkF1b3NDSmMxZ00wVW9aU1lOZndmTktDOHdxRTlkdlBRXzJfR1Bhd3AyTFdTS0thQnRRYTZjQVlTeWV1QQ?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-12-29-governo-de-sp-libera-frascos-de-vac",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Governo de SP libera frascos de vacina contra mpox na capital após falta temporária",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Secretaria de Estado da Saúde de São Paulo realiza liberação de novos frascos de vacina contra mpox para normalizar o atendimento nos postos da capital.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-pb-novo-lote-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PB",
+    "titulo": "Paraíba recebe nova remessa com frascos da vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Estado da Paraíba recebe novo lote de vacinas contra mpox enviado pelo Ministério da Saúde para continuidade da imunização dos grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOaGlYd1lTaktFbUlOTEZ5V1dzVHN2S3lIWWtsYWZuV1RxcWxjR01zYS1EblhfOWxGSHdKQWZaVjJuak5YSm56UGpIdGM5YVZOQ2lrRE0yUktnSHhDb0pPYWFIazBSQklvR09KZUU2dVo5dk1SMXJNMktxWGtsZURYX1pITTN2dVVuTVdBN0VYR1p1dVRy?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-pi-novo-lote-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "Viagora",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí recebe lote com novas doses da vacina contra Mpox",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Secretaria de Saúde do Piauí recebe nova remessa de vacinas contra mpox para abastecer os pontos de imunização estaduais.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRVczWi1wMDI4VXJpZ0ZFQXNoWmJDQ1BLdWNCLWlubnRtUldiXzBjd3AxeWhiM0FyLU9VRlIwVVAzRHBVOW5zOTJxck5iV2drZ25GWTNkZTl2TlkzbUhBQVktY0RFQjRWZnM0Z1Y3NVB3cFIzZXUxRkwzRk5NRkEtdWt3UnhWMU1RNWRTdlY1NnpidzlJR055bEdoRUJLQU5BT0hyUWUwYnliWmdMRWNPYnFEc29nLUp5WlR5ZlJYUkTSAcYBQVVfeXFMUGNJVzhaUWh2UlliTkMzOFBkcGU2UjRoS3UwcXRxaEwwVGV6QUF0dElWQWFuVmRWUnM4dEFOQS1tRFdoVERDU3ZWLWJna3NuMHJ0Zm5xMXJ1eFdpX3JOUEVUNExEV3hrb3RZMGNkLVVhWXd5RTQyY0JxaElRdEJUZWVCVmRIdzRBLUhSVEZrNDVlTFZWOEc2SV9hbGhUemM4c0FuUXNXNlQ3TWNaTVNyd3hTUGtCS3RHMXZNVERaT0lWYnJ5T2h3?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-sp-2026-12-29-governo-de-sp-libera-novos-frascos",
