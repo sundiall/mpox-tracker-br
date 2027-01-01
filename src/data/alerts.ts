@@ -23,6 +23,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Epidemiologia"
   },
   {
+    "id": "alert-sms-rio-segunda-dose-2026-12-30",
+    "dataPublicacao": "2026-12-30",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "SMS reforça chamada para a segunda dose da vacina contra MPOX no Rio de Janeiro",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura do Rio de Janeiro reforça a convocação para que os cidadãos elegíveis compareçam para tomar a segunda dose da vacina contra mpox, visto que parcela do público ainda está com a imunização incompleta.",
+    "linkOficial": "https://prefeitura.rio/cidade/sms-reforca-chamada-para-a-segunda-dose-da-vacina-contra-mpox/",
+    "categoria": "Imunização"
+  },
+  {
     "id": "alert-pe-vacinas-mpox-2026-12-30",
     "dataPublicacao": "2026-12-30",
     "orgaoEmissor": "Folha PE",
@@ -87,6 +98,28 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Análise laboratorial descarta suspeitas recentes de mpox em mulheres e crianças no estado de Mato Grosso do Sul, mantendo o monitoramento epidemiológico ativo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXpmUzhEOW1kcUVKbjB1SXBrelNIbjFXSElpQUd1MFJSVF9mVFNaN2lBdjNpSEd3Q00wbWdvaGFjZ3NZTnhwRTdKWGQ2UWlUU3Z5NEVrb2FSN0F4T3VsRDh6N2oxbVZRN3dkSENEM3YzeVBnU2VJdlV0YkF1b3NDSmMxZ00wVW9aU1lOZndmTktDOHdxRTlkdlBRXzJfR1Bhd3AyTFdTS0thQnRRYTZjQVlTeWV1QQ?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-libera-frascos-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Governo de São Paulo libera novos frascos de vacina contra mpox na capital após registro de falta",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após escassez pontual na rede municipal da capital paulista, o governo estadual de São Paulo liberou novos lotes de frascos para normalizar a aplicação nos postos de referência.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5",
+    "categoria": "Imunização"
+  },
+  {
+    "id": "alert-rn-mox-retoma-vacinacao-2026-12-29",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "SES-RN",
+    "ufRelacionada": "RN",
+    "titulo": "Mossoró e Rio Grande do Norte retomam vacinação contra a Mpox com novos lotes",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Com a chegada de novos lotes de vacinas distribuídos pelo Ministério da Saúde, Mossoró e outras cidades do Rio Grande do Norte retomaram a aplicação de doses para os grupos prioritários.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWjZ1cndKUFFRMkpNNG02TVlDOFFOZmFrUWJoR1dGck4tUVpQZXlwSkg3c0VrUFUxemgxa2lIbHR6dzAxM0Rub3RMaDFwSlBmQl92ZDI3WjdwUGl5dTBCNElQQWpCaGQ4a2E5bHBLMkVwSG1nNVlsdENidGI4RWpOSml3?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-sp-2026-12-29-governo-de-sp-libera-frascos-de-vac",
@@ -714,6 +747,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-nacional-2026-12-22-com-3-379-casos-de-mpox-confirmados",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Com 3.379 casos de Mpox confirmados, Brasil reforça importância da vacinação e prevenção para festas e Carnaval",
+    "tipo": "alerta_urgente",
+    "resumo": "O Ministério da Saúde divulgou novo balanço apontando 3.379 casos de mpox no país e intensificou as recomendações de prevenção e testagem para os períodos de festas de fim de ano e Carnaval.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekVqMnBTUUhObEVzRTVnNTlzVWk1eDVSdXM2LWw3NzZuZktwQUJhbzJ3NWNfZFZpaVlYNFE0eHQwcm9UcXJ3VnhsWUtJSFREckV1SWZNdk5GNTYxU1hIQmFhVEMzTVU0bzFYbkZkQUlLQjBzOEVlUDRmZHZucVZKV2NTcFdUa05ka3pBUDY2TFRrWXdpNUhTOUtnaUN3VHdsV1pzZklsQ2IzTjlRM1RqdzZaTUlMVGQtS1BZMExXUEVrUTNUcXdCcjJ3?oc=5",
+    "categoria": "Epidemiologia"
   },
   {
     "id": "alert-rn-retoma-vacinacao-2026-12-22",
