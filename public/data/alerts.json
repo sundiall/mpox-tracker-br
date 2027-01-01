@@ -1,5 +1,16 @@
 [
   {
+    "id": "alert-ms-avanco-casos-dezembro-2027",
+    "dataPublicacao": "2027-01-01",
+    "orgaoEmissor": "Capital News",
+    "ufRelacionada": "MS",
+    "titulo": "Mpox volta a preocupar Mato Grosso do Sul com avanço dos casos em dezembro",
+    "tipo": "alerta_urgente",
+    "resumo": "Avanço dos registros de mpox em Mato Grosso do Sul durante o mês de dezembro acende alerta para os serviços de saúde e vigilância no estado.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0lTTDZET3pNTjNaamFKSG5RV0NEWkE4QzZ5Q1ZudEZoRzJTUGRaZGY0dzYyTFFfT2tfckw3UlA2OG5FV1dNdkpaZHU2cC1sdFFMdzE5LUw1Nmk0aHJBc0lLVW10UkkyMXJnb0lhSVBBN1AyMVUyM2RKVVhEOVA2Qm5jNktHSU5DaE9tc2haaG1UN09ETUVFOHF1RGVfWm5wMDNHdlFDWjI3bjM0OWJNTkZUZkI3aWgwN0dOWlJQcC1fU1loWkNMTC1kSQ?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-viana-ma-casos-2026-12-31",
     "dataPublicacao": "2026-12-31",
     "orgaoEmissor": "G1",
@@ -86,6 +97,17 @@
     "resumo": "Análise laboratorial descarta suspeitas recentes de mpox em mulheres e crianças no estado de Mato Grosso do Sul, mantendo o monitoramento epidemiológico ativo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXpmUzhEOW1kcUVKbjB1SXBrelNIbjFXSElpQUd1MFJSVF9mVFNaN2lBdjNpSEd3Q00wbWdvaGFjZ3NZTnhwRTdKWGQ2UWlUU3Z5NEVrb2FSN0F4T3VsRDh6N2oxbVZRN3dkSENEM3YzeVBnU2VJdlV0YkF1b3NDSmMxZ00wVW9aU1lOZndmTktDOHdxRTlkdlBRXzJfR1Bhd3AyTFdTS0thQnRRYTZjQVlTeWV1QQ?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-liberacao-doses-capital-2026",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Governo de SP libera frascos de vacina contra mpox após falta na capital",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Após registro de desabastecimento de primeiras doses na rede municipal da capital paulista, o governo estadual liberou novos lotes (200 a 1.000 frascos) para normalizar a vacinação.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMisFBVV95cUxNT1FoYW9UT1FUTFZHcFEtUlhUZnl1cGlKek1GXzZvNTlBWVh2aXE0WUN1SU5rVDlDN1VKZF9BRFZvLUVWOTVsQkdNRmtZdF9xdlAyRmZXSUxWeXlCRnVaQXJkTzEzUF9xUnFMSXZvdHRWaG92aDEzZlE0LTZkekNHZGJzamNubThfeGFHRXdkMjgtR0J5cjRaMHAwT01sMnR6Y1hlSGhuLXBMZ3VqakU5a053?oc=5",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-sp-libera-frascos-2026-12-29",
