@@ -826,6 +826,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Imunização"
   },
   {
+    "id": "alert-ms-distribuicao-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Com quase 3.400 casos de Mpox, Brasil reforça importância da vacinação",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde destaca a importância da imunização e alerta para a vigilância epidemiológica durante festas de fim de ano e Carnaval.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekVqMnBTUUhObEVzRTVnNTlzVWk1eDVSdXM2LWw3NzZuZktwQUJhbzJ3NWNfZFZpaVlYNFE0eHQwcm9UcXJ3VnhsWUtJSFREckV1SWZNdk5GNTYxU1hIQmFhVEMzTVU0bzFYbkZkQUlLQjBzOEVlUDRmZHZucVZKV2NTcFdUa05ka3pBUDY2TFRrWXdpNUhTOUtnaUN3VHdsV1pzZklsQ2IzTjlRM1RqdzZaTUlMVTQtS1BZMExXUEVrUTNUcXdCcjJ3?oc=5",
+    "categoria": "Vigilância"
+  },
+  {
     "id": "alert-br-3379-casos-2026-12-22",
     "dataPublicacao": "2026-12-22",
     "orgaoEmissor": "Ministério da Saúde",
