@@ -1,5 +1,5 @@
 {
-  "timestamp": "2027-01-01T22:27:14.641704-03:00",
+  "timestamp": "2027-01-02T12:38:52.188844-03:00",
   "totalItensVarredura": 49,
   "analiseAgente": {
     "alteracoesEstoque": [
@@ -7,100 +7,122 @@
         "siteId": "sp-1",
         "unidade": "Centro de Referência e Treinamento DST/Aids-SP (CRT DST/Aids)",
         "uf": "SP",
-        "statusEstoque": "disponivel",
-        "motivo": "Governo de SP liberou novas doses de vacina contra mpox (200 a 1.000 frascos) após falta temporária na capital.",
-        "previsaoFutura": "Vacinação mantida para grupos prioritários com o novo lote liberado.",
-        "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUd6OWFYQ2ZjM1JfcnNIYTRqNjJwMlJwRlVLNV9DcW1WZjJQYmxSZUo5SkxjZWR6czZlbEJkS2hCMnVTYjZKX1gydVhrS29JalItUXhuLXNBWU9qNGFlME5ES19VNm1WM3NrQUhmOEsyVFJ1d1pxRVktSEw4RnFyaGEtQndZT0hxeWtjOEgyWkg4czd3Q1NrVFVrUmZDMlVLZzE3eUJ0Z2hwVnct0gGyAUFVX3lxTE1qVXZKWkFPQUt6X05SMERLOVI5OFc0SHBsdlZ0WVo3X2xSOExrZGFORExJWnVWd0wtWFRCUGNYY09vN1UtVTA1bXVGb2ozNHJCWkpRWTRXZVZtVHNsV3BaZlT3REl5UzVHaWJRV3p5M2hQR2JCdlFyV0Z5bEo0eHBVT3U2clZ0eTZmbU5sajVDSUs5ZHQ3Mm5aMTYxbGlOSDI2S25HYjU3WFc3YWpjQ0dYVEE?oc=5"
+        "statusEstoque": "esgotado",
+        "motivo": "Falta de primeiras doses de vacina contra mpox na rede municipal e capital de São Paulo, confirmada pela Folha de S.Paulo e G1.",
+        "previsaoFutura": "Governo de SP liberou frascos parciais (200 a 1000 doses) para normalização gradual.",
+        "fonte": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/falta-de-vacina-contra-mpox-deixa-rede-municipal-de-sao-paulo-sem-primeiras-doses.shtml"
       },
       {
         "siteId": "sp-2",
         "unidade": "CTA Henfil (Centro de Testagem e Aconselhamento)",
         "uf": "SP",
-        "statusEstoque": "disponivel",
-        "motivo": "Governo de SP liberou novas doses de vacina contra mpox após período sem primeiras doses na rede municipal.",
-        "previsaoFutura": "Distribuição de novos lotes e atendimento aos grupos prioritários.",
-        "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUd6OWFYQ2ZjM1JfcnNIYTRqNjJwMlJwRlVLNV9DcW1WZjJQYmxSZUo5SkxjZWR6czZlbEJkS2hCMnVTYjZKX1gydVhrS29JalItUXhuLXNBWU9qNGFlME5ES19VNm1WM3NrQUhmOEsyVFJ1d1pxRVktSEw4RnFyaGEtQndZT0hxeWtjOEgyWkg4czd3Q1NrVFVrUmZDMlVLZzE3eUJ0Z2hwVnct0gGyAUFVX3lxTE1qVXZKWkFPQUt6X05SMERLOVI5OFc0SHBsdlZ0WVo3X2xSOExrZGFORExJWnVWd0wtWFRCUGNYY09vN1UtVTA1bXVGb2ozNHJCWkpRWTRXZVZtVHNsV3BaZlT3REl5UzVHaWJRV3p5M2hQR2JCdlFyV0Z5bEo0eHBVT3U2clZ0eTZmbU5sajVDSUs5ZHQ3Mm5aMTYxbGlOSDI2S25HYjU3WFc3YWpjQ0dYVEE?oc=5"
+        "statusEstoque": "esgotado",
+        "motivo": "Falta de primeiras doses na rede municipal de São Paulo.",
+        "previsaoFutura": "Reposição parcial em andamento pelo governo estadual.",
+        "fonte": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/cidade-de-sp-nao-tem-primeiras-doses-de-vacina-contra-mpox-na-rede-municipal-nesta-terca-feira.ghtml"
       },
       {
         "siteId": "sp-3",
         "unidade": "SAE Campos Elíseos",
         "uf": "SP",
-        "statusEstoque": "disponivel",
-        "motivo": "Governo de SP liberou novas doses de vacina contra mpox após período sem primeiras doses na rede municipal.",
-        "previsaoFutura": "Retomada da imunização com o lote liberado pelo Estado.",
-        "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUd6OWFYQ2ZjM1JfcnNIYTRqNjJwMlJwRlVLNV9DcW1WZjJQYmxSZUo5SkxjZWR6czZlbEJkS2hCMnVTYjZKX1gydVhrS29JalItUXhuLXNBWU9qNGFlME5ES19VNm1WM3NrQUhmOEsyVFJ1d1pxRVktSEw4RnFyaGEtQndZT0hxeWtjOEgyWkg4czd3Q1NrVFVrUmZDMlVLZzE3eUJ0Z2hwVnct0gGyAUFVX3lxTE1qVXZKWkFPQUt6X05SMERLOVI5OFc0SHBsdlZ0WVo3X2xSOExrZGFORExJWnVWd0wtWFRCUGNYY09vN1UtVTA1bXVGb2ozNHJCWkpRWTRXZVZtVHNsV3BaZlT3REl5UzVHaWJRV3p5M2hQR2JCdlFyV0Z5bEo0eHBVT3U2clZ0eTZmbU5sajVDSUs5ZHQ3Mm5aMTYxbGlOSDI2S25HYjU3WFc3YWpjQ0dYVEE?oc=5"
+        "statusEstoque": "esgotado",
+        "motivo": "Falta de primeiras doses na rede municipal de São Paulo.",
+        "previsaoFutura": "Reposição parcial em andamento pelo governo estadual.",
+        "fonte": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/cidade-de-sp-nao-tem-primeiras-doses-de-vacina-contra-mpox-na-rede-municipal-nesta-terca-feira.ghtml"
       },
       {
         "siteId": "sp-4",
         "unidade": "CRIE - Centro de Referência para Imunobiológicos Especiais (Hospital das Clínicas / Emílio Ribas)",
         "uf": "SP",
         "statusEstoque": "disponivel",
-        "motivo": "Governo estadual liberou novas doses após interrupção temporária na rede municipal.",
-        "previsaoFutura": "Manutenção da oferta de vacinas para grupos prioritários.",
-        "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUd6OWFYQ2ZjM1JfcnNIYTRqNjJwMlJwRlVLNV9DcW1WZjJQYmxSZUo5SkxjZWR6czZlbEJkS2hCMnVTYjZKX1gydVhrS29JalItUXhuLXNBWU9qNGFlME5ES19VNm1WM3NrQUhmOEsyVFJ1d1pxRVktSEw4RnFyaGEtQndZT0hxeWtjOEgyWkg4czd3Q1NrVFVrUmZDMlVLZzE3eUJ0Z2hwVnct0gGyAUFVX3lxTE1qVXZKWkFPQUt6X05SMERLOVI5OFc0SHBsdlZ0WVo3X2xSOExrZGFORExJWnVWd0wtWFRCUGNYY09vN1UtVTA1bXVGb2ozNHJCWkpRWTRXZVZtVHNsV3BaZlT3REl5UzVHaWJRV3p5M2hQR2JCdlFyV0Z5bEo0eHBVT3U2clZ0eTZmbU5sajVDSUs5ZHQ3Mm5aMTYxbGlOSDI2S25HYjU3WFc3YWpjQ0dYVEE?oc=5"
+        "motivo": "Governo de SP libera frascos emergenciais (200 a 1000 doses) para amenizar a falta na capital.",
+        "previsaoFutura": "Distribuição contínua de lotes adicionais do Ministério da Saúde.",
+        "fonte": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/apos-falta-de-primeiras-doses-de-vacina-contra-mpox-governo-de-sp-libera-200-frascos-para-a-capital.ghtml"
       },
       {
         "siteId": "sp-5",
         "unidade": "SAE Lapa — Paulo César Bonfim",
         "uf": "SP",
-        "statusEstoque": "disponivel",
-        "motivo": "Governo de SP liberou novos frascos de vacina após falta de primeiras doses na capital.",
-        "previsaoFutura": "Continuidade da vacinação.",
-        "fonte": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUd6OWFYQ2ZjM1JfcnNIYTRqNjJwMlJwRlVLNV9DcW1WZjJQYmxSZUo5SkxjZWR6czZlbEJkS2hCMnVTYjZKX1gydVhrS29JalItUXhuLXNBWU9qNGFlME5ES19VNm1WM3NrQUhmOEsyVFJ1d1pxRVktSEw4RnFyaGEtQndZT0hxeWtjOEgyWkg4czd3Q1NrVFVrUmZDMlVLZzE3eUJ0Z2hwVnct0gGyAUFVX3lxTE1qVXZKWkFPQUt6X05SMERLOVI5OFc0SHBsdlZ0WVo3X2xSOExrZGFORExJWnVWd0wtWFRCUGNYY09vN1UtVTA1bXVGb2ozNHJCWkpRWTRXZVZtVHNsV3BaZlT3REl5UzVHaWJRV3p5M2hQR2JCdlFyV0Z5bEo0eHBVT3U2clZ0eTZmbU5sajVDSUs5ZHQ3Mm5aMTYxbGlOSDI2S25HYjU3WFc3YWpjQ0dYVEE?oc=5"
+        "statusEstoque": "esgotado",
+        "motivo": "Falta de primeiras doses na rede municipal de São Paulo.",
+        "previsaoFutura": "Reposição parcial em andamento pelo governo estadual.",
+        "fonte": "https://g1.globo.com/sp/sao-paulo/noticia/2026/12/29/cidade-de-sp-nao-tem-primeiras-doses-de-vacina-contra-mpox-na-rede-municipal-nesta-terca-feira.ghtml"
       }
     ],
     "novosMarcos": [
       {
-        "titulo": "Campanha de Vacinação Contra Mpox e Alerta para Festas de Fim de Ano e Carnaval",
+        "titulo": "Distribuição de 25 mil doses e solicitação de novas remessas à OPAS",
         "dataEstimada": "2026-12",
-        "categoria": "vigilancia",
-        "descricao": "Ministério da Saúde reforça vigilância e assistência para festas de fim de ano e Carnaval, destacando a distribuição de 25 mil doses e a solicitação de novas remessas à OPAS."
+        "categoria": "vacina",
+        "descricao": "Ministério da Saúde distribuiu novas doses a 17 estados e Distrito Federal e solicitou 127 mil doses adicionais ao fundo da OPAS para o início de 2027."
       }
     ],
     "alertasNoticias": [
       {
-        "id": "alert-ms-avanco-ms-dezembro-2027",
-        "dataPublicacao": "2027-01-01",
-        "orgaoEmissor": "Capital News",
-        "ufRelacionada": "MS",
-        "titulo": "Mpox volta a preocupar Mato Grosso do Sul com avanço dos casos em dezembro",
+        "id": "alert-pi-casos-51-2027-01-02",
+        "dataPublicacao": "2027-01-02",
+        "orgaoEmissor": "G1",
+        "ufRelacionada": "PI",
+        "titulo": "Piauí chega a 51 casos confirmados de mpox e encerra 2026 com 77 suspeitas",
         "tipo": "alerta_urgente",
-        "resumo": "Aumento de casos de mpox em Mato Grosso do Sul no mês de dezembro acende alerta para a saúde pública estadual.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQd0lTTDZET3pNTjNaamFKSG5RV0NEWkE4QzZ5Q1ZudEZoRzJTUGRaZGY0dzYyTFFfT2tfckw3UlA2OG5FV1dNdkpaZHU2cC1sdFFMdzE5LUw1Nmk0aHJBc0lLVW10UkkyMXJnb0lhSVBBN1AyMVUyM2RKVVhEOVA2Qm5jNktHSU5DaE9tc2haaG1UN09ETUVFOHF1RGVfWm5wMDNHdlFDWjI3bjM0OWJNTkZUZkI3aWgwN0dOWlJQcC1fU1loWkNMTC1kSQ?oc=5",
-        "categoria": "Vigilância"
+        "resumo": "O estado do Piauí registrou 51 casos confirmados de mpox ao término de 2026, com 77 suspeitas, reforçando a necessidade de cuidados e prevenção.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zam5vR25zYWR5MXY3TDNDbjhvSlNpTWxPbUtKbm9WTExTRVJfLUo2TlJkN3J4Q2YxeHoxQkhZbHEzYmhRQkxvVzVoNGg4ZWNUdWl4OXotRVVyZnB4ZFFoNzI4ZGZDYXRaUEt4Rk81dFVBSW_SAYIBQVVfeXFMTWJJcjAweHJ4T3J5bk9VQVVLTC1XRExWY2pFQUtzeXJUMXBqNXV2U2ZIYjFuY01xTm5fN2FpN0NJcmQxbzhLMEpUR1hnZUQ5a0J6VU5tVV9oNHI4QWxfQTE1emU0ZUFqbGNncXA1cHVhUG1SbmtPOXpSanBvS0JJZDBfQQ?oc=5",
+        "categoria": "Epidemiologia"
       },
       {
-        "id": "alert-rj-segunda-dose-sms-2026-12-30",
+        "id": "alert-ce-ranking-2027-01-02",
+        "dataPublicacao": "2027-01-02",
+        "orgaoEmissor": "Diário do Nordeste",
+        "ufRelacionada": "CE",
+        "titulo": "Ceará consolida-se como o 3º estado com mais casos de mpox no Brasil em 2026",
+        "tipo": "alerta_urgente",
+        "resumo": "Balanço epidemiológico aponta o Ceará na terceira posição nacional em número de infecções por mpox ao longo de 2026.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTNNQ3FKb2FmNERNbG84ai1obmFKa2NPM1dJUTlCUHpwZkFYWHB0bU1Mcjlhb1VaOTl1ZU5Iel9JYi10dXBHRDRkRGdKMmllQWxKd2FxSnhHS2NvQ2lCU2tsYjV2NWNndGN6NkVnbmxscW0wU1hrMmFTVXdoblV0bmVmMmFWUHlVQTRCeDI3ZEhTMTZmWS1LcHh5M3dLSHVZQXl2R1dNWVpBcU9HOTB0bWZJcHV1TXMwWllV?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-rj-segunda-dose-2026-12-30",
         "dataPublicacao": "2026-12-30",
         "orgaoEmissor": "SMS-Rio",
         "ufRelacionada": "RJ",
-        "titulo": "SMS reforça chamada para a segunda dose da vacina contra MPOX",
+        "titulo": "SMS reforça chamada para a segunda dose da vacina contra MPOX no Rio",
         "tipo": "disponibilidade_vacina",
-        "resumo": "Secretaria Municipal de Saúde do Rio de Janeiro reforça a convocação para que as pessoas que tomaram a primeira dose retornem para completar o esquema vacinal (1.701 pessoas pendentes até 28 de dezembro).",
+        "resumo": "Prefeitura do Rio destaca que 1.701 pessoas ainda não compareceram para tomar a segunda dose da vacina Jynneos, dentre as 8.149 vacinadas com a D1 até dezembro.",
         "linkOficial": "https://prefeitura.rio/cidade/sms-reforca-chamada-para-a-segunda-dose-da-vacina-contra-mpox/",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-sp-liberacao-doses-2026-12-29",
+        "id": "alert-sp-falta-vacina-2026-12-29",
         "dataPublicacao": "2026-12-29",
         "orgaoEmissor": "SES-SP",
         "ufRelacionada": "SP",
-        "titulo": "Governo de SP libera frascos de vacina contra a mpox após falta na capital",
-        "tipo": "disponibilidade_vacina",
-        "resumo": "Após registro de falta de primeiras doses na rede municipal de São Paulo, o governo estadual liberou novos lotes (entre 200 e 1.000 frascos) para normalizar o atendimento nos postos da capital.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOaUd6OWFYQ2ZjM1JfcnNIYTRqNjJwMlJwRlVLNV9DcW1WZjJQYmxSZUo5SkxjZWR6czZlbEJkS2hCMnVTYjZKX1gydVhrS29JalItUXhuLXNBWU9qNGFlME5ES19VNm1WM3NrQUhmOEsyVFJ1d1pxRVktSEw4RnFyaGEtQndZT0hxeWtjOEgyWkg4czd3Q1NrVFVrUmZDMlVLZzE3eUJ0Z2hwVnct0gGyAUFVX3lxTE1qVXZKWkFPQUt6X05SMERLOVI5OFc0SHBsdlZ0WVo3X2xSOExrZGFORExJWnVWd0wtWFRCUGNYY09vN1UtVTA1bXVGb2ozNHJCWkpRWTRXZVZtVHNsV3BaZlT3REl5UzVHaWJRV3p5M2hQR2JCdlFyV0Z5bEo0eHBVT3U2clZ0eTZmbU5sajVDSUs5ZHQ3Mm5aMTYxbGlOSDI2S25HYjU3WFc3YWpjQ0dYVEE?oc=5",
+        "titulo": "Falta de primeiras doses de vacina contra mpox deixa rede municipal de São Paulo sem imunizantes",
+        "tipo": "alerta_urgente",
+        "resumo": "A capital paulista registrou desabastecimento temporário de primeiras doses na rede municipal, levando o governo estadual a liberar 200 a 1.000 frascos emergenciais.",
+        "linkOficial": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/falta-de-vacina-contra-mpox-deixa-rede-municipal-de-sao-paulo-sem-primeiras-doses.shtml",
         "categoria": "Imunização"
       },
       {
-        "id": "alert-ms-alerta-casos-nordeste-rs-2026-12-22",
+        "id": "alert-br-tendencia-queda-alerta-ne-rs-2026-12-23",
+        "dataPublicacao": "2026-12-23",
+        "orgaoEmissor": "Ministério da Saúde",
+        "ufRelacionada": "Nacional",
+        "titulo": "Casos de Mpox no Brasil apresentam tendência de queda, mas há alerta para o Nordeste e Rio Grande do Sul",
+        "tipo": "nota_tecnica",
+        "resumo": "Boletim epidemiológico nacional aponta desaceleração geral dos casos, mantendo atenção estrita sobre surtos localizados na região Nordeste e no RS.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUdsVFRfZ3hNSHRINnFiejZoVGJTXzEzMTh1bF95VHQxRnRZck5COUxJNGNUMlpzMEtaNFJWazNxRDIxbTBXX2ozalNIMWdLXzFnZGk1dFpvbVYtMkpyRjZObUJoeGZyM010UTZZTDJWcV84QjFBbHNRTDZxbmthWDVuRHBSXzNSWklITFF4bnpHNUI2S3JZQXd0OURsbWFtRFF6Y0VqcGMzbDJUSU1fWDkyZ2NxaFlRNDRVMTFUbFVObHVZOHRTRkFR0gHYAUFVX3lxTE1xTEdpVnNUaTBKZTl1WGNUSUxycWI5bUczZldKSXR4bTdqSkE5RU9KVW5VZVFmeHlDaHFQNFUtWTJ4LTJUckt6MUtZeDZEUXNEWDJjNUVheUdfZFVUTTFmYjJWZkVWd3hoS1hUS1NuWTUtXzBEZThQNWhNbDByeknFaVBpVW5BQmh1Ri1ock1wY01MVjN0bU1HVjAwNmtQRk54WldJd25ERU9QVFlYT0ZsTzZHdWdLbzFiTzJva3E0VUc4QWFhSG9McjV5dmxyb0hRWE1sSFpROA?oc=5",
+        "categoria": "Epidemiologia"
+      },
+      {
+        "id": "alert-br-3379-casos-2026-12-22",
         "dataPublicacao": "2026-12-22",
         "orgaoEmissor": "Ministério da Saúde",
         "ufRelacionada": "Nacional",
-        "titulo": "Mpox: casos caem nos cinco estados mais afetados, mas sobem no Nordeste e no RS",
+        "titulo": "Brasil alcança 3.379 casos de Mpox e reforça campanha de vacinação para fim de ano e Carnaval",
         "tipo": "nota_tecnica",
-        "resumo": "Ministério da Saúde aponta tendência de queda geral no Brasil (totalizando quase 3.380 casos), mas reforça alerta para alta de registros em estados do Nordeste e no Rio Grande do Sul, além de intensificar a imunização.",
-        "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTBKOXlrUmFpa1EyUWNTMi1CMFFsa1ZIVHVfazY0SE5hZkNMRnNUMTVFRVVtdzVyQjZ0c1REa2ZVVXg3Um1PQ2U1emVVay1lWWFwQU9keWRZV19qNmttS2E3MTNieHM1VUpLVi1LajVfbGdBbkdUczJaR0Z3WlRrbTdEeTNFSlkySi13WGpCX0R2aFBtYUhLSU1PcHVLcDUxd3NRM1hCV09MRzhsQ0xmTi1ub0NKay1KS00xdmlmdXZuTmxvQWhaR0htN3VzRUh1Rnc0?oc=5",
-        "categoria": "Epidemiologia"
+        "resumo": "Governo Federal intensifica estratégias de vigilância e distribuição de imunizantes para mitigar a circulação viral em festas de grande aglomeração.",
+        "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekVqMnBTUUhObEVzRTVnNTlzVWk1eDVSdXM2LWw3NzZuZktwQUJhbzJ3NWNfZFZpaVlYNFE0eHQwcm9UcXJ3VnhsWUtJSFREckV1SWZNdk5GNTYxU1hIQmFhVEMzTVU0bzFYbkZkQUlLQjBzOEVlUDRmZHZucVZKV2NTcFdUa05ka3pBUDY2TFRrWXdpNUhTOUtnaUN3VHdsV1pzZklsQ2IzTjlRM1RqdzZaTUlMVTQtS1BZMExXUEVrUTNUcXdCcjJ3?oc=5",
+        "categoria": "Vigilância"
       }
     ]
   }

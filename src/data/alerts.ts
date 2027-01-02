@@ -12,6 +12,28 @@ export interface OfficialAlert {
 
 export const officialAlerts: OfficialAlert[] = [
   {
+    "id": "alert-pi-casos-51-2027-01-02",
+    "dataPublicacao": "2027-01-02",
+    "orgaoEmissor": "G1",
+    "ufRelacionada": "PI",
+    "titulo": "Piauí chega a 51 casos confirmados de mpox e encerra 2026 com 77 suspeitas",
+    "tipo": "alerta_urgente",
+    "resumo": "O estado do Piauí registrou 51 casos confirmados de mpox ao término de 2026, com 77 suspeitas, reforçando a necessidade de cuidados e prevenção.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zam5vR25zYWR5MXY3TDNDbjhvSlNpTWxPbUtKbm9WTExTRVJfLUo2TlJkN3J4Q2YxeHoxQkhZbHEzYmhRQkxvVzVoNGg4ZWNUdWl4OXotRVVyZnB4ZFFoNzI4ZGZDYXRaUEt4Rk81dFVBSW_SAYIBQVVfeXFMTWJJcjAweHJ4T3J5bk9VQVVLTC1XRExWY2pFQUtzeXJUMXBqNXV2U2ZIYjFuY01xTm5fN2FpN0NJcmQxbzhLMEpUR1hnZUQ5a0J6VU5tVV9oNHI4QWxfQTE1emU0ZUFqbGNncXA1cHVhUG1SbmtPOXpSanBvS0JJZDBfQQ?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-ce-ranking-2027-01-02",
+    "dataPublicacao": "2027-01-02",
+    "orgaoEmissor": "Diário do Nordeste",
+    "ufRelacionada": "CE",
+    "titulo": "Ceará consolida-se como o 3º estado com mais casos de mpox no Brasil em 2026",
+    "tipo": "alerta_urgente",
+    "resumo": "Balanço epidemiológico aponta o Ceará na terceira posição nacional em número de infecções por mpox ao longo de 2026.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPYTNNQ3FKb2FmNERNbG84ai1obmFKa2NPM1dJUTlCUHpwZkFYWHB0bU1Mcjlhb1VaOTl1ZU5Iel9JYi10dXBHRDRkRGdKMmllQWxKd2FxSnhHS2NvQ2lCU2tsYjV2NWNndGN6NkVnbmxscW0wU1hrMmFTVXdoblV0bmVmMmFWUHlVQTRCeDI3ZEhTMTZmWS1LcHh5M3dLSHVZQXl2R1dNWVpBcU9HOTB0bWZJcHV1TXMwWllV?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-ms-avanco-casos-dezembro-2027",
     "dataPublicacao": "2027-01-01",
     "orgaoEmissor": "Capital News",
@@ -32,6 +54,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Município de Viana confirma novo caso de mpox, elevando o total de registros no estado do Maranhão para 74 casos ao longo de 2026.",
     "linkOficial": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZm9YWlpQb0Z0d2FWQU9yUzNWTU1zcUxzanJGak0xODl5TlZYbi1NZEpQTnQ0T21lLW5rcVZYNHBYLTFCbzN6ZU9iR3JaSGpJM3g0dllZcHNrYk9DN1pLMEJwMXF5eTVHMWhSNnkyTUZNNExCTk5IZDIwdy1NY2FWNHJXN21LTUVIdWFWQkhhM0kwTnRrZHY4WTVTV05fWnhqN0txZVVkN3dHTWRZaVhhR2pBU1FPZDlGV2V5UkR6RTlTNnpMUHl0S9IB1wFBVV95cUxQWl9OMFRxa1VacFA4R0Z3MXhZUlNLV3lPSkNqUGdOdEFIaGs4bF9KazNiNWpKTFlkZ1o0YnJKZ19OOXJmTkcxM2t0bTF2cXM4Y2hUMnBNNmw4MlBpOE80cEw1NnIydGlwMWkxUFhBc3l1UmRpakFPQlE0S041QzFFRkRvdFEwNWJMMWt5bGx4MndXbE14cGlISHlnRmhXNkpHeDAxTS1ibUNkSE1KT2d6QTZTSjlwVTZkRWxGdHN1QWlrTEJCd0gxNmZnLUtaZlpNQXJlR1pHSQ?oc=5",
     "categoria": "Epidemiologia"
+  },
+  {
+    "id": "alert-rj-2026-12-30-sms-refor-a-chamada-para-a-segunda",
+    "dataPublicacao": "2026-12-30",
+    "orgaoEmissor": "SMS-Rio",
+    "ufRelacionada": "RJ",
+    "titulo": "SMS reforça chamada para a segunda dose da vacina contra MPOX no Rio",
+    "tipo": "disponibilidade_vacina",
+    "resumo": "Prefeitura do Rio destaca que 1.701 pessoas ainda não compareceram para tomar a segunda dose da vacina Jynneos, dentre as 8.149 vacinadas com a D1 até dezembro.",
+    "linkOficial": "https://prefeitura.rio/cidade/sms-reforca-chamada-para-a-segunda-dose-da-vacina-contra-mpox/",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-sms-rio-segunda-dose-2026-12-30",
@@ -109,6 +142,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "Análise laboratorial descarta suspeitas recentes de mpox em mulheres e crianças no estado de Mato Grosso do Sul, mantendo o monitoramento epidemiológico ativo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMXpmUzhEOW1kcUVKbjB1SXBrelNIbjFXSElpQUd1MFJSVF9mVFNaN2lBdjNpSEd3Q00wbWdvaGFjZ3NZTnhwRTdKWGQ2UWlUU3Z5NEVrb2FSN0F4T3VsRDh6N2oxbVZRN3dkSENEM3YzeVBnU2VJdlV0YkF1b3NDSmMxZ00wVW9aU1lOZndmTktDOHdxRTlkdlBRXzJfR1Bhd3AyTFdTS0thQnRRYTZjQVlTeWV1QQ?oc=5",
     "categoria": "Vigilância"
+  },
+  {
+    "id": "alert-sp-2026-12-29-falta-de-primeiras-doses-de-vacina",
+    "dataPublicacao": "2026-12-29",
+    "orgaoEmissor": "SES-SP",
+    "ufRelacionada": "SP",
+    "titulo": "Falta de primeiras doses de vacina contra mpox deixa rede municipal de São Paulo sem imunizantes",
+    "tipo": "alerta_urgente",
+    "resumo": "A capital paulista registrou desabastecimento temporário de primeiras doses na rede municipal, levando o governo estadual a liberar 200 a 1.000 frascos emergenciais.",
+    "linkOficial": "https://www1.folha.uol.com.br/equilibrioesaude/2026/12/falta-de-vacina-contra-mpox-deixa-rede-municipal-de-sao-paulo-sem-primeiras-doses.shtml",
+    "categoria": "Imunização"
   },
   {
     "id": "alert-sp-liberacao-doses-capital-2026",
@@ -716,6 +760,17 @@ export const officialAlerts: OfficialAlert[] = [
     "categoria": "Vigilância"
   },
   {
+    "id": "alert-br-tendencia-queda-alerta-ne-rs-2026-12-23",
+    "dataPublicacao": "2026-12-23",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Casos de Mpox no Brasil apresentam tendência de queda, mas há alerta para o Nordeste e Rio Grande do Sul",
+    "tipo": "nota_tecnica",
+    "resumo": "Boletim epidemiológico nacional aponta desaceleração geral dos casos, mantendo atenção estrita sobre surtos localizados na região Nordeste e no RS.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOLUdsVFRfZ3hNSHRINnFiejZoVGJTXzEzMTh1bF95VHQxRnRZck5COUxJNGNUMlpzMEtaNFJWazNxRDIxbTBXX2ozalNIMWdLXzFnZGk1dFpvbVYtMkpyRjZObUJoeGZyM010UTZZTDJWcV84QjFBbHNRTDZxbmthWDVuRHBSXzNSWklITFF4bnpHNUI2S3JZQXd0OURsbWFtRFF6Y0VqcGMzbDJUSU1fWDkyZ2NxaFlRNDRVMTFUbFVObHVZOHRTRkFR0gHYAUFVX3lxTE1xTEdpVnNUaTBKZTl1WGNUSUxycWI5bUczZldKSXR4bTdqSkE5RU9KVW5VZVFmeHlDaHFQNFUtWTJ4LTJUckt6MUtZeDZEUXNEWDJjNUVheUdfZFVUTTFmYjJWZkVWd3hoS1hUS1NuWTUtXzBEZThQNWhNbDByeknFaVBpVW5BQmh1Ri1ock1wY01MVjN0bU1HVjAwNmtQRk54WldJd25ERU9QVFlYT0ZsTzZHdWdLbzFiTzJva3E0VUc4QWFhSG9McjV5dmxyb0hRWE1sSFpROA?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-rs-ampliacao-vacinacao-2026-12-23",
     "dataPublicacao": "2026-12-23",
     "orgaoEmissor": "Fonte Oficial",
@@ -769,6 +824,17 @@ export const officialAlerts: OfficialAlert[] = [
     "resumo": "A alta demanda pela imunização contra a mpox gerou desabastecimento temporário nos postos da rede pública do estado de São Paulo.",
     "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQU1rMmptVklXbF85LU5qOHpLX1N0S2MzQ0x6RGxjUzl3Y3ZUTG1aeHQtN2hWSDJrdXpEbTNoMGRWS2tSZkNLekNTSWVQSmpxcmpjRjVPekNPYVZEZi1RcDB2ZVNyTEtZOVMtSUpWZnFKNTZCR3JXZTVJeGE1UFh1M0RZVVJQV0ZBejREM25BNXM2TTZDWmVlU2pKZWtFZUlYS2hUVDF5ejdnRGZ1XzlhRlZiVThkSHZlMHEtcXl4VjZnZWFCZW1CNEdYS25XZjEtTHM0?oc=5",
     "categoria": "Imunização"
+  },
+  {
+    "id": "alert-br-3379-casos-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Brasil alcança 3.379 casos de Mpox e reforça campanha de vacinação para fim de ano e Carnaval",
+    "tipo": "nota_tecnica",
+    "resumo": "Governo Federal intensifica estratégias de vigilância e distribuição de imunizantes para mitigar a circulação viral em festas de grande aglomeração.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekVqMnBTUUhObEVzRTVnNTlzVWk1eDVSdXM2LWw3NzZuZktwQUJhbzJ3NWNfZFZpaVlYNFE0eHQwcm9UcXJ3VnhsWUtJSFREckV1SWZNdk5GNTYxU1hIQmFhVEMzTVU0bzFYbkZkQUlLQjBzOEVlUDRmZHZucVZKV2NTcFdUa05ka3pBUDY2TFRrWXdpNUhTOUtnaUN3VHdsV1pzZklsQ2IzTjlRM1RqdzZaTUlMVTQtS1BZMExXUEVrUTNUcXdCcjJ3?oc=5",
+    "categoria": "Vigilância"
   },
   {
     "id": "alert-ms-alerta-casos-nordeste-rs-2026-12-22",

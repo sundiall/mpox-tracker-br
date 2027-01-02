@@ -119,11 +119,11 @@
     "agendamento": "Livre Demanda",
     "observacoes": "Maior centro especializado de SP. Aplicação de dose fracionada e plena. Abastecido com novo lote de 1.000 doses.",
     "requisitos": "Documento oficial com foto, cartão SUS e comprovante de critério clínico (PrEP ou PVHA).",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-30",
-    "notaStatus": "Governo de SP e Secretaria de Estado da Saúde liberaram novos lotes de frascos de vacina contra a mpox para a capital paulista após período de falta de doses na rede municipal.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2027-01-02",
+    "notaStatus": "Falta de primeiras doses de vacina contra mpox na rede municipal e capital de São Paulo, confirmada pela Folha de S.Paulo e G1.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Vacinação mantida para grupos prioritários com o novo lote liberado."
+    "previsaoFutura": "Governo de SP liberou frascos parciais (200 a 1000 doses) para normalização gradual."
   },
   {
     "id": "sp-2",
@@ -140,11 +140,11 @@
     "agendamento": "Livre Demanda",
     "observacoes": "Polo de testagem rápida, acompanhamento de profilaxias e vacinação no centro paulistano.",
     "requisitos": "Documento com foto e cartão SUS.",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-30",
-    "notaStatus": "Governo de SP e Secretaria de Estado da Saúde liberaram novos lotes de frascos de vacina contra a mpox para a capital paulista após período de falta de doses na rede municipal.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2027-01-02",
+    "notaStatus": "Falta de primeiras doses na rede municipal de São Paulo.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Distribuição de novos lotes e atendimento aos grupos prioritários."
+    "previsaoFutura": "Reposição parcial em andamento pelo governo estadual."
   },
   {
     "id": "sp-3",
@@ -161,11 +161,11 @@
     "agendamento": "Livre Demanda",
     "observacoes": "Serviço de Atenção Especializada na região central de São Paulo com oferta de vacinação contra Mpox.",
     "requisitos": "Documento com foto, cartão SUS e laudo/receita de PrEP recente.",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-30",
-    "notaStatus": "Governo de SP e Secretaria de Estado da Saúde liberaram novos lotes de frascos de vacina contra a mpox para a capital paulista após período de falta de doses na rede municipal.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2027-01-02",
+    "notaStatus": "Falta de primeiras doses na rede municipal de São Paulo.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Retomada da imunização com o lote liberado pelo Estado."
+    "previsaoFutura": "Reposição parcial em andamento pelo governo estadual."
   },
   {
     "id": "sp-4",
@@ -186,7 +186,7 @@
     "dataAtualizacaoStatus": "2026-12-30",
     "notaStatus": "Governo de SP e Secretaria de Estado da Saúde liberaram novos lotes de frascos de vacina contra a mpox para a capital paulista após período de falta de doses na rede municipal.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Manutenção da oferta de vacinas para grupos prioritários."
+    "previsaoFutura": "Distribuição contínua de lotes adicionais do Ministério da Saúde."
   },
   {
     "id": "sp-5",
@@ -203,11 +203,11 @@
     "agendamento": "Livre Demanda",
     "observacoes": "Unidade de referência na Zona Oeste paulistana para acompanhamento de PrEP e imunização contra Mpox.",
     "requisitos": "Documento oficial com foto, cartão SUS e comprovação de PrEP.",
-    "statusEstoque": "disponivel",
-    "dataAtualizacaoStatus": "2026-12-30",
-    "notaStatus": "Governo de SP e Secretaria de Estado da Saúde liberaram novos lotes de frascos de vacina contra a mpox para a capital paulista após período de falta de doses na rede municipal.",
+    "statusEstoque": "esgotado",
+    "dataAtualizacaoStatus": "2027-01-02",
+    "notaStatus": "Falta de primeiras doses na rede municipal de São Paulo.",
     "fonteStatus": "https://www.agenciasp.sp.gov.br/saude/sao-paulo-recebe-mil-novas-doses-da-vacina-contra-a-mpox/",
-    "previsaoFutura": "Continuidade da vacinação."
+    "previsaoFutura": "Reposição parcial em andamento pelo governo estadual."
   },
   {
     "id": "sp-6",
