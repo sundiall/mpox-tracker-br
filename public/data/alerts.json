@@ -759,6 +759,17 @@
     "categoria": "Imunização"
   },
   {
+    "id": "alert-ms-alerta-casos-nordeste-rs-2026-12-22",
+    "dataPublicacao": "2026-12-22",
+    "orgaoEmissor": "Ministério da Saúde",
+    "ufRelacionada": "Nacional",
+    "titulo": "Mpox: casos caem nos cinco estados mais afetados, mas sobem no Nordeste e no RS",
+    "tipo": "nota_tecnica",
+    "resumo": "Ministério da Saúde aponta tendência de queda geral no Brasil (totalizando quase 3.380 casos), mas reforça alerta para alta de registros em estados do Nordeste e no Rio Grande do Sul, além de intensificar a imunização.",
+    "linkOficial": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTBKOXlrUmFpa1EyUWNTMi1CMFFsa1ZIVHVfazY0SE5hZkNMRnNUMTVFRVVtdzVyQjZ0c1REa2ZVVXg3Um1PQ2U1emVVay1lWWFwQU9keWRZV19qNmttS2E3MTNieHM1VUpLVi1LajVfbGdBbkdUczJaR0Z3WlRrbTdEeTNFSlkySi13WGpCX0R2aFBtYUhLSU1PcHVLcDUxd3NRM1hCV09MRzhsQ0xmTi1ub0NKay1KS00xdmlmdXZuTmxvQWhaR0htN3VzRUh1Rnc0?oc=5",
+    "categoria": "Epidemiologia"
+  },
+  {
     "id": "alert-nacional-2026-12-22-com-3-379-casos-de-mpox-confirmados",
     "dataPublicacao": "2026-12-22",
     "orgaoEmissor": "Ministério da Saúde",
